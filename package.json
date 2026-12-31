@@ -5,6 +5,7 @@
   "main": "desktop/main.mjs",
   "scripts": {
     "test": "tsx --test tests/*.test.ts && playwright test",
+    "test:fast": "bash scripts/test-fast.sh",
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
