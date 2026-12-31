@@ -5,7 +5,7 @@
 039 [helprina] Rina had asked me for a few days, so I took the chair by the door.
 040 [helpemiko] Emiko had asked me for a few days, so I took the chair by the door.
 041 [helphikari] Hikari had asked me for a few days, so I took the chair by the door.
-020 Akane and Rina had quit speaking altogether by Wednesday. They sat at opposite ends of the table and went through Hikari.
+020 Akane and Rina had quit speaking altogether by Wednesday. It was something about who got the good chair. They sat at opposite ends of the table and went through Hikari.
 027 The tape on the floor had started to curl up at one end. Everybody stepped over it, and nobody stuck it back down.
 @club Rina skeptical
 021 Rina|Would you please tell Miss Ito that her meeting is four minutes late?
@@ -26,7 +26,7 @@
 @club Emiko shy
 032 Emiko|Hikari, could you ask everybody if they’re mad at anybody? In general? I’m not asking for a reason!
 @club Hikari shy
-033 Hikari sat down. She’d been going up and down the table all week, and she was hoarse.
+033 Hikari sat down. She’d been going up and down the table for two days, and she was hoarse.
 034 Hikari|I have said nine hundred and forty words since breakfast. On an ordinary day I say sixty. None of them have been mine.
 @club Akane determined
 003 Akane|I’ve thought about it. I took four days. People like her, and I understand why. She’s loud and she never means it. When I’m mean to somebody, I mean it. So she can’t have my face.

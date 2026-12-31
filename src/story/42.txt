@@ -157,7 +157,7 @@
 130 Akane|She’ll be over it by Monday. ...Won’t she?
 131 Dave|I don’t know.
 @fireworks Akane shy
-019 Up on the hill the drum started for the last set. I had a list of things I could do by myself. This wasn’t on it.
+019 Up on the hill the drum started for the last set.
 ?route
 +helpakane Akane. I’d have said yes the first day.
 +helpyumi Yumi. I want to be on that shift.

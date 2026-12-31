@@ -156,7 +156,11 @@ Read cumulatively up to the indicated line. Unlisted people have unknown knowled
 | 59-085 | rinawin | Dave, Rina | First kiss, while Rule Eleven still applies. It is never reported. |
 | 59-097 | emikowin | Dave, Emiko | First kiss, while Rule Eleven still applies. It is never reported. |
 | 59-102 | hikariwin | Dave, Hikari | First kiss, while Rule Eleven still applies. It is never reported. |
+| 61-023 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will | Yumi and Akane are friends. |
+| 65-032 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will | Akane’s mother yells exactly like Akane. |
+| 65-046 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will | Her mother goes quiet on the phone because she is laughing. |
 | 67-042 | won | Dave, Producer, Will | The confession went out live because Dave was standing on the switch. |
+| 68-018 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will | Akane says in front of everybody that her mother won. |
 | 69-009 | won | Dave, Chair | The winner’s margin is one vote after the penalty. |
 | 71-009 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari | The back page carries something from all five. |
 | 71-013 | - | Dave, Akane, Will | The lamps stay on after eight, on the last Friday in June. |

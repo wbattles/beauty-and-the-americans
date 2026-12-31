@@ -44,7 +44,7 @@
 022 [ownname] Dave|What would you put on the desk?
 @beach Rina thinking
 023 [ownname] Rina|Nothing. I’d take the drawers out. I’d keep a rabbit in it.
-024 [ownname] Then she heard herself, and she looked at me with her mouth a little open. I don’t think she’d known.
+024 [ownname] Then she heard herself, and she looked at me with her mouth a little open.
 @beach Rina shy
 025 [colder] Dave|Bet you can’t stand here for another minute.
 @beach Rina determined

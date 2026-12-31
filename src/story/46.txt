@@ -75,7 +75,7 @@
 @board Hikari neutral
 053 [helprina] Hikari wrote it down. By noon two hundred people had put money on it, and only the man in the tie had bet on Rina. He asked me not to tell her.
 @board Hikari neutral
-054 [helpemiko] Hikari pinned page one of the paper to the board. She’d taken a survey. “Do you like Emiko Tanaka?” Ninety-one percent of the campus had said yes.
+054 [helpemiko] Hikari pinned page one of the paper to the board. She’d taken a survey. “Do you like Emiko Tanaka?” Six hundred people had answered it, and ninety-one percent had said yes.
 @board Emiko happy
 055 [helpemiko] Emiko|Ninety-ONE! That’s practically everybody! Hikari, that’s the nicest thing you’ve ever PRINTED!
 @board Emiko surprised
@@ -85,7 +85,7 @@
 @board Emiko thinking
 058 [helpemiko] Emiko looked around the courtyard. There were about fifty-four people in it.
 @board Hikari thinking
-059 [helpemiko] Hikari|I had expected you to be pleased. I asked everybody twice.
+059 [helpemiko] Hikari|I had expected you to be pleased. I asked all of them twice.
 @board Emiko happy
 060 [helphikari] There was a sign-up sheet at the used bookstore for Tuesday night’s reading. Emiko had read it, because she reads everything with names on it.
 061 [helphikari] Emiko|Hikari’s going to read a LOVE story! That she WROTE! Out LOUD! I’ve told everybody! I told the bus! I’m bringing the whole four o’clock!

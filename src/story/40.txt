@@ -1,5 +1,6 @@
 @festival Will happy
 002 The town set off its fireworks on the last Saturday of May. You could see them from our hill. The committee called it Contestants’ Night, and the rule sheet had been taped to every tree.
+050 It was cold for May. I’d worn the green jacket, the one with the suede elbows.
 003 [adventure] Will bought two bags of caramel corn and came back with a slip of paper.
 004 [adventure] Will|I got you something. It’s a receipt. You said keep one, in case we ever had to take it back.
 005 [adventure] It said “one adventure.” He’d had the man at the stall write it in.

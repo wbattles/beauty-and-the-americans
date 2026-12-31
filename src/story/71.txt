@@ -10,17 +10,65 @@
 006 [notakanewin] It was Akane. She had last night’s hair and a folder under her arm.
 007 [notakanewin] Akane|Congratulations. I’m still furious. I said I’d be here. I made copies.
 008 [notakanewin] Nobody who knew her was surprised. There was already a kettle on, and a chair pulled out.
+@club Akane neutral
+018 The winner gets the whole back page of the alumni magazine. She’d said it was too much for one person, so the five of them did it together in room 204, at the long table. Nobody could tell me who’d taken up the last of the tape. I asked whose side I was sitting on, and they had an argument about it, and nobody won.
+@club Akane angry
+019 Akane|It’s ONE page! There are FIVE of us, and it’s ONE PAGE!
+@club Rina talking
+020 Rina|Then we’ll use very good paper, darling.
+@club Hikari neutral
+021 Hikari|There are fourteen exclamation points in the first sentence. I would allow one.
+@club Emiko surprised
+022 Emiko|Which ONE?
+@club Yumi happy
+023 Yumi|Don’t squash up. I’ll put mine down the side.
+024 “NO!” said everybody.
+@club Akane angry
+025 Akane|You’re in the MIDDLE! Sit DOWN!
+@club Rina talking
+039 Rina|Shall we go in alphabetical order, darlings? By first name.
+@club Akane happy
+040 Akane|That puts ME first!
+@club Hikari neutral
+041 Hikari|Akane. Emiko. Hikari. Rina. Yumi.
+042 Everybody looked at Yumi. She was smiling, and she’d gotten a pencil out.
+@club Akane angry
+043 Akane|BACKWARD! We’re doing it BACKWARD!
+@club -
+026 Akane’s mother had stayed over, and she had notes. She’d brought them on the back of a train ticket.
+027 Mrs. Ito|Who wrote “at this time”? Nobody ever did anything AT THIS TIME! Put down WHEN!
+@club Akane angry
+028 Akane|That’s from the BUREAU, Mom! I’m QUOTING it!
+029 Mrs. Ito|Well, quote it LOUDER!
+@club Akane happy
+030 [akanewin] They were both wearing the watch. They both said ten to nine. It was six minutes to, and neither one of them would hear about it.
+@club Akane surprised
+031 [notakanewin] Then she took off the watch and buckled it on Akane’s wrist, and went right on reading.
+032 [notakanewin] Akane|That’s YOURS! I LOST!
+033 [notakanewin] Mrs. Ito|I’ve had it for thirty YEARS! It’s turned my arm GREEN! It’s YOUR turn!
+@club Akane shy
+034 [notakanewin] Akane held it up and listened to it. It was four minutes slow. She didn’t take it off all summer.
 @board Akane talking
-009 It took both sides of the page. A map, a room, a blank line, a paragraph with a mistake in it. In the middle there were nine small circles running down a hill.
-010 The Bureau of Waterways wrote back in eleven days. It wasn’t a polite letter. It said, “Whose are these? We thought they were yours.” There was a man’s name at the bottom, and a phone number.
+009 It took every inch of the page. A map, a room, a blank line, a paragraph with a mistake in it. In the middle there were nine small circles running down a hill.
+010 The Bureau of Waterways wrote back in four days. It wasn’t a polite letter. It said, “Whose are these? We thought they were yours.” There was a man’s name at the bottom, and a phone number.
 @night Will happy
 011 On the last Friday in June a man in a gray jumpsuit came with a ladder. The drain lady held it for him. There must have been three hundred people standing on that path at one minute to eight.
 @night Akane shy
 012 Akane|It’s going to be off by a second or something. It won’t be right. If they go off I’m climbing up there myself.
-013 At eight o’clock nothing happened. That was the thing we’d all come to see. The lamps were on, and it got to be eight, and they stayed on.
+013 At eight o’clock nothing happened. The lamps were on, and it got to be eight, and they stayed on.
 @night Akane happy
 014 Nobody cheered at first. Then a girl I’d never seen before said good night, and walked down the hill all by herself, not hurrying, looking at her phone.
+@night Rina talking
+035 Rina|My father’s here. He asked me what they cost. I told him to look at them first, darling.
+@night Emiko happy
+036 Emiko|I’m calling it Romantic Spot Number ONE! It’s the only one I’ve ever had with LIGHTS!
+@night Yumi happy
+037 Yumi had a key on a string around her neck. The chair had given it to her that afternoon. It was for the tea room, for after seven, and she’d already had nine copies made.
+@night Hikari happy
+038 Hikari|My headline is “Lamps On.” I have nothing to add.
 015 [laugh] Akane|My mother’s got the pigeon picture on her wall. She’s sent for a second copy. The dentist in Osaka wants one.
 @court Will happy
 016 [wantstay] I’d filled in the form. It had room for a reason. I put “see attached,” and attached the notebook.
+044 [won&wanther] I’d filled in the form to stay the whole year. It had room for a reason. I put her name.
+045 [won&wantthis] I’d filled in the form to stay the whole year. It had room for a reason. I put “all of it.”
 017 The chair and the boy with the armband went by with one umbrella between them. It wasn’t raining. She’d written him something. He was reading it over and over.

@@ -39,14 +39,14 @@
 @evening Akane neutral
 025 [notcollapse&overruleagain] Akane|Then you’re going to stand in that shop until midnight and put a blank sheet over every single one. I’ll be holding the glue.
 @board Akane neutral
-026 [collapse] She didn’t yell. I wish she had. She went to the board, and put her thumb under the tack, and took down the picture with the cord.
+026 [collapse] She didn’t yell. I wish she had. She went to the board, and put her thumb under the tack, and took down the picture with the cord. Then she took her name down, too.
 027 [collapse] Akane|I told you once. I wasn’t being dramatic. I was telling you what I’d do.
 @board Will neutral
 028 [collapse] The council had already sent the cover to the newspapers. By Sunday it was on a breakfast show. “American Manager Overrules Beauty Queen.” There was a panel. One of them had a pointer.
-029 [collapse] The committee canceled my form, and the ambassador’s office asked for a copy of it. Four contestants read a short statement on the library steps. The one I’d promised to help read it with them. She didn’t look over at me.
+029 [collapse] The committee canceled my form and put the final back on without me, and the ambassador’s office asked for a copy. All five of them read a short statement on the library steps. Akane read the last line. She didn’t look over at me.
 @board Will shy
 030 [collapse] Will|I told the lady on the phone you’re a good person. She said that wasn’t the question.
-031 [collapse] At night I went down and scraped stickers off the lampposts. It took until June. Under the last one, by the library door, was a brass plate, and a lamp that didn’t work.
+031 [collapse] At night I went down and scraped stickers off the lampposts. It took three weeks. On the night of the final I could hear twelve hundred people clapping from down there. Under the last sticker, by the library door, was a brass plate, and a lamp that didn’t work.
 032 [collapse] In the notebook I wrote “ask,” and I underlined it. I pressed hard.
 033 [collapse] !end collapse
 @night -

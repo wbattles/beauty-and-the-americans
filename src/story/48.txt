@@ -106,6 +106,6 @@
 @night Hikari happy
 059 [helphikari] Hikari|That is all right. You wait very well.
 @night Will shy
-060 Will had eleven pages of notes, and nobody had taken a single picture of us. He said that as surveillance it had been a real bust, but he’d gotten a hat out of it.
+060 Will had six pages of notes, and nobody had taken a single picture of us. He said that as surveillance it had been a real bust, but he’d gotten a hat out of it.
 @evening -
 061 I put the day in the notebook. I’d started a page in the back for things that didn’t fit in the front.

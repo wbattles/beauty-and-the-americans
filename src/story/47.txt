@@ -22,7 +22,7 @@
 @library Rina talking
 078 [helpakane] Rina|They’re chairs, darling.
 079 [helpakane] She came up as far as the landing, where everybody could see her.
-080 [helpakane] Rina|Ladies, you may have heard that a certain person thinks I write nasty letters in pencil. I decided to be a lady about it. And I’ve been so good at it, since nine o’clock this morning, that I’m going to run as one.
+080 [helpakane] Rina|Ladies, you may have heard that a certain person thinks I write nasty letters in pencil. I decided to be a lady about it. And I’ve been so good at it, since yesterday morning, that I’m going to run as one.
 @library Akane angry
 081 [helpakane] Akane|You can’t run on SITTING DOWN!
 @library Rina talking

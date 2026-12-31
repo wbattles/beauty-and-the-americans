@@ -1,12 +1,14 @@
 @stage -
 002 There was one question for the final, and they all got the same one. “What would you put on the back page?” It had been written out in very nice handwriting.
+@stage Akane shy
+029 [tape] Before that they ran the producer’s tape, all nine minutes, with nothing cut. Akane watched it through her fingers. When it got to the train, somebody in the back yelled the ending along with her.
 @stage Chair neutral
 003 [won] The chair walked out to the microphone first. She had a pencil. She looked at the pencil.
 004 [won] Chair|One report. Filed by the contestant, in person, over the loudspeaker. Twenty votes. I’m obliged to write it down.
 @stage Chair shy
 005 [won] She wrote it down. Then she put her hand on the microphone and said, not very quietly, “Congratulations.”
 @stage Akane neutral
-006 [rehearse] Halfway through, Akane stopped. Her hand was flat on the podium. It tapped twice.
+006 [rehearse] Akane went first. She got one sentence out and stopped. Her hand was flat on the podium. It tapped twice.
 007 [rehearse] I was in the wings. I couldn’t say it out loud, so I just mouthed it. “What changes at eight o’clock?”
 @stage Akane happy
 008 [rehearse] Akane|I’ll tell you what changes at eight o’clock.
@@ -16,15 +18,33 @@
 010 [aloud] The microphone squealed. She moved it out of the way and did the rest without it. They heard her in the parking lot.
 @stage Akane determined
 011 Akane|I’d put in lights. Nine lamps and a switch. I found out who signs for them. I’ve got four hundred and nineteen names, and I’d like to thank the person who fell in before me.
+@stage Akane angry
+018 Akane|And I’d put my mother’s name next to mine! She won this thing, and she never told anybody, and she’s sitting right THERE! In the FOURTH ROW! And she’s LAUGHING at me!
 @stage Yumi determined
-012 Yumi|I’d put in a room that’s open after seven. With a kettle. If you’ve only got twenty minutes, I’d like you to have somewhere to spend them.
+012 Yumi|I’d put in a room that’s open after seven. With a kettle. If you’ve only got twenty minutes, that’s where you’d go.
+@stage Yumi shy
+019 Yumi|And I’d like it to be me who gets to sit down in it. I’d like to win, please. I’ve never said that into anything before.
 @stage Rina determined
-013 Rina|I’d leave it blank, with a line at the bottom. “What do you need?” And I wouldn’t fix it. I’d come and stand there with you while you thought about it.
+013 Rina|I’d leave it blank, with a line at the bottom. “What do you need?” And then I’d keep out of it, darlings, which will very likely kill me.
+020 Then she turned to go, and her foot caught in the orange cord. One shoe went into the third row. She sat down on the stage, hard, with her pearls over one ear.
+021 Twelve hundred people stopped breathing. In the second row a man in a gray suit took out a small black book.
+@stage Rina surprised
+022 Rina|Oh! Did everybody SEE that?
+@stage Rina happy
+023 She laughed. It had a snort in it. It went out over the loudspeakers, and that made her laugh some more.
+024 Rina|That’s ONE, darling! Write it down! I’ve always wanted to know if anybody would still clap!
+025 They did. Next to the man in the gray suit there was an older man with his shoes off. He reached over, took the pencil out of the other man’s hand and put it in his own pocket.
 @stage Emiko determined
-014 Emiko|I’d put a map. With “you are here” on it. And a phone number for anybody who just got here and doesn’t know where here is.
+014 Emiko|I’d put a map. With “you are here” on it. And a phone number for anybody who just got here and doesn’t know where here is. It’s MY number! Call me!
+@stage Emiko happy
+026 Emiko|And I wanted everybody to like it! That’s why I came up here! But there’s a man across the hall from Dave who can’t STAND me, and I’m just going to let him!
 @stage Hikari determined
 015 Hikari|I would print something by somebody who has never been printed. I would not change a word.
 @stage Hikari shy
 016 Hikari|I would want to.
+@stage Hikari determined
+027 Hikari|I entered this so that I would have to say something to a room. I had prepared a card. It says, “Hello.”
+@stage Hikari happy
+028 Hikari|Hello.
 @stage Will shy
 017 Will was next to me. He was crying already, and nobody had won anything.

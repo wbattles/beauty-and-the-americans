@@ -24,7 +24,7 @@
 013 [askback] Will|Can I ask you the other one? How are you? You never answered it. You asked everybody else.
 014 [askback] Dave|I’m all right, Will. I’m better than all right.
 @night Will happy
-015 [good] Will|You said “really good” at the study thing. I saw you check.
+015 [good] Will|You said “really good” at the study thing, too, and then you looked around to see if anybody minded.
 016 [scared] Will|Scared?
 017 [scared] Dave|Yes.
 018 [scared] Will|No question mark!
@@ -36,6 +36,6 @@
 021 Will|I want somebody to save me the window seat. Once. Going home, or wherever.
 022 Dave|It’s yours.
 @night Will happy
-023 Will|You’ll miss the whale.
+023 Will|You’ll miss the ocean.
 @night -
 024 We stayed up there until the last local went by. I heard it, and I kept my hands in my lap, and I let it go on through.

@@ -40,7 +40,7 @@
 025 [photo] Akane|Send me that picture again. The one with all the numbers on it. I want something better to look at than you.
 @board Will determined
 026 Will came around the hedge wearing the orange extension cord over one shoulder like a mountain climber.
-027 Will|I wrote them a reply. It’s eleven paragraphs. It opens with “When in the course of human events.”
+027 Will|I wrote them a reply. It’s thirteen paragraphs. It opens with “When in the course of human events.”
 028 Dave|Did you send it?
 @board Will shy
 029 Will|I was gonna ask first. This is me asking.

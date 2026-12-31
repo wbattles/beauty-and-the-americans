@@ -37,7 +37,7 @@
 017 [keepshoes] Dave|Keep the shoes. Cut everything I’d forget.
 @night Emiko surprised
 018 [keepshoes] Emiko|How would I know what you’d forget?
-019 [keepshoes] So I told it back to her, all three hours, everything I had. It took eleven minutes. She stood there with her hand over her mouth.
+019 [keepshoes] So I told it back to her, all three hours, everything I had. It took twelve minutes. She stood there with her hand over her mouth.
 @night Emiko shy
 020 [keepshoes] Emiko|You kept me in it. In your version. You kept saying “and then you said.”
 021 [whofor] Dave|Who’s the tour for?

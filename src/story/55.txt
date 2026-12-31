@@ -70,7 +70,7 @@
 036 Emiko|I don’t know who printed it out. But it came from me. I knew on Sunday, as soon as I saw it. And then everybody was yelling, and I thought, I’ll say it in a minute. And now it’s Saturday.
 @club -
 066 A boy near the back put his hand up. He looked about fifteen. He had the rule book with him, and there were tabs in it.
-067 Student|I printed it. It says anybody who sees something close has to file a report. I’m in Law. I thought everybody had read it.
+067 Student|I printed it. I was sitting right behind them. It says anybody who sees something close has to file a report. I’m going to be a lawyer. I thought everybody had read it.
 @club Akane surprised
 068 Akane|YOU sent that? In PENCIL?
 069 Student|I didn’t want to press too hard.
@@ -86,7 +86,6 @@
 056 There were about two hundred people in there. She looked at the card. Then she put it in her blazer pocket.
 @club Hikari determined
 057 Hikari|My name is Hikari Yoshida.
-058 I’d been waiting since April to hear her get to the end of that.
 @club Hikari determined
 042 Hikari|She published something without asking. I have done that to her thirty times. Please put the list away, Yumi.
 @club Yumi shy
@@ -100,7 +99,7 @@
 059 Emiko|You said your NAME! Hikari! Out LOUD! In a ROOM!
 @club Chair neutral
 060 The chair had been watching them with her pen in the air.
-061 Chair|Is that how it’s done? You just say it, and then somebody shouts at you?
+061 Chair|You can just say it? Out loud? In a room?
 @club Akane determined
 062 Akane|Pretty much! It’s AWFUL!
 @club Chair shy
@@ -109,7 +108,7 @@
 064 She looked down the table at the committee. They put their hands up, all of them. Then she took the notice about the final off her pile, tore it in half and put it in the wastebasket.
 065 Chair|It’s back on. Now I have to retype everything.
 @club Rina neutral
-070 Rina got her phone out of her purse. This time it lit up. She looked at it for a second, and then she put it back.
+070 Rina got her phone out of her purse. It was turned on this time. “Father?” she said. “Nothing’s the matter. I was going to tell you something, and now I don’t have to.”
 @club Yumi happy
 028 They voted. It wasn’t close. Rule Eleven was struck out for good, starting next year.
 @club Chair neutral

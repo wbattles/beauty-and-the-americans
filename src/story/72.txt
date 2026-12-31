@@ -2,7 +2,7 @@
 @night Akane neutral
 002 [akanewin] We were the last ones on the path. She’d brought a stepladder, because she wanted to check the ninth lamp herself.
 @night Akane thinking
-003 [akanewin] Akane|Eleven minutes. I timed it. At night. I don’t know what I’m going to do with the other fifteen.
+003 [akanewin] Akane|Eleven minutes. I timed it. At night. That’s my twenty minutes back. I don’t know what I’m going to do with them.
 004 [akanewin] Dave|I had an idea about that.
 @night Akane happy
 005 [akanewin] Akane|Is it soup?
@@ -15,7 +15,7 @@
 010 [akanewin] She kissed me, under the ninth lamp, with everybody on the eight fifty-two looking out the window. She had the crown in her bag. It dug into my ribs. I wouldn’t have moved for anything.
 011 [akanewin] Then she leaned back and looked at my face for a while, the way she’d looked at that picture.
 012 [akanewin] Akane|Don’t move, idiot. That’s the one I want.
-013 [akanewin] I got out the notebook. There was one line left on the page called Things I Can Do By Myself. I wrote “walk home,” and then I crossed it out. I didn’t do that by myself anymore.
+013 [akanewin] I got out the notebook. There was one line left on the page called Things I Can Do By Myself. I wrote “walk home,” and then I crossed it out.
 ~
 014 [akanewin] !end akanewin
 ~tender
@@ -32,7 +32,7 @@
 021 [yumiwin] I showed her. It was a week, in four colors. It was mostly white. She’d put her name in a lot of it.
 022 [yumiwin] Yumi|Come here. Closer. I’m too tired to be polite.
 023 [yumiwin] She kissed me, and she tasted like tea and salt. Upstairs somebody’s alarm clock went off.
-024 [yumiwin] I’d had a list, once, of Things I Can Do By Myself. She asked to see it. She read it through, and next to “work the shower” she wrote, “Rims need practice.”
+024 [yumiwin] I’d had a list, once, of Things I Can Do By Myself. She asked to see it. She read it through, and next to “wash the cups” she wrote, “Rims need practice.”
 ~
 025 [yumiwin] !end yumiwin
 ~tender
@@ -57,13 +57,13 @@
 039 [rinawin] !end rinawin
 ~tender
 @court Emiko happy
-040 [emikowin] The sign said “THIS WAY TO WHERE YOU ARE.” There were eleven people under it with suitcases. It was September, and they’d all been here about an hour.
+040 [emikowin] The sign said “THIS WAY TO WHERE YOU ARE.” There were a dozen people under it with suitcases. It was September, and they’d all been here about an hour.
 041 [emikowin] Emiko|Follow the umbrella! If you get separated, stay where you are! He’ll come and find you! He’s my department!
 042 [emikowin] I had the flyers. I took the back, in case anybody got lost, and somebody always does. It’s my best subject.
 043 [emikowin] She did the shoes, and they leaned in. She did the ninety quiet seconds. At the end she took them down the path to the station, past nine lamps, and told them who’d put them there.
 @court Emiko shy
 044 [emikowin] Emiko|And that’s the end. I used to turn around up there. I didn’t have anything for this part.
-045 [emikowin] The eleven of them went off to find their trains. She let the smile down, a little at a time, and there was the other one under it. I’d gotten to like that one best.
+045 [emikowin] They all went off to find their trains. She let the smile down, a little at a time, and there was the other one under it. I’d gotten to like that one best.
 046 [emikowin] Emiko|My feet hurt.
 @cg-emiko -
 047 [emikowin] Dave|I know. I brought the other shoes.
@@ -92,7 +92,7 @@
 063 [hikariwin] !end hikariwin
 ~blue
 @night -
-064 [fellshort] When everybody had gone I went back up to put the chairs away. There were a lot of them. We’d stayed friends, she and I. We’d both said “after,” and then after had come, and it was a very nice conversation.
+064 [fellshort] When everybody had gone I went back up to put the chairs away. There were a lot of them. We’d stayed friends, she and I. We’d said we would wait until after, and then after had come, and it was a very nice conversation.
 065 [akanefell] She’d said, “I thought you’d know me a little better by now.” She wasn’t mad. She gave me back my pen. I hadn’t known she had it.
 066 [yumifell] She’d said, “I was still being nice to you. I kept waiting to stop.” Then she’d asked if I was eating enough.
 067 [rinafell] She’d said, “I think we were both being very careful, darling.” Then she shook my hand, with both of hers, for a long time.
@@ -103,7 +103,7 @@
 071 [fellshort] Will|You want to talk about it?
 072 [fellshort] Dave|No.
 073 [fellshort] Will|Okay.
-074 [fellshort] He gave me the last one. He didn’t say how close it was. We watched the lamps for a while. It was ten thirty at night, and you could see all the way to the station.
+074 [fellshort] He gave me the last one. We watched the lamps for a while. It was ten thirty at night, and you could see all the way to the station.
 075 [fellshort] Dave|I should have said it when I had the minute.
 076 [fellshort] Will|Yeah. You’ll get another one. They’re all over the place.
 077 [fellshort] Will|You carried that whole thing up a hill, brother. Boxes and everything. Six months ago you wouldn’t have gotten out of the truck.

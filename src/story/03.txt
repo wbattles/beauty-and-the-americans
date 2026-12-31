@@ -25,7 +25,7 @@
 057 Akane|Listen, because I’m saying this once. It’s ten weeks, so you go out and get noticed. A manager does whatever I haven’t got enough hands for.
 058 Akane|Then in June there’s one question on a stage, and they count the entire box out loud. Most paper gets the crown.
 @board Akane neutral
-010 She took my map, sighed at it and drew a star just past the fountain.
+010 She took a map off the stack, sighed at it and drew a star just past the fountain.
 @board Akane talking
 011 Akane|Student services. They’re at lunch until one. You can carry a box until then.
 @board -

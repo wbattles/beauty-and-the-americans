@@ -1,5 +1,32 @@
+@library Akane shy
+018 The next afternoon Akane was at the library desk with the phone against her cardigan. The sign over her head said “Quiet, Please.” She waved me over with her whole arm.
+019 Akane|It’s my mother. She wants to come tomorrow. She’s looked up the train and everything. What do I TELL her?
+?comemother
++lethercome Let her come.
++whatyouwant What do you want to tell her?
++tellherno If you don’t want her there, say no.
+020 [lethercome] Dave|Let her come.
+@library Akane surprised
+021 [lethercome] Akane|And have her sit there with her hands folded while I’m up there being ME?
+022 [whatyouwant] Dave|What do you want to tell her?
+@library Akane thinking
+023 [whatyouwant] Akane|I want her to come. And I want her to not LOOK.
+024 [tellherno] Dave|If you don’t want her there, say no.
+@library Akane skeptical
+025 [tellherno] Akane|That’s what I was GOING to do! You’re supposed to argue with me!
+@library Akane neutral
+026 She put her heels together and got back on the phone.
+027 Akane|Mother? I’m so sorry, it’s sold out. ...All twelve hundred. ...No, there’s no standing, either. It’s the fire people. ...And it’s supposed to rain. ...Yes. Yes, I know it’s indoors.
+@library Akane angry
+028 Akane|I KNOW it’s INDOORS! Just DON’T COME! Okay? I’m not going to do it RIGHT! I’m going to get up there in a DRESS, and some idiot’s going to stand on a cord, and I’m going to YELL at him in front of EVERYBODY! And you’ll be sitting there ASHAMED of me, and I can’t LOOK at it! So DON’T COME!
+029 Every head in the reading room had come up. A guy at the back had a page half turned, and he was still holding it.
+030 There was that funny little noise on the other end again. Then it clicked.
+@library Akane shy
+031 Akane|She hung up on me.
+@library Akane angry
+032 Akane|What are you all LOOKING at? It’s a LIBRARY! Read your BOOKS!
 @evening -
-002 At seven that evening the phone rang. It was five in the morning in Chicago. My mother gets up early when she’s worried about something.
+002 At seven that evening our phone rang. It was five in the morning in Chicago. My mother gets up early when she’s worried about something.
 003 Mother|Will’s mother says you’re in a beauty pageant.
 004 Dave|I’m not in it, Mom. I’m helping.
 005 Mother|You said you were going to keep to yourself.
@@ -12,6 +39,36 @@
 012 Mother|You said “helping” in a voice.
 013 I told her. I hadn’t planned on telling her much. I told her about the first thing I’d noticed, and then the second. When I looked at the clock it had been forty minutes.
 014 Mother|Are you eating?
-015 Dave|There’s fish at six in the morning. It’s a long story.
+015 Dave|People keep bringing me lunch. It’s a long story.
 016 Mother|Well. You sound terrible. You sound like your father did.
 017 She meant it as a compliment. I’m almost sure.
+@evening Akane neutral
+033 At ten to eight there was a knock at our door. It was Akane. She wanted to borrow a stapler.
+034 Dave|You’ve got a stapler.
+035 Akane|I want a second OPINION!
+@evening Rina talking
+036 Rina came up the stairs behind her and said she’d run out of sugar. I said I thought she had a cook.
+037 Rina|He’s run out too, darling.
+@evening Hikari neutral
+038 Hikari needed a dictionary. She owned four. Yumi wanted to know if we could spare a cup. She had one in her hand.
+@evening Emiko happy
+039 Emiko|I’m LOST! I couldn’t find my HOUSE!
+@evening Akane skeptical
+040 Then they all saw each other. Nobody would go in first and nobody would go home, so we stood out there in the hall, and I handed things out through the door. Akane told everybody she wasn’t nervous. Rina said she wasn’t nervous either, and asked for more sugar.
+@evening Emiko talking
+041 Emiko|This hall used to be a fish market! In 1930! There was a man who sold eels right where Yumi’s standing, and one night all the eels...
+042 The door across from ours opened. It was our neighbor, in his bathrobe.
+043 Neighbor|You told me about the eels on Tuesday. I didn’t like it then. I don’t like tours, and I don’t like eels, and you’re very loud.
+044 Everybody looked at Emiko. She had her mouth open and her smile halfway up.
+@evening Emiko neutral
+045 Emiko|Okay.
+@evening Emiko shy
+046 Emiko|Good night!
+047 He shut the door. She stood and looked at it.
+048 Emiko|He doesn’t like me. He REALLY doesn’t. I’m not going to take him soup or anything.
+@evening Yumi neutral
+049 Yumi|How do you feel?
+@evening Emiko surprised
+050 Emiko|I feel SICK! ...It’s going down, though. Huh. It’s kind of going down.
+@evening -
+051 They left about nine, and none of them took what they’d come for. There was a stapler on the stairs, and a bowl of sugar, and a dictionary and a cup. I left the door open for a while after that.

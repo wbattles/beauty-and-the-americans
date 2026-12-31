@@ -9,15 +9,19 @@
 @stage Emiko surprised
 006 Emiko|I can’t sit down in this! I’ve been leaning on things since FOUR!
 @stage Yumi happy
-007 Yumi|Small sips, everybody. I’ve got one free hand tonight and I don’t want to have to choose.
+007 Yumi|Small sips, everybody. There are five of us and one bucket.
 @stage Hikari neutral
-008 Hikari|There is an error in the program. It is blank. I have looked at every page. It is perfect.
+008 Hikari|I have looked at every page of the program for an error. There is not one. I do not know what to do with my hands.
 @stage Rina happy
 016 Rina|If I have to lose, darling, I’d prefer it to be to you. I’d much prefer not to lose.
 @stage Akane skeptical
 017 Akane|Your eyeliner’s crooked, Suzuki. Hold still.
 @stage Akane neutral
 018 It wasn’t crooked. I was standing right there. She fixed it anyway, with the side of her thumb, and it took her about a minute, and neither of them said a word.
+@stage Emiko happy
+081 Emiko|I’m going to BEAT you, Hikari! Good LUCK!
+@stage Hikari happy
+082 Hikari|I have made a list of the reasons why you will not. It is two pages. Good luck.
 @stage Akane shy
 009 [owncover] Akane|I’ve signed about ninety of those covers. “I do care.” It’s the only thing on there and people want me to write it again underneath.
 @stage Akane neutral
@@ -26,7 +30,87 @@
 011 Akane|I can hear you not saying it.
 @stage Will happy
 012 Will had on a suit and a flag pin. He looked like he was running for sheriff.
-013 The ballots had closed at six. They were being counted right then, down the hall. Nothing anybody said tonight could move a vote.
+019 Akane opened her eyes, looked down and found out she only had one shoe on. She told us all to stay where we were and went back in to look for the other one.
+020 There was a lady down at the far end of the hall. She was small and very neat, in a good gray suit, and she was reading the sign on the wall. She got to the end of it, looked both ways and started reading it again.
+021 Hikari put her program down on a chair. Her index card was in it, marking the page. She had a coat on over her dress, buttoned all the way up. She walked all the way down there.
+@stage Hikari neutral
+022 Hikari|Hello. I am Hikari Yoshida. That sign is wrong. I reported it on Tuesday.
+023 Lady|Oh, thank you. How very kind.
+024 I could barely hear her. She folded her hands, right over left, and that’s when I saw the watch. It was really ugly. I checked it against the clock on the wall, and it was four minutes slow.
+025 So that was Akane’s mother, off the library stairs. Hikari brought her up the hall to us. She stayed right up against the wall the whole way, and she kept looking at the orange cord.
+026 Lady|Excuse me. Would you happen to know where Akane Ito is? I won’t go in. I’d only like to have a look, and then I’ll go and find my seat.
+027 I had to bend down to get all that. I figured somebody ought to warn her about the noise.
+028 Dave|She’s just getting her shoe on. I should tell you, it can get kind of loud back here.
+029 Lady|Oh, dear.
+030 A stagehand came by with a ladder on his shoulder. He was watching the top end so it wouldn’t hit anything. He stopped right beside us, and every light in the hall went out.
+031 I felt around with my foot. It wasn’t me this time.
+032 Lady|You’re on the CORD! It’s ORANGE! They MAKE it orange so that people will SEE it! I’ve watched four of you walk over that thing since I came in, and not ONE of you looked at your FEET! How long does it take a person to look DOWN?
+033 He dropped the ladder and jumped, and the lights came back on.
+@stage Will happy
+034 Will|YES, MA’AM!
+035 Will was flat against the wall with his hands up. He hadn’t been anywhere near the cord.
+036 The whole hallway turned around, really slowly, and looked at Akane. She’d just come out of the dressing room, still with one shoe on.
+@stage Akane angry
+037 Akane|What? That wasn’t ME! I only just GOT here!
+038 Then she saw who was standing next to the ladder. The lady’s eyebrows were jammed together and her mouth was still open.
+039 Akane|MOTHER?
+@stage Yumi happy
+040 Yumi|That was twelve seconds on one breath. Akane’s never gone past eight.
+@stage Akane angry
+041 Akane|NINE! And since when do you YELL?
+042 Mrs. Ito|I’ve ALWAYS yelled! You were a very light sleeper, so I had to go out and do it in the CAR! I was out there every night after supper until you left for COLLEGE!
+043 Akane|You said you were listening to the RADIO!
+044 Mrs. Ito|It hasn’t GOT a radio!
+045 Akane|I call you up and I’m just TALKING, and you go all QUIET on me! And when you saw that cartoon you hung UP!
+046 Mrs. Ito|I was LAUGHING, you idiot! I always push the phone into my APRON so you won’t hear! You were screaming at me that you do NOT scream at landlords! I only just got you hung UP before I dropped the thing in the mop bucket! I had to put it in the RICE!
+047 Akane|You said there was something on the STOVE!
+048 Mrs. Ito|Well, what did you think that noise WAS?
+049 Akane|A KETTLE!
+@stage Emiko talking
+050 Emiko|Look at the EYEBROWS! There are two SETS!
+051 Emiko|And she put the phone in the RICE, Hikari!
+@stage Hikari neutral
+052 Hikari|Rice does not dry a telephone. I am sorry. It has been tested.
+@stage Akane angry
+053 Akane|Don’t you correct my MOTHER!
+054 Rina didn’t need to be told who anybody was. She walked right in between them with her hand out.
+@stage Rina talking
+055 Rina|Akane, darling, you’re supposed to introduce people. Mrs. Ito, I’m Rina Suzuki, Commerce. One of us had better do this properly, and I’m wearing both my shoes.
+056 Mrs. Ito|Your COLLAR’S crooked!
+@stage Akane angry
+057 Akane|It’s NEVER crooked! Suzuki, what did you DO to it?
+058 Rina took hold of her collar with both hands. She didn’t move out of the way, so they yelled around her.
+059 Akane|And you WON! You’ve been up on those stairs all spring with your hands folded like some perfect LADY!
+060 Mrs. Ito|I’d been yelling at that photographer about his CORD! He made me hold my hands like that for four HOURS so I’d stop pointing at it!
+061 Akane|Every December you read me the class notes, and I know all about some DENTIST in Osaka, and you never once said that was YOU on the back page! Why didn’t you TELL me?
+062 Mrs. Ito|Because I told you ONE time that I used to like the piano, and you went and played it for six YEARS, and you hated it so much I could hear you from the car, yelling at the PEDALS!
+063 Akane|It was FIVE years! And I told you not to COME!
+064 Mrs. Ito|You told me in a LIBRARY! They could hear you in the PARKING LOT! I was so proud I had to sit down, and I didn’t look, and I sat on your father’s LUNCH!
+@stage Akane angry
+083 Akane|I told you it was SOLD OUT!
+084 Mrs. Ito|I’ve had my ticket since APRIL! I got the FOURTH ROW!
+@stage Rina talking
+065 Rina|Mrs. Ito, do let me find you a chair.
+066 Mrs. Ito|I don’t WANT a chair!
+067 Akane had been trying to hide her bare foot behind the other one this whole time. She tipped over and had to grab the door.
+@stage Akane angry
+068 Akane|Well, that watch is really UGLY!
+069 Mrs. Ito|I KNOW it is! I’ve got it ON!
+070 The stagehand had started sneaking back to get his ladder. The lights went out again.
+071 Akane|The CORD!
+072 Mrs. Ito|Look DOWN!
+073 They came back on. He was standing on one leg.
+074 Stagehand|Can I go now?
+@stage Akane neutral
+075 Akane|NO!
+076 Mrs. Ito|Not until you’ve picked up that LADDER!
+077 He picked it up. They both watched his feet until he’d gone around the corner. Then Mrs. Ito folded her hands, and I had to bend down again to hear her.
+078 Mrs. Ito|Which way was it to the seats, Miss Yoshida?
+@stage Hikari neutral
+079 Hikari|It is left. The sign says right.
+@stage Akane angry
+080 Akane|There’s a STEP down to row four! It isn’t marked! I’ve written to them about it!
+013 The voting was over. The box was on a table down the hall with the wax still on it, and the boy with the armband was sitting next to it. Nothing anybody said tonight could move a vote.
 @stage Will thinking
 014 Will|‘Cept Rule Eleven. That one’s good right up to the crown. I asked. Twice.
 @stage Akane shy

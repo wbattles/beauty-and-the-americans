@@ -279,6 +279,9 @@ Whoever wins, Akane keeps the promise at 10-060 and is at her door with the lett
 | gladcame | paid | 59-052. I signed us up for something! I mean, I signed ME up. There’s a… |
 | askedme | paid | 59-053. Rule Twelve. I’d like to volunteer you for something. You wanna hear… |
 | quietafter | paid | 59-054. I’m going to the arcade so you can have the place to yourself. Back… |
+| lethercome | now | Answered in its own scene. |
+| whatyouwant | now | Answered in its own scene. |
+| tellherno | now | Answered in its own scene. |
 | staying | now | Answered in its own scene. It costs him the points. |
 | packs | now | Answered in its own scene. It costs him the points. |
 | turnback | now | Answered in its own scene. It costs him the points. |

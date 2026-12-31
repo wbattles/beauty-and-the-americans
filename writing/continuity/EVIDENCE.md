@@ -410,7 +410,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **55-034** Emiko — Somebody on my tour took it at the fireworks and sent it to me. I thought it was pretty, so I put it on the tour page. I called it “Romantic Spot Number Nine.” I cut off the heads. I didn’t think about the elbows.
 
-**55-067** Student — I printed it. It says anybody who sees something close has to file a report. I’m in Law. I thought everybody had read it.
+**55-067** Student — I printed it. I was sitting right behind them. It says anybody who sees something close has to file a report. I’m going to be a lawyer. I thought everybody had read it.
 
 **55-065** Chair — It’s back on. Now I have to retype everything.
 
@@ -438,14 +438,20 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **61-019** Rina — I had last fall’s minutes amended, by the way. It now says, “Competing item, lamps, A. Ito. Not boring. Should have won.”
 
-**61-023** Yumi — That’s a quarter of an hour you’ve been sitting next to me, Akane. Nobody made you. I’m throwing out the list.
+**61-023** Yumi — It’s been a day, Akane. Yes.
 
 **64-002** Will — So I’ve got a question, and I’m not going to help. What do you want?
 
+**65-032** Lady — You’re on the CORD! It’s ORANGE! They MAKE it orange so that people will SEE it! I’ve watched four of you walk over that thing since I came in, and not ONE of you looked at your FEET! How long does it take a person to look DOWN?
+
+**65-046** Mrs. Ito — I was LAUGHING, you idiot! I always push the phone into my APRON so you won’t hear! You were screaming at me that you do NOT scream at landlords! I only just got you hung UP before I dropped the thing in the mop bucket! I had to put it in the RICE!
+
 **67-042** [won] Dave (narration) — On the other side of the curtain somebody yelled, “YES!” It was Will.
+
+**68-018** Akane — And I’d put my mother’s name next to mine! She won this thing, and she never told anybody, and she’s sitting right THERE! In the FOURTH ROW! And she’s LAUGHING at me!
 
 **69-009** [won] Chair — First place won by twenty-one votes. I’ve taken off twenty. That leaves one.
 
-**71-009** Dave (narration) — It took both sides of the page. A map, a room, a blank line, a paragraph with a mistake in it. In the middle there were nine small circles running down a hill.
+**71-009** Dave (narration) — It took every inch of the page. A map, a room, a blank line, a paragraph with a mistake in it. In the middle there were nine small circles running down a hill.
 
-**71-013** Dave (narration) — At eight o’clock nothing happened. That was the thing we’d all come to see. The lamps were on, and it got to be eight, and they stayed on.
+**71-013** Dave (narration) — At eight o’clock nothing happened. The lamps were on, and it got to be eight, and they stayed on.

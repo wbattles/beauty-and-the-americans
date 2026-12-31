@@ -5,9 +5,9 @@
 003 [akanewin] Akane|I’ve got a minute. Don’t help. Don’t say anything. Don’t make the face.
 004 [akanewin] Dave|All right.
 @stage Akane thinking
-005 [akanewin] Akane|You insulted my picture. Then you carried my box. I was horrible to you for two months, and you kept asking me for the number. Nobody else ever asked me for the number, Dave. They always asked me how I felt.
+005 [akanewin] Akane|You insulted my picture. Then you carried my box. I was horrible to you for two months. And the first real thing you ever asked me was how many people walk down that path. Nobody asks me for the NUMBER, Dave. They always ask me how I feel.
 @stage Akane shy
-006 [akanewin] Akane|I’ve got this whole speech about lights. I wrote a different one on the back. It says, “I like him. He gets off the cord when you ask him to.”
+006 [akanewin] Akane|I’ve got this whole speech about lights. I wrote a different one. It says, “I like him. He gets off the cord when you ask him to.”
 007 [akanewin] She’d turned her wrist over. There it was. She’d written it on her hand, in purple.
 @stage Akane determined
 008 [akanewin] Akane|I like you, idiot. I’m saying it now, before I know, so nobody can ever cut the front off it.
@@ -61,7 +61,7 @@
 036 [fellshort] I said, “Sure. After.” I’ve thought about that a lot since then.
 037 [fellshort] Then the red light came on.
 ~
-038 [won] I’d had a whole speech planned. I didn’t use any of it. I just told her, in two languages, and I got one of the verbs wrong.
+038 [won] I told her. I used two languages, and I got one of the verbs wrong.
 039 [won] Then I noticed how quiet it was. There were twelve hundred people out there, and they’d all stopped talking.
 040 [won] I looked down. I was standing on the orange cord, right on the switch.
 @stage Producer skeptical

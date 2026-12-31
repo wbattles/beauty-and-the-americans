@@ -1,5 +1,5 @@
 @evening Will neutral
-002 The night before the final I ironed a shirt. I ironed it again. I was looking around for something else to iron when Will took the iron out of my hand.
+002 I ironed a shirt for the next day. I ironed it again. I was looking around for something else to iron when Will took the iron out of my hand.
 003 Will|I wanna take you someplace. You can say no. It’s got a bench.
 ~tender
 @night Will neutral
@@ -25,5 +25,5 @@
 017 Will|Remember the ducklings?
 018 Dave|Thirty-six of them. You couldn’t say no to a man with a box.
 @night Will shy
-019 Will|I couldn’t say no. But you stayed up with them, Dave. Eleven nights. I’d fall asleep and you’d be sitting there with a lamp. Nobody volunteered you for that.
+019 Will|I couldn’t say no. But you stayed up with them, Dave. Two weeks. I’d fall asleep and you’d be sitting there with a lamp. Nobody volunteered you for that.
 020 I’d forgotten that part. When I tell that story I always leave it out.

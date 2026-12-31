@@ -18,7 +18,7 @@
 @board Akane neutral
 012 [feedback] I gave her the first two lines of the song from my cousin’s wedding. A window closed on the second floor of the library.
 @board Akane happy
-013 [feedback] Akane|Eleven seconds. You told me a minute. You can’t even be bad on time.
+013 [feedback] Akane|Fourteen seconds. You told me a minute. You can’t even be bad on time.
 @board Producer neutral
 014 [first] Producer|What’s your first question?
 @board Akane determined

@@ -4,7 +4,7 @@
 003 Will|You made it! I told everybody you would! Then I told ’em I’d ask you!
 004 [clock] Dave|You’re an hour late.
 005 [clock] Will|In the grand scheme of things.
-006 [clock] I’d walked right into it. He’d been holding on to that since the immigration line.
+006 [clock] I’d walked right into it.
 007 He still had the cardboard tube with him. He’d had it with him since Wednesday, and he’d started setting it down gently.
 008 Dave|Are you going to tell me what’s in there?
 @court Will shy

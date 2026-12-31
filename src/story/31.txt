@@ -172,7 +172,7 @@
 +teasehorse Wait. You read romances?
 033 [tellstory] Dave|Tell me the one with the horse.
 034 [tellstory] She told me the entire thing. She did not leave out the horse. The phone died around chapter nine, and she kept going, and her voice got lower and less careful the whole way.
-035 [tellstory] Hikari|And then he waits for her. That is all he does. For eleven pages. I must have read it a hundred times.
+035 [tellstory] Hikari|And then he waits for her. That is all he does. For twelve pages. I must have read it a hundred times.
 036 [nojudge] Dave|My cousin and I read the ones with the dragons.
 @dark Hikari happy
 037 [nojudge] Hikari|Were the dragons well edited?

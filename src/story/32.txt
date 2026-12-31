@@ -2,7 +2,7 @@
 002 Midterms came and went. I got a B. I’d worked really hard for it, and I carried it around all day looking for somebody to show.
 016 At lunch two of the cafeteria people were out sick, so every table had to send one person up for everybody’s food. There was one table left, and all seven of us had gotten to it at the same time.
 @court Yumi happy
-017 Yumi|I’ll go. Or would you like to ask me for some curry, Rina? You did it so nicely last week, with the cake.
+017 Yumi|I’ll go. Or would you like to ask me for some curry, Rina? You did it so nicely with the cake.
 @court Rina neutral
 018 Rina|Sit down, darling. I’ll carry it myself.
 @court Akane surprised

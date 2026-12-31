@@ -6,7 +6,7 @@
 +staying Close the laptop.
 +packs Take the seat on Thursday’s flight.
 021 I made a list of everybody who was mad at me, and then I made a list of everybody who was mad at somebody else over me. It was the same list both times, and it was everyone I knew.
-022 If I wasn’t there they’d have one less thing to fight about. It was a good flight, too. It got in at suppertime, and my mother would’ve made the thing with the noodles.
+022 If I wasn’t there they’d have one less thing to fight about. It was a good flight, too. It got in at suppertime, and my mother would make the thing with the noodles.
 004 [staying] I closed it. It was dark in there, and I could hear Will snoring.
 005 [staying] I got up and moved his alarm clock to where he’d be able to reach it.
 @airport -
@@ -29,7 +29,7 @@
 @airport Will shy
 015 [boarding] Will|Okay. Okay, Dave. Text me when you land. Not in the grand scheme of things. When you land.
 016 [boarding] I got the window. I slept against the wall. Nobody woke me up for the ocean.
-017 [boarding] It was quiet at home. It was exactly as quiet as I’d planned. In December somebody mailed me the back page of an alumni magazine with no note in it, and I read it standing up in the kitchen with my coat on.
+017 [boarding] It was quiet at home. It was exactly as quiet as I’d planned. In December somebody mailed me the back page of an alumni magazine with no note in it. I knew the handwriting on the envelope. I read it standing up in the kitchen with my coat on.
 018 [boarding] On my list of Things I Can Do By Myself I wrote “this.” Then I sat there for a while, trying to think who to show it to.
 019 [boarding] !end boarding
 @evening Will shy

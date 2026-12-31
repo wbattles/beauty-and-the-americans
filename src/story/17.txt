@@ -9,7 +9,7 @@
 006 [lost] Emiko|And now our pathfinder, who gets lost for a living, will take the front!
 007 [lost] I turned left when I should have turned right. We came out in a little yard behind a noodle shop, where an old man lifted up a wooden hatch and showed us the canal. It was right there, still running, in the dark.
 @court Emiko surprised
-008 [lost] Emiko|I’ve walked past this place eleven times! I’ve never once gone the wrong way!
+008 [lost] Emiko|I’ve walked past this place about twenty times! I’ve never once gone the wrong way!
 009 [lost] She wrote it into the route in ink.
 @court Emiko talking
 010 [invent] A man in a fishing vest said that couldn’t be right about the ferry.

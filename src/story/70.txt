@@ -1,11 +1,20 @@
 @stage Will happy
 002 Afterward they pushed the chairs back. The jazz band had brought its double bass, the one that had come by mail.
 @stage Rina happy
-003 The other four didn’t have to be big about it. Rina had been practicing “I’m thrilled,” and when it was time to say it she burst out laughing and got it all over somebody’s sash.
+003 The other four didn’t have to be big about it. They’d all been practicing “I’m thrilled.” When it was time they all said it at once, and it sounded so terrible that the winner had to sit down.
 @stage Emiko happy
 004 Emiko taught the engineers to dance. They wanted to see the diagram first. Yumi took everybody’s shoes. Hikari danced with the old man from the bookstore, and she let him lead, which I’m told was a first.
+029 The photographer wanted one of all five of them. He’d brought a stool for whoever was going in front, and he asked who that was.
+@stage Yumi surprised
+030 “Yumi,” said Akane and Rina and Emiko and Hikari. They all said it at once. Nobody had talked about it.
+031 Yumi looked behind her.
+@stage Yumi shy
+032 Yumi|Could you say that again, please?
+@stage Akane angry
+033 Akane|YUMI! Get on the STOOL!
 @stage Will determined
-005 Will danced with the drain lady, the bus driver, and a floor lamp. Then he came over and stood in front of me with his hands on his hips.
+005 Will danced with the drain lady, the bus driver, and a floor lamp.
+034 [won] Then he came over and stood in front of me with his hands on his hips.
 006 [won] Will|I’m off duty! The crown’s been awarded! There’s no rule, Dave! What are you doing over here with a CHAIR?
 007 [won] I’d been folding it. I hadn’t noticed.
 @stage Akane shy
@@ -20,7 +29,7 @@
 @stage Yumi happy
 015 [yumiwin] Yumi|Dave? I’m so tired. I’m having such a good time.
 @stage Rina happy
-016 [rinawin] Eleven people asked her to dance. I counted. She told each one no, thank you, and watched it land, and she looked more pleased every time.
+016 [rinawin] Seven people asked her to dance. I counted. She told each one no, thank you, and watched it land, and she looked more pleased every time.
 017 [rinawin] Rina|I’m saving it. For a man with no prospects.
 018 [rinawin] I stepped on her canvas shoes. She stepped on mine. It was the worst dancing in the building. An older man with bad feet was watching us from beside the coats, and he was humming.
 @stage Emiko happy
@@ -35,6 +44,11 @@
 025 [hikariwin] Hikari|No. They exaggerate.
 026 [hikariwin] We went back and forth in one small square, about two inches by two inches. She’d put her glasses in my breast pocket. Every so often she moved her lips. I found out later she was writing it down.
 @stage Will determined
-027 [fellshort] I danced with her, once. We talked about the band. We were both very kind. When it was over she squeezed my hand and went to see if somebody needed anything, and I went and folded a chair.
+027 [akanefell] I danced with Akane, once. She led. She told me I wasn’t terrible, and for her that was very polite.
+035 [yumifell] I danced with Yumi, once. She asked if my feet hurt. When it was over she squeezed my hand and went to see about the cups.
+036 [rinafell] I danced with Rina, once. She did it perfectly. I’d gotten used to her stepping on me.
+037 [emikofell] I danced with Emiko, once. She told me the history of the floor. When it was over she squeezed my hand and said, “This way out!”
+038 [hikarifell] I danced with Hikari, once. She counted under her breath the whole way. When it was over she thanked me for my time.
+039 [fellshort] Then I went and folded a chair.
 @stage Will shy
 028 [fellshort] Will took the other end of it. He didn’t say anything. He just started in on the next row.

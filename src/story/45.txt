@@ -34,7 +34,7 @@
 @evening Akane angry
 095 [notrina] Akane|You SIGNED this! And right before you signed it you said, “It doesn’t say I can’t have somebody else file one for me!” Who even THINKS of that? Somebody who’s going to DO it!
 @evening Yumi happy
-096 [notrina] Yumi|We did all promise, didn’t we? You and I had a promise too, Akane. You shook my hand on it, behind the stall, and it lasted until last night.
+096 [notrina] Yumi|We did all promise, didn’t we? You and I had a promise too, Akane. You shook my hand on it, behind the stall, and it lasted about an hour.
 @evening Akane surprised
 097 [notrina] Akane|That was DIFFERENT!
 @evening Yumi happy

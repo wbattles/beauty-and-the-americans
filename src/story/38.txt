@@ -10,6 +10,10 @@
 006 Will|That’s FREEZING!
 @train Hikari happy
 007 Hikari|I am not sure how to tell him that it is not, and that it is also not good.
+@train Emiko surprised
+101 Emiko|Hikari, why’d you even ENTER this? You hate talking to people!
+@train Hikari neutral
+102 Hikari|I do not hate it. I am practicing.
 008 [ocean] I was asleep against the window when somebody took hold of my shoulder.
 @train Will happy
 009 [ocean] Will|Dave! OCEAN!

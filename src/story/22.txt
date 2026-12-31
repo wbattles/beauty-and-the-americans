@@ -33,7 +33,7 @@
 021 [invite] Akane|I’m not up to anything. It’s tea. I was thirsty. Yours was closest.
 @festival Yumi happy
 022 [invite] Yumi|I’m crossing out number eleven.
-023 [invite] It took me a second. She’d told me about a list, on some steps, my second day. Akane had turned her down eleven times. That made it ten.
+023 [invite] It was the list she’d told me about, on some steps, my second day. Now it was ten.
 @festival -
 024 [label] Yumi had a folded piece of paper tucked in her apron. It was her own note, the one from the lid. Akane had written something under the part that was crossed out.
 025 [label] Dave|What does it say?
@@ -75,7 +75,7 @@
 @festival Yumi happy
 045 [toyumi] Yumi|Very well rested. I was jealous of both of you.
 @festival Yumi neutral
-048 A little before noon Yumi fed the volunteers. She’d cooked a huge pot of curry at home and carried it up the hill wrapped in towels. There were eleven people in line, and she put me on bowls.
+048 A little before noon Yumi fed the volunteers. She’d cooked a huge pot of curry at home and carried it up the hill wrapped in towels. There were a dozen people in line, and she put me on bowls.
 @festival Rina neutral
 049 Rina had come over to say the line was standing on her cable. Somebody gave her a clean apron so she wouldn’t get curry on her jacket, and she put it on and stayed there, right next to the pot.
 050 Student|Thank you for lunch, Suzuki! You really didn’t have to do this!

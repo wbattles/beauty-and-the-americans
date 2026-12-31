@@ -11,7 +11,7 @@
 008 [withakane] Akane|I read the rules twice. There’s nothing in there about being bad at it. Which I’m not. You can stop nodding.
 009 [withakane] She got sauce on her cardigan and swore at it. Then she let me have the end of her squid. I don’t think she does that for a lot of people.
 @tea Yumi neutral
-010 [withyumi] She sat down on an overturned crate behind the stall. She’d made lunch for eleven volunteers. She hadn’t made any for herself.
+010 [withyumi] She sat down on an overturned crate behind the stall. She’d made lunch for a dozen volunteers. She hadn’t made any for herself.
 011 [withyumi] I’d bought two bowls of noodles, on the theory that somebody would turn out to need one.
 @tea Yumi surprised
 012 [withyumi] Yumi|Is this for me?

@@ -13,7 +13,7 @@
 @board Akane shy
 008 [hercall] Akane|You’d just look like the guy who made the joke.
 009 [hercall] Dave|I am the guy who made the joke.
-010 [hercall] She put the tape in her cardigan pocket, with a note I recognized and a marker I’d brought back. “Then it’s mine,” she said. She didn’t sound angry about it at all.
+010 [hercall] She put the tape in her cardigan pocket, with a marker I’d brought back. “Then it’s mine,” she said. She didn’t sound angry about it at all.
 @board Akane surprised
 011 [airit] Dave|I’d like them to hear it.
 @board Akane thinking

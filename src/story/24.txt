@@ -56,7 +56,7 @@
 035 Akane|She pressed so hard it went through. ...Show-off.
 @festival -
 012 The girl with the tennis racket had been standing by the terrible picture for some time.
-013 Student|I voted for you on Thursday. Before you said all that. I thought you didn’t care, and I voted for you because of it.
+013 Student|I voted for you on Wednesday. Before you said all that. I thought you didn’t care, and I voted for you because of it.
 @festival Akane thinking
 014 Akane|And now?
 015 Student|I voted for you again today. I just wanted you to know it was a different one.

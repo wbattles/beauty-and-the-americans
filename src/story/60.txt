@@ -7,13 +7,15 @@
 @board Will surprised
 007 Will came back and reported that there was a guy in there checking the box for structural integrity.
 @board Yumi neutral
-008 It wasn’t only Akane. Yumi’s commuters came in with blue envelopes from eleven different stations.
+008 It wasn’t only Akane. Yumi’s commuters came in with blue envelopes from all over the city.
 @board Emiko happy
 009 Emiko had started a tour called “Where to Vote!” It went to one place. It was sold out.
 @board Hikari neutral
 010 Hikari printed a special edition with nothing in it but the names of all five of them, in the same size type.
+050 Somebody had dragged the good chair right across the middle of room 204, and most of the tape on the floor had come up with it.
 @board Rina neutral
 011 Rina had been seen in line. She’d been told she could go to the front, and she’d said no, thank you.
+052 [withakane] Akane caught up with me on the stairs.
 @board Akane shy
 012 [withakane] Akane|Do you remember line ninety? I never fixed it. The Bureau has it now. It’ll be crooked forever. I blame you. You made me talk.
 @board Yumi shy
@@ -22,8 +24,64 @@
 014 [rabbit] Rina|I’ve got something to show you. She’s gray. She’s extremely unprofitable.
 015 [rabbit] It was a picture of a rabbit asleep in a desk drawer. The name on the collar was Invoice.
 @board Emiko happy
-016 [keepshoes] Emiko|Twelve minutes, Dave! I got the whole hill down to twelve minutes! I kept the shoes!
+016 [keepshoes] Emiko|Twelve minutes, Dave! I did the whole hill in twelve minutes, all by MYSELF! I kept the shoes!
 @board Hikari shy
 017 [whyfix] Hikari|I asked my mother about the letters. She had kept the real ones after all. They are full of mistakes. We read them over the phone.
+051 [onlypage] Akane handed me a sheet of paper and then stood where I couldn’t give it back.
 @board Akane shy
-018 [onlypage] Akane|It’s one page. I wrote it at five in the morning. It’s only a page, and it wasn’t there before. You said that. I’m not giving you credit. I’m just telling you where I got it.
+018 [onlypage] Akane|That’s the back page, if I win. I wrote it at five in the morning. It’s only a page, and it wasn’t there before. You said that. I’m not giving you credit. I’m just telling you where I got it.
+@court Akane angry
+019 I found Akane and Rina around behind the gym. They weren’t fighting. It just sounded like it.
+020 Akane|AGAIN! From the STOMACH! He’s parked on your FOOT!
+@court Rina talking
+021 Rina|Excuse me, darling. I believe you’re on my foot.
+@court Akane angry
+022 Akane|It’s BROKEN! He broke it! What are you going to SAY to him?
+@court Rina neutral
+023 Rina|I’m so sorry to trouble you.
+@court Akane skeptical
+024 Akane|What did you eat this morning?
+025 Rina|A grapefruit.
+@court Akane angry
+026 Akane|Well, there’s your PROBLEM! Okay. Forget the foot. Think about the tray.
+@court Rina thinking
+027 Rina didn’t say anything for a second. She took off her pearls and put them in her purse, and shut the purse, and handed it to me.
+@court Rina determined
+028 Rina|It was SEVEN GLASSES! I KNOW it was seven! I can COUNT! They’re a hundred yen EACH, you horrible little man, and you wrote it in a BOOK!
+029 Every pigeon on the roof of the gym left. Two windows opened.
+@court Rina surprised
+030 Rina|Oh! It HURTS! Is it supposed to hurt?
+@court Akane happy
+031 Akane|Yeah! It’s great, isn’t it?
+@court Rina happy
+032 Rina|Your turn, darling. You promised me one curtsy.
+@court Akane shy
+033 Akane took hold of her cardigan on both sides and went down. She stayed down.
+034 Akane|Something’s stuck.
+@court Rina happy
+035 Rina|Then don’t move. It’s the best one you’ve ever done.
+@tea Akane determined
+036 That night Akane came into the tea room and stood in front of Yumi until everybody else in the line had gone and sat down.
+037 Akane|I’ve got something to ask you. I wrote it down so I wouldn’t mess it up. ...I lost the paper. Do you want to be FRIENDS?
+038 A guy by the fan put his cup down very slowly.
+@tea Akane angry
+039 Akane|I said I wouldn’t ask him, and I asked him! And then I said you were just nice, and you’re NOT, you’re TERRIFYING! And I’ve been wanting to say yes since about number THREE, but you can’t just say yes after THREE, it looks STUPID! So now I’m asking YOU!
+@tea Yumi neutral
+040 Yumi had stopped pouring. The cup was full right up to the top.
+@tea Yumi happy
+041 Yumi|That’s so sweet of you, Akane. I’ll have to think about it.
+@tea Akane surprised
+042 Akane|You’ll have to THINK about it?
+@tea Yumi happy
+043 Yumi|I’ve got rather a lot on this week. Could you come back tomorrow? About this time.
+@tea Akane surprised
+044 Akane|You asked ME eleven TIMES!
+@tea Yumi neutral
+045 Yumi|Yes. You never kept me waiting.
+@tea Akane shy
+046 Akane went out. She came back in for her bag, and went out again, and shut the door very quietly.
+@tea Yumi shy
+047 Yumi|I’m going to say yes, of course. I only wanted to see what it’s like on this side.
+048 Dave|How is it?
+@tea Yumi happy
+049 Yumi|I feel terrible. It’s wonderful.

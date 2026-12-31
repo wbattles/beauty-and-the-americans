@@ -1,5 +1,10 @@
 @night -
-002 On the last night of voting the evening box had to be watched until nine. There was one more flyer run, one more pot of tea, one more proof to read, one more tour. She’d been up since five.
+002 On the last night of voting the evening box had to be watched until nine. There was one more flyer run, one more pot of tea, one more proof to read, one more tour.
+034 [helpakane] Akane had been up since five.
+035 [helpyumi] Yumi had been up since five.
+036 [helprina] Rina had been up since five.
+037 [helpemiko] Emiko had been up since five.
+038 [helphikari] Hikari had been up since five.
 003 She was sitting on the melon box with her eyes closed, holding a stack of ballots she hadn’t handed out yet.
 ?lastshift
 +takehalf Give me half.
@@ -13,7 +18,11 @@
 009 [onemore] She got up. I’d have felt better if she’d said something.
 @night Will happy
 010 Will came down the hill at a quarter to nine with everybody else behind him.
-011 Akane had the stapler. Rina had a cake. Yumi had cushions, Hikari had the late edition, and Emiko was carrying the umbrella straight up over her head.
+011 [helpakane] Rina had a cake. Yumi had cushions, Hikari had the late edition, and Emiko was carrying the umbrella straight up over her head.
+030 [helpyumi] Akane had the stapler. Rina had a cake. Hikari had the late edition, and Emiko was carrying the umbrella straight up over her head.
+031 [helprina] Akane had the stapler. Yumi had cushions, Hikari had the late edition, and Emiko was carrying the umbrella straight up over her head.
+032 [helpemiko] Akane had the stapler. Rina had a cake. Yumi had cushions, and Hikari had the late edition.
+033 [helphikari] Akane had the stapler. Rina had a cake. Yumi had cushions, and Emiko was carrying the umbrella straight up over her head.
 ~tender
 012 Will|I did NOT volunteer anybody! I told ’em where you were! They volunteered themselves!
 013 They were all running against each other, and there was one day left. They sat down in a row on the grass with their backs against the ballot box.
@@ -32,9 +41,15 @@
 @night Akane happy
 022 Akane made the kettle noise and put her forehead down on her knees. When she came up again she was wiping her eyes, and she told Rina that she was still the worst person on the hill. Rina said thank you.
 @night Yumi happy
-023 Yumi|That’s a quarter of an hour you’ve been sitting next to me, Akane. Nobody made you. I’m throwing out the list.
+023 Yumi|It’s been a day, Akane. Yes.
 @night Akane shy
-024 Akane|I was cold. ...Throw it out quietly.
+024 Akane|Yes WHAT? I haven’t been counting! ...It’s been a day and nine MINUTES.
+@night Yumi happy
+027 Yumi got out the list and gave Akane the pen. Akane crossed off all twelve of them. She pressed so hard that it went through onto the ballot box.
+@night Akane thinking
+028 Akane|Who’s this other stuff about?
+@night Yumi happy
+029 Yumi|Oh, other people. I’m keeping the rest.
 @night Hikari happy
 025 Hikari|I have no corrections.
 @night Emiko surprised

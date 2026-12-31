@@ -49,7 +49,7 @@
 037 [together] He handed me mine. I was still glad he came.
 @airport -
 024 At the train counter I asked for two tickets, caught the question about reserved seats, and answered it.
-025 The clerk passed me the tickets. Will tried to tip her. She followed us for eleven yards to give it back.
+025 The clerk passed me the tickets. Will tried to tip her. She followed us most of the way to the trains to give it back.
 @airport Will skeptical
 026 Will|Look at you. That’s a smile. Somebody call the news.
 @airport Will happy

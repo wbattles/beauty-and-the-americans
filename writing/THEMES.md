@@ -2,7 +2,7 @@
 
 Every moment the new story needs, from [the outline](OUTLINE.md). `npm run writing:check` reads this table.
 
-Rewritten through chapter 19
+Rewritten through chapter 24
 
 How it works. When a chapter is rewritten, raise the number above, mark its rows written and give the line IDs. The check then fails if a row up to that chapter has no line, if a line is in the wrong chapter, if any of the five women goes three chapters without a moment of her own, or if somebody says a secret too early.
 
@@ -62,16 +62,16 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | W18 | 18 | All | Akane and Rina apologize | written | 56-023, 56-032 |
 | W19 | 19 | All | The woman he chose and her rival have it out alone, on every route | written | 58-074, 58-087, 58-106, 58-111, 58-126 |
 | Y19 | 19 | Yumi | Rina works the door of the tea room, badly, and Yumi tells her so | written | 58-137, 58-140 |
-| Y20 | 20 | Yumi | Akane asks to be her friend and is made to wait a day | planned | - |
-| R20 | 20 | Rina | Akane teaches her to yell | planned | - |
-| A21 | 21 | Akane | She tells her mother not to come, loudly, in a library | planned | - |
-| E21 | 21 | Emiko | Somebody is annoyed with her and she lets them be | planned | - |
-| A22 | 22 | Akane | Her mother arrives in the ugly watch and yells about a cord | planned | - |
-| H22 | 22 | Hikari | She says hello first | planned | - |
-| W23 | 23 | All | Each says her real reason, and the last ballot is her rival’s | planned | - |
-| R23 | 23 | Rina | She makes a mistake in front of twelve hundred people and laughs | planned | - |
-| Y23 | 23 | Yumi | Somebody says her name first | planned | - |
-| A24 | 24 | Akane | She and her mother share it, won or lost | planned | - |
+| Y20 | 20 | Yumi | Akane asks to be her friend and is made to wait a day | written | 60-037, 60-041, 61-023, 61-027 |
+| R20 | 20 | Rina | Akane teaches her to yell | written | 60-028 |
+| A21 | 21 | Akane | She tells her mother not to come, loudly, in a library | written | 62-019, 62-028 |
+| E21 | 21 | Emiko | Somebody is annoyed with her and she lets them be | written | 62-043, 62-050 |
+| A22 | 22 | Akane | Her mother arrives in the ugly watch and yells about a cord | written | 65-032, 65-046, 65-064 |
+| H22 | 22 | Hikari | She says hello first | written | 65-022 |
+| W23 | 23 | All | Each says her real reason, and the last ballot is her rival’s | written | 68-018, 68-019, 68-026, 68-027, 69-041, 69-042, 69-043, 69-044, 69-045 |
+| R23 | 23 | Rina | She makes a mistake in front of twelve hundred people and laughs | written | 68-020, 68-024 |
+| Y23 | 23 | Yumi | Somebody says her name first | written | 70-030 |
+| A24 | 24 | Akane | She and her mother share it, won or lost | written | 71-029, 71-030, 71-033 |
 
 ## Threads
 

@@ -42,8 +42,11 @@ Times are local to the story. Use relative days until the calendar is establishe
 | Friday 17:30 | Clubroom | The program cover |
 | Saturday | Room 204 | Hearing on Rule Eleven. Emiko owns up. A student owns up to the second report. The final is back on. Akane and Rina apologize. Five names on the truce. |
 | Monday after the hearing | Cafeteria, campus | The apology in front of everybody. Dave’s repair. The women and their rivals talk from that night on. |
-| Final week | Campus | Repair, first kiss, Engineering votes, last box sealed at 21:00 |
-| Mid June, 20:00 | Main hall | The final |
+| Final week | Campus | Repair and first kiss. Three days before the final, Engineering votes and Akane asks Yumi to be friends. |
+| Two days before the final | Station path | Yumi says yes. Last box sealed at 21:00. |
+| The day before the final | Library, Dave’s hall, the roof | Akane tells her mother not to come. All five at Dave’s door. Will asks what he wants. |
+| About 20 June, 20:00 | Main hall | The final. Akane’s mother arrives half an hour before. |
+| The next morning | Room 204 | All five write the page. The Bureau answers four days later. |
 | Last Friday in June, 20:00 | Station path | The lamps stay on |
 | July to September | Various | Endings |
 

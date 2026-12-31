@@ -19,7 +19,7 @@
 @dark Akane determined
 013 [orders] Akane|Turn it off. We’ll want it later. Honestly.
 @dark Hikari thinking
-014 Hikari|It is the substation. The paper ran a piece on it. It was very dull. I am sorry now that I cut it.
+014 Hikari|It is the substation. The paper had a piece on it. It was very dull, and I cut it. I am sorry now.
 @dark Hikari shy
 015 [weather] Hikari|“Cloudy, clearing by evening. Winds light from the south.” It is the only thing I know by heart.
 016 [weather] Dave|“Cloudy, still.”

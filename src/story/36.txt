@@ -1,7 +1,7 @@
 @tea Yumi neutral
 002 Nobody had been asked to bring anything. By half past eight there was a row of things on the windowsill. Three oranges, a jar of plums, half a birthday cake and a radio.
 @tea Yumi talking
-003 An old man had come in off the street. He’d seen the light. He drove the number eleven bus, and he said that in thirty years it was the first time he’d ever gotten off at our stop.
+003 An old man had come in off the street. He’d seen the light. He drove the number six bus, and he said that in thirty years it was the first time he’d ever gotten off at our stop.
 004 Yumi|Would you like to sit by the window or by the fan?
 005 Driver|By whoever’s talking.
 006 She put him by Emiko, which was exactly right. He knew where every canal in the city had been, because he’d driven over all of them, and he could tell by the bump.
@@ -38,7 +38,7 @@
 014 Yumi was watching from the doorway with an empty tray. It was my old spot. I moved over.
 015 Yumi|That girl with the blanket. I did that. I mean, I didn’t do that. She just got up and did it.
 016 Dave|That’s what you wanted, isn’t it?
-017 Yumi|Yes. I didn’t know it would make me feel so... unemployed.
+017 Yumi|Yes. I’ve been standing in the hall. What do people do with their hands?
 018 She put the tray down. It took her a couple of tries to find something to do with her hands.
 @tea Rina happy
 024 People had started leaving for the last train. Rina was still out in the hall with the shoes, so she was the one who handed them over, and every one of them thanked her.

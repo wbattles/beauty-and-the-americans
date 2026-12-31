@@ -1,6 +1,6 @@
 @club -
 002 At a quarter past three a man from the print shop came up to room 204 with a box, a bill and a pen.
-003 Printer|Four hundred shirts for the final. Student council’s paying. If the manager signs by half past, they’re on every chair in the hall. If not, I’ve got a bowling league that wants the ink.
+003 Printer|Four hundred shirts for the final. Student council’s paying. If the manager signs by half past, I print tonight. If not, I’ve got a bowling league that wants the ink.
 @club Will thinking
 004 Will|Four hundred people wearing her, Dave. That’s a whole section at Wrigley. That’s how you win.
 @club Will shy

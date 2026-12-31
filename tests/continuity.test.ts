@@ -217,11 +217,9 @@ test("the theme checklist catches missing moments, forgotten women and early sec
   const fails = (changed: string, message: RegExp, script = lines) => {
     assert.throws(() => checkThemes(script, changed), message);
   };
+  assert.equal(through, 24);
   fails(
-    text.replace(
-      `through chapter ${through}`,
-      `through chapter ${through + 1}`,
-    ),
+    text.replace("| written | 3-018 |", "| planned | - |"),
     /is planned in chapter/,
   );
   fails(text.replace("3-018", "7-002"), /has no line 7-002/);

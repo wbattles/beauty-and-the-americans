@@ -57,7 +57,7 @@ for (;;) {
       .sort((a, b) => worth(b.id) - worth(a.id));
     answer = (options.find((o) => picks.includes(o.id)) ??
       options.find((o) => routes[o.id] === who) ??
-      (lose && line.scene >= 20 ? sorted.at(-1) : sorted[0]))!.id;
+      (lose && chapter >= 9 ? sorted.at(-1) : sorted[0]))!.id;
     if (shown)
       for (const o of options)
         console.log(`   ${o.id === answer ? "> " : "- "}${o.label}`);

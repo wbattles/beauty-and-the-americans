@@ -55,7 +55,7 @@
 040 [goafter&helprina] Akane|I told you to go away and you sat there for twenty minutes. You’re terrible at following directions. Don’t get better at it.
 @evening Producer neutral
 004 [tape] The producer came by with her cassette. Somebody had put out a new clip that ran the train backward.
-005 [tape] Producer|I’ve got the whole broadcast here. I’ll play it at the final. All of it. Eleven minutes. I’m not cutting it.
+005 [tape] Producer|I’ve got the whole broadcast here. I’ll play it at the final. All of it. Nine minutes. I’m not cutting it.
 @evening Akane thinking
 006 [edit] Akane|You gave me the marker once. On the introduction. Here.
 007 [edit] She held it out. It was her page for the final.

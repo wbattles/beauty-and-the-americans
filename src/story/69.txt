@@ -1,7 +1,21 @@
 @stage -
-002 They counted it on paper, out loud, one at a time. It took fifty minutes. The chair wouldn’t let anybody help.
+002 They counted the last box on paper, out loud, one ballot at a time. It took fifty minutes. The chair wouldn’t let anybody help.
+046 By the second half hour all five of them were holding hands. They were holding on pretty hard. Somebody’s knuckles cracked.
 @stage Chair neutral
-003 Chair|Third place is by four votes. I counted it three times.
+003 [akanefell] Chair|Third place, by four votes, Yumi Takahashi. I counted it three times.
+057 [yumifell] Chair|Third place, by four votes, Akane Ito. Please don’t shout. I counted it three times.
+058 [rinafell] Chair|Third place, by four votes, Akane Ito. Please don’t shout. I counted it three times.
+059 [emikofell] Chair|Third place, by four votes, Akane Ito. Please don’t shout. I counted it three times.
+060 [hikarifell] Chair|Third place, by four votes, Akane Ito. Please don’t shout. I counted it three times.
+047 [akanewin] Chair|Third place, by four votes, Yumi Takahashi. I counted it three times.
+048 [yumiwin] Chair|Third place, by four votes, Akane Ito. Please don’t shout. I counted it three times.
+049 [rinawin] Chair|Third place, by four votes, Akane Ito. Please don’t shout. I counted it three times.
+050 [emikowin] Chair|Third place, by four votes, Akane Ito. Please don’t shout. I counted it three times.
+051 [hikariwin] Chair|Third place, by four votes, Akane Ito. Please don’t shout. I counted it three times.
+@stage Akane angry
+056 [won&notakanewin] Akane|By FOUR? Who ARE they? I want NAMES!
+061 [fellshort&notakane] Akane|By FOUR? Who ARE they? I want NAMES!
+@stage Chair neutral
 004 [akanewin] Chair|Second place, Rina Suzuki.
 005 [yumiwin] Chair|Second place, Rina Suzuki.
 006 [emikowin] Chair|Second place, Rina Suzuki.
@@ -12,27 +26,33 @@
 @stage Chair neutral
 010 [akanewin] Chair|Akane Ito. Engineering.
 @stage Akane surprised
-011 [akanewin] In the ninth row four hundred engineers all stood up at once.
+011 [akanewin] At the back of the hall four hundred engineers all stood up at once.
 012 [akanewin] Akane|Me?
 013 [akanewin] The crown didn’t fit. She had to hold it on. There was a sash, and the ugliest watch I’ve ever seen. She got to the microphone, looked out at twelve hundred people, and her eyebrows pulled tight, and her mouth came open.
 @stage Akane happy
 014 [akanewin] Akane|Would somebody please get off the power cord?
-015 [akanewin] They were still laughing when she came and got me by the sleeve. She said there was only one vote in it. She said she’d have paid the other nineteen, and that if I told anybody she’d deny it.
+015 [akanewin] They were still laughing when she came and got me by the sleeve. She said there was only one vote in it. She said it had been worth all twenty, and that if I told anybody she’d deny it.
+@stage -
+041 [akanewin] The chair let me see the last ballot out of the box. The name on it was so neat it looked printed, and somebody had gone over it a second time anyway. Across the stage Rina was taking a very long time to put on one glove.
 @stage Chair neutral
 016 [yumiwin] Chair|Yumi Takahashi. Nursing.
 @stage Yumi surprised
 017 [yumiwin] Yumi looked around to see who was going to help this person. Then she saw it was her. All along the back, people were standing up with bicycle helmets on.
 @stage Yumi shy
-018 [yumiwin] Yumi|I’ve got a placement at seven tomorrow. I’ll have to wear it on the bus.
+018 [yumiwin] Yumi|I’ve got a placement at nine tomorrow. I’ll have to wear it on the bus.
 019 [yumiwin] They put the crown on her braid, and she let them. She let them get her a chair, too, and a glass of water. She sat there and was waited on, with her hands folded, laughing, for almost a minute.
 020 [yumiwin] Then she found me and patted the other half of the chair.
+@stage -
+042 [yumiwin] The chair let me see the last ballot out of the box. It was in purple marker, and Yumi’s name was underlined twice. Akane was across the stage, reading the fire instructions.
 @stage Chair neutral
 021 [rinawin] Chair|Rina Suzuki. Commerce.
 @stage Rina surprised
-022 [rinawin] She’d been in first place when I met her. I’d have thought she’d know what to do. She put both hands over her mouth, and out came the laugh. The real one, with the snort. It went through the loudspeakers.
+022 [rinawin] She’d been in first place when I met her. I’d have thought she’d know what to do. She put both hands over her mouth, and out came the laugh again, snort and all.
 @stage Rina happy
 023 [rinawin] Rina|I didn’t know! I really didn’t know! I had no idea how it was going to come out!
 024 [rinawin] Somebody brought her flowers and asked if she had a minute. She said no. She said she was going to go and stand by somebody.
+@stage -
+043 [rinawin] The chair let me see the last ballot out of the box. There was a staple in it. It wasn’t attached to anything. Akane was across the stage with her hands behind her back.
 @stage Chair neutral
 025 [emikowin] Chair|Emiko Tanaka. International Studies.
 @stage Emiko surprised
@@ -40,6 +60,8 @@
 @stage Emiko shy
 027 [emikowin] Emiko|I live here.
 028 [emikowin] That was the speech. Then she burst into tears, put the umbrella up indoors, and held it out to one side, with room under it.
+@stage -
+044 [emikowin] The chair let me see the last ballot out of the box. Emiko’s name had come out crooked on that one, with a letter missing, and somebody had fixed it in red. Hikari was across the stage, polishing her glasses. She’d been polishing them for some time.
 @stage Chair neutral
 029 [hikariwin] Chair|Hikari Yoshida. Letters.
 @stage Hikari surprised
@@ -49,9 +71,15 @@
 @stage Hikari surprised
 032 [hikariwin] Hikari|Then I would like to say something. I have not written it down. It will have mistakes in it.
 033 [hikariwin] It had four. She left them all in. When she got to the end she looked over at the wings, took off her glasses, and said it was all right, she knew where I was.
+@stage -
+045 [hikariwin] The chair let me see the last ballot out of the box. After Hikari’s name there were nine exclamation points. Emiko was across the stage with both hands over her mouth, hopping.
 @stage Chair neutral
 034 [fellshort] Chair|Second place, by thirty-one votes.
-035 [fellshort] It was her name. She’d come up all that way, and it was second. She smiled, and it was a good smile. She’d practiced it on the grass. She clapped before anybody.
+035 [akanefell] It was Akane. She yelled “SECOND?” so loud that the microphone cut out. Then she clapped harder than anybody. She looked furious about it.
+052 [yumifell] It was Yumi. She said thank you, very nicely. Then she got out her list, and she wrote something down, and she didn’t show anybody.
+053 [rinafell] It was Rina. She had “I’m thrilled” all ready. She opened her mouth, and what came out was “Oh, DARN it,” right into the microphone. She looked very surprised. Everybody clapped.
+054 [emikofell] It was Emiko. She was waving and crying at the same time. She said she was FINE, and then she said she wasn’t, and somebody handed her a handkerchief. It was Hikari.
+055 [hikarifell] It was Hikari. She asked them to check it. They checked it. She said that it was correct, and she clapped before anybody.
 036 [rinacrowned] Chair|First place, Rina Suzuki. Commerce.
 @stage Rina surprised
 037 [rinacrowned] Rina cried off all her mascara and thanked the rugby club by name.

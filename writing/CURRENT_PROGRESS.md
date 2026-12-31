@@ -1,24 +1,25 @@
 # Session handoff
 
-**Last integrated** — Chapter 24. The whole game is playable from Narita to eight endings, in 72 scenes. A complete run is about 20,000 words, or roughly two and a quarter hours at 150 words per minute. The full script is about 46,000.
+**Last integrated** — Chapter 24. The whole game is playable from Narita to eight endings, in 72 scenes. A complete run is about 45,000 words, or roughly five hours at 150 words per minute. The full script is about 85,000.
 
-**Last change** — First stage of the overhaul in [EXPANSION_PLAN.md](EXPANSION_PLAN.md). The women fight openly from Chapter 3 to Chapter 18 and every feud is fixed. The second report now splits the group (45-060 to 45-089), Emiko owns up (55-033) and Akane and Rina apologize (56-020 to 56-040). Two new decisions, lunch and accused. The first kiss is in Scene 59 on every winning route. Work is on the overhaul branch. The version before it is commit fd0c596.
+**Last change** — The overhaul. All 24 chapters are rewritten, read by first-time players on every route and committed one act at a time on the `overhaul` branch, with a tag after each act. What changed and what to check is in [OVERHAUL_REPORT.md](OVERHAUL_REPORT.md). The version before it is commit fd0c596.
 
 **Plain-language pass** — All 72 scenes were read for lines that sound machine-written, after the user said Scene 2 still sounded a bit AI. 262 lines changed, 246 of them narration: polished similes, clever closing sentences, objects with feelings and lines that explained the joke. No ID, gate, choice or story event changed. Akane now says the final is the day after tomorrow (61-014) and Dave’s mother calls at five in the morning Chicago time (62-002), which fixes the dates and the time difference. To undo the pass, reverse [drafts/plain-language-pass.diff](drafts/plain-language-pass.diff).
 
-**Overhaul so far** — Chapters 1 to 19 are rewritten and read. The plan for Acts I and II is in [SCENE_PLAN.md](SCENE_PLAN.md). Decisions the user may want to change are in [OVERHAUL_REPORT.md](OVERHAUL_REPORT.md).
+**Overhaul so far** — Chapters 1 to 24 are rewritten and read. The plan for Acts I and II is in [SCENE_PLAN.md](SCENE_PLAN.md). Decisions the user may want to change are in [OVERHAUL_REPORT.md](OVERHAUL_REPORT.md).
 
-**Next target** — Chapters 20 to 24, Scenes 60 to 72, from the scene plan. They need Y20, R20, A21, E21, A22, H22, W23, R23, Y23 and A24. The user has asked for the whole story to be written without stopping and will read it at the very end.
+**Next target** — Nothing is left to write. The overhaul is finished through Chapter 24 and the final read is done. Wait for the user’s notes, which start with the decisions in [OVERHAUL_REPORT.md](OVERHAUL_REPORT.md).
 
 **To fix when we get there**
 
-- Scene 69 has Rina second on four routes. That still works.
+Nothing. The last entries were cleared in the final read.
+
 
 **Undecided** — Whether the new fights are funny enough and broad enough, whether Rina’s “You were boring” (45-064) is the right size of hurt, and whether the music suits each place. Nobody has listened to the music yet.
 
 **What to look at first**
 
-- **Pacing** — Chapter 1 runs up to about 4,000 words, more than before the rewrite because it now explains the pageant, and Chapter 2 about 2,300. Most later chapters run 450 to 900. The opening is slow by comparison and its clubroom scene is the slowest part. Either trim Chapters 1 and 2 or expand the chapters the user likes.
+- **Pacing** — Chapter 1 runs up to about 4,000 words and Chapters 2 to 13 mostly 1,500 to 3,000. Chapters 16 and 19 to 24 run 700 to 2,000. Readers found Chapters 16 and 17 the slowest.
 - **Cutting Hikari** — Her route lines are gated by withhikari, darkhikari, afterhikari, helphikari, hikariclose, hikariwin and hikarifell. She also speaks in many shared scenes and stands in the contest, so she can lose her route and stay as a rival and friend.
 - **Balance** — Thresholds come from simulated runs, not from players.
 

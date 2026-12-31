@@ -1,6 +1,6 @@
 @board -
 002 At nine o’clock there was a white bedsheet clipped over the half of the information board with the map on it. Akane had filed a complaint about the cord every day for two weeks, so the committee was letting her have one more picture.
-003 The photographer wore a vest with eleven pockets and was going through them for a lens cap.
+003 The photographer wore a vest with a great many pockets and was going through them for a lens cap.
 @board Akane neutral
 004 Akane stood in front of the sheet with her hands folded. She’d ironed the ribbon. I hadn’t known you could do that.
 @board Akane skeptical
