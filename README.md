@@ -54,7 +54,7 @@ Edit numbered files under src/story. Each dialogue line begins with a permanent 
 
 The source DOCX is unchanged. Its word/media references, listed by the following character entry in document order, are image3.jpg (Akane), image1.jpg (Emiko), image2.png (Yumi), image4.png (Hikari) and image5.png (Rina). Rights are unverified. None are bundled. ImageGen supplied the demo art including a separate Will design. Sound supplied airport ambience, a page sound and an instrumental campus theme with a comic passage. The other music was written for the game and rendered with the GeneralUser GS soundfont, whose license allows use in released music. Its author notes that the origin of some samples is not fully documented. Font and package notices are in public/licenses.txt.
 
-A complete run is about 20,000 words, or a little over two hours at 150 words per minute before pauses. Chapter 1 is about 3,650–4,000 words, Chapter 2 about 2,000–2,600 and most later chapters 450–900. Before public release, time a first-time reader, verify asset permissions, and check audio balance and layout on physical phones. Ask the reader what made Dave stay, where Akane placed and which decisions changed the evening.
+A complete run is about 45,000 words, or roughly five hours at 150 words per minute before pauses. Chapter 1 is about 3,650–4,000 words, Chapter 2 about 2,000–2,600 and most later chapters 450–900. Before public release, time a first-time reader, verify asset permissions, and check audio balance and layout on physical phones. Ask the reader what made Dave stay, where Akane placed and which decisions changed the evening.
 
 ## Portraits and audio
 
