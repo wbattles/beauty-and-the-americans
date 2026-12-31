@@ -39,8 +39,9 @@
 046 Emiko|Mine’s got something in it from every town I ever lived in! There were eight! I ate a few of them on the train!
 @beach Hikari neutral
 047 Hikari|The sandwiches are nine centimeters square. One of them is eight and a half. I have put a flag in it.
+098 Yumi went around with the thermos and gave Rina the first cup. It was the first time I’d seen her do that since she said the thing about the money. Rina said, “Thank you, darling,” and held it for a while, and poured it into the sand.
 @beach Akane surprised
-048 Akane|Yumi! You said you were bringing DRINKS!
+048 Akane|Yumi! You said you were ONLY bringing drinks!
 @beach Yumi happy
 049 Yumi|You said you weren’t bringing anything. You said, “Why would I cook for that idiot?”
 @beach Rina neutral
@@ -70,6 +71,72 @@
 062 The other four watched me chew. So I ate that one, and then I ate the other four, and then I couldn’t stand up.
 @beach Will happy
 063 Will|Five lunches! In one SITTING! Dave, that’s the most American thing I’ve ever seen you do!
+064 I lay down on the sand. I figured that was the end of it.
+@beach Akane determined
+065 Akane|Well, Yumi’s was better than Rina’s! I didn’t taste either one! She’s my ally, so it was better!
+@beach Yumi happy
+066 Yumi|Thank you, Akane. And yours was very brave. A hotel would’ve been too frightened to send that out.
+@beach Rina talking
+067 Rina|Hikari, darling, they’re doing it as a pair. Say something nice about mine.
+@beach Hikari neutral
+068 Hikari|The fish was cut very evenly. You told me on Friday that you were only bringing a parasol, so I think it is remarkable that there was any fish at all.
+@beach Rina neutral
+069 Rina|You could’ve stopped at “evenly.”
+@beach Akane happy
+070 Akane|HA! She LIED to you! Her own ALLY! Yumi and I would never do that!
+@beach Yumi happy
+071 Yumi|We did, though. Just now. I said drinks.
+@beach Akane angry
+072 Akane|That’s DIFFERENT! And he doesn’t even NEED a lunch! He gets a croquette sandwich on Thursdays and eats it on the steps behind the gym, and he sits on the left because there’s a wasp on the right!
+@beach Yumi neutral
+073 Yumi|I thought you had a lab on Thursdays.
+@beach Akane surprised
+074 Akane|The lab’s got a WINDOW!
+@beach Yumi happy
+075 Yumi|You can’t see those steps from the lab, Akane. I’ve tried.
+076 I’d thought I was eating by myself on Thursdays.
+@beach Akane angry
+077 Akane|You told me you were watching RINA on Thursdays!
+@beach Yumi neutral
+078 Yumi|I was going to. But then I’d have had to leave you alone with him.
+@beach Rina happy
+079 Rina|How embarrassing for you both. Hikari and I would never follow a man to his sandwich. Tell them, darling.
+@beach Hikari neutral
+080 Hikari|That is correct. We have never followed him. Rina asks me every evening where he sat in the library, and I draw her a floor plan.
+@beach Rina surprised
+081 Rina|For the CAMPAIGN! And you drew his chair on it with the cushion, darling. I never asked you for the cushion.
+@beach Hikari shy
+082 Hikari|The cushion is to scale.
+083 Everybody looked at Hikari. Then they all looked at me. I still had the little flag from her sandwich in my hand.
+@beach Akane surprised
+084 Akane|What’s everybody looking at HIM for? He can’t even sit UP!
+@beach Hikari determined
+085 Hikari took a napkin out of the basket and wrote on it for a while. Then she read it out loud to Rina, who was sitting right next to her.
+086 Hikari|“I resign from the alliance, effective at once. Please return my stall plan, including the footnote about the wind.” I have dated it.
+@beach Rina skeptical
+087 Rina|Nobody resigns from me, darling. People are let go. I was going to do it nicely, on the train home. I’d have written you a reference.
+088 She turned the napkin over and fired her on the back.
+@beach Rina skeptical
+099 Rina|And I’ll have my tape back, please, off the clubroom floor.
+@beach Hikari determined
+100 Hikari|There are two layers, and theirs is the top one. We would have to ask.
+@beach Akane determined
+089 Akane|So who’s been watching RINA? NOBODY! For a whole MONTH! She could’ve WON by now! Fine! Then we’re done too, Yumi! You’re discharged!
+@beach Yumi happy
+090 Yumi|Is that you turning me down again, Akane? I don’t mind at all. I’d just need to get my list out.
+@beach Akane surprised
+091 Akane|NO! It’s a DISCHARGE! It’s a totally different thing! Leave the list where it is!
+@beach Emiko happy
+092 Emiko|Wait, so there’s no sides? At ALL? That’s the best news I’ve had all year! I was on both of them! I’ve been so TIRED!
+@beach Emiko surprised
+093 Emiko|Oh, but hang on. If nobody’s on my side, that’s four people against me. And there’s four against Akane, and four against Yumi, and Rina and Hikari get four each, so that’s TWENTY people! We only brought one tarp!
+@beach Will happy
+094 Will|This is PERFECT! I already put Akane and Rina on the same watermelon team! On PURPOSE! They hate each other! That’s how we got a CONSTITUTION!
+@beach Akane skeptical
+095 Akane|With RINA? I’d rather eat what’s left of her lunch!
+@beach Rina happy
+096 Rina|There’s nothing left of it, darling. He finished it. I saw you look in the box.
+097 It took three of them to get me up, and they fought about who had which arm. Nobody went and stood with her team.
 ~rivalry
 @beach Akane determined
 018 Then there was the watermelon. You blindfold somebody, spin them around, and hand them a stick, and everybody yells directions. The winner got to sit next to the grill.
@@ -90,14 +157,14 @@
 +listen Stand still and listen.
 +handstick Hand Will the stick.
 @beach Yumi talking
-023 [swing] I swung. I hit the umbrella pole, the tarp came down, and when I got the blindfold off, everybody I knew was underneath it, screaming with laughter.
+023 [swing] I swung. I hit the umbrella pole, the tarp came down, and when I got the blindfold off, everybody I knew was underneath it, blaming each other.
 024 [listen] I stood still until they’d all run out of breath. And then somebody said quietly, “Two steps, Dave,” and I took two steps, and it split right down the middle. I never found out who it was. Nobody would say.
 025 [handstick] I held the stick out into the darkness. “Will? This one’s yours.”
 @beach Will shy
 026 [handstick] Will|Really? You’ve got the good angle.
 027 [handstick] He called his shot, like Babe Ruth. He missed by a yard and a half. He said it was the best swing of his life.
 @beach Rina happy
-028 [morning] Rina|There’s a line down by the pier! Four people! I’m going to go and stand in it!
+028 [morning] Rina|There’s a line up at the station! Four people! I’m going to go and stand in it!
 029 [morning] It was for the restroom. She said it still counted.
 @beach Rina talking
 030 [limits] Rina|Would you hold my bag, my shoes and my phone? No. Wait. I’m telling you no about something. You can’t fix my umbrella. I like it inside out.

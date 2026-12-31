@@ -26,7 +26,7 @@ She listens for Dave’s answer at 4-069. On footnotes she warms to him. In Chap
 
 ## Chapters 3 to 24
 
-She stands at the microphone with her card and can’t introduce herself (10-084). She writes the truce (13-065). She can’t speak to the tour group and hands Emiko a page instead (17-062). She joins Rina because Rina read her footnote (19-085). She is horrified to be first (24-060). She learns one kind sentence for Emiko and says it to an empty space (26-057). She writes something down when nobody picks Emiko and won’t show it (29-057). She starts to say the sentence and can’t (34-050), so she prints it (36-020).
+She stands at the microphone with her card and can’t introduce herself (10-084). She writes the truce (13-065). She can’t speak to the tour group and hands Emiko a page instead (17-062). She joins Rina because Rina read her footnote (19-085). She is horrified to be first (24-060). She learns one kind sentence for Emiko and says it to an empty space (26-057). She writes something down when nobody picks Emiko and won’t show it (29-057). She starts to say the sentence and can’t (34-050), so she prints it (36-020). She resigns from the alliance in writing (38-086).
 
 She reads romances with a horse in them. Her grandmother’s letters were corrected after her death, so she fixes only printed things. She reads her own story aloud and keeps one mistake in it.
 

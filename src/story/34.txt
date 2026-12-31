@@ -88,7 +88,7 @@
 @club -
 057 Emiko pushed her chair in.
 @club -
-026 She picked up her umbrella. She smiled at all of us, out of habit, and I could see her notice she was doing it. Then she went down the stairs.
+026 She picked up her umbrella. She smiled at all of us, out of habit, and then she quit smiling and went down the stairs.
 @club Hikari thinking
 027 Hikari|I believed that I was helping her.
 @club Akane neutral

@@ -141,7 +141,7 @@
 +fixit We’ll get it fixed.
 016 [bothtrue] Dave|It can be both.
 @night Akane happy
-017 [bothtrue] Akane|A crown and a light bulb.
+017 [bothtrue] Akane|It can, can’t it? That’s so annoying.
 018 [bothtrue] She didn’t move for a while. When she started walking again she’d come over to my side of the path.
 @night Akane thinking
 019 [hand] I held out my hand. I told her what it was first.

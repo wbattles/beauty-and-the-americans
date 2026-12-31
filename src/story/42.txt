@@ -1,6 +1,6 @@
 @fireworks -
 002 Then the first one went up. The whole hill turned pink, and everybody I knew had her face tipped back with her mouth a little open.
-003 Nobody arranged it. That’s what they all told me later. But in the next twenty minutes, every time one went off, there was somebody else standing next to me.
+003 I’d been looking forward to the fireworks for a week. I hardly got to see any of them.
 ~tender
 @fireworks Yumi shy
 004 [yumiclose] Yumi|I’ve got a perfectly good campaign. I’ve got cushions, I’ve got Ken. I’d like to crush everyone here, and I’ve noticed I keep turning around to tell you things.
@@ -13,7 +13,7 @@
 @fireworks Emiko thinking
 008 [emikoclose] Emiko|I had a speech. It had three parts and a walking portion.
 @fireworks Emiko shy
-009 [emikoclose] Emiko|I always know what comes next, Dave. That’s my whole job. I’d like you to be there when I don’t. Help me win?
+009 [emikoclose] Emiko|I always know what comes next, Dave. That’s my whole job. I’d like you to be there when I don’t. And I know I’m the one asking, so maybe I don’t count. Help me win?
 @fireworks -
 010 [hikariclose] She didn’t say anything. She handed me an index card. It had been folded and unfolded a lot.
 @fireworks Hikari shy
@@ -24,23 +24,85 @@
 @fireworks Will happy
 014 [notclose] Will|Not with everybody.
 @fireworks Akane neutral
-015 Akane was the last. She’d been standing there for some time, I think, letting other people go ahead.
+015 Akane was over by the nearest tree. She’d been there for some time, I think, pretending to read the rules. Then she came over.
 @fireworks Akane thinking
 016 Akane|You’re already my manager. So I don’t have to ask you. I shouldn’t have to. This is humiliating.
 @fireworks Akane shy
 017 Akane|I’d like to, though. Don’t look at me, look at the fireworks. You got volunteered for this. I want to know what you’d say if nobody was holding your sleeve.
 018 [together] Behind her Will had both hands over his own mouth.
+060 I started to say something.
+@fireworks Akane surprised
+061 Akane|Not YET! You don’t even know what it’s for! I told everybody I like the dresses, and I do. But that’s only the half I can say on the radio.
+062 Dave|What’s the other half?
+@fireworks Akane shy
+063 She said it up at the sky. A rocket went off and I didn’t get any of it.
+064 Dave|What?
+@fireworks Akane angry
+065 Akane|I said it’s my MOTHER!
+066 Dave|What about her?
+067 Akane|She WON! She won this! That lady on the library stairs, the one I keep turning around to face the wall, that’s HER! And SHE NEVER TOLD ME!
+068 The rocket had been over for a while by then. Somewhere behind me somebody said, “Who’s facing a wall?” and somebody else went shh.
+133 Akane|I’d wanted to do it for two YEARS, and I never had the guts! And then they hung her up in there this spring, and I went and signed the form the same DAY!
+@fireworks Akane shy
+069 [sawturn] Akane|And she was never CROOKED! I made that up!
+@fireworks Akane thinking
+070 Akane|I can’t do it like she does, Dave. I practice in the mirror, and I get the hands right, and I get the smile sort of right, and then somebody parks a bike in front of the fire door and it’s all over.
+071 Two more went up. She waited for them with her arms crossed, and then she started again too soon and had to yell over a third one.
+@fireworks Akane angry
+072 Akane|I call her up, and I’m just talking, like, normal, and she goes all quiet, because she’s EMBARRASSED of me! So I thought, if I won it too, she’d HAVE to bring it up! It’d be ONE THING THAT’S BOTH OF OURS!
+073 Down by the caramel corn a man I’d never seen before yelled, “Good luck!”
+074 Akane|MIND YOUR OWN BUSINESS! ...Thank you!
+@fireworks Akane shy
+075 She put both hands over her face. She stayed like that for one whole rocket, and when she started talking again I could hardly hear her.
+076 Akane|They give you a watch if you win. She’s wearing it in the picture. So I’d have one too, and I’d call her up, and I’d just go, “That watch is really ugly.”
+077 Dave|And she’d say, “I know, I’ve got one.”
+078 I knew it as soon as it was out of my mouth.
+@fireworks Akane surprised
+079 Akane|I hadn’t SAID that part yet.
+080 She’d turned all the way around.
+081 Dave|I was on the other side of the tables. At the festival, when you and Yumi were folding. You were already talking, and I couldn’t figure out how to put a table down quietly.
+@fireworks Akane skeptical
+082 Akane|How much did you hear?
+083 Dave|From your mother bending her knees.
+@fireworks Akane angry
+084 Akane|That’s the BEGINNING! And then you came around the side and walked into everything! I thought you were just CLUMSY!
+085 Dave|I did that on purpose. So you’d know I was coming.
+086 Akane|I’ve been working up to this since SUPPER! I didn’t even eat! And you already KNEW, and you’ve been going around this whole time being NICE to me about it!
+087 Dave|I don’t think I have. You yelled at me for only bringing one table.
+088 Akane|You only brought ONE!
+089 Dave|I should’ve told you. I’m sorry.
+@fireworks Akane shy
+090 Akane|Yes, you should. I’d have hit you with the table, but you should.
+091 She turned back around to the fireworks.
+092 Akane|Well, go on! Say something! You’ve had since the FESTIVAL to think of it!
+@fireworks -
+118 Dave|I think she’s missing out.
+119 Another one went off, right on top of it.
+@fireworks Akane surprised
+120 Akane|WHAT?
+121 Dave|I said she’s MISSING OUT! I’d tell everybody I MET!
+122 That one came out after the bang was over. The whole hill heard it.
+@fireworks Akane shy
+123 Akane didn’t yell anything. She looked at her shoes. “Well,” she said. “You’re not my mother.”
 050 The other four hadn’t gone very far. They were about ten feet away, looking up at the sky. There wasn’t anything in the sky right then.
 @fireworks Emiko surprised
 051 Emiko|What did he SAY? I wasn’t listening! What did he say?
 @fireworks Akane surprised
 052 Akane|Have you all been STANDING there?
+@fireworks Emiko surprised
+124 Emiko|I KNEW about the picture! I saw you turn it around! I’ve known for WEEKS, and I didn’t tell ANYBODY! I had a RASH, Akane!
+@fireworks Rina thinking
+125 Rina|What picture, darling?
+@fireworks Akane angry
+126 Akane|NOTHING!
+@fireworks Emiko happy
+127 Emiko|NOTHING! See? I can do it all DAY!
 @fireworks Rina neutral
 053 Rina|It’s a public hill, darling. And you asked him with your back turned. It was painful to watch.
 @fireworks Akane surprised
-054 Akane|At least I asked him MYSELF! You’d have sent the man in the tie!
+054 Akane|Then DON’T WATCH!
 @fireworks Yumi happy
-055 Yumi|Let’s not fight. He’s only going to pick one of us. Then there’ll be four of us left, and we’ll have the rest of the spring to think about it.
+055 Yumi|Let’s not fight. He’s only going to pick one of us. Then there’ll be four of us left, and we’ll have two whole weeks to think about it.
 @fireworks Hikari neutral
 056 Hikari|That was not calming, Yumi.
 @fireworks Yumi happy
@@ -48,6 +110,52 @@
 @fireworks Emiko shy
 058 Emiko|Whoever it is, we’re all still going to have lunch, though. Right? On Monday?
 059 Nobody answered her. Then they all remembered somewhere else they had to be, and went and stood there. Akane stayed where she was.
+@fireworks Yumi happy
+093 Yumi only got as far as the next tree. Then she turned around and came back.
+094 Yumi|I won’t be a minute. No, you stay there, Dave. It’s about you.
+095 She was smiling. Akane took a step back.
+096 Yumi|We had a deal, Akane. We shook on it behind the stall. Neither of us was going to ask him tonight.
+@fireworks Akane angry
+097 Akane|I KNOW what we said!
+@fireworks Yumi happy
+098 Yumi|And then you asked him. I heard you. I think they heard you at the station.
+@fireworks Akane angry
+099 [yumiclose] Akane|You asked him FIRST! I was standing right there! You told him you’d practiced on a FAN!
+@fireworks Yumi neutral
+100 [yumiclose] Yumi|I only went because I saw you coming up the hill, and I could tell you were going to. You had your shoulders up.
+@fireworks Akane angry
+101 [yumiclose] Akane|They’re ALWAYS up! I only came up here because YOU did!
+@fireworks Yumi happy
+102 [yumiclose] Yumi|Then I’ll put myself down too. I’m on a different page.
+@fireworks Yumi neutral
+103 Yumi|It’s just that it was the first thing you’d ever promised me. I was going to have it laminated.
+@fireworks Akane shy
+104 Akane opened her mouth and nothing came out.
+@fireworks Yumi neutral
+105 Yumi|I kept mine, you know. About your mother. I swore Dave wouldn’t hear it from me, and he didn’t.
+106 She gave me a little nod when she said it. I looked at the grass.
+@fireworks Akane surprised
+128 Akane|You SAW him there? And you didn’t TELL me?
+@fireworks Yumi neutral
+129 Yumi|You made me swear not to tell anybody anything. I thought you’d be pleased.
+107 Yumi|Could you turn around for me, Dave? I need something flat.
+108 She put a piece of paper up against my back and wrote on it. I could feel the pencil through my jacket. It was a one, and then it was a two.
+@fireworks Akane surprised
+109 Akane|What’s that? What did you put?
+@fireworks Yumi neutral
+110 Yumi|Twelve. You’d turned me down eleven times, and I’ve got all of those. This one goes at the bottom.
+111 [invite] Yumi|I’d crossed one off, at the festival. I’ve put it back.
+@fireworks Akane angry
+112 Akane|It was a CEASEFIRE! You can’t count a CEASEFIRE! And why don’t you just YELL at me? You can’t even get mad like a person! You’re just NICE, Yumi! That’s all you ARE!
+@fireworks -
+113 I was still facing the other way. The pencil had stopped.
+114 Yumi|Hold still, Dave. I’d only done it in pencil.
+115 I heard a pen click. She went over the one and then she went over the two, and she took a lot longer about it this time.
+116 Yumi|Thank you, Dave. You held very still.
+117 She folded up the paper and went off toward the tea stall. She wasn’t hurrying. Akane said, “Yumi,” but not very loud, and Yumi kept walking.
+@fireworks Akane thinking
+130 Akane|She’ll be over it by Monday. ...Won’t she?
+131 Dave|I don’t know.
 @fireworks Akane shy
 019 Up on the hill the drum started for the last set. I had a list of things I could do by myself. This wasn’t on it.
 ?route
@@ -59,8 +167,8 @@
 @fireworks Akane neutral
 020 [notakane] Akane watched me look past her shoulder. She’s quick. She was nodding before I’d found the first word.
 @fireworks Akane shy
-021 [notakane] Akane|Don’t you dare look sorry. I asked, and I got to ask. Go and say it to her. You can say it to me on Monday, with a form.
-022 [helpakane] Dave|I’d have said yes the first day. I just didn’t get to, because I was holding a box.
+021 [notakane] Akane|Don’t you dare look sorry! I asked, and I got to ask. Go and say it to her before I throw something. You can say it to me on Monday, with a form.
+022 [helpakane] Dave|I’d have said yes the first day. I did say yes the first day. Nobody took it seriously, because I was holding a box.
 @fireworks Akane surprised
 023 [helpakane] Akane|That’s the least romantic thing anybody’s ever...
 @fireworks Akane shy
@@ -75,7 +183,7 @@
 030 [helpyumi] The biggest one went up. Yumi sat down on the grass quite suddenly. She said it was only her knees. She said they’d been expecting a no.
 @fireworks Rina neutral
 031 [helprina] She was alone by the fountain. She’d sent all eleven of them home.
-032 [helprina] Dave|I don’t know how it comes out either. I’d like to stand in it with you.
+032 [helprina] Dave|I don’t know how it comes out either. I’d like to find out with you.
 @fireworks Rina surprised
 033 [helprina] Rina|You didn’t ask what you’d get.
 034 [helprina] Dave|No.

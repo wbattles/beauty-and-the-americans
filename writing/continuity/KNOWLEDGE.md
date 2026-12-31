@@ -128,6 +128,12 @@ Read cumulatively up to the indicated line. Unlisted people have unknown knowled
 | 32-041 | - | Dave, Akane, Yumi, Emiko, Hikari, Will, Rina | Rina dropped a tray in front of her father’s accountant, and he will tell her father. |
 | 34-055 | - | Rina | Hikari’s kind sentence was about Emiko’s tour, not hers. |
 | 36-035 | - | Dave, Rina, Yumi | Yumi told Rina nobody would come if the money stopped. |
+| 38-072 | - | Dave, Yumi, Rina, Hikari, Emiko, Will | Akane watches Dave eat lunch on Thursdays. |
+| 38-086 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will | The alliances from the stall fight are over. |
+| 40-035 | - | Akane, Yumi | They agreed not to ask Dave to manage them tonight. Dave was told it was about corn. |
+| 42-067 | - | Dave, Akane | Akane told Dave herself that her mother won, and why she wants to win. |
+| 42-083 | - | Akane | Dave overheard her tell Yumi at the festival. |
+| 42-110 | - | Dave, Akane, Yumi | Yumi counts the broken deal as number twelve. |
 | 43-023 | - | Dave, Will, Akane | Akane says nobody signs anything with her face on it until she decides. |
 | 44-021 | overrule | Dave, Will, Akane | She warns Dave once. A second time and she withdraws. |
 | 45-008 | - | Dave, Will | A photograph from the fireworks is the second report. The reporter is never identified. |

@@ -2,7 +2,7 @@
 
 Every moment the new story needs, from [the outline](OUTLINE.md). `npm run writing:check` reads this table.
 
-Rewritten through chapter 11
+Rewritten through chapter 13
 
 How it works. When a chapter is rewritten, raise the number above, mark its rows written and give the line IDs. The check then fails if a row up to that chapter has no line, if a line is in the wrong chapter, if any of the five women goes three chapters without a moment of her own, or if somebody says a secret too early.
 
@@ -42,9 +42,9 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | R10 | 10 | Rina | She does something badly in public and somebody she knows sees it | written | 32-028, 32-034, 32-046 |
 | Y11 | 11 | Yumi | Everybody thanks Rina for Yumi’s evening. Yumi says something really unkind | written | 36-029, 36-035, 36-040 |
 | H11 | 11 | Hikari | She apologizes in print because she can’t do it out loud | written | 36-019, 36-020 |
-| W12 | 12 | All | The sides fall apart over lunch and it becomes about Dave | planned | - |
-| A13 | 13 | Akane | She tells Dave about her mother and asks for his help | planned | - |
-| Y13 | 13 | Yumi | Akane breaks their deal. That is number twelve | planned | - |
+| W12 | 12 | All | The sides fall apart over lunch and it becomes about Dave | written | 38-072, 38-086, 38-089 |
+| A13 | 13 | Akane | She tells Dave about her mother and asks for his help | written | 42-065, 42-067, 42-072 |
+| Y13 | 13 | Yumi | Akane breaks their deal. That is number twelve | written | 42-096, 42-110, 42-115 |
 | A14 | 14 | Akane | Everybody loves the cartoon of what she is most ashamed of, and her mother has seen it | planned | - |
 | W14 | 14 | All | The truce breaks and somebody walks out | planned | - |
 | R14 | 14 | Rina | She is accused in front of everybody, or accuses somebody in front of everybody, and can’t stand being wrong | planned | - |

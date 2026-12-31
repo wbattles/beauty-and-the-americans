@@ -2,7 +2,7 @@
 002 There was half an hour before the first rocket. There was a shooting gallery with corks, and Will had found out you could win a hat. He’d shot a lantern.
 @festival Hikari determined
 003 Hikari|Move over, please.
-004 She took off her glasses, and polished them, and put them on again, and knocked down eleven tin ducks in a row. The man at the stall took a step back.
+004 She took off her glasses, and polished them, and put them on again, and knocked down the whole row of tin ducks without stopping. The man at the stall took a step back.
 @festival Hikari shy
 005 Hikari|My grandfather had a stall. I do not bring it up.
 @festival Emiko surprised

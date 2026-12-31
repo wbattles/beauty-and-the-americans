@@ -26,6 +26,50 @@
 @festival Rina shy
 020 [date] Rina|I’ve decided about the fifteen minutes. I’d like them now, please.
 021 [date] We sat on the rim of the fountain. At sixteen minutes neither of us said anything about it.
+@festival -
+024 I bought an ear of corn and went around behind the stall to eat it. Akane and Yumi were back there shaking hands, and Akane kept looking over her shoulder.
+@festival Akane surprised
+025 Akane|What are YOU doing here? We weren’t talking about you!
+026 Dave|Okay.
+027 Akane|And nobody’s asking you anything tonight! So when the fireworks start you can go stand by the trash cans, by yourself, where nobody has to look at you!
+028 Dave|Ask me what?
+@festival Akane angry
+029 Akane|NOTHING! It was Yumi! She was going to walk right up to you and ask if you’d... if you’d give her some CORN!
+@festival Yumi happy
+030 Yumi|It’s about corn, Dave. We’ve both promised not to ask you for any.
+031 Dave|You can have some of mine.
+@festival Akane surprised
+032 Akane|Don’t OFFER! Yumi! What happens if he offers?
+@festival Yumi happy
+033 Yumi|I’ll write that in.
+034 She got out her list and wrote it in.
+@festival Yumi shy
+035 Yumi|Akane’s never promised me anything before. I’ve put down the date and the time, and what she was wearing.
+@festival Akane skeptical
+036 Akane|Why do you need what I was WEARING?
+@festival Yumi happy
+037 Yumi|In case I ever have to describe you to somebody.
+038 She held out her little finger.
+@festival Akane determined
+039 Akane|No! Put that away! It’s a CEASEFIRE! Armies don’t do pinkies!
+@festival Yumi thinking
+040 Yumi|I think they should. People would be so much more careful.
+@festival Akane thinking
+041 Akane put both hands behind her back and turned around to me.
 @festival Akane talking
 022 Akane|There are two weeks left. The committee closes manager changes on Monday. Whoever’s name is on the form, that’s who stands next to you at the final. I’m only telling you because you never read anything.
-023 I’d been a manager for almost two months. Will had signed me up for it. I’d never really thought about who I’d pick.
+@festival Yumi happy
+042 Yumi|Akane, that was very nearly asking.
+@festival Akane surprised
+043 Akane|That was a DEADLINE! It’s taped to every TREE!
+@festival Akane thinking
+044 She went over and read what Yumi had written down.
+045 Akane|When we said tonight, did we mean, like, until midnight? Or what?
+@festival Yumi thinking
+046 Yumi|I put “all night.”
+047 Yumi looked at the page for a while too.
+048 Yumi|It’s in pen.
+@festival Akane angry
+049 Akane|Who does a ceasefire in PEN?
+@festival -
+023 I’d been a manager for almost two months. Will had filled out the form. I’d never really thought about who I’d pick.

@@ -34,6 +34,8 @@ What each rewritten chapter needs. “Nothing new” is an answer. So is an old 
 | 9 | Nothing new. The taxis and the reporter with the bicycle lamp are described. |
 | 10 | Nothing new. The cafeteria uses the courtyard background, and the accountant has no portrait. He is described. |
 | 11 | Nothing new. The champagne table and the shoes are described. |
+| 12 | Nothing new. The napkin and the floor plan are described. |
+| 13 | Nothing new. The fireworks background carries the scene. |
 
 ## Still missing · The photographs on the board
 

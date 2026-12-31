@@ -364,9 +364,21 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **36-035** Yumi — I think if your father’s money stopped on a Monday, Rina, there wouldn’t be one person at your door by the Tuesday. I’d come. I’d want to see what it looked like.
 
-**38-028** [morning] Rina — There’s a line down by the pier! Four people! I’m going to go and stand in it!
+**38-072** Akane — That’s DIFFERENT! And he doesn’t even NEED a lunch! He gets a croquette sandwich on Thursdays and eats it on the steps behind the gym, and he sits on the left because there’s a wasp on the right!
 
-**42-003** Dave (narration) — Nobody arranged it. That’s what they all told me later. But in the next twenty minutes, every time one went off, there was somebody else standing next to me.
+**38-086** Hikari — “I resign from the alliance, effective at once. Please return my stall plan, including the footnote about the wind.” I have dated it.
+
+**38-028** [morning] Rina — There’s a line up at the station! Four people! I’m going to go and stand in it!
+
+**40-035** Yumi — Akane’s never promised me anything before. I’ve put down the date and the time, and what she was wearing.
+
+**42-003** Dave (narration) — I’d been looking forward to the fireworks for a week. I hardly got to see any of them.
+
+**42-067** Akane — She WON! She won this! That lady on the library stairs, the one I keep turning around to face the wall, that’s HER! And SHE NEVER TOLD ME!
+
+**42-083** Dave — From your mother bending her knees.
+
+**42-110** Yumi — Twelve. You’d turned me down eleven times, and I’ve got all of those. This one goes at the bottom.
 
 **43-023** Dave (narration) — She was. I was still the name on the form.
 
