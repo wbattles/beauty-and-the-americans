@@ -6,7 +6,15 @@
 
 **Plain-language pass** — All 72 scenes were read for lines that sound machine-written, after the user said Scene 2 still sounded a bit AI. 262 lines changed, 246 of them narration: polished similes, clever closing sentences, objects with feelings and lines that explained the joke. No ID, gate, choice or story event changed. Akane now says the final is the day after tomorrow (61-014) and Dave’s mother calls at five in the morning Chicago time (62-002), which fixes the dates and the time difference. To undo the pass, reverse [drafts/plain-language-pass.diff](drafts/plain-language-pass.diff).
 
-**Next target** — First write the Act I section of `writing/SCENE_PLAN.md`, following every thread in [THEMES.md](THEMES.md) through Chapters 2 to 5 and into Act II. Then Chapter 2, Scenes 9 to 11, from the approved [OUTLINE.md](OUTLINE.md). It needs A2 and R2 from [THEMES.md](THEMES.md). Chapter 1 has its hints and is at its word limit, so anything new there must replace something. The user has asked for the whole story to be written without stopping and will read it at the very end. Akane’s bridge scene waits for Chapter 15.
+**Overhaul so far** — Chapters 1 to 3 are rewritten and read. The plan for Acts I and II is in [SCENE_PLAN.md](SCENE_PLAN.md). Decisions the user may want to change are in [OVERHAUL_REPORT.md](OVERHAUL_REPORT.md).
+
+**Next target** — Chapter 4, Scenes 16 to 18, from the scene plan. It needs A4, E4 and H4. The old winners’ portraits hang in the library stairwell, because Akane works that Saturday. The user has asked for the whole story to be written without stopping and will read it at the very end. Akane’s bridge scene waits for Chapter 15.
+
+**To fix when we get there**
+
+- Scene 45 has to use the truce paper from Scene 13, which hangs by the sink in room 204.
+- Scene 27 says that Rina is still in first place (27-040, 27-041). In Scene 24 she drops to second.
+- Scene 69 has Rina second on four routes. That still works.
 
 **Undecided** — Whether the new fights are funny enough and broad enough, whether Rina’s “You were boring” (45-064) is the right size of hurt, and whether the music suits each place. Nobody has listened to the music yet.
 

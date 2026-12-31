@@ -1,6 +1,6 @@
 @board -
-002 At nine o’clock there was a white bedsheet clipped over half the information board. It was the half with the map. I still hadn’t gotten to look at that map.
-003 The photographer wore a vest with eleven pockets and was going through them, one at a time, looking for a lens cap.
+002 At nine o’clock there was a white bedsheet clipped over the half of the information board with the map on it. Akane had filed a complaint about the cord every day for two weeks, so the committee was letting her have one more picture.
+003 The photographer wore a vest with eleven pockets and was going through them for a lens cap.
 @board Akane neutral
 004 Akane stood in front of the sheet with her hands folded. She’d ironed the ribbon. I hadn’t known you could do that.
 @board Akane skeptical
@@ -12,7 +12,6 @@
 @board Akane talking
 009 [apology] Photographer|Is he with you?
 010 [apology] Akane|He’s my manager. He’s already apologized. He gets a lot of practice.
-011 [apology] The photographer looked like he wanted to ask what for.
 @board Akane happy
 012 [restart] Photographer|And you are?
 013 [restart] Dave|Dave.
@@ -20,7 +19,7 @@
 @board Akane neutral
 015 He handed me a silver reflector the size of a trampoline and told me to bounce a little sun at her. I got a man on a bicycle, then a pigeon, then Akane.
 @board Akane thinking
-016 [booth] Akane|I sat at the new table for ten minutes on my way here. I can see the clock. It’s perfect. I hate that she was right. Somebody asked me where the line starts.
+016 [booth] Akane|I went and sat at the new table last night for ten minutes. I can see the clock. It’s perfect. I hate that she was right. Somebody asked me where the line starts.
 017 [booth] Dave|What did you tell them?
 018 [booth] Akane|I told them they were it.
 @board Akane determined
@@ -44,8 +43,38 @@
 027 Photographer|Chin down. Lovely. Now think of something pleasant.
 @board Akane skeptical
 028 Akane tried. It looked like it hurt.
+047 She looked down at her hands, took them apart and folded them again the other way around.
+048 Dave|They looked fine before.
+@board Akane determined
+049 Akane|The right one goes on top. It’s more ladylike.
+050 Dave|Says who?
+@board Akane skeptical
+051 Akane|EVERYBODY! That’s just how it’s done! Hold up your trampoline!
+052 Then she did a smile, a tiny one. It lasted about a second before her regular face came back.
+@board Akane surprised
+053 Akane|Why won’t it STAY? Other people put one on in the morning and wear it all day!
+@board Rina skeptical
+054 Rina was going by with a stack of stall maps. She stopped and came back.
+055 Rina|Oh, darling, no. You’re holding it up with your cheeks.
+@board Rina talking
+056 Rina|Tongue behind your top teeth. Breathe in through your nose, let half of it out, and smile on the half you’ve got left. Then count to six.
+@board Rina thinking
+057 Rina|After six you may stop, if nobody’s still looking. I did mine in the hall mirror. When I’d done ten in a row I could go in to supper. By the time I was seven I was hardly ever late.
+@board Akane neutral
+058 Akane glared at her. Then she breathed in, let half of it out and smiled, and it stayed. I counted to six.
+059 Photographer|Oh, that’s lovely.
+@board Rina happy
+060 Rina|You see? Anybody can do it.
+@board Akane surprised
+061 Akane|I didn’t say thank you!
+@board Rina happy
+062 Rina|No, darling. That’s a separate lesson.
+@board Akane angry
+063 Akane|It WORKED! If it had been stupid I’d have been fine! Now every time somebody takes my picture I’ll have to think about Rina Suzuki’s TONGUE!
 @board Akane thinking
-029 He turned the camera around to show us. There were six of them. She looked nice in every one, and she looked exactly the same in every one.
+029 He turned the camera around to show us. There were six of them. He’d caught the smile in each one before it got away, and she looked exactly the same in all of them.
+@board Akane skeptical
+064 Akane|That last one’s the tongue one. Nobody pick it.
 030 Photographer|Which one?
 031 He was asking me.
 ?picture
@@ -66,5 +95,4 @@
 039 Akane|They’re good pictures. She looks very well rested. I’d like to slap her.
 @board Akane talking
 040 Akane|I’d just like one that looks like me on purpose.
-041 The photographer looked at his watch and sat down on his camera case.
 042 Photographer|I’ve got until ten.

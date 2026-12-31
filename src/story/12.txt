@@ -70,6 +70,38 @@
 @board Akane skeptical
 046 Akane|I think she just voted for me.
 047 Dave|She voted for somebody.
+@board Akane neutral
+050 Will’s phone was still on the table. Akane checked that nobody was looking except me. Then she turned the sound all the way down and played the clip again.
+051 My hand was still in the corner of it. She put her thumb over that part.
+@board Akane thinking
+052 She played it four more times. By the last one she was holding her chin up like the girl on the phone.
+@board Akane skeptical
+053 Akane|We could leave it. I’m not saying we should. But if I fix it, four hundred people have to watch a second one, and half of them are in class, and they’ll all flunk, and then who’s going to run the banks?
+054 Dave|I didn’t say anything.
+@board Akane determined
+055 Akane|You were BREATHING like you were going to! And what if it rains? You can’t correct people in the rain! And she’s not bothering anybody! She’s just sitting there! She’s probably got a cold!
+056 Dave|Have you got a cold?
+@board Akane angry
+057 Akane|I MIGHT! You’d make a girl with a cold go and yell at four hundred people?
+@board Akane neutral
+058 A couple of people turned around. She still had her thumb over my hand.
+?ladylike
++fortrain It’s a good picture of you being quiet for a train.
++leaveup You could leave it. Four hundred people like her.
++whatsee What do you see when you look at it?
+059 [fortrain] Dave|It’s a good picture of you being quiet for a train.
+@board Akane thinking
+060 [fortrain] Akane|I know it’s a train, idiot, I was there. But you can’t see the train. If nobody told you, you’d think I was just like that.
+061 [leaveup] Dave|You could leave it. Four hundred people like her.
+@board Akane angry
+062 [leaveup] Akane|Don’t AGREE with me! Four hundred people like the cafeteria curry, and nobody’s putting a crown on that! And it’s four hundred and twelve. I looked.
+@board Akane surprised
+063 [whatsee] Dave|What do you see when you look at it?
+064 [whatsee] Akane|Her chin’s right. Her hands are right. Even the ribbon’s right, and that was just wind. What kind of a question is that? What do YOU see? No, don’t tell me!
+@board Akane neutral
+065 She let it play one more time, all the way to the end, and then she pushed the phone at me.
+@board Akane skeptical
+066 Akane|Give that back to Will. I haven’t decided anything, so quit looking at me like I did.
 @board -
-048 We were still looking at the box when a boy in a red armband came up and handed Akane an envelope. The address had been done on a typewriter. “Contestant Five and Manager.”
+048 Then a boy in a red armband came up and handed Akane an envelope. The address had been done on a typewriter. “Contestant Five and Manager.”
 049 There was a single line inside. “Room 204, noon, regarding Rule Eleven.”

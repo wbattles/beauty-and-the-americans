@@ -127,7 +127,7 @@ for (const arrival of ["quiet", "adventure", "together"])
         assert.ok(s.finished);
         assert.equal(s.scene, 15);
         assert.equal(proceed(lines, s)!.id, "16-002");
-        assert.equal(Object.keys(s.flags).length, 19);
+        assert.equal(Object.keys(s.flags).length, 20);
         assert.equal(rank(s.support), place);
         const third = s.history.slice(opened).join(" ");
         for (const [option, alibi] of [

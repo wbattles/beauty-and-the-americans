@@ -36,7 +36,7 @@
 020 [strictly] Dave|I carry things. It’s mostly boxes.
 021 [strictly] Akane|He’s very good on stairs. That’s the whole list.
 @club Chair skeptical
-022 Chair|And where was the manager at eight o’clock this morning?
+022 Chair|The next question on the form is, where was the manager at eight o’clock this morning?
 @club -
 023 I turned around, because somebody had coughed. The other four contestants were standing in the doorway. Behind them I could see the top of Will’s head. He’d gone for help and come back with all of it.
 @club Akane skeptical
@@ -92,8 +92,65 @@
 056 Yumi|Of course not, Emiko.
 @club Hikari thinking
 057 Hikari|She said that to the last president of the tea club. He goes to a different university now.
+@club Rina talking
+060 Rina|Well, I’m not changing universities, I’ve just had my room done. So let’s be practical. If one of you files on me, darling, I’ll file on all of you, at twenty votes a time, until nobody in here has any left.
+@club Akane determined
+061 Akane|Then nobody files. On anybody. And I want it in writing, because I bet one of you wrote that thing about me.
+@club Rina skeptical
+062 Rina|Don’t look at me. I’d have made it sound like a lot more fun.
+@club Hikari talking
+063 Hikari|I will write it. I have seen Emiko’s commas.
+@club Yumi neutral
+064 Yumi had found some cups by then, and she was going around behind everybody with the teapot. She gave the chair one.
+@club Hikari neutral
+065 Hikari took a blank form off the chair’s pile and turned it over. She wrote one sentence without stopping, and then she ruled four lines under it for people to sign on. I looked. It wasn’t the handwriting on the report.
+066 Hikari|“No contestant will file a report on any other contestant until the crown has been awarded.”
+@club Rina thinking
+067 Rina read it twice. Then she turned it over and read the front, too.
+068 Rina|It doesn’t say I can’t have somebody else file one for me.
+@club Akane surprised
+069 Akane|Why would you even THINK of that?
+@club Rina happy
+070 Rina|You’re welcome, darling.
+@club Hikari skeptical
+071 So Hikari had to add “or help anybody else to file one.” There wasn’t any room left, so it went in above the line, with a little arrow.
+072 Hikari|I would like a clean form.
+073 Chair|No.
+@club Akane determined
+074 Akane signed first, and she signed so big that it ran down onto the next line.
+@club Rina skeptical
+075 Rina|That’s my line, darling.
+@club Emiko determined
+076 Emiko|I swear I won’t tell anybody ANYTHING! I’m so good at secrets! Ask anybody on my tour! I’ve told them loads of secrets, and I always say it’s a secret first!
+@club Hikari neutral
+077 Hikari signed on the last line and put the cap back on the pen.
+078 Hikari|Four lines and four signatures. It is complete.
+@club Yumi happy
+079 Yumi|Is it? Oh, good.
+080 She put a cup of tea down next to the paper. Hikari looked at the four names, and then she looked up at Yumi.
+@club Hikari surprised
+081 Hikari|I counted the people at the table. You were going around with the tea. I took you for staff.
+@club Yumi happy
+082 Yumi|No, no, it’s fine! I do that to myself, I’m always up getting somebody something. And look, there’s all this room over here on the side.
+083 She took the cap off the pen again, turned the paper sideways and signed in the margin, very small.
+@club Yumi shy
+084 Yumi|These lines are so straight, Hikari. You must have been concentrating so hard. I’ll remember that. Drink your tea.
+@club Hikari thinking
+085 Hikari picked up the cup and held it. I never saw her drink any.
+@club Akane determined
+086 Then they had to shake on it. Akane grabbed Rina’s hand and squeezed, and Rina squeezed back, and neither of them would let go first.
+087 Akane|This doesn’t mean I like you.
+@club Rina skeptical
+088 Rina|I should hope not. Your hand’s all sweaty, darling.
+@club Akane angry
+089 Akane|That’s YOURS!
+@club Hikari neutral
+090 Hikari|Everybody has to shake with everybody. That is ten handshakes. This is still the first one.
+@club Yumi happy
+091 They did all ten. Then Yumi taped the paper up by the sink, next to the rules, and smoothed down the corners.
+092 Yumi|There. Now I can read all your names every time I wash the cups.
 @club Chair skeptical
 058 Chair|You all have campaigns to run. Please go and run them somewhere else.
 059 They all tried to go out the door at the same time. Nobody would let anybody else go first, so it took a while.
 @club -
-048 From the back of the hall, Will gave me a big thumbs up. It didn’t help.
+048 Will had watched the whole thing from the hall. He gave me a big thumbs up. It didn’t help.

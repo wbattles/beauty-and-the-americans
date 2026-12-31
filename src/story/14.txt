@@ -5,10 +5,20 @@
 004 Akane|She’s so calm. She doesn’t want anything. I’d probably vote for her myself.
 005 Dave|I wouldn’t know what to put on her flyer.
 @court Akane skeptical
-006 Akane|I’ve had six letters answered by people who were very nice to me and hadn’t read them. Now it’s four hundred people being nice to me, and they weren’t listening either.
+006 Akane|I’ve had six letters answered by people who hadn’t read them. Now it’s four hundred people who didn’t listen, and they sent flowers.
 @court Akane talking
 007 [honest] Akane|You’re the blunt one. You were rude enough at the board. What would you say to them?
 008 [honest] Dave|The same thing you said. You had it right the first time.
+@court Akane neutral
+047 Akane set her rice ball on her lap, on top of the wrapper. Then she sat up very straight on the rim of the fountain, with her chin up and her hands folded, like the girl in the video.
+048 Dave|Aren’t you going to eat that?
+@court Akane skeptical
+049 Akane|I’m not doing anything. I’m sitting. People sit.
+050 She kept it up for about six seconds. Then a pigeon walked along the rim, climbed onto her skirt and started eating her lunch.
+@court Akane angry
+051 Akane|HEY! That’s MINE! Go find your OWN American to buy you one!
+@court Akane neutral
+052 Everybody at the fountain turned around. Across from us Will had been in the middle of a wave, and he put his hand down. The pigeon went and stood somewhere else.
 @court Akane neutral
 009 She rolled her rice ball wrapper into a tube, looked down the tube at the clock tower, and unrolled it again.
 @court Akane determined
@@ -48,7 +58,7 @@
 028 Akane|It’s a very good picture of a cord. Don’t touch my bag.
 @board -
 029 About thirty people had turned up. A lot of them had their phones out already. I recognized the tennis racket.
-030 [tape] We plugged in the loudspeaker and played the tape. It got as far as “I’m supposed to say I don’t care about winning.” Then Akane reached over and switched it off, and climbed up on the melon box.
+030 [tape] We plugged in the loudspeaker and played the tape. It got as far as “I’m supposed to say I don’t care about winning.” Then Akane reached over and switched it off, said she’d do the rest of it herself, and climbed up on the melon box.
 031 [aloud] There wasn’t a microphone. There was the melon box. Akane tested it with one foot, and then she climbed up on it.
 032 [printed] She’d copied it out by hand and pinned it up under the picture. She took a step back, saw how small it looked, and climbed up on the melon box.
 @board Akane determined
@@ -70,4 +80,4 @@
 043 Akane|A lot. Keep up.
 044 The girl with the tennis racket thought it over.
 045 Student|Okay.
-046 She didn’t say what kind of okay it was. She went off across the grass, hitting an imaginary ball every few steps.
+046 She went off across the grass, hitting an imaginary ball every few steps.

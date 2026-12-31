@@ -284,6 +284,8 @@ export const bonds: Record<string, [Lead | "helped", number]> = {
   show: ["Akane", 1],
   myhand: ["Akane", 1],
   whatnow: ["Akane", 1],
+  fortrain: ["Akane", 1],
+  whatsee: ["Akane", 1],
   askher: ["Akane", 1],
   aloud: ["Akane", 1],
   toakane: ["Akane", 1],

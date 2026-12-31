@@ -1,7 +1,7 @@
 @board Akane neutral
 002 At ten the clock struck, the red light came on, and I forgot how to talk in both languages.
 003 I’d said I wanted to tell two hundred people. There were about forty. Forty was plenty.
-004 [rehearse] I looked at the microphone and thought as hard as I could about a stapler.
+004 [rehearse] I looked straight ahead and thought as hard as I could about a stapler.
 @board Akane talking
 005 [dry] Dave|Good morning. This is Akane Ito. She works the desk at the library, and she’s trying to win.
 006 [hers] Dave|Good morning. I’m Dave, and this is somebody who can tell you who she is.
@@ -70,6 +70,28 @@
 073 [paper] Akane|It was falling down, and I was standing there.
 @board Akane determined
 074 [paper] Akane|It’s a terrible picture. It’s still my spot.
+@board -
+075 [tea] The producer put the microphone back on its stand.
+076 The other four contestants had been standing in the front row since a quarter to ten. Now they got in line.
+@board Rina talking
+077 Rina|Good morning. Does everybody know who’s in first place? It’s me, darlings.
+@board Akane skeptical
+078 Akane|You can’t ask a question and then BE the answer! Next!
+@board Emiko happy
+079 Emiko|Emiko Tanaka! Who here likes my tours? Hands up!
+@board Akane surprised
+080 Akane|It’s radio! Nobody can see hands!
+@board Emiko happy
+081 Emiko|I can! There’s three!
+@board Yumi happy
+082 Yumi|It’s only Yumi, from Nursing. I’ve written down who’s here this morning, so I’ll know who voted.
+083 Some people in the back left for the ballot box. One of them was running.
+@board Hikari thinking
+084 Hikari was last. She took out an index card and looked at it for so long that the producer started checking the cables. Then she put it away.
+@board Hikari shy
+085 Hikari|There were two hands. The third man was waving to a friend.
+@board Akane determined
+086 Akane|Has anybody got a question who ISN’T trying to beat me?
 @board Akane neutral
 040 The producer slid me a folded slip from the question box and held up two fingers. Two minutes.
 041 “If this is about lights, why do you need a beauty pageant?” No name. Very nice handwriting.
@@ -92,20 +114,22 @@
 050 Akane|I’m supposed to say I don’t care about winning.
 051 The producer’s hand went up. A second later I heard it, way down at the bottom of the hill.
 052 I put my hand up. Akane saw it and stopped.
-053 It wasn’t a long train. She sat there with her chin up, looking down the hill toward the sound, and the wind got hold of the end of her ribbon. Nobody said anything.
+053 It wasn’t a long train. She sat there with her chin up, looking down the hill toward the sound, and the wind got hold of the end of her ribbon.
 054 [rehearse] Her hand was lying flat on the table, right beside mine. It didn’t tap.
-055 I remember thinking it was the best eight seconds of the whole broadcast.
+055 I remember thinking it was the best part of the whole broadcast.
 056 I put my hand down.
 @board Akane determined
 057 Akane|That would be a lie. I care a lot. I like the dresses. I’ve practiced the walk in my hallway.
+087 Akane|And there’s also—
+088 She stopped, and there wasn’t any train. Then she shook her head, and I didn’t ask.
 @board Akane happy
-058 Akane|A person’s allowed to want a crown and a light bulb.
-059 Somebody way in the back let out a whoop they could have heard in Nebraska. I’d have known it anywhere. Will had come in late with a cardboard tube under his arm, and he was trying to clap around it.
+058 Akane|Why can’t I want a crown AND a light bulb?
+059 Somebody way in the back let out a whoop, and I knew who it was. Will had come in late with a cardboard tube under his arm, and he was trying to clap around it.
 @board Akane determined
 060 Akane|And if somebody else wins, I’ll be at her door the next morning with my letters. I’ll make copies.
 @board Akane neutral
 061 Dave|That was Akane Ito. Vote for anybody you like. She’d like it to be her.
-062 The red light went off. My hands were shaking. I hadn’t noticed until then.
+062 The red light went off. My hands were shaking.
 @board Akane happy
 063 Akane|You weren’t terrible.
 064 Dave|I hardly said anything.

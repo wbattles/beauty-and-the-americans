@@ -24,6 +24,8 @@ What each rewritten chapter needs. “Nothing new” is an answer. So is an old 
 | Chapter | What it needs |
 | --- | --- |
 | 1 | Nothing new. The tape on the floor, Hikari’s card and the chart by the sink are described and not shown. The five board photographs below are still missing. |
+| 2 | Nothing new. Rina’s smiling lesson uses the portraits there are, and the picture Akane picks is `Photo-Akane-cord.webp`, still missing below. |
+| 3 | Nothing new. The truce paper by the sink is described. |
 
 ## Still missing · The photographs on the board
 

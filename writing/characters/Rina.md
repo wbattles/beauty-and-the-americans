@@ -26,6 +26,8 @@ Booth only. She spends the favor on an ordinary breakfast at 7-019 and declares 
 
 ## Chapters 3 to 24
 
+She learned to smile in a hall mirror before she was allowed in to supper (8-057). She finds the truce’s loophole aloud (13-068) and signs anyway.
+
 Her father’s accountant once gave her a figure for what she is worth. She finds she likes lines, supermarkets and a rabbit named Invoice. A desk with her name on it is waiting and she has not agreed to sit at it.
 
 Conflict: her slides beat Akane’s lamps last fall (19-033). She signs the petition without saying so (24-034), reads the proposal (26-015) and has the minutes amended (61-019). She wanted Yumi’s tea room for a champagne lounge and ends up stacking its shoes (35-014).

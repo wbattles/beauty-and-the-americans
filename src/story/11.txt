@@ -25,14 +25,23 @@
 050 Hikari|After that it was good. I made a note.
 @board Emiko happy
 063 Emiko|“Good”! She said “good”! Two years of my tours and I’ve never gotten a “good”! I got “audible” once!
+@board Hikari neutral
+064 Hikari|“Audible” was accurate. I was two streets away.
+@board Emiko surprised
+065 Emiko|He got a “good” for being QUIET! I can be quiet! Watch!
+066 She shut her mouth and held on to the table. She made it about four seconds.
+@board Emiko happy
+067 Emiko|There! What do I get?
+@board Hikari skeptical
+068 Hikari|“Short.”
 @board Hikari talking
 051 They were both looking at me. Usually when Will’s around, people look at Will.
 ?visitors
-+saturday Room for a second tourist on Saturday?
++saturday Is there still room for me on Saturday?
 +corrections Can I see the note?
 +stay I should get back to Akane.
 @board Emiko surprised
-052 [saturday] Dave|Have you got room for a second tourist on Saturday?
+052 [saturday] Dave|Is there still room for me on Saturday?
 @board Emiko happy
 053 [saturday] Emiko|I’ll get you your own crown. If anybody asks, it’s educational.
 @board Will happy
@@ -49,8 +58,8 @@
 060 [stay] Dave|I should get back to Akane.
 061 [stay] Emiko|Loyal, too! Hikari, write that down! Put it under “good”!
 @board -
-012 I gave myself a minute to enjoy it. Over by the hedge Akane had seven people around her, all talking at once. She was taking notes on the back of a flyer.
-013 It was ten to eleven and I was coiling up the orange cord when Will’s phone buzzed. Then it buzzed again. Then it just kept going.
+012 Over by the hedge Akane had seven people around her, all talking at once. She was taking notes on the back of a flyer.
+013 It was ten to eleven and I was coiling up the orange cord when Will’s phone buzzed. Then it buzzed again.
 @board Will surprised
 014 She was on the campus feed. Four hundred people had watched it already.
 @board Will thinking
@@ -58,13 +67,15 @@
 018 “I don’t care about winning,” Akane said on the phone. Then she lifted her chin and looked off down the hill, and the wind blew her ribbon around. Then it started over.
 @board Will skeptical
 019 Will|That’s not how it went. They cut the front off. I was standing right there!
-020 It was a really nice shot, too. They’d just cut off the first part of the sentence.
 021 Down in the corner there was a hand. It went up, palm out, and she went quiet. I watched it go up three times before I recognized the sleeve.
 @board Will neutral
-022 They liked her, mostly. “Finally, somebody with some class.” There were a lot of flowers after that one.
+022 They liked her, mostly. “She’s so ladylike.” “You can tell she’s never raised her voice in her life.” There were a lot of flowers after that one.
+@board Will surprised
+070 Will|Dude. She was waiting for a TRAIN.
+071 “I’d vote for this one every day.” Eleven people had written “same” under it.
 @board Will shy
-023 Will kept scrolling. Then he stopped, and I read the next ones over his arm. “Must be nice to be too good for it.” “So give the spot to somebody who wants it.”
-062 The next one had a lot of little hearts on it. “Who’s the guy? They look close.” I thought about the sheet of paper by the clubroom sink.
+023 Will kept scrolling, and I read the next ones over his arm. “Must be nice to be too good for it.” “So give the spot to somebody who wants it.”
+062 The next one had a lot of little hearts on it. “I was there. Who’s the guy next to her? They looked close.” I thought about the sheet of paper by the clubroom sink.
 @board Will neutral
 024 [ask] Will|Somebody wants a comment from her managers. I had one ready. Then I figured I’d ask you first.
 025 [parts] Will|Somebody wants a comment from her managers. I didn’t say a word. I know. I’m scared too.
@@ -97,7 +108,7 @@
 @board Akane surprised
 040 Akane|That’s your hand.
 041 Dave|Yes. It is.
-042 There was a train coming. We both waited for it. I don’t think either of us meant to.
+042 There was a train coming. We both waited for it.
 @board Akane determined
 043 Akane|Nobody answers this until I know what I want to say.
 044 Dave|Okay.

@@ -124,6 +124,9 @@ Whoever wins, Akane keeps the promise at 10-060 and is at her door with the lett
 | myhand | paid | 30-006. I’m on your left. I’m going to stand up now, and I’m going to walk… |
 | orders | paid | 30-012. I’ve got a flashlight on my phone. It’s on six percent. |
 | whatnow | paid | 30-009. What do you want me to do? |
+| fortrain | bond | Answered in its own scene, then counts toward her. |
+| leaveup | now | Answered in its own scene. |
+| whatsee | bond | Answered in its own scene, then counts toward her. |
 | twodays | paid | 40-019. Fifty-three days. You told the committee we’d met yesterday, so I’ve… |
 | askher | paid | 65-015. I told the committee that if anything ever changed I’d fill out the… |
 | strictly | paid | 38-012. I had the cooler, the tarp, the umbrella, five bags and a folding… |

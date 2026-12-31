@@ -72,6 +72,7 @@ Read cumulatively up to the indicated line. Unlisted people have unknown knowled
 | 11-018 | - | Dave, Will | The clip opens after the words “I’m supposed to say” and ends during the pause. |
 | 11-031 | source | Dave, Will | The poster is anonymous. Kind intent is only Will’s guess. |
 | 11-033 | correct | Dave | Dave wrote and deleted a reply. Akane has not been told. |
+| 10-088 | - | Dave, Akane | Akane has another reason for wanting the crown and left it out. Dave did not ask. |
 | 11-040 | - | Dave, Akane | Akane recognizes Dave’s hand in the clip. |
 | 11-043 | - | Dave, Akane | Nobody answers until she knows what she wants to say. Will has not heard this yet. |
 | 4-071 | lost | Dave, Emiko, Hikari, Will | Emiko wants Dave at the front of her tour. No attendance is confirmed. |
@@ -99,9 +100,11 @@ Read cumulatively up to the indicated line. Unlisted people have unknown knowled
 | 12-003 | - | Dave, Akane | Dave explains the train signal. |
 | 12-030 | - | Dave, Akane, Will | Will learns that nobody replies until Akane decides. |
 | 12-037 | story | Dave, Akane, Will | Dave’s first remark about her picture is public. |
+| 12-053 | - | Dave, Akane | Akane was tempted to leave the ladylike clip alone. |
 | 13-005 | - | Dave | He recognizes the handwriting but cannot place it. |
 | 13-018 | askher | Dave, Akane, Chair | She says she would fill out the form herself. |
 | 13-044 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | One warning on Akane’s file. |
+| 13-091 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | The five promise in writing not to report each other or help anybody else do it. |
 | 13-046 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | Dave has been seen with all five. |
 | 14-039 | - | Dave, Akane, Student | Akane says in public that she wants to win, likes the dresses and wants the lights. |
 | 15-014 | - | Dave | All five have messaged him. Will knows how many at 15-015, not what they say. |

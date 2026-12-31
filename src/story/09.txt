@@ -1,7 +1,7 @@
 @board -
 002 The studio turned out to be a folding table, two chairs, a loudspeaker, and an orange extension cord that ran across the paving stones and in through a library window.
 @board Producer neutral
-003 The producer had headphones around her neck and a stopwatch in each hand. She introduced herself by telling me I had twenty-nine minutes.
+003 The producer had headphones around her neck and a stopwatch in each hand. She told me I had twenty-nine minutes.
 004 Producer|Two rules. When the red light’s on, so are you. And when a train goes by at the bottom of the hill, everybody stops talking. It eats the sound.
 005 Dave|How will I know?
 @board Producer skeptical
@@ -44,7 +44,7 @@
 @board Yumi talking
 028 [invite] Yumi|I left a sign on it. “Come when you can.”
 @board Akane shy
-029 [invite] Akane looked at the thermos, and then she moved her bag off the other chair. It was my chair. I went and stood by the loudspeaker.
+029 [invite] Akane drank a capful and glared at it. Then she moved her bag off the other chair. It was my chair. I went and stood by the loudspeaker.
 @board Producer neutral
 030 [tea] Producer|The first audience question goes to a Ken.
 @board Akane surprised
@@ -53,7 +53,7 @@
 @board Producer skeptical
 033 Producer|So how are you opening? You’ve got fifteen seconds before your first question.
 @board Akane thinking
-034 Akane turned to hear this. So did the photographer, and possibly the pigeon.
+034 Akane turned to hear this.
 ?opening
 +dry Her name, her desk, one question.
 +hers Akane should introduce herself.
@@ -78,7 +78,7 @@
 046 The loudspeaker went dead. The producer smacked it with the flat of her hand. Nothing.
 @board Akane angry
 047 Akane had turned all the way around in her chair. Her eyebrows were pulled tight and her mouth was halfway open.
-048 I knew that face. Until then I’d only ever seen it in front of a fire extinguisher.
+048 It was the face from the fire extinguisher picture.
 049 Akane|Dave. Please get off the power cord.
 050 I looked down. I was standing on it with both feet.
 051 I heard a click. The photographer had taken a picture.
@@ -86,12 +86,12 @@
 052 Nobody said anything for a second. Then Akane made a noise like a kettle, and put her forehead down on the table, and her shoulders started to shake.
 @board Akane happy
 053 Akane|Let me see it. Let me see it! Dave, move your giant head!
-054 It was the same picture. Same eyebrows, same mouth. Only this time you could see she was about to laugh.
-055 Photographer|I did say. Her spirit.
+054 It was the same picture. Same eyebrows, same mouth. Only one corner of the mouth was starting to go up.
+055 Photographer|There it is. That’s her spirit.
 @board Akane determined
 056 Akane|That one. That’s the one I want.
 057 Dave|You’re sure? It’s the same face.
 @board Akane shy
-058 Akane|Last time nobody got off the cord. ...That wasn’t a compliment. It was an observation about a cord.
+058 Akane|This time somebody got off it when I asked. ...That wasn’t a compliment. It was an observation about a cord.
 @board -
 059 He promised her a print by the end of the day. I plugged us back in and stood on the grass, where I couldn’t hurt anybody.

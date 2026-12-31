@@ -63,5 +63,6 @@ Targets are editorial deadlines. A dash in Gate applies to all paths. Resolution
 | PT-057 | 45-008 | - | 18 | resolved | 55-033 | Everybody wants to know who filed the second report. The picture came from Emiko’s tour page. Who printed it stays unknown. |
 | PT-058 | 45-060 | - | 18 | resolved | 56-036 | The report splits the group. Akane accuses Rina, or Rina accuses Akane when Dave helps Rina. They apologize and clean the door together. |
 | PT-059 | 24-038 | - | 6 | resolved | 24-058 | Akane and Rina fight over four centimeters of carpet. Rina saves the petition and Akane moves the line. |
+| PT-060 | 13-091 | - | 14 | resolved | 45-008 | The five promise in writing that nobody files a report. The second report makes it look broken. |
 
 Every thread is resolved in the playable script. Loose ends left on purpose are listed in [CURRENT_PROGRESS.md](CURRENT_PROGRESS.md).

@@ -160,7 +160,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **8-006** [honest] Dave — I’m afraid so.
 
-**8-016** [booth] Akane — I sat at the new table for ten minutes on my way here. I can see the clock. It’s perfect. I hate that she was right. Somebody asked me where the line starts.
+**8-016** [booth] Akane — I went and sat at the new table last night for ten minutes. I can see the clock. It’s perfect. I hate that she was right. Somebody asked me where the line starts.
 
 **8-022** [find] Akane — Somebody’s been writing under my picture. Did you see that? Don’t lie. You’re terrible at it.
 
@@ -186,7 +186,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **9-024** [label] Dave (narration) — Akane held the paper up against the sun and read what was underneath. It took her a while. She put it away in her cardigan pocket and drank the tea.
 
-**9-029** [invite] Dave (narration) — Akane looked at the thermos, and then she moved her bag off the other chair. It was my chair. I went and stood by the loudspeaker.
+**9-029** [invite] Dave (narration) — Akane drank a capful and glared at it. Then she moved her bag off the other chair. It was my chair. I went and stood by the loudspeaker.
 
 **9-031** [tea] Akane — Wallet Ken?
 
@@ -218,6 +218,8 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **10-057** Akane — That would be a lie. I care a lot. I like the dresses. I’ve practiced the walk in my hallway.
 
+**10-088** Dave (narration) — She stopped, and there wasn’t any train. Then she shook her head, and I didn’t ask.
+
 **10-060** Akane — And if somebody else wins, I’ll be at her door the next morning with my letters. I’ll make copies.
 
 **10-061** Dave — That was Akane Ito. Vote for anybody you like. She’d like it to be her.
@@ -228,7 +230,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **11-051** Dave (narration) — They were both looking at me. Usually when Will’s around, people look at Will.
 
-**11-052** [saturday] Dave — Have you got room for a second tourist on Saturday?
+**11-052** [saturday] Dave — Is there still room for me on Saturday?
 
 **11-053** [saturday] Emiko — I’ll get you your own crown. If anybody asks, it’s educational.
 
@@ -236,7 +238,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **11-018** Dave (narration) — “I don’t care about winning,” Akane said on the phone. Then she lifted her chin and looked off down the hill, and the wind blew her ribbon around. Then it started over.
 
-**11-062** Dave (narration) — The next one had a lot of little hearts on it. “Who’s the guy? They look close.” I thought about the sheet of paper by the clubroom sink.
+**11-062** Dave (narration) — The next one had a lot of little hearts on it. “I was there. Who’s the guy next to her? They looked close.” I thought about the sheet of paper by the clubroom sink.
 
 **11-031** [source] Will — Doesn’t say. The picture’s just a cherry blossom. They put a little heart on it. I think they thought they were helping.
 
@@ -254,6 +256,8 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **12-037** [story] Dave — How does it look?
 
+**12-053** Akane — We could leave it. I’m not saying we should. But if I fix it, four hundred people have to watch a second one, and half of them are in class, and they’ll all flunk, and then who’s going to run the banks?
+
 **13-005** Dave (narration) — It was beautiful handwriting. I had the feeling I’d seen it already that morning, and I couldn’t think where.
 
 **13-018** [askher] Akane — He’s my manager. If that ever changes, I’ll fill out the form myself.
@@ -262,11 +266,13 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **13-046** Rina — We didn’t do it for you, darling. That rule could land on any of us. He’s been seen with every one of us.
 
+**13-091** Dave (narration) — They did all ten. Then Yumi taped the paper up by the sink, next to the rules, and smoothed down the corners.
+
 **14-026** Dave (narration) — She pushed the thumbtack through the corner with the flat of her thumb. The old picture, with the fire extinguisher, went into her bag between two library books.
 
 **14-039** Akane — I care about winning! I like the dresses! I want the lights on! I’d like all of it, please!
 
-**15-014** Dave (narration) — Akane wanted to know if I’d stolen her marker or just died with it. Yumi said there was tea left, and that she’d remember who came. Rina was asking what I’d charge to be a witness. Emiko had sent a drawing of a man with no hands and nine exclamation points. Hikari had sent one sentence, corrected.
+**15-014** Dave (narration) — Akane wanted to know if I’d stolen her purple marker, or just died with it. Yumi said there was tea left, and that she’d remember who came. Rina was asking what I’d charge to be a witness. Emiko had sent a drawing of a man with no hands and nine exclamation points. Hikari had sent one sentence, corrected.
 
 **15-034** Will — So. Saturday. Emiko’s tour. I told ’em you’d come, and then I told ’em I’d ask you. So I’m asking you.
 

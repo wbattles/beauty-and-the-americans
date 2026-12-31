@@ -21,7 +21,7 @@ Times are local to the story. Use relative days until the calendar is establishe
 | Day 3 10:00 | Same table | Live interview before about forty people. Will arrives late and hears the full pageant answer. |
 | Day 3 10:50 | Same place | The clip has about four hundred views. Akane sees it minutes later. End of Chapter 2. |
 | Day 3 around 11:00 | Table by the board | Akane decides nobody replies yet. The committee’s envelope arrives. |
-| Day 3 12:00 | Room 204 | First Rule Eleven report. One warning. |
+| Day 3 12:00 | Room 204 | First Rule Eleven report. One warning. All five sign a truce, and it is taped up by the sink. |
 | Day 3 after 13:00 | Fountain | Rice balls. Akane decides to say it again. |
 | Day 3 16:50–17:00 | Information board | New portrait goes up. Akane speaks from the melon box. |
 | Day 3 18:00 | Clubroom | Standings unchanged. Five messages. |

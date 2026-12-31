@@ -5,7 +5,7 @@
 004 Akane|I’m exactly where I was yesterday. All that yelling, and I’m exactly where I was.
 005 Dave|How do you feel about it?
 @evening Akane thinking
-006 Akane|Yesterday I was there because nobody knew who I was.
+006 Akane|Yesterday I was losing and nobody knew who I was.
 @evening Akane shy
 007 Akane|I like it better this way. Tell anybody and I’ll end you. I still want to win.
 @evening -
@@ -19,7 +19,7 @@
 012 Akane laughed, and then she glared at both of us and went off to her shift. Will was very pleased with the whistle.
 @evening -
 013 Then my phone buzzed. It buzzed five times in a row.
-014 Akane wanted to know if I’d stolen her marker or just died with it. Yumi said there was tea left, and that she’d remember who came. Rina was asking what I’d charge to be a witness. Emiko had sent a drawing of a man with no hands and nine exclamation points. Hikari had sent one sentence, corrected.
+014 Akane wanted to know if I’d stolen her purple marker, or just died with it. Yumi said there was tea left, and that she’d remember who came. Rina was asking what I’d charge to be a witness. Emiko had sent a drawing of a man with no hands and nine exclamation points. Hikari had sent one sentence, corrected.
 @evening Will surprised
 017 Will|All FIVE? Which one are you smiling at, champ?
 ?message

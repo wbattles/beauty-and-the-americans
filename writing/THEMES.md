@@ -2,7 +2,7 @@
 
 Every moment the new story needs, from [the outline](OUTLINE.md). `npm run writing:check` reads this table.
 
-Rewritten through chapter 1
+Rewritten through chapter 3
 
 How it works. When a chapter is rewritten, raise the number above, mark its rows written and give the line IDs. The check then fails if a row up to that chapter has no line, if a line is in the wrong chapter, if any of the five women goes three chapters without a moment of her own, or if somebody says a secret too early.
 
@@ -18,11 +18,11 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | R1 | 1 | Rina | She redoes something tiny because it was not perfect | written | 4-107 |
 | Y1 | 1 | Yumi | Somebody gets her name wrong. She says it’s fine and writes it down | written | 4-106 |
 | W1 | 1 | All | The shared room is a war zone, and helping one of them is noticed by the others | written | 4-101, 4-104, 6-090 |
-| A2 | 2 | Akane | She tries to look ladylike for the camera and hates that she can’t | planned | - |
-| R2 | 2 | Rina | She gives Akane good advice about smiling, and it has clearly been drilled into her | planned | - |
-| A3 | 3 | Akane | For a minute she wants to leave the ladylike clip alone | planned | - |
-| Y3 | 3 | Yumi | She is left out of something by accident and is very nice about it | planned | - |
-| W3 | 3 | All | All five shake on a truce about reports | planned | - |
+| A2 | 2 | Akane | She tries to look ladylike for the camera and hates that she can’t | written | 8-049, 8-053, 10-087 |
+| R2 | 2 | Rina | She gives Akane good advice about smiling, and it has clearly been drilled into her | written | 8-056, 8-057 |
+| A3 | 3 | Akane | For a minute she wants to leave the ladylike clip alone | written | 12-052, 12-053 |
+| Y3 | 3 | Yumi | She is left out of something by accident and is very nice about it | written | 13-081, 13-082, 13-083 |
+| W3 | 3 | All | All five shake on a truce about reports | written | 13-066, 13-076, 13-091 |
 | A4 | 4 | Akane | Dave sees her turn an old winner’s portrait to the wall. The winner in it is wearing the ugly watch | planned | - |
 | E4 | 4 | Emiko | One person on the tour looks bored and she performs only for him | planned | - |
 | H4 | 4 | Hikari | She has something to say to the group and hands it to Emiko to say | planned | - |

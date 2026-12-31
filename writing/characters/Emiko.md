@@ -26,6 +26,8 @@ She asks Dave what kind of tourist he is at 4-068. On lost she wants him up fron
 
 ## Chapters 3 to 24
 
+She swears louder than anybody that she can keep a secret (13-076).
+
 Her family moved eight times and she still has unopened boxes. The city guides turn her down. She builds one short tour of the campus hill for newcomers.
 
 Conflict: Hikari prints corrections of her tours. She laughs it off at 4-061 and 19-043, breaks at 34-021 and gets a printed apology at 36-020.

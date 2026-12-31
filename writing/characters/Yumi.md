@@ -26,6 +26,8 @@ Tea only. She sends or brings Akane a thermos and says plainly that she wants to
 
 ## Chapters 3 to 24
 
+Hikari forgets to rule her a line on the truce and she signs in the margin (13-081 to 13-084).
+
 Her evening session fills a room for forty with sixty-two. Her mother is a night nurse. She is angrier and more ambitious than her flyer says, and she tells only Dave.
 
 Conflict: she keeps count of Akane’s refusals (4-037) and defends the tea room from Rina (19-037). She throws the list out at 61-023.
