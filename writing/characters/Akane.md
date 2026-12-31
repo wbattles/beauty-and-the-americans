@@ -26,7 +26,7 @@ She turns down six pleasant portraits and picks the one that shows her giving an
 
 ## Chapters 3 to 24
 
-She wants to look ladylike and can’t (8-053). For a minute she would rather leave the clip alone (12-053). Nobody knows why yet. She turns an old winner’s portrait to the wall (16-044). She takes Yumi as a strictly military ally (19-072). Her mother won Spring Queen and never said so. Akane tells Yumi by accident and thinks her mother is ashamed of her (25-028, 25-038, 25-045). Her voice gets two hundred people out in the dark (31-064).
+She wants to look ladylike and can’t (8-053). For a minute she would rather leave the clip alone (12-053). Nobody knows why yet. She turns an old winner’s portrait to the wall (16-044). She takes Yumi as a strictly military ally (19-072). Her mother won Spring Queen and never said so. Akane tells Yumi by accident and thinks her mother is ashamed of her (25-028, 25-038, 25-045). Her voice gets two hundred people out in the dark (31-064). She yells at a cafeteria for clapping at Rina and picks up the glass (32-021 onward).
 
 She learns the path belongs to the Bureau of Waterways, collects 419 names and gets the lamps kept on. She bans the cartoon of herself and warns Dave once. If he helps somebody else she is angry until Wednesday, stays in the race and hires Will. Her father is a surveyor who does not see the point of the crown.
 

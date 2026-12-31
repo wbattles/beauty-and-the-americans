@@ -26,7 +26,7 @@ Booth only. She spends the favor on an ordinary breakfast at 7-019 and declares 
 
 ## Chapters 3 to 24
 
-She learned to smile in a hall mirror before she was allowed in to supper (8-057). She finds the truce’s loophole aloud (13-068) and signs anyway. She can’t laugh at a tiny mistake and asks Dave to keep it quiet (20-027, 20-037). She drops to second, takes a call from home and comes back smiling too hard (24-060 to 24-072). She has to say please to Yumi for her own cake (28-100). She lights the station with twelve taxis (31-059).
+She learned to smile in a hall mirror before she was allowed in to supper (8-057). She finds the truce’s loophole aloud (13-068) and signs anyway. She can’t laugh at a tiny mistake and asks Dave to keep it quiet (20-027, 20-037). She drops to second, takes a call from home and comes back smiling too hard (24-060 to 24-072). She has to say please to Yumi for her own cake (28-100). She lights the station with twelve taxis (31-059). She carries the first tray of her life and drops it in front of her father’s accountant (32-028, 32-046). She loses the tea room without knowing how (35-076).
 
 Her father’s accountant once gave her a figure for what she is worth. She finds she likes lines, supermarkets and a rabbit named Invoice. A desk with her name on it is waiting and she has not agreed to sit at it.
 

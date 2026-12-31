@@ -62,7 +62,51 @@ What each scene has to do, written an act at a time before any of it is drafted.
 | 41 | The hats and the group picture | An elbow | - | E14, 45, 64 |
 | 42 | Everybody close enough asks. Akane asks last, tells him about her mother, and Yumi hears her ask | Akane and Yumi | A13, Y13 | 45, 61 |
 
-## Notes for Acts III and IV, to be turned into tables when we get there
+## Act III (Chapters 14 to 19)
+
+**The rival.** On each route one rival goes for the reason the chosen woman wants to win. Each is partly right, and each is the only one who understands. Akane has Rina, Yumi has Akane, Rina has Akane, Emiko has Hikari, Hikari has Emiko.
+
+| Scene | What happens | Fight | Moment | Sets up |
+| --- | --- | --- | --- | --- |
+| 43 | Angry-chan. Everybody loves the thing Akane is most ashamed of. Her mother calls. She has seen it, and she goes quiet | Akane and Rina over the tote bag | A14 | 52. In 65 we learn she was trying not to laugh |
+| 44 | The shirts | - | - | 54 |
+| 45 | The second report. The truce paper comes down off the wall. Hikari can see from the pencil that the accused did not write it, checks it, and says so after the door has shut. Emiko knows her own picture | All five | W14, R14, H14, E14 | 52, 55, 56 |
+| 46 | He tells them. The rival announces what she is going to do, politely | The rival | - | 47, 48 |
+| 47 | The day he promised. The rival’s move lands in the middle of it. New choice for each route: stop her from going to fight, or go with her | The rival | W15 | 48 |
+| 48 | That night she says why she really wants to win | - | - | 49, 69 |
+| 49 | Dave goes straight at that reason without meaning to | Dave | W16 | 58 |
+| 50 | Dave does it to Will. Yumi’s tea room is full of people from the fight, and nobody asks how she is | - | Y16 | 56 |
+| 51 | The flight | - | - | - |
+| 52 | Akane bans the cartoon. They only speak through Hikari, who has never talked so much | All five | A17, H17 | 55 |
+| 53 | The shirts turned inside out. The tape on the floor has started to come up | Akane and Rina, by plate | - | 70 |
+| 54 | The committee is so tired of them that it cancels the final. Rina practices telling her father. Then the print shop calls | - | R17 | 55 |
+| 55 | The hearing. Emiko owns up. Hikari stands up and speaks to a full room. The chair says what her own year cost her, and the final is back on | Everybody and Emiko | E18, H18 | 56 |
+| 56 | The apologies. The truce paper goes back up with five lines. Somebody gives Yumi the chair at the front and she sits in it | Akane and Rina | W18, Y18 | 61 |
+| 57, 58 | Dave makes it right | - | - | 59 |
+| 59 | She and her rival have it out alone. Dave waits outside. Then the evening and the kiss. Rina works the door of the tea room and gets told how she did | The rival | W19, Y19 | 69 |
+
+**The five rival threads**
+
+| Route | 46, 47 | 48 | 49 | 59 |
+| --- | --- | --- | --- | --- |
+| Akane, against Rina | Rina runs as the perfect lady, right at her, with white gloves and a free lesson in how to sit. She comes into the library in the middle of the rehearsal | Akane says that Rina is what her mother would have wanted | He makes the temper a joke on the air | Rina had worked out who the mother is from the portrait and never used it |
+| Yumi, against Akane | Akane puts up posters saying that Yumi is not nice, she is out to win. She means it as a compliment | Yumi is afraid it is true, and that nobody would pick her if they knew | He gives her evening away because she never minds | Akane tells her the posters are the nicest thing she knows how to say |
+| Rina, against Akane | Akane bets the campus that Rina can’t do one ordinary thing by herself. It is the supermarket | Rina wants to be liked for free | He asks for a favor | Akane pays up, and shows her how to lose |
+| Emiko, against Hikari | Hikari prints a survey. 91 percent like Emiko | Emiko has a list of who the other nine might be | He tells her she is never down | Hikari was one of the nine. She explains |
+| Hikari, against Emiko | Emiko tells everybody that Hikari writes romances and fills the bookstore | Hikari wants to be heard once | He tells the table about the horse | Emiko learns to ask first |
+
+## Act IV (Chapters 20 to 24)
+
+| Scene | What happens | Fight | Moment | Sets up |
+| --- | --- | --- | --- | --- |
+| 60 | Engineering votes. Akane teaches Rina to yell and Rina teaches her to curtsy | For fun | R20 | 69 |
+| 61 | Akane asks Yumi to be her friend. Yumi makes her wait a day and then crosses her off the list | Akane and Yumi | Y20 | 69 |
+| 62 to 64 | Akane tells her mother not to come, loudly, in a library. All five turn up at Dave’s door to borrow something. Somebody is annoyed with Emiko and she lets them be | In the hall | A21, E21 | 65 |
+| 65 to 67 | They dress each other. The mother arrives in the ugly watch and yells about a cord. Hikari says hello first | Compliments that sound like insults | A22, H22 | 69 |
+| 68 to 70 | Each says her real reason. Rina makes a mistake and laughs. The last ballot is the rival’s. Somebody says Yumi’s name first | - | W23, R23, Y23 | 71 |
+| 71, 72 | Akane and her mother share it. All five argue about one page | One page | A24 | - |
+
+## Notes for Acts III and IV
 
 - **The report (45).** Emiko knows her own picture the second she sees it. Hikari has everybody’s handwriting in her head and can see that the accused woman did not write it. She gets the sentence ready, checks it, and says it after the door has closed. That works on all five routes, because it never matters who was standing where.
 - **The truce paper from Scene 13** hangs by the sink until Scene 45, when somebody takes it down. In Scene 56 it goes back up with five lines on it instead of four.

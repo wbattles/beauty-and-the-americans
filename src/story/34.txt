@@ -1,5 +1,5 @@
 @club Rina neutral
-002 The next morning there was coffee in room 204 and four people who weren’t asking me anything.
+002 The next morning there was coffee in room 204, and there were five people being very careful not to ask me where I’d been.
 @club Emiko thinking
 003 Emiko|You look different! Doesn’t he look different? He looks different!
 @club Hikari neutral
@@ -48,10 +48,45 @@
 022 She didn’t even say it loud. Rina put down her cup.
 @club Emiko determined
 023 Emiko|Nineteen, and then eleven. People bring them on the tour, Hikari. A man read me number seven while I was still talking.
+@club Emiko neutral
+036 Emiko|Number seven. The statue by the bridge isn’t waving, he’s pointing at a drain. And I’ve got twenty people standing there waving back at him.
 @club Hikari surprised
 024 Hikari|They were accurate.
 @club Emiko determined
 025 Emiko|I KNOW they were accurate! You sit next to me every single day! You could have just TOLD me!
+@club Hikari neutral
+037 Hikari|I had already interrupted you twice that day. A third time would have been rude.
+@club Emiko determined
+038 Emiko|So you put it in the NEWSPAPER?
+@club Emiko neutral
+039 I’d never heard Emiko yell at anybody before. She was standing up by then, and she started counting on her fingers.
+040 Emiko|Number four. I said good morning to everybody and it was already ten after twelve. Number twelve. I said “this is the best part” nine times, and there can only be one best part.
+041 Emiko|Number fourteen. I said the man at the bus stop was my friend, and he was just some man at the bus stop. Number twenty-six. Tuna.
+@club Hikari neutral
+042 She knew all thirty of them, in order. Hikari was nodding along and checking.
+043 Hikari|Number four was a quarter past twelve.
+@club Emiko shy
+044 Emiko put her hand down.
+045 Emiko|You went on Rina’s tour three times. It was a carpet, Hikari. She walked people up a carpet and told them what it cost, and there wasn’t one thing wrong with it.
+@club Rina happy
+046 Rina|It was a very good carpet, darling.
+@club Emiko shy
+047 Emiko|And I went home that night and read all thirty of mine again. I save you a seat on the bus every single time. When you were sick I brought you soup, and you told me it was a stew.
+048 Emiko|You don’t like me.
+@club Hikari shy
+049 Hikari stood up. Her ears had gone red.
+050 Hikari|I followed your...
+051 She stopped. She opened her mouth and tried it again, and nothing came out, and she looked down at her clipboard.
+052 Hikari|I have never printed that.
+058 I knew whose tour it was. I’d been standing by the chairs. I looked at Hikari, and she shook her head at me, about half an inch.
+@club Emiko shy
+053 Emiko|No. I know you haven’t.
+@club Rina thinking
+054 Rina had been about to drink her coffee. She was looking at Hikari.
+055 Rina|Hikari, darling. What color was my carpet?
+056 Hikari didn’t answer. Rina looked over at Emiko, and then she looked into her cup for a while.
+@club -
+057 Emiko pushed her chair in.
 @club -
 026 She picked up her umbrella. She smiled at all of us, out of habit, and I could see her notice she was doing it. Then she went down the stairs.
 @club Hikari thinking

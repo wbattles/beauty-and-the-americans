@@ -346,7 +346,11 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **31-043** [darkhikari] Hikari — There is a plate. Akane has been locking her bicycle to it.
 
+**32-041** Dave (narration) — The accountant had come over. He took a small black book out of his jacket and looked at the floor.
+
 **34-023** Emiko — Nineteen, and then eleven. People bring them on the tour, Hikari. A man read me number seven while I was still talking.
+
+**34-055** Rina — Hikari, darling. What color was my carpet?
 
 **35-009** [schedule] Dave — It’s in the footnote’s footnote. It only runs when there’s a market in Chiba.
 
@@ -357,6 +361,8 @@ Generated from the current thread and witness citations. Compare changed lines a
 **35-014** Dave (narration) — By eight there were sixty-two people in a room for forty. Rina was in the hall stacking shoes by size. She said it would have made a perfectly good champagne lounge, and that if I told Yumi she was helping she’d have me audited.
 
 **36-020** Dave (narration) — “Correction,” it said. “This newspaper has listed thirty errors in the tours of Miss Emiko Tanaka. It neglected to mention that they are the best thing on this campus. The editor regrets the omission.”
+
+**36-035** Yumi — I think if your father’s money stopped on a Monday, Rina, there wouldn’t be one person at your door by the Tuesday. I’d come. I’d want to see what it looked like.
 
 **38-028** [morning] Rina — There’s a line down by the pier! Four people! I’m going to go and stand in it!
 

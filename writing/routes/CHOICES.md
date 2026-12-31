@@ -202,6 +202,9 @@ Whoever wins, Akane keeps the promise at 10-060 and is at her door with the lett
 | rabbit | paid | 60-014. I’ve got something to show you. She’s gray. She’s extremely… |
 | holdspot | bond | Answered in its own scene, then counts toward her. |
 | buyone | now | Answered in its own scene. It costs him the points. |
+| yumisroom | bond | Answered in its own scene, then counts toward her. |
+| rinasroom | bond | Answered in its own scene, then counts toward her. |
+| splitroom | now | Answered in its own scene. |
 | afteryumi | bond | Answered in its own scene, then counts toward her. |
 | afteremiko | bond | Answered in its own scene, then counts toward her. |
 | afterhikari | bond | Answered in its own scene, then counts toward her. |

@@ -26,7 +26,7 @@ She asks Dave what kind of tourist he is at 4-068. On lost she wants him up fron
 
 ## Chapters 3 to 24
 
-She swears louder than anybody that she can keep a secret (13-076). She sees Akane turn the portrait and can hardly stand it (16-047, 18-036). One bored man ruins a tour that everybody else loved (17-054). She has let out one secret and is choking on the other (19-052, 19-053). She never hears that Hikari was sorry when the tours ended (26-057, 26-060). She asks who everybody’s favorite is and nobody says her, not even Dave (29-041, 29-063).
+She swears louder than anybody that she can keep a secret (13-076). She sees Akane turn the portrait and can hardly stand it (16-047, 18-036). One bored man ruins a tour that everybody else loved (17-054). She has let out one secret and is choking on the other (19-052, 19-053). She never hears that Hikari was sorry when the tours ended (26-057, 26-060). She asks who everybody’s favorite is and nobody says her, not even Dave (29-041, 29-063). She tells Hikari “You don’t like me” (34-048).
 
 Her family moved eight times and she still has unopened boxes. The city guides turn her down. She builds one short tour of the campus hill for newcomers.
 

@@ -5,8 +5,78 @@
 005 [trick] Dave|What’s the remainder?
 @tea Yumi shy
 006 [trick] Yumi|Thirty-nine cushions.
+@tea Rina happy
+024 A couple of minutes later the door slid open and a man in a tie backed in with a folding table and a case of champagne. Rina came in after him in her pearls. He set out a big tray of glasses, and she went the long way around so she wouldn’t have to walk past it.
+025 Rina|Yumi, darling. How sweet. You’ve tidied up for me.
+@tea Yumi happy
+026 Yumi|Hello, Rina. Are you feeling confused? Look at my finger for a moment.
+@tea Rina neutral
+027 Rina|I’m feeling booked, darling. I have this room from seven to ten. It’s a champagne reception for people with money.
+028 They both had the form with them. It was the same room and the same Thursday, and the chair had stamped both of them.
+@tea Rina talking
+029 Rina|Mine has two stamps. The first one came out a bit crooked, so I had her do it again.
+@tea Yumi happy
+030 Yumi|I’ve only got the one. I told her it was lovely. And where is everybody, Rina? I could call around the hospitals for you.
+@tea Rina neutral
+031 Rina|They’re late, darling. The card says seven, so nobody decent will be here before twenty past. If you turn up on time, people think you had nothing else to do.
+@tea Yumi neutral
+032 Yumi|Mine are late, too. They’re still at work.
+033 Rina pushed a cushion a few inches over with her foot, to make room for the table. Yumi said what a good idea, and slid the table a few inches back toward the door. Then Rina moved two cushions. I was on one of them.
+@tea Rina talking
+034 Rina|You don’t mind, do you? They’re just a tiny bit in the way of the party.
+@tea Yumi happy
+035 Yumi|Not at all. I’d hate for one of your guests to trip. It’s always the hip, and then they’re never really the same.
+@tea Rina skeptical
+036 She gave the table another push. All the glasses rattled, and Rina stopped talking until they quit. Then Yumi turned around and smiled at the man in the tie.
+@tea Yumi happy
+037 Yumi|You’ve been standing up since this morning, haven’t you? I can tell from your ankles. Come and sit down.
+038 He looked at Rina, and he looked at the cushion, and then he sat down on it. Yumi gave him a cup of tea.
+@tea Rina surprised
+039 Rina|He’s with ME, darling.
+@tea Yumi happy
+040 Yumi|He was. So that’s two people I’ve got here now, with Dave. How many have you got?
+@tea Rina skeptical
+041 Rina|This is silly. Dave, darling, tell her whose room it is.
+@tea Yumi happy
+042 Yumi|Yes, do. Take your time. I’ll remember it either way.
+?whoseroom
++yumisroom It’s Yumi’s room.
++rinasroom It’s Rina’s room.
++splitroom Split it down the middle, with tape.
+043 [yumisroom] Dave|It’s Yumi’s room. She’s in here with a teapot every day, Rina.
+@tea Yumi happy
+044 [yumisroom] Yumi|I’m sorry, Dave, there was a bus going by. Could you say that again? And say it toward Rina.
+045 [yumisroom] There wasn’t any bus. I said it again, toward Rina.
+@tea Rina skeptical
+046 [yumisroom] Rina|I had you down to sit next to a woman who owns an airline, darling. I’ll give your chair to somebody’s dog. Fine, Yumi, I’ll rent it from you. How much?
+@tea Yumi happy
+047 [yumisroom] Yumi|Oh, I don’t want any money. Just say “please.” You did it so nicely for the cake.
+@tea Rina neutral
+048 [yumisroom] Rina|And how much is it without the “please”?
+@tea Rina happy
+049 [rinasroom] Dave|I guess it’s Rina’s room? Hers has two stamps on it.
+050 [rinasroom] Rina|Thank you, darling. I’ll put you next to somebody with a boat.
+@tea Yumi neutral
+051 [rinasroom] Yumi|That’s fine, Dave. That’s completely fine.
+052 [rinasroom] She got out her list and wrote something down. My name’s only got four letters in it, and she was writing for quite a while.
+@tea Yumi happy
+053 [rinasroom] Yumi|I’ll just clear my things out of your way, then, Rina. I like to carry them one at a time, and there are forty, so I should be done by about ten.
+054 [rinasroom] She carried one cushion out to the hall, really slowly. Then she came back in with the same cushion. She said it looked drafty out there and she’d have to start over.
+@tea Rina skeptical
+055 [splitroom] Dave|What if we split it down the middle? I could put some tape on the floor, like in the clubroom.
+056 [splitroom] Rina|I didn’t ask you for half a room, darling. I asked you whose it was.
+@tea Yumi happy
+057 [splitroom] Yumi|He’s frightened of us, Rina. Look how pale he’s gone. It’s all right, Dave, I’ll just put down that you were asked.
+058 [splitroom] She got out her list and put it down. Then she gave me some tape. She said it was off the sign Rina stuck on her door.
+059 [splitroom] There was only about four feet of it, so I had to do the rest of the line with teaspoons.
+@tea Rina talking
+060 [splitroom] Rina|I’ll have the half with the door. I’m sorry, darling, but how will your people get in?
+@tea Yumi happy
+061 [splitroom] Yumi|They’ll walk through your party and say excuse me. I’ll have the half with the fan. Your guests can come over and stand near it, if any of them start to go.
+062 [splitroom] Rina moved one of my spoons over with her toe. Yumi moved it back. The line went right across my cushion by then, and neither of them would let me get up.
+063 [splitroom] Yumi|You can have his legs, Rina. I’ll keep the side with the heart. I know what to do if it stops.
 @tea Akane neutral
-007 At ten after, Akane came in with nine people who’d just gotten off the late desk. Then Ken came, on his bicycle. Then a bus must have let out somewhere.
+007 At ten after, Akane came in with nine people who’d just gotten off work at the library. Then Ken came, on his bicycle. Then a bus must have let out somewhere.
 @tea Ken happy
 008 [schedule] Ken|I’m on the ten forty! There’s a ten forty on Thursdays!
 @tea Akane neutral
@@ -14,6 +84,28 @@
 @tea Yumi surprised
 010 [schedule] Yumi|You read the whole timetable?
 011 [schedule] Dave|I skimmed Kyoto.
+@tea Yumi neutral
+064 They all took their shoes off in the hall and came in and sat down on whatever was closest. Rina had her foot on a cushion, to push it, and a man thanked her for holding it for him and sat on it.
+065 In about five minutes the cushions were gone, and people were leaning up against the champagne.
+066 [splitroom] Ken asked me what all the spoons on the floor were for. I said they were for tea, and picked them up.
+@tea Akane angry
+067 Akane|What’s SHE doing here? I bring nine people straight off work, they can hardly stand up, and she’s put a BAR in the way! Yumi, do you want her thrown out? It’s not a favor. It’s strictly military.
+@tea Yumi happy
+068 Yumi|That’s so thoughtful, Akane. But I don’t think there’s room to throw her.
+@tea Rina surprised
+069 At twenty past, Rina’s guests came up the stairs. The lady in front had on a fur coat down to her ankles, and she was bright red in the face. They couldn’t get in. The doorway was full of people, and the hall was full of shoes.
+@tea Rina talking
+070 Rina|Excuse me, darlings, could you all squeeze up? Those are extremely important people.
+@tea Rina skeptical
+071 A woman in a supermarket apron said she was so sorry, and she really did try, but there wasn’t anywhere for her to go.
+072 Rina snapped her fingers for the man in the tie. He was asleep on his cushion with the cup in his lap. She did it again, louder, right over his head. Then she tried the other hand.
+@tea Ken happy
+073 Ken snapped his fingers back at her. I think he thought it was a game.
+@tea Rina happy
+074 She climbed out over everybody into the hall and started moving the shoes out of the way herself. She only had two of them picked up when the lady in the fur coat said they might just go and get dinner somewhere cold.
+075 Rina|Perfect! No, no, don’t wait for me. It’s all going beautifully!
+@tea Rina neutral
+076 She waved them down the stairs with a shoe in each hand. The next bunch of people coming up saw the pearls and the shoes, figured that was her job, and handed her theirs.
 @tea Akane neutral
 012 [fan] The fan started to smoke at half past seven. Three people jumped up. I pulled the plug first, because that’s what she’d told me to do on the first day. Yumi saw me do it.
 @tea Yumi shy
@@ -29,6 +121,7 @@
 017 [lead] Emiko|This is Dave! He’s my department! He’s my whole department! He’s wonderful, he has suede elbows, and he...
 @tea Emiko shy
 018 [lead] Emiko|...he carries the flyers.
+077 She walked right past Hikari without saying hello. I’ve seen Emiko say hello to a mailbox.
 @tea Hikari neutral
 019 Hikari had the visitors’ book. People had been writing the time they came in and the time they had to leave. She read down the second column for a long while.
 @tea Hikari thinking

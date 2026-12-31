@@ -18,5 +18,7 @@ For the user to read at the end. Decisions you might have made differently, and 
 - **Chapter 7** — In the middle of a fight about a table, Akane lets slip to Yumi that her mother won. Dave overhears. Hikari finally says something kind to Emiko, and Emiko isn’t there.
 - **Chapter 8** — Yumi wins an economics quiz and is terrible about it. Emiko asks who everybody’s favorite is and nobody says her.
 - **Chapter 9** — After the blackout all five claim the credit in front of a reporter, with a new choice about who gets it.
+- **Chapter 10** — Rina drops the first tray she ever carried in front of her father’s accountant. Emiko finally tells Hikari that Hikari doesn’t like her.
+- **Chapter 11** — Yumi and Rina have both booked the tea room, with a new choice about whose it is. Everybody thanks Rina for it, and Yumi says something cruel.
 
 **A decision to check.** Readers who are asked to guess suspect that the woman in the portrait is Akane’s mother before Chapter 7 says so. The last one was 65% sure. Nobody guessed the real surprise, that her mother was as loud as she is. To hide it better, cut 3-020, where her mother reads her the magazine.

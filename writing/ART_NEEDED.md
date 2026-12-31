@@ -32,6 +32,8 @@ What each rewritten chapter needs. “Nothing new” is an answer. So is an old 
 | 7 | Nothing new. Dave only hears Akane and Yumi in the dark, and the portraits there are cover the table. |
 | 8 | Nothing new. The score sheet and the cake are described. |
 | 9 | Nothing new. The taxis and the reporter with the bicycle lamp are described. |
+| 10 | Nothing new. The cafeteria uses the courtyard background, and the accountant has no portrait. He is described. |
+| 11 | Nothing new. The champagne table and the shoes are described. |
 
 ## Still missing · The photographs on the board
 

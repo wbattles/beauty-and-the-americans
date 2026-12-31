@@ -125,6 +125,9 @@ Read cumulatively up to the indicated line. Unlisted people have unknown knowled
 | 31-026 | darkakane | Dave, Akane | A brass plate by the library door reads Culvert 11. |
 | 31-043 | darkhikari | Dave, Hikari | Hikari knows about the plate from the archive photograph. |
 | 34-023 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will | Emiko minds the printed corrections. |
+| 32-041 | - | Dave, Akane, Yumi, Emiko, Hikari, Will, Rina | Rina dropped a tray in front of her father’s accountant, and he will tell her father. |
+| 34-055 | - | Rina | Hikari’s kind sentence was about Emiko’s tour, not hers. |
+| 36-035 | - | Dave, Rina, Yumi | Yumi told Rina nobody would come if the money stopped. |
 | 43-023 | - | Dave, Will, Akane | Akane says nobody signs anything with her face on it until she decides. |
 | 44-021 | overrule | Dave, Will, Akane | She warns Dave once. A second time and she withdraws. |
 | 45-008 | - | Dave, Will | A photograph from the fireworks is the second report. The reporter is never identified. |

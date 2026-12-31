@@ -1,5 +1,56 @@
 @court -
 002 Midterms came and went. I got a B. I’d worked really hard for it, and I carried it around all day looking for somebody to show.
+016 At lunch two of the cafeteria people were out sick, so every table had to send one person up for everybody’s food. There was one table left, and all seven of us had gotten to it at the same time.
+@court Yumi happy
+017 Yumi|I’ll go. Or would you like to ask me for some curry, Rina? You did it so nicely last week, with the cake.
+@court Rina neutral
+018 Rina|Sit down, darling. I’ll carry it myself.
+@court Akane surprised
+019 Akane|You? You’ve never carried anything in your life! You had a guy carry your umbrella up here, and it’s not even raining!
+@court Rina determined
+020 Rina|I’ve had things brought to me on trays since I was born. I’ve seen it done thousands of times, from the front. Anybody can do it.
+021 She went up to the counter and asked the lady which end was the front. Then she came back across the cafeteria with seven curries and seven glasses of water, chin up, very slowly, putting her feet together after every step.
+022 People got their chairs out of her way. One guy stood up.
+@court Emiko happy
+023 Emiko|And approaching on your right, the Duchess of Commerce, with the curry! Please, no flash!
+@court Hikari thinking
+024 Hikari|Please do not shout at her. She has nine meters left and the third glass is moving.
+@court Akane determined
+025 Akane|Elbows in! Rina! ELBOWS! ...What? I’m hungry! That’s my lunch she’s got!
+@court Rina happy
+026 She made it to the table next to ours. She looked down at the tray, and everything was still on it, and she grinned at it. Then a man in a gray suit stood up by the window.
+027 Accountant|Good afternoon, Miss Suzuki.
+@court Rina surprised
+028 She turned to look at him and the whole tray went over. All seven glasses broke. There was curry clear over to the vending machine.
+@court Rina happy
+029 Half the cafeteria clapped. So did I. Rina stood there in the curry and held out her hand to him.
+030 Rina|How lovely to see you. Everybody, this is my father’s accountant. He’s come about a donation. You must try the curry, it’s very good here.
+@court Rina talking
+031 Then she turned around to the lady at the counter.
+032 Rina|I’m so sorry about that, darling. How much would you like for it?
+033 The lady said not to worry about the glasses, they lost a few every day.
+034 Rina|No, the cafeteria. I could have the papers here by three.
+@court Akane angry
+035 People were still clapping. Akane got up so fast her chair fell over.
+036 Akane|Quit clapping! What’s the matter with you? You’ve all dropped stuff! You, in the green, you dropped an entire fish on Tuesday, I was standing right there! Eat your lunch!
+@court Rina neutral
+037 I quit clapping. Akane got down on the floor with a stack of napkins and started picking up glass. After a second Rina got down there too, in the pink jacket, and reached for a big piece.
+@court Akane angry
+038 Akane|Not with your bare hand, idiot! Use a napkin! Who taught you how to pick up glass?
+@court Rina neutral
+039 Rina|Nobody, darling.
+@court Akane skeptical
+040 Akane|Yeah, I can tell! And I’m not helping you! You’re between me and the counter, and I haven’t eaten!
+@court Rina neutral
+041 The accountant had come over. He took a small black book out of his jacket and looked at the floor.
+042 Accountant|Was that seven, Miss Suzuki?
+043 Rina|Seven. The tray’s all right.
+044 She said it from under the table. A piece of one had gone all the way under there. He wrote for a while.
+045 Accountant|I’m speaking to your father this evening. How shall I say you are?
+@court Rina happy
+046 Rina|Perfect.
+@court -
+047 He wrote that down too. Then he thanked her, put the book away and went off to see about the donation.
 @court Will happy
 003 Will|I got a B too! We MATCH! Let’s go do something illegal!
 004 [quiet] Dave|I was thinking of an evening where nothing happens.
@@ -14,7 +65,7 @@
 @court Yumi neutral
 010 Yumi was at the bottom of the steps with her bag over her shoulder. She had a night off, and she didn’t seem to know what to do with it.
 @court Yumi shy
-011 Yumi|I’m riding the last local out to Chiba and back. I want to see how long Ken’s trip really is. It’ll be extremely boring. I’d hate for you to be somewhere more exciting.
+011 Yumi|I’m riding the last local out to Chiba and back. There’s a boy in my tea club, Ken, who goes home that way every night, and I want to see how long it really takes him. It’ll be extremely boring. I’d hate for you to be somewhere more exciting.
 @court Rina neutral
 012 Rina’s car had pulled up by the gate, and she’d gotten out of it and sent it away.
 @court Rina shy

@@ -171,6 +171,7 @@ export function checkEvidence(
     "Curator",
     "Tourist",
     "Reporter",
+    "Accountant",
     "Driver",
     "Mother",
     "Printer",

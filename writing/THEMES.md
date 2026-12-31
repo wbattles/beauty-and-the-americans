@@ -2,7 +2,7 @@
 
 Every moment the new story needs, from [the outline](OUTLINE.md). `npm run writing:check` reads this table.
 
-Rewritten through chapter 9
+Rewritten through chapter 11
 
 How it works. When a chapter is rewritten, raise the number above, mark its rows written and give the line IDs. The check then fails if a row up to that chapter has no line, if a line is in the wrong chapter, if any of the five women goes three chapters without a moment of her own, or if somebody says a secret too early.
 
@@ -38,10 +38,10 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | Y8 | 8 | Yumi | She wins something fair and square and enjoys it far too much | written | 28-085, 28-087, 28-096, 28-100 |
 | A9 | 9 | Akane | Being loud gets two hundred people home. It is the first time it was the right thing | written | 30-018, 30-021, 30-027 |
 | W9 | 9 | All | All five claim the credit, and Dave has to say who was in charge | written | 31-049, 31-062, 31-074 |
-| E10 | 10 | Emiko | She tells Hikari that Hikari doesn’t like her | planned | - |
-| R10 | 10 | Rina | She does something badly in public and somebody she knows sees it | planned | - |
-| Y11 | 11 | Yumi | Everybody thanks Rina for Yumi’s evening. Yumi says something really unkind | planned | - |
-| H11 | 11 | Hikari | She apologizes in print because she can’t do it out loud | planned | - |
+| E10 | 10 | Emiko | She tells Hikari that Hikari doesn’t like her | written | 34-021, 34-038, 34-048 |
+| R10 | 10 | Rina | She does something badly in public and somebody she knows sees it | written | 32-028, 32-034, 32-046 |
+| Y11 | 11 | Yumi | Everybody thanks Rina for Yumi’s evening. Yumi says something really unkind | written | 36-029, 36-035, 36-040 |
+| H11 | 11 | Hikari | She apologizes in print because she can’t do it out loud | written | 36-019, 36-020 |
 | W12 | 12 | All | The sides fall apart over lunch and it becomes about Dave | planned | - |
 | A13 | 13 | Akane | She tells Dave about her mother and asks for his help | planned | - |
 | Y13 | 13 | Yumi | Akane breaks their deal. That is number twelve | planned | - |

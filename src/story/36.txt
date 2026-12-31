@@ -9,7 +9,7 @@
 007 Emiko|There’s a bump?
 008 Driver|There’s a bump at the top of your hill. By the library. I always thought it was a root.
 @tea Akane thinking
-009 Akane had the desk ledger in her lap. She was supposed to be doing her homework. She’d written “the bump” on her hand.
+009 Akane had the desk ledger in her lap. She was supposed to be doing her homework. She’d written “the bump” on her hand. She held it up so I could see it, and I knew she meant Culvert Eleven.
 @tea Hikari thinking
 010 Hikari|One could do a whole page on what a bus driver knows about a road.
 011 Driver|Nobody’d read it.
@@ -24,11 +24,48 @@
 021 Emiko|“Best” isn’t even a fact. You can’t print “best.”
 @tea Hikari shy
 022 Hikari|I checked it.
+@tea Hikari shy
+043 Hikari|It was your tour that I went on. All three times. I did say so, but you were at the truck, and Rina was in the way.
+@tea Emiko surprised
+044 Emiko didn’t say anything. Her mouth was open, and nothing was coming out of it.
+@tea Emiko shy
+045 Emiko|Even the one where I only talked to the baby?
+@tea Hikari shy
+046 Hikari|That was the second one. The baby asked very good questions.
 @tea Emiko happy
-023 Emiko hugged her so hard that her glasses came off. The clipboard was in between them, and it got bent.
+023 Then Emiko hugged her so hard that her glasses came off. The clipboard was in between them, and it got bent.
 @tea Yumi shy
 014 Yumi was watching from the doorway with an empty tray. It was my old spot. I moved over.
-015 Yumi|I did that. I mean, I didn’t do that. She just got up and did it.
+015 Yumi|That girl with the blanket. I did that. I mean, I didn’t do that. She just got up and did it.
 016 Dave|That’s what you wanted, isn’t it?
 017 Yumi|Yes. I didn’t know it would make me feel so... unemployed.
 018 She put the tray down. It took her a couple of tries to find something to do with her hands.
+@tea Rina happy
+024 People had started leaving for the last train. Rina was still out in the hall with the shoes, so she was the one who handed them over, and every one of them thanked her.
+025 Student|This is such a good idea, Suzuki! You should do it every week!
+026 Rina|Should I? How sweet of you. Other foot, darling.
+@tea Rina neutral
+027 The bus driver shook her hand. The woman in the supermarket apron told her she hadn’t sat down since six that morning, and hugged her. Rina patted her on the back with somebody’s boot.
+@tea Yumi happy
+028 Yumi came out and stood next to me.
+029 Yumi|That’s thirty-one people who’ve thanked you tonight, Rina. I counted.
+@tea Rina talking
+030 Rina|Is it really? I keep telling them it was nothing.
+@tea Yumi neutral
+031 Yumi|You told them it was nothing.
+@tea Rina happy
+032 Rina|Well, it’s only some cushions, darling.
+@tea Yumi happy
+033 Yumi smiled at her. It was a really nice smile.
+034 Yumi|I heard your guests on the stairs. They were so relieved. One of them said, “Oh, thank goodness, now we don’t have to.”
+035 Yumi|I think if your father’s money stopped on a Monday, Rina, there wouldn’t be one person at your door by the Tuesday. I’d come. I’d want to see what it looked like.
+@tea Rina neutral
+036 Rina didn’t say anything for a second. She was holding a pair of rubber boots.
+037 Rina|Size eleven. Whose are these?
+038 Nobody answered, so she went down the hall and asked them one at a time.
+@tea Yumi thinking
+039 Yumi had the list out and the cap off her pen. She looked at the page for a while.
+040 Yumi|That was very unkind of me, wasn’t it?
+041 Dave|Yeah. It was.
+@tea Yumi shy
+042 Yumi|I’ve been saving that one since they all thanked her for my curry. I thought it would last longer.
