@@ -1,3 +1,4 @@
+~tender
 @night Akane neutral
 002 [akanewin] We were the last ones on the path. She’d brought a stepladder, because she wanted to check the ninth lamp herself.
 @night Akane thinking
@@ -7,15 +8,17 @@
 005 [akanewin] Akane|Is it soup?
 006 [akanewin] It was soup. We took it down to the platform and missed two trains.
 @night Akane shy
-007 [akanewin] Akane|You know there’s a rule about being this close to a contestant.
+007 [akanewin] Akane|You know there’s a rule about being this close to a contestant. You could lose me twenty votes.
 008 [akanewin] Dave|You’re not a contestant.
-009 [akanewin] Akane|No. I’m not, am I?
+009 [akanewin] Akane|No. I’m not, am I? ...Well? Are you going to stand there?
 @cg-akane -
 010 [akanewin] She kissed me, under the ninth lamp, with everybody on the eight fifty-two looking out the window. She had the crown in her bag. It dug into my ribs. I wouldn’t have moved for anything.
 011 [akanewin] Then she leaned back and looked at my face for a while, the way she’d looked at that picture.
-012 [akanewin] Akane|Don’t move. That’s the one I want.
-013 [akanewin] I got out the notebook. There was one line left on the page called Things I Can Do By Myself. I wrote “walk home,” and then I crossed it out. It takes two, if you want to do it right.
+012 [akanewin] Akane|Don’t move, idiot. That’s the one I want.
+013 [akanewin] I got out the notebook. There was one line left on the page called Things I Can Do By Myself. I wrote “walk home,” and then I crossed it out. I didn’t do that by myself anymore.
+~
 014 [akanewin] !end akanewin
+~tender
 @evening Yumi neutral
 015 [yumiwin] It was six in the morning, so we were having dinner. She’d come off nights. The crown was on top of the refrigerator with a lemon in it.
 @evening Yumi thinking
@@ -28,9 +31,11 @@
 020 [yumiwin] Yumi|What have you got today?
 021 [yumiwin] I showed her. It was a week, in four colors. It was mostly white. She’d put her name in a lot of it.
 022 [yumiwin] Yumi|Come here. Closer. I’m too tired to be polite.
-023 [yumiwin] She kissed me, and she tasted like tea and salt. Upstairs somebody’s alarm clock went off. It was the start of the day, for other people.
+023 [yumiwin] She kissed me, and she tasted like tea and salt. Upstairs somebody’s alarm clock went off.
 024 [yumiwin] I’d had a list, once, of Things I Can Do By Myself. She asked to see it. She read it through, and next to “work the shower” she wrote, “Rims need practice.”
+~
 025 [yumiwin] !end yumiwin
+~tender
 @court Rina neutral
 026 [rinawin] It was Sunday, and we were in a line. We’d been in it for an hour. It went around a corner and I had no idea what it was for.
 @court Rina happy
@@ -48,7 +53,9 @@
 036 [rinawin] Dave|About a second.
 037 [rinawin] It was more than a second. The grandmother behind us told us to move up.
 038 [rinawin] When we got to the front, it was a man selling corn soup. She had to sit down on the curb. I held the rabbit. In the notebook, under Things I Can Do By Myself, I’d written “wait in line.” I took it off the list.
+~
 039 [rinawin] !end rinawin
+~tender
 @court Emiko happy
 040 [emikowin] The sign said “THIS WAY TO WHERE YOU ARE.” There were eleven people under it with suitcases. It was September, and they’d all been here about an hour.
 041 [emikowin] Emiko|Follow the umbrella! If you get separated, stay where you are! He’ll come and find you! He’s my department!
@@ -62,30 +69,34 @@
 047 [emikowin] Dave|I know. I brought the other shoes.
 048 [emikowin] I’d put them on the bottom step. Side by side. She looked at them, and then she got hold of my jacket by both elbows and kissed me, in front of the whole ten-fifteen to Chiba.
 049 [emikowin] That night I looked for my list. She’d found it first. At the top she’d crossed out “By Myself” and written the opening hours.
+~
 050 [emikowin] !end emikowin
+~tender
 @tea Hikari neutral
 051 [hikariwin] The rain had started, so we were standing close together. It’s in the regulations.
 052 [hikariwin] She had a proof in her hand. It was four pages, about a woman on a platform. It was going to have her name on it, in the magazine, in twelve-point type.
 @tea Hikari thinking
-053 [hikariwin] Hikari|There’s an error on page three. The printer called. He wanted to know if I’d like it fixed.
+053 [hikariwin] Hikari|There is an error on page three. The printer called. He wanted to know if I would like it fixed.
 054 [hikariwin] Dave|What did you tell him?
 @tea Hikari shy
 055 [hikariwin] Hikari|Stet.
 056 [hikariwin] She’d given me the book for good. She’d finished with the margins. There was one page left at the back, the blank one that they put in so it comes out even.
 057 [hikariwin] I’d written on it. It had taken me nine drafts. She put on her glasses, and got out the red pencil, and read it all the way down.
-058 [hikariwin] Hikari|There’s nothing to correct.
+058 [hikariwin] Hikari|There is nothing to correct.
 059 [hikariwin] Dave|I left out a comma.
 @cg-hikari -
 060 [hikariwin] Hikari|Where?
 061 [hikariwin] She leaned in to look. That was all I’d had in mind. It was a good plan, and she kissed me before I could finish it.
 062 [hikariwin] On the way home she asked if she could see my notebook. She read the whole list, Things I Can Do By Myself. She didn’t cross out a word. She just put a small question mark after each one, very lightly, in pencil.
+~
 063 [hikariwin] !end hikariwin
+~blue
 @night -
 064 [fellshort] When everybody had gone I went back up to put the chairs away. There were a lot of them. We’d stayed friends, she and I. We’d both said “after,” and then after had come, and it was a very nice conversation.
-065 [akanefell] She’d said, “I needed you to know me a little better than that by now.” She said it gently. She gave me back my pen. I hadn’t known she had it.
-066 [yumifell] She’d said, “I kept waiting to be tired in front of you. I never quite got there.” Then she’d asked if I was eating enough.
-067 [rinafell] She’d said, “I’d have liked not to know how it came out.” Then she shook my hand, with both of hers, for a long time.
-068 [emikofell] She’d said, “I think I gave you the tour. I meant to let you in the building.” Then she hugged me so hard my hat came off.
+065 [akanefell] She’d said, “I thought you’d know me a little better by now.” She wasn’t mad. She gave me back my pen. I hadn’t known she had it.
+066 [yumifell] She’d said, “I was still being nice to you. I kept waiting to stop.” Then she’d asked if I was eating enough.
+067 [rinafell] She’d said, “I think we were both being very careful, darling.” Then she shook my hand, with both of hers, for a long time.
+068 [emikofell] She’d said, “I kept giving you the tour. I didn’t know how to stop.” Then she hugged me so hard my hat came off.
 069 [hikarifell] She’d said, “It’s a good draft.” I knew what that meant by then. It meant it was a draft.
 @cg-will -
 070 [fellshort] Will was on the front steps with a bag of croquettes. He moved over.
@@ -94,10 +105,11 @@
 073 [fellshort] Will|Okay.
 074 [fellshort] He gave me the last one. He didn’t say how close it was. We watched the lamps for a while. It was ten thirty at night, and you could see all the way to the station.
 075 [fellshort] Dave|I should have said it when I had the minute.
-076 [fellshort] Will|Yeah. You’ll get another minute. They’re all over the place.
-077 [fellshort] Will|You carried that whole thing up a hill, you know. Boxes and everything. Six months ago you wouldn’t have gotten out of the car.
+076 [fellshort] Will|Yeah. You’ll get another one. They’re all over the place.
+077 [fellshort] Will|You carried that whole thing up a hill, brother. Boxes and everything. Six months ago you wouldn’t have gotten out of the truck.
 078 [fellshort] Dave|We’ve only been here three.
 079 [fellshort] Will|In the grand scheme of things.
 080 [fellshort] Then he told me about an idea he’d had. It involved a van and a man with a box. He asked me if I wanted to hear it. He waited until I’d answered.
 081 [fellshort] I opened the notebook to Things I Can Do By Myself. Down at the bottom, in very small letters, was “find a new best friend,” with a question mark. I crossed it out, and I used a pen.
+~
 082 [fellshort] !end fellshort

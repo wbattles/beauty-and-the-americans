@@ -12,6 +12,10 @@ Two American exchange students arrive in Japan for six months. Dave wants functi
 
 Spring Queen has five contestants. Initial order is Rina Suzuki, Hikari Yoshida, Emiko Tanaka, Yumi Takahashi, Akane Ito. Daily student votes, a paper board and committee procedures coexist with a provisional support score. The player sees rank. The final margin is one vote after a twenty vote penalty. Other totals are not given. Dave and Will are managers, never entrants.
 
+The pageant is mostly an election (2-061, 2-062). It runs about ten weeks. Every student has one paper vote a day and the count goes up each evening. The gowns, one question on stage and the public count of the whole box happen on a single night in June (3-057, 3-058). Each contestant has a photograph pinned to the board.
+
+Last fall the student council had money for one lights project. Rina’s stage lights, presented with slides, beat Akane’s path lamps (19-032, 19-033). Akane later learns the path was never the university’s, so the money would not have helped (18-030).
+
 The winner gets a sash, a watch and a magazine back page. Akane wants recognition, enjoys the dresses and wants better lighting on the station path. She has the right to approve and retract her campaign material. Winning provides publicity. It does not itself repair the lights. Preserve the distinction in every ending.
 
 The library, fountain, bicycle shed, station path, room 204 and tea room give the campus a practical geography. The clubroom’s evening plate depicts the same room. The title screen is illustrative. Do not infer a new scene from the cover. Keep spring details local to the opening until the calendar advances.

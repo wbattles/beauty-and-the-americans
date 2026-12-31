@@ -1,6 +1,6 @@
 @tea Yumi neutral
 002 Yumi’s first real evening session was on a Thursday. She’d put out forty cushions. At seven o’clock there was one person on them, and it was me.
-003 Yumi|It says come when you can. I can’t very well be upset about when they can.
+003 Yumi|It says come when you can. I can’t very well be upset about when they can. I’m not upset. This is my face.
 004 [trick] Her lips were moving. I listened. It was long division.
 005 [trick] Dave|What’s the remainder?
 @tea Yumi shy
@@ -15,16 +15,18 @@
 010 [schedule] Yumi|You read the whole timetable?
 011 [schedule] Dave|I skimmed Kyoto.
 @tea Akane neutral
-012 [fan] The fan started to smoke at half past seven. Three people jumped up. I went for the plug first, without even thinking, and Yumi looked at me across the room as if I’d recited a poem.
+012 [fan] The fan started to smoke at half past seven. Three people jumped up. I pulled the plug first, because that’s what she’d told me to do on the first day. Yumi saw me do it.
 @tea Yumi shy
 013 [company] Yumi|I’ve put you on the schedule. I had to call it something. It says “company, 7 to 10.”
 @tea Rina talking
-014 By eight there were sixty-two people in a room for forty. Rina was in the hall stacking shoes by size. She said nobody had asked her to and I wasn’t to tell anyone.
+014 By eight there were sixty-two people in a room for forty. Rina was in the hall stacking shoes by size. She said it would have made a perfectly good champagne lounge, and that if I told Yumi she was helping she’d have me audited.
+@tea Yumi happy
+023 Yumi|I saw. I’m not going to say a word. I’m going to enjoy it for years.
 @tea Emiko talking
-015 Emiko|If you walk with me to the garden I’ll show you the quietest spot on campus. It lasts ninety seconds!
+015 Emiko|If you walk with me to the garden I’ll show you the quietest spot on campus! It lasts ninety seconds!
 016 [hush] They went out a dozen at a time and came back whispering. She’d kept it in. It was the most popular stop she had.
 @tea Emiko happy
-017 [lead] Emiko|This is Dave. He’s my department. He’s my whole department! He’s wonderful, he has suede elbows, and he...
+017 [lead] Emiko|This is Dave! He’s my department! He’s my whole department! He’s wonderful, he has suede elbows, and he...
 @tea Emiko shy
 018 [lead] Emiko|...he carries the flyers.
 @tea Hikari neutral

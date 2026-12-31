@@ -47,15 +47,15 @@
 @night Emiko shy
 024 [allgreat] Dave|I like all of it.
 @night Emiko happy
-025 [allgreat] Emiko|That’s so nice of you!
+025 [allgreat] Emiko|That’s so NICE of you!
 026 [allgreat] It was the big one, the one she used on tourists. She still had three hours.
 @tea Hikari neutral
 027 [afterhikari] She was on the back step with the visitors’ book closed on her lap, reading a different book that was hidden inside it.
 @tea Hikari shy
-028 [afterhikari] Hikari|There’s a reading on Sunday. Original work. I’ve put my name down three times this year, and I’ve taken it off three times.
+028 [afterhikari] Hikari|There is a reading on Sunday. Original work. I have put my name down three times this year, and I have taken it off three times.
 029 [afterhikari] Dave|What’s it about?
 @tea Hikari neutral
-030 [afterhikari] Hikari|It isn’t finished. It isn’t good. It’s four pages.
+030 [afterhikari] Hikari|It is not finished. It is not good. It is four pages.
 ?reading
 +readmargins Let me read it. I’ll write in the margins.
 +gowith I’d sit in the front row.
@@ -68,13 +68,13 @@
 @tea Hikari neutral
 035 [gowith] Dave|I’d sit in the front row.
 @tea Hikari surprised
-036 [gowith] Hikari|Then I’d be able to see you.
+036 [gowith] Hikari|Then I would be able to see you.
 037 [gowith] Dave|I could wear a hat.
 @tea Hikari happy
-038 [gowith] Hikari|No. I think I’d want to be able to see you.
+038 [gowith] Hikari|No. I think I would want to be able to see you.
 @tea Hikari neutral
 039 [surefine] Dave|I’m sure it’s great.
-040 [surefine] Hikari|You haven’t read it.
-041 [surefine] There wasn’t much I could say to that. She was, as usual, correct.
+040 [surefine] Hikari|You have not read it.
+041 [surefine] I didn’t have anything to say to that.
 @evening Will happy
 042 Will was asleep on the couch in his shoes. He’d left a note on the last croquette. “I didn’t eat this. I want you to know how close it was.”

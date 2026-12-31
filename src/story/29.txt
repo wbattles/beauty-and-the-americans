@@ -1,23 +1,23 @@
 @evening Rina happy
 002 Around nine Rina cut the rest of the cake, and somebody shut the economics book. I think it was me.
-003 Rina|I’d like to play a game. Everybody asks Dave one question. He has to answer.
+003 Rina|I’d like to play a game. Everybody asks Dave one question. He has to answer. No fee.
 004 Dave|Do I get a manager?
 @evening Akane happy
 005 Akane|No.
 @evening Emiko happy
-006 Emiko|What’s the most beautiful place you’ve ever been?
+006 Emiko|What’s the most beautiful place you’ve ever been!
 007 Dave|My grandfather’s garage. It had a drawer for every size of screw.
 008 Nobody laughed. Emiko wrote it down.
 @evening Hikari thinking
-009 Hikari|What’s the last thing you read twice?
+009 Hikari|What is the last thing you read twice?
 010 Dave|A fire safety notice.
 @evening Hikari shy
 011 [withhikari] Hikari|No further questions.
 @evening Yumi talking
-012 Yumi|What do you do when you can’t sleep?
+012 Yumi|What do you do when you can’t sleep? I’m asking for myself. I’ll be thinking about it later.
 013 Dave|I fix a clock. I’ve only got the one. I take it apart, and then I put it back.
 @evening Akane skeptical
-014 Akane|Why don’t you want anybody to ask you for anything?
+014 Akane|Why don’t you want anybody to ask you for anything? You look like you’re being robbed every time.
 @evening Akane thinking
 015 It got quiet. Will stopped chewing.
 016 Dave|I used to be the one everybody asked. I’m good with a wrench. I’d be at somebody’s house every Saturday, and it’d be dark when I got home, and nobody had asked me how I was.
@@ -37,15 +37,15 @@
 023 [good] I’d said it before I’d checked. Then I checked, and it was true.
 024 [scared] Dave|Scared about the exam. Good about this.
 @evening Hikari happy
-025 [scared] Hikari|He didn’t put a question mark on it.
+025 [scared] Hikari|He did not put a question mark on it.
 @evening Rina shy
 026 [askback] Dave|I’d rather know how you all are.
 @evening Akane skeptical
-027 [askback] Akane|That’s not an answer. That’s a tray you’re hiding behind.
+027 [askback] Akane|That’s not an answer. You just changed the subject. Coward.
 @evening Yumi happy
-028 [askback] Yumi|It is, though. I taught him that.
+028 [askback] Yumi|I do that. I think he got it from me.
 @evening Will happy
-029 Then the cake was gone and it was time to pack up. There was some difficulty about who I’d be walking down with. Everybody had remembered that she was going my way.
+029 Then the cake was gone and it was time to pack up, and all five of them turned out to be going my way.
 ?walkdown
 +thrakane Akane has the desk to lock.
 +thryumi Yumi has an early shift.
@@ -54,19 +54,19 @@
 +thrhikari Hikari has the heaviest books.
 030 [thrakane] I waited while she locked up the desk. She tried the handle three times, and the third time she looked back at me and laughed at herself.
 @evening Akane shy
-031 [thrakane] Akane|You can tell me if it’s too many.
+031 [thrakane] Akane|You can tell me if it’s too many. You’d be wrong, but you can tell me.
 @evening Will happy
-032 [thryumi] I carried the thermos. She walked with her eyes half closed and one hand on my sleeve, the way you’d hold a banister.
+032 [thryumi] I carried the thermos. She walked with her eyes half closed, holding on to my sleeve.
 @evening Yumi shy
 033 [thryumi] Yumi|I’m only resting my eyes. Tell me about the curbs.
 @evening Rina happy
 034 [thrrina] Rina|It’s a rented cake stand. I’ve never in my life carried one back myself.
 035 [thrrina] She insisted on taking one side of it. It weighed about two pounds.
 @evening Emiko happy
-036 [thremiko] Emiko|If we go left at the bakery, we’ll be completely lost by ten.
-037 [thremiko] We were. It was a very good left.
+036 [thremiko] Emiko|If we go left at the bakery, we’ll be completely lost by ten!
+037 [thremiko] We were. I didn’t mind.
 @evening Hikari shy
-038 [thrhikari] Hikari|They aren’t heavy. I brought extra.
+038 [thrhikari] Hikari|They are not heavy. I brought extra.
 039 [thrhikari] It took me half the hill to work out what she’d said.
 @evening Will happy
 040 Behind us I heard the other four telling Will, one at a time, that it had been a lovely evening. He told each of them that I’d thought so too. He hadn’t asked me. I let it go.

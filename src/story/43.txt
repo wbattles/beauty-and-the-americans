@@ -1,27 +1,33 @@
 @cg-angrychan -
 002 On Sunday morning there was a cartoon on the information board. It had a red ribbon, enormous eyebrows and a fire extinguisher, and smoke was coming out of its ears.
-003 Will|“Angry-chan. She’ll scream at your landlord for you.” Dave, there are stickers.
+003 “Angry-chan,” it said underneath. “She’ll scream at your landlord for you.” There were stickers.
 004 It was a joke I’d heard before, on my second day, through a rolled-up flyer. Somebody had learned to draw since then. By noon it was on phones, water bottles and at least one dog.
-005 [voice] I knew it wasn’t her before I’d finished reading it. Akane has never screamed at anybody. She gives you the time and the place and lets you do the screaming.
+005 [voice] I knew it wasn’t her before I’d finished reading it. When Akane’s mean to you she uses your name, and she’s got examples. This thing was only loud.
 006 [said] I laughed. I’d laughed twice before I noticed that there wasn’t a single word on it she’d ever said.
 @board Will surprised
 007 Photographer|It’s from my picture. The first one.
 008 [yours] Photographer|I didn’t give it to them. I ask her now, about everything. I asked her last week if it was going to rain.
 009 [laugh] Photographer|I’d have been glad to give them the pigeon.
-010 [job] Photographer|People do stop walking for it. I looked. They just don’t start thinking.
+010 [job] Photographer|People do stop walking for it. I looked. Then they buy a sticker.
 @board Hikari skeptical
-011 Hikari|It isn’t signed. I’d like to speak to whoever drew it.
+011 Hikari|It is not signed. I would like to speak to whoever drew it.
 @board Hikari determined
-012 [byline] Hikari|I wrote something about it. It’s on page one. I signed it. My whole name. I’ve been feeling sick since eight o’clock.
+012 [byline] Hikari|I wrote something about it. It is on page one. I signed it. My whole name. I have been feeling sick since eight o’clock.
 @board Will happy
 013 The thing was, it worked. The vote count was up on a chalkboard by the gate, and hers had doubled since breakfast.
+@board Rina talking
+024 Rina|Don’t scowl at it, darling. People pay a fortune to be this popular.
+@board Akane skeptical
+025 Akane|Then you be her.
+@board Rina neutral
+026 Rina|I’d have had her on a tote bag by ten.
 @board Akane neutral
 014 Akane looked at the cartoon for a long time. Somebody going by yelled, “Get him, Angry-chan!” and she smiled, because you do.
 @board Akane thinking
 015 Akane|They like her a lot, don’t they?
 016 [soften] Dave|I think some of them mean it as a compliment.
 @board Akane skeptical
-017 [soften] Akane|Say it again. The way you’d say it to Will.
+017 [soften] Akane|Say it again. The way you’d say it to Will. Don’t you tiptoe at me.
 018 [soften] Dave|They’re laughing at you, and they’ve decided it’s nice.
 @board Akane neutral
 019 [soften] Akane|Thank you.
@@ -29,5 +35,5 @@
 020 [pass] Akane|Here’s a hard one. I’ll slide it over, and you read it just the way it is. If I win because of her, did I win?
 021 [pass] I read it twice. I told her I didn’t know. She said that was the first answer all day that she’d believed.
 @board Akane determined
-022 Akane|Nothing else with my face on it. Not until I’ve thought about it. I’ve got a lab exam until four, so nobody sign anything.
-023 She’d looked at me when she said it. I was still the name on the form.
+022 Akane|Nothing else with my face on it. Not until I’ve thought about it. I’ve got a lab exam until four, so nobody sign anything. That means you. I’m looking right at you.
+023 She was. I was still the name on the form.

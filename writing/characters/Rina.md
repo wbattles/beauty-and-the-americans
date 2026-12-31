@@ -6,7 +6,7 @@ Commerce. Honey-blond waves, pearls and pink jacket. First at the board and coor
 
 ## Voice and behavior
 
-Polished, playful and specific about terms. Treats a campus problem like a negotiation and can laugh about the 1998 map. Avoid solving every difficulty by buying something.
+Haughty and amused. She calls people darling, sets terms and quotes prices. She insults by being gracious. Every so often she says something sad as if it were a business matter (52-014). Avoid solving every difficulty by buying something.
 
 > The university gave me a map from 1998. According to them we’re both in a pond.
 
@@ -23,5 +23,7 @@ Booth only. She spends the favor on an ordinary breakfast at 7-019 and declares 
 ## Chapters 3 to 24
 
 Her father’s accountant once gave her a figure for what she is worth. She finds she likes lines, supermarkets and a rabbit named Invoice. A desk with her name on it is waiting and she has not agreed to sit at it.
+
+Conflict: her slides beat Akane’s lamps last fall (19-033). She signs the petition without saying so (24-034), reads the proposal (26-015) and has the minutes amended (61-019). She wanted Yumi’s tea room for a champagne lounge and ends up stacking its shoes (35-014).
 
 Evidence in the script includes 4-043, 4-047, 5-064, 5-071. See [art and expressions](ART.md). Unspecified history, family, tastes and exact ages remain open.

@@ -5,28 +5,28 @@
 004 [helpakane] There was a line for “Reason.” I’d left it blank the first time, because Will had filled it in. He’d written “reasonably priced.”
 005 [helpakane] I wrote “I asked to.” She read it upside down.
 @club Akane shy
-006 [helpakane] Akane|You could’ve put anything. They don’t check that one.
+006 [helpakane] Akane|You could’ve put anything. They don’t check that one. ...Why’d you press so hard? You’ll go through the paper.
 @board Akane neutral
 007 [notakane] Akane was by the board with a thumbtack in her mouth. I’d practiced it all the way across campus, in both languages.
 008 [notakane] Dave|I’m going to help somebody else win. I wanted you to hear it from me.
 009 [notakane] Akane|I did hear it. I was standing right there with fireworks on my head.
 010 [notakane] She took the tack out of her mouth.
 @board Akane determined
-011 [notakane] Akane|I’m going to be angry about it until Wednesday. I’ve looked at my week, and that’s what I’ve got room for.
+011 [notakane] Akane|I’m going to be furious about it until Wednesday. I’ve looked at my week, and that’s what I’ve got room for.
 012 [notakane] Dave|That’s fair.
 @board Akane thinking
-013 [notakane] Akane|You were good at it, that’s what makes me mad. You did the job, you kept every rule I gave you, and then you asked me for the form. I haven’t got anything to throw.
+013 [notakane] Akane|You were good at it, that’s what makes me mad. You did the job, you kept every rule I gave you, and then you asked me for the form. I haven’t got anything to throw. I looked.
 @board Akane skeptical
 014 [notakane&overrule] Akane|Nearly every rule.
 @board Akane determined
 015 [notakane] Akane|I’m not dropping out. I want you to know that I’m going to try to beat her into the ground.
 016 [notakane] Dave|She’d be insulted if you didn’t.
 @board Akane shy
-017 [notakane] Akane|Good. Now go away. I mean that in a friendly way. Mostly.
+017 [notakane] Akane|Good. Now go away. I mean that in a friendly way. Mostly. Walk faster.
 @board Will determined
 018 [notakane] Will was waiting around the corner with his hair combed.
-019 [notakane] Will|I asked her if she needed a manager. I asked, Dave! She said, “Can you do as you’re told?” and I said I’d never tried!
+019 [notakane] Will|I asked her if she needed a manager. I ASKED, Dave! She said, “Can you do as you’re told?” and I said, “No, ma’am, I’m an American!”
 @board Akane happy
-020 [notakane] Akane|He starts today. He’s very reasonably priced.
-@court Will happy
-021 Will|You’ve got the whole day off. I moved some things. I asked everybody first!
+020 [notakane] Akane|He starts today. He’s very reasonably priced. He’s already broken something.
+@court -
+021 I had the whole day off. Will had arranged it. He’d asked everybody first, and he had signatures.

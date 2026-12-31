@@ -1,15 +1,16 @@
 @stage -
 002 At eight minutes to eight the producer sent everybody to their marks. She came and found me behind the curtain ropes. I’d been counting the ropes.
+~tender
 @stage Akane determined
-003 [akanewin] Akane|I’ve got a minute. Don’t help.
+003 [akanewin] Akane|I’ve got a minute. Don’t help. Don’t say anything. Don’t make the face.
 004 [akanewin] Dave|All right.
 @stage Akane thinking
-005 [akanewin] Akane|You insulted my picture. Then you carried my box. You asked how many people take the path. Nobody ever asked me for the number, Dave. They always asked me how I felt.
+005 [akanewin] Akane|You insulted my picture. Then you carried my box. I was horrible to you for two months, and you kept asking me for the number. Nobody else ever asked me for the number, Dave. They always asked me how I felt.
 @stage Akane shy
 006 [akanewin] Akane|I’ve got this whole speech about lights. I wrote a different one on the back. It says, “I like him. He gets off the cord when you ask him to.”
 007 [akanewin] She’d turned her wrist over. There it was. She’d written it on her hand, in purple.
 @stage Akane determined
-008 [akanewin] Akane|I like you. I’m saying it now, before I know, so nobody can ever cut the front off it.
+008 [akanewin] Akane|I like you, idiot. I’m saying it now, before I know, so nobody can ever cut the front off it.
 @stage Yumi shy
 009 [yumiwin] Yumi|I tried to think of a good time to say this. I looked at my week. There wasn’t one.
 @stage Yumi neutral
@@ -41,9 +42,9 @@
 025 [hikariwin] She had the book with her. In a ball gown. She opened it to the first page and turned it toward me, and then she shut her eyes.
 026 [hikariwin] “He waits.” “Still.” “He read the fire marshal as a Texan.” “I left in a mistake today.” They went on for a hundred and eighty pages, up one side and down the other. I was in all of them.
 @stage Hikari shy
-027 [hikariwin] Hikari|There isn’t room on the last page. So I’ll have to say it. I love you, comma.
+027 [hikariwin] Hikari|There is not room on the last page. So I will have to say it. I love you, comma.
 028 [hikariwin] Dave|Comma?
-029 [hikariwin] Hikari|I’m not finished.
+029 [hikariwin] Hikari|I am not finished.
 @stage -
 030 [fellshort] She’d come over there to say something. I could tell, because she’d stopped fixing her sleeve. I had something to say too.
 @stage Akane thinking
@@ -55,14 +56,15 @@
 @stage Emiko happy
 034 [emikofell] Emiko|I’ll tell you afterward! It’s a great story! It just needs an ending!
 @stage Hikari neutral
-035 [hikarifell] Hikari|It isn’t ready. I’d want another draft.
+035 [hikarifell] Hikari|It is not ready. I would want another draft.
 @stage -
-036 [fellshort] I said, “Sure. After.” It was a perfectly sensible thing to say. I’ve thought about it a good deal since.
+036 [fellshort] I said, “Sure. After.” I’ve thought about that a lot since then.
 037 [fellshort] Then the red light came on.
-038 [won] I’d rehearsed a lot of things in my life. The train counter. The panic attack. I hadn’t rehearsed this. I opened my mouth, and what came out was the truth, in two languages, with a mistake in it.
-039 [won] Then I noticed how quiet it was. There’d been twelve hundred people out there, making a noise like the ocean. It had stopped.
-040 [won] I looked down. I was standing on the orange cord. I wasn’t unplugging it. I was standing on the switch.
+~
+038 [won] I’d had a whole speech planned. I didn’t use any of it. I just told her, in two languages, and I got one of the verbs wrong.
+039 [won] Then I noticed how quiet it was. There were twelve hundred people out there, and they’d all stopped talking.
+040 [won] I looked down. I was standing on the orange cord, right on the switch.
 @stage Producer skeptical
 041 [won] Producer|You’ve been live for a minute and ten.
 @stage -
-042 [won] On the far side of the curtain somebody let out a whoop. I’d have known it anywhere.
+042 [won] On the other side of the curtain somebody yelled, “YES!” It was Will.

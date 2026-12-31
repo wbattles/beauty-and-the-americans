@@ -1,7 +1,7 @@
 @evening Akane neutral
 002 [withakane] Upstairs, Akane had the petition spread out on the long table and she was putting it in order. I went to turn on the big light.
 @evening Akane shy
-003 [withakane] Akane|Leave it. My eyes are tired. Sit.
+003 [withakane] Akane|Leave it. My eyes are tired. Sit. No, there. You’re in my light.
 004 [withakane] I sat. She slid half the pile over to me. Four hundred and nineteen names, and a few of them had drawn little pictures of ditches.
 @evening Akane thinking
 005 [withakane] Akane|Somebody asked me today what I’d do if I won. I had the whole answer ready. And then I thought, what if I just went home and slept?
@@ -11,24 +11,24 @@
 +nearly You’re so close now.
 006 [sleepthen] Dave|Then go home and sleep. I’ll finish the pile.
 @evening Akane surprised
-007 [sleepthen] Akane|You’d have to do it my way.
+007 [sleepthen] Akane|You’d do it wrong. You’d have to do it my way.
 008 [sleepthen] Dave|By district, then alphabetical. Ditches on top.
 009 [sleepthen] She looked at me for a while. Then she put her head down on her arms, right there at the table, and she was asleep before I’d gotten through the first district.
 @evening Akane thinking
 010 [samepile] I kept sorting. After a minute she started again too. Our hands got to the last sheet at the same time, and neither of us was in a hurry to be the one who picked it up.
 @evening Akane shy
-011 [samepile] Akane|You can file that one.
+011 [samepile] Akane|You can file that one. Not a word.
 @evening Akane thinking
 012 [nearly] Dave|You’re so close now.
 @evening Akane neutral
 013 [nearly] Akane|Yes. That’s what everybody says.
-014 [nearly] It was the correct thing to say. I could tell because it landed exactly like a brochure.
+014 [nearly] It was what you’re supposed to say. She went back to sorting.
 @evening Akane thinking
-015 [withakane] At ten we walked down the hill. I had the phone out, and she had the stapler. She said it was for protection.
+015 [withakane] At ten we walked down the hill. I had the phone out, and she had the stapler. She said it was for protection. I asked from what. She said, “You.”
 @tea Yumi neutral
 016 [withyumi] We washed eighty-one cups. Yumi washed and I dried. She’d taken off her shoes and was standing on one foot, and then the other.
 @tea Yumi thinking
-017 [withyumi] Yumi|Somebody told me today I had a gift for making it look easy.
+017 [withyumi] Yumi|A man told me today I had a gift for making it look easy. I smiled at him. I gave him the cup with the chip in it.
 018 [withyumi] She held a cup up to the light, found something, and washed it again.
 @tea Yumi shy
 019 [withyumi] Yumi|It isn’t easy. I’ve got a clinical placement at seven in the morning. I don’t usually say that out loud.
@@ -87,33 +87,33 @@
 +showme Give me the tenth tour. The short one.
 +cheerup Come on. Where’s that smile?
 047 [turnoff] Dave|You can stop being glad now. I’ll stay.
-048 [turnoff] She let her whole face go. It was like watching somebody put down two suitcases.
+048 [turnoff] She stopped smiling. I hadn’t noticed how much work it was until she quit.
 @court Emiko neutral
 049 [turnoff] Emiko|My feet hurt. I didn’t like the man in the hat. I’m hungry.
 050 [turnoff] Dave|Go on.
 @court Emiko happy
-051 [turnoff] Emiko|That was all of it. That felt wonderful.
+051 [turnoff] Emiko|That was all of it! That felt wonderful!
 @court Emiko shy
 052 [showme] Dave|Give me the tenth tour. The short one.
 053 [showme] She thought about it. Then she pointed the umbrella at the spot on the rim right next to her.
 054 [showme] Emiko|This is where I sat down. End of tour.
 055 [cheerup] Dave|Come on. Where’s that smile?
-056 [cheerup] It came right up, like a light in a refrigerator. I was sorry the minute I saw it.
+056 [cheerup] It came right back, the big one. I was sorry I’d asked.
 057 [withemiko] She fell asleep on the bus with paint still on her wrist. When her stop came, she thanked the driver, the bus and me, in that order.
 @evening Hikari neutral
-058 [withhikari] She was taking down the leftover programs. There were two hundred and six. She squared each stack with her palms like she was tucking it in.
+058 [withhikari] She was packing up the leftover programs. There were two hundred and six. She straightened every stack before she put it in the box.
 @evening Hikari thinking
 059 [withhikari] Hikari|Nobody noticed page nineteen.
 060 [withhikari] Dave|What’s on page nineteen?
 @evening Hikari shy
-061 [withhikari] Hikari|There’s a line in the safety notice. “In the event of rain, stand close together.” It wasn’t in the original. I put it in.
+061 [withhikari] Hikari|There is a line in the safety notice. “In the event of rain, stand close together.” It was not in the original. I put it in.
 ?closehikari
 +keepone Can I keep a copy? Just for page nineteen.
 +noticed I read it out loud three times. I noticed.
 +typo Is that a typo?
 062 [keepone] Dave|Can I keep a copy? Just for page nineteen.
 063 [keepone] She picked through the whole stack for me, looking for the best one. They were identical. It took her five minutes.
-064 [keepone] Hikari|Here. It’s a first edition.
+064 [keepone] Hikari|Here. It is a first edition.
 065 [noticed] Dave|I read it out loud three times. I noticed.
 @evening Hikari surprised
 066 [noticed] Hikari|You were being a Texan.
@@ -130,4 +130,4 @@
 073 Will|Tell me one thing about it. Just one. I won’t ask who.
 074 Dave|I wasn’t in any hurry to get home.
 @evening Will shy
-075 Will|Yeah. I figured. I saw your light wasn’t on.
+075 Will|Yeah. Figured. Your light wasn’t on.

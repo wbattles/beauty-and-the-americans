@@ -1,4 +1,5 @@
 import { enableAudio, playBackground, playClick } from "./audio";
+import { Fade } from "./Fade";
 import { Portraits } from "./Portraits";
 import { useEffect, useState, useRef } from "react";
 import {
@@ -35,10 +36,15 @@ import {
   routes,
   score,
   standings,
+  outfits,
+  photos,
   pictures,
   portrait,
+  settle,
+  soundtrack,
   start,
   tasks,
+  type Lead,
   type Run,
   type Task,
 } from "../engine/game";
@@ -97,18 +103,18 @@ function save(k: string, v: unknown) {
 }
 function slot(k: string) {
   const s = read<Run | null>(k, null);
-  return s?.version === 1 &&
-    lines.some((l) => l.id === s.id && l.scene === s.scene) &&
-    Array.isArray(s.history) &&
-    s.flags
-    ? { ...s, ...score(s.flags) }
-    : null;
+  if (s?.version !== 1 || !Array.isArray(s.history) || !s.flags) return null;
+  return settle(lines, { ...s, ...score(s.flags) });
 }
 
 const requested = new Set<string>();
 function preload(index: number) {
   for (const line of lines.slice(index, index + 8)) {
-    for (const asset of [line.bg, line.actor === "-" ? "" : portrait(line)]) {
+    for (const asset of [
+      line.bg,
+      line.actor === "-" ? "" : portrait(line),
+      ...(line.photos ? Object.values(photos) : []),
+    ]) {
       if (!asset || requested.has(asset)) continue;
       requested.add(asset);
       const image = new Image();
@@ -144,6 +150,32 @@ function Board({ run }: { run: Run | null }) {
     </div>
   );
 }
+function Photos({ run, focus }: { run: Run; focus: string }) {
+  return (
+    <div className="photos">
+      <small>SPRING QUEEN</small>
+      <div>
+        {standings(run).map((name, i) => {
+          const first = name.split(" ")[0] as Lead;
+          return (
+            <figure
+              key={name}
+              className={
+                first +
+                (focus === "all" ? "" : focus === first ? " on" : " off")
+              }
+            >
+              <img alt={name} src={"/assets/" + photos[first] + ".webp"} />
+              <figcaption>
+                <b>{i + 1}</b> {name}
+              </figcaption>
+            </figure>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
 export function App() {
   const [run, set] = useState<Run | null>(null);
   const [panel, open] = useState("");
@@ -174,11 +206,19 @@ export function App() {
   const options = run ? available(line, run.flags) : line.options;
   const canSkip = seen.has(line.id) && !line.choice;
 
-  const track = !run
-    ? null
-    : playing && line.bg === "airport"
-      ? "airport"
-      : "campus";
+  // Clothes stay out of the gallery until somebody has worn them.
+  const worn = outfits
+    .filter(([first, last]) =>
+      lines.some(
+        (l) =>
+          l.scene >= first &&
+          l.scene <= last &&
+          (seen.has(l.id) || (playing && l.id === run.id)),
+      ),
+    )
+    .map(([, , outfit]) => outfit);
+
+  const track = run && soundtrack(line);
   useEffect(() => {
     if (playing) preload(lines.indexOf(line));
   }, [line, playing]);
@@ -378,16 +418,15 @@ export function App() {
         </section>
       ) : (
         <section
-          className={
-            "stage" +
-            (line.board ? " ranking" : "") +
-            (line.bg.startsWith("cg-") ? " " + line.bg : "")
-          }
-          style={{
-            backgroundImage: "url(/assets/" + line.bg + ".webp)",
-          }}
+          className={"stage" + (line.board ? " ranking" : "")}
           onClick={() => go()}
         >
+          <Fade id={line.bg} still={prefs.reduced}>
+            <div
+              className={"backdrop at-" + line.bg}
+              style={{ backgroundImage: "url(/assets/" + line.bg + ".webp)" }}
+            />
+          </Fade>
           <header onClick={(e) => e.stopPropagation()}>
             <span>
               <MapPin />
@@ -398,14 +437,21 @@ export function App() {
               Standings
             </button>
           </header>
-          {line.actor !== "-" && !line.board && (
-            <img
-              key={line.actor}
-              className="actor"
-              alt={line.actor + " • " + line.mood}
-              src={"/assets/" + portrait(line) + ".webp"}
-            />
-          )}
+          <Fade
+            id={
+              line.board ? "-" : line.actor + portrait(line).split("-").length
+            }
+            still={prefs.reduced}
+          >
+            {line.actor !== "-" && !line.board && (
+              <img
+                className="actor"
+                alt={line.actor + " • " + line.mood}
+                src={"/assets/" + portrait(line) + ".webp"}
+              />
+            )}
+          </Fade>
+          {line.photos && <Photos run={run} focus={line.photos} />}
           {line.board && <Board run={run} />}
           <article>
             {full && line.choice && (
@@ -510,7 +556,7 @@ export function App() {
         )}
         {panel === "Gallery" && (
           <>
-            <Portraits />
+            <Portraits worn={worn} />
             <h3>Endings</h3>
             {Object.entries(endings).map(([id, title]) => (
               <div className="memory" key={id}>
@@ -619,9 +665,10 @@ export function App() {
         {panel === "Credits" && (
           <p>
             Based on the original Beauty and the Americans outline. Demo
-            illustrations made with OpenAI ImageGen. Music and effects made with
-            Sound. Playfair Display, Caveat and Nunito Sans under the SIL Open
-            Font License. Icons by Lucide.
+            illustrations made with OpenAI ImageGen. Main theme and effects made
+            with Sound. Other music written for the game and played on
+            GeneralUser GS by S. Christian Collins. Playfair Display, Caveat and
+            Nunito Sans under the SIL Open Font License. Icons by Lucide.
           </p>
         )}
       </dialog>

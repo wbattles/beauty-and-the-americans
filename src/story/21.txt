@@ -1,21 +1,28 @@
 @court Will happy
-002 Will|Okay! I told everybody I don’t speak for you. I want credit for that. I just told them where you’d be standing.
-003 Dave|Everybody who?
-004 Will|You’ve got one night off this week, and there’s some setting up to do for Friday. All five of them could use a hand.
+002 Will|I did NOT speak for you! I want credit for that! I just told ’em where you’d be standing.
+@court -
+003 There was some setting up to do for Friday. I had one free night that week, and it turned out that all five of them could use a hand.
 @court Akane talking
-005 Akane|I’ve got four hundred lines to rule with a ruler. It isn’t glamorous. There’d be vending machine soup.
+005 Akane|I’ve got four hundred lines to rule with a ruler. It’s boring, and there’s vending machine soup. I’m not asking you. I’m saying it near you.
 @court Yumi talking
-006 Yumi|I’m carrying forty tatami cushions up a flight of stairs. I’d planned on eight trips. With you it’s four, and then we sit on them.
+006 Yumi|I’m carrying forty tatami cushions up a flight of stairs. I’d planned on eight trips. With you it’s four, and then we sit on them. I’m sure the others would understand. They’d have to.
 @court Rina talking
-007 Rina|I’m walking the whole festival in the dark to see where people will trip. I’d like it if somebody tripped with me.
+007 Rina|I’m walking the whole festival in the dark to see where people will trip. I’d like it if somebody tripped with me. There’d be dinner, darling. With a tablecloth.
 @court Emiko talking
 008 Emiko|I’m painting a sign! It’s nine feet long and I can only reach seven of them!
 @court Hikari shy
-009 Hikari|The festival program goes to print. It’s sixty pages. Somebody has to read it out loud while somebody else follows along. I’ve always had to do both.
+009 Hikari|The festival program goes to print. It is sixty pages. Somebody has to read it out loud while somebody else follows along. I have always had to do both.
 @court Hikari neutral
 010 [sequel] Hikari|You did ask what we were writing next.
+~rivalry
+@court Akane skeptical
+045 Akane|What’s wrong with soup?
+@court Rina happy
+046 Rina|Nothing, if one’s ill.
+@court Yumi happy
+047 Yumi|I could arrange that.
 @court -
-011 They weren’t looking at me. They were all looking at different trees. It had gotten so quiet I could hear Will not saying anything.
+011 They’d stopped looking at me, and they weren’t looking at each other either. It got really quiet. Even Will wasn’t saying anything.
 012 Whoever I helped tomorrow would be who I worked with at the festival. Nobody had said so. Everybody knew it.
 ?partner
 +withakane Rule lines with Akane.
@@ -23,14 +30,15 @@
 +withrina Trip over things with Rina.
 +withemiko Paint the last two feet with Emiko.
 +withhikari Read out loud to Hikari.
+~
 013 [withakane] Dave|I like soup.
 @evening Akane neutral
-014 [withakane] She’d overstated the soup. But we did rule four hundred lines, and around two hundred and fifty we got into a rhythm, where I’d finish one and she’d already have the paper moved.
+014 [withakane] The soup was bad. But we did rule four hundred lines, and around two hundred and fifty we got a rhythm going, where I’d finish one and she’d already have the paper moved.
 @evening Akane thinking
-015 [withakane] Akane|I used to do this kind of thing by myself so I’d know it was done right.
+015 [withakane] Akane|I do this kind of thing by myself so I’ll know it was done right. You’re the first person I haven’t sent home.
 016 [withakane] Dave|Is it done right?
 @evening Akane shy
-017 [withakane] Akane|Line ninety is crooked. I decided to let it go.
+017 [withakane] Akane|Line ninety is crooked. I let it go. Don’t make a thing of it.
 018 [withakane] I looked at line ninety. It was one of hers.
 @court -
 019 [withyumi] Dave|I’ll take four trips.
@@ -46,7 +54,7 @@
 @night Rina neutral
 025 [withrina] I tripped nine times. Rina wrote down each one. By the bakery she’d stopped writing and started pointing out good ones.
 @night Rina happy
-026 [withrina] Rina|There. That cable. Try it with some conviction.
+026 [withrina] Rina|There. That cable, darling. Try it with some conviction.
 027 [withrina] She laughed so hard she had to hold on to the fountain. It wasn’t the laugh I’d heard her use on the photography society. It had a snort in it.
 @night Rina shy
 028 [withrina] Rina|You didn’t hear that.
@@ -58,7 +66,7 @@
 @evening Emiko shy
 032 [withemiko] Emiko|Is it too much? People tell me it’s a bit much. They say it in a nice voice.
 033 [withemiko] Dave|I’d follow it.
-034 [withemiko] She had yellow paint on her nose, and she left it there all night. I think she thought I hadn’t noticed, and I think I’d made it too obvious that I had.
+034 [withemiko] She had yellow paint on her nose all night. I never told her. I kept looking at it, though, so I think she knew.
 @court -
 035 [withhikari] Dave|I’ll read. You follow.
 @evening Hikari neutral
@@ -72,7 +80,5 @@
 040 Will was up when I got in. He had two cups of instant noodles going, one with my name on it.
 041 Will|So? How was “nothing”?
 042 Dave|It ran long.
-@evening Will shy
-043 Will|You’re humming, Dave.
 @evening -
-044 I hadn’t known I was. I stopped. A little while later he started up the same song from his side of the room, very quietly, and I let him have it.
+044 I was humming. I hadn’t known I was. I stopped. A little while later he started up the same song from his side of the room, very quietly, and I let him have it.

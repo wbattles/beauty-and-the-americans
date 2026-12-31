@@ -7,19 +7,19 @@
 @evening Rina neutral
 005 [helprina] Rina|It’s for me. How exciting. I’ve never been in trouble before.
 @evening Emiko neutral
-006 [helpemiko] Emiko|It’s got my name on it. They’ve spelled it right and everything.
+006 [helpemiko] Emiko|It’s got my name on it! They’ve spelled it right and everything!
 @evening Hikari neutral
-007 [helphikari] Hikari|It’s addressed to me. There are no errors in it. I’ve looked.
+007 [helphikari] Hikari|It is addressed to me. There are no errors in it. I have looked.
 @evening -
 008 Inside was a photograph. It had been taken from behind, in the dark, with the sky lit up. It was two people standing very close together, and one of them had suede elbows.
-009 There was no name on the report. It was written in pencil, in block letters, by nobody.
+009 There was no name on the report. It was written in pencil, in block letters.
 @evening Akane determined
-010 [helpakane] Akane|I had a warning already. So it’s twenty votes.
+010 [helpakane] Akane|I had a warning already. So it’s twenty votes. For a jacket.
 @evening Will shy
-011 [notakane] Will|It should’ve been a warning. But they checked the tape from the hearing. The rule says “the manager.” You’re the manager, Dave. The warning was already yours.
+011 [notakane] Will|Oughta be a warning. But the rule says “the manager,” and that’s you, Dave. The warning was already yours. I wanted to sue.
 @evening -
 012 !board
-013 Twenty votes would have been a lot on any day. She read the slip once more, and folded it, and I could see her thinking about how many cups or tours or pages or phone calls twenty votes was.
+013 Twenty votes would have been a lot on any day. She read the slip once more and folded it. I could see her working out how long it would take to get them back.
 014 Dave|I could stay away until the final. If that’s better for you.
 015 I meant it. I’d have hated it. She took a while to answer, and I kept my mouth shut and let her.
 ?careful
@@ -33,4 +33,4 @@
 020 [stayaway] Dave|I think I should stay away.
 021 [stayaway] “I see,” she said. She put the slip into the envelope. “You decided that by yourself.” I hadn’t thought of it that way until it was out of my mouth.
 @evening Will determined
-022 Will|I’m going to be such a good chaperone. I’m going to be everywhere. Nobody’s ever going to get a clean shot.
+022 Will|I’m gonna be such a good chaperone. I’m gonna be the Secret Service.

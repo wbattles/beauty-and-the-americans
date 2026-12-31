@@ -107,12 +107,17 @@ Read cumulatively up to the indicated line. Unlisted people have unknown knowled
 | 15-014 | - | Dave | All five have messaged him. Will knows how many at 15-015, not what they say. |
 | 17-039 | - | Dave, Will, Emiko, Hikari | Will’s tube holds an old map of the campus hill. He paid five thousand yen after bargaining up from four. |
 | 17-044 | - | Dave, Will, Emiko, Hikari, Curator | The station path covers Culvert Eleven and belongs to the Bureau of Waterways. Akane learns it that evening. |
+| 18-030 | - | Dave, Akane, Emiko | The lost lights money would not have fixed the path. Emiko overhears. |
 | 19-019 | - | Dave | The chair has ink on her fingers. |
+| 19-030 | - | Dave, Akane, Rina, Emiko, Yumi, Hikari, Chair | Rina knows it too, from Emiko, and says so in front of everybody. |
+| 24-034 | - | Dave, Akane | Rina signed the petition. Nobody saw her do it. |
 | 31-026 | darkakane | Dave, Akane | A brass plate by the library door reads Culvert 11. |
 | 31-043 | darkhikari | Dave, Hikari | Hikari knows about the plate from the archive photograph. |
+| 34-023 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will | Emiko minds the printed corrections. |
 | 43-023 | - | Dave, Will, Akane | Akane says nobody signs anything with her face on it until she decides. |
 | 44-021 | overrule | Dave, Will, Akane | She warns Dave once. A second time and she withdraws. |
 | 45-008 | - | Dave, Will | A photograph from the fireworks is the second report. The reporter is never identified. |
+| 52-014 | - | Dave, Akane, Rina, Emiko, Yumi, Hikari | Rina has been on the company calendar since she was six. |
 | 55-020 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | The chair wrote the question slip and the first report. |
 | 55-028 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | Rule Eleven ends next year and still applies this year. |
 | 67-042 | won | Dave, Producer, Will | The confession went out live because Dave was standing on the switch. |

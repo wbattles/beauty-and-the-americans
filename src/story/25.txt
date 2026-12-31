@@ -1,17 +1,14 @@
 @night -
-002 By nine the lanterns were out and most of the crowd had gone down the hill. It turned out that a festival is about one part festival and four parts folding tables.
+002 By nine the lanterns were out and most of the crowd had gone down the hill. That left us with the folding tables. There were a lot of folding tables.
 @night Will happy
-003 Will|I’ve got the chairs. Dave, you’ve got... not the chairs. Go on. Go help who you’re helping.
-004 Dave|There are two hundred chairs.
-@night Will determined
-005 Will|And I’ve got a whistle.
+003 Will|I’ve got the chairs. Go on. Go help who you’re helping.
 @night Akane talking
 006 At the top of the path Akane was sorting people into a line. The lamps had gone off at eight, like always. There were twenty-six of them going down, and every one had a phone out.
-007 Akane|Nobody by themselves. If you’re fast, slow down. If you’re slow, you’re in front.
-008 [intro] The boy with the good headlight rolled out in front, as slow as a parade.
-009 From where I stood it looked like a string of lights had gotten up and started walking home on its own.
+007 Akane|Nobody by themselves! If you’re fast, slow down! If you’re slow, you’re in front! If you’re drunk, you’re with me, and you’ll regret it!
+008 [intro] The boy with the good headlight went out in front, really slowly.
+009 From the top you couldn’t see the people. You could just see all the phones going down the hill.
 @night Rina happy
-010 [shoes] Rina|I’d know that jacket anywhere. I saw it from the far side of the festival and I thought, well, somebody’s enjoying himself.
+010 [shoes] Rina|I’d know that dreadful jacket anywhere. I saw it from the far side of the festival and I thought, well, somebody’s enjoying himself.
 011 [shoes] Dave|It’s the elbows.
 @night Rina shy
 012 [shoes] Rina|I saved you a chair. Then I had to fold it. It’s the thought.
@@ -19,9 +16,9 @@
 013 [bread] Rina|There’s one melon roll left.
 014 [bread] We split it and stacked the last of the stall frames without saying anything. When it was done she looked around at all that empty grass.
 @night Rina shy
-015 [bread] Rina|That was the best hour of my week. Don’t tell the week.
+015 [bread] Rina|That was the best hour of my week, darling, and it was chores.
 @night Rina talking
-016 [booth] Rina|I’m closing the bakery lane by myself. I’m not asking. There isn’t any favor in it. I just thought I’d say so out loud and see what happened.
+016 [booth] Rina|I’m closing the bakery lane by myself, darling. I’m not asking. There isn’t any favor in it. I just thought I’d say so out loud and see what happened.
 017 [booth] Dave|I’ll walk over with you.
 @night Rina surprised
 018 [booth] Rina|Huh. That worked.
@@ -29,5 +26,5 @@
 019 [paper] Hikari|There are two inches free on page three again. I kept them for you.
 020 [paper] Dave|What do you want in them?
 @night Hikari shy
-021 [paper] Hikari|You told me what you saw when you looked at Akane. I wondered what you’d see if it were somebody else. I’m only asking as an editor.
+021 [paper] Hikari|You told me what you saw when you looked at Akane. I wondered what you would see if it were somebody else. I am only asking as an editor.
 022 [paper] I wrote that she’d read a whole newspaper by lantern light to make sure the lost mitten was spelled right. She read it and put it in her breast pocket. It never ran.

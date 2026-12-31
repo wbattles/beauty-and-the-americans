@@ -56,5 +56,9 @@ Targets are editorial deadlines. A dash in Gate applies to all paths. Resolution
 | PT-050 | 15-034 | - | 4 | resolved | 18-002 | Will asked Dave to come on Saturday’s tour. There are three benches. |
 | PT-051 | 13-046 | - | 13 | resolved | 42-003 | All five know that Dave has been seen with all five. |
 | PT-052 | 3-056 | - | 20 | resolved | 60-006 | Half of Engineering does not know it can vote. Let Akane reach them. |
+| PT-053 | 19-032 | - | 21 | resolved | 61-019 | Akane lost last fall’s lights money to Rina. Rina signs at 24-034, half apologizes at 26-018 and amends the minutes. |
+| PT-054 | 4-061 | - | 12 | resolved | 36-020 | Hikari prints corrections of Emiko’s tours and Emiko laughs too hard. She breaks at 34-021. |
+| PT-055 | 4-037 | - | 21 | resolved | 61-023 | Yumi keeps a list of Akane’s refusals. |
+| PT-056 | 19-037 | - | 11 | resolved | 35-014 | Rina wants Yumi’s tea room for a champagne lounge. She ends up stacking the shoes. |
 
 Every thread is resolved in the playable script. Loose ends left on purpose are listed in [CURRENT_PROGRESS.md](CURRENT_PROGRESS.md).

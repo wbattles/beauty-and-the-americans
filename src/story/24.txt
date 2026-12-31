@@ -1,18 +1,22 @@
 @festival Emiko happy
-002 Emiko took a tour out every hour on the hour. By three o’clock the tours had tours.
+002 Emiko took a tour out every hour on the hour. By three o’clock people were lining up for the one after next.
 003 [asking] She’d hung a string of cards along the edge of the station path. “How do you get home?” There were sixty of them by afternoon, turning in the wind. People read them on their way by, and then took a pen.
 @festival Emiko talking
-004 [walk] Emiko|And for the last stop, I hand you over to an expert. Dave, tell them the dark part.
+004 [walk] Emiko|And for the last stop, I hand you over to an expert! Dave, tell them the dark part!
 005 [walk] It was the middle of the day. I told it anyway, eight o’clock, nine o’clock, six letters. The girl in the track jacket was in the back, saying it along with me.
 @festival Emiko happy
 006 A line had formed at the end of the row, in front of nothing at all. I followed it up to see. At the front was the curator from the drain museum, behind a card table, letting children look down a pipe.
 007 Curator|I’ve had two hundred today. Somebody asked for my autograph.
 @festival Akane surprised
 008 At four o’clock Akane ran out of lines. I watched her find out.
-009 Akane|That’s four hundred. That’s all four hundred. Somebody give me something with a back.
+009 Akane|That’s four hundred. That’s all four hundred. Don’t stand there! Somebody give me something with a back!
 010 [withakane] I gave her my schedule. She gave it to a woman with a stroller. We used up my pockets one piece of paper at a time, and when I was down to the green notebook, she looked at it and shook her head.
 @festival Akane shy
-011 [withakane] Akane|Not that. That’s yours.
+011 [withakane] Akane|Not that. That’s yours. Idiot.
+@festival Akane thinking
+034 Later on she went back over the last ruled sheet to check it, and stopped. Right at the bottom, between two rugby players, it said “Rina Suzuki, Commerce.” Nobody had seen her do it.
+@festival Akane skeptical
+035 Akane|She pressed so hard it went through. ...Show-off.
 @festival -
 012 The girl with the tennis racket had been standing by the terrible picture for some time.
 013 Student|I voted for you on Thursday. Before you said all that. I thought you didn’t care, and I voted for you because of it.
@@ -21,8 +25,8 @@
 015 Student|I voted for you again today. I just wanted you to know it was a different one.
 016 She signed, and hit an invisible ball in the direction of the fountain.
 @festival Will happy
-017 [backseat] Will|Dave! I found the other mitten!
-018 [backseat] I’d never seen anybody so happy about anything. An hour later he’d found the kid.
+017 [backseat] Will|Dave! I found the OTHER MITTEN!
+018 [backseat] He was so happy about it that people clapped. An hour later he’d found the kid.
 @festival Rina thinking
 019 They lit the lanterns at six. Every one of the women had a crowd around her by then. I found I kept looking over the tops of people’s heads.
 ?lookfor
@@ -33,9 +37,9 @@
 +lookhikari Look for Hikari.
 020 [lookakane] She was standing on the melon box, trying to count heads. She got to me and stopped. She moved her lips. I think I was three hundred and six.
 @festival Akane happy
-021 [lookakane] Akane|Come and hold this end!
+021 [lookakane] Akane|There you are! Hold this end! What are you smiling at? Hold it!
 @festival Rina thinking
-022 [lookyumi] She was behind the counter with three people talking to her at once, and she was listening to all of them. She saw me looking and lifted one finger off a teacup. It was about the smallest wave I’ve ever been given.
+022 [lookyumi] She was behind the counter with three people talking to her at once, and she was listening to all of them. She saw me looking and waved with one finger, because she was holding a teacup.
 @festival Yumi shy
 023 [lookyumi] Yumi|You looked thirsty.
 @festival Rina thinking
@@ -43,17 +47,12 @@
 @festival Rina happy
 025 [lookrina] Rina|What? I was listening.
 @festival Rina thinking
-026 [lookemiko] I couldn’t see her, but I could see the umbrella. It was going up and down over the crowd like it was looking for somebody too. Then it stopped, and pointed.
+026 [lookemiko] I couldn’t see her, but I could see the umbrella going up and down over the crowd. Then it stopped, and pointed.
 @festival Emiko surprised
 027 [lookemiko] Emiko|There! Found him!
 @festival Rina thinking
-028 [lookhikari] She was reading, standing up, in the middle of the loudest hundred square feet in Japan. She turned the page, looked straight at me, and turned the page back.
+028 [lookhikari] She was standing in the middle of all that noise, reading. She turned the page, looked up at me, and turned the page back.
 @festival Hikari shy
-029 [lookhikari] Hikari|I’d lost my place.
-@festival Will happy
-030 Will|Best day ever. Are you having the best day ever?
-031 Dave|It’s up there.
-@festival Will surprised
-032 Will|He said it’s up there! Somebody write that down!
+029 [lookhikari] Hikari|I had lost my place.
 @festival -
 033 A flash went off somewhere behind us. I didn’t think anything about it. There’d been flashes going off all day.

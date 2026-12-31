@@ -4,18 +4,28 @@
 003 An old man had come in off the street. He’d seen the light. He drove the number eleven bus, and he said that in thirty years it was the first time he’d ever gotten off at our stop.
 004 Yumi|Would you like to sit by the window or by the fan?
 005 Driver|By whoever’s talking.
-006 She put him by Emiko. It was the best piece of nursing I’d seen yet. He knew where every canal in the city had been, because he’d driven over all of them, and he could tell by the bump.
+006 She put him by Emiko, which was exactly right. He knew where every canal in the city had been, because he’d driven over all of them, and he could tell by the bump.
 @tea Emiko surprised
 007 Emiko|There’s a bump?
 008 Driver|There’s a bump at the top of your hill. By the library. I always thought it was a root.
 @tea Akane thinking
 009 Akane had the desk ledger in her lap. She was supposed to be doing her homework. She’d written “the bump” on her hand.
 @tea Hikari thinking
-010 Hikari|You could do a whole page on what a bus driver knows about a road.
+010 Hikari|One could do a whole page on what a bus driver knows about a road.
 011 Driver|Nobody’d read it.
 @tea Hikari determined
-012 Hikari|I’d put it in the two inches.
+012 Hikari|I would put it in the two inches.
 013 Ken fell asleep at a quarter to nine, sitting up, with his helmet on. Somebody turned the radio down. After a while a nursing student I’d never seen before went and got a blanket, and put it over him, and nobody said a word.
+@tea Hikari shy
+019 At nine Hikari crossed the room with a page proof and held it out to Emiko at arm’s length.
+@tea Emiko neutral
+020 “Correction,” it said. “This newspaper has listed thirty errors in the tours of Miss Emiko Tanaka. It neglected to mention that they are the best thing on this campus. The editor regrets the omission.”
+@tea Emiko shy
+021 Emiko|“Best” isn’t even a fact. You can’t print “best.”
+@tea Hikari shy
+022 Hikari|I checked it.
+@tea Emiko happy
+023 Emiko hugged her so hard that her glasses came off. The clipboard was in between them, and it got bent.
 @tea Yumi shy
 014 Yumi was watching from the doorway with an empty tray. It was my old spot. I moved over.
 015 Yumi|I did that. I mean, I didn’t do that. She just got up and did it.

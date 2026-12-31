@@ -5,7 +5,7 @@
 004 She turned the form around so we could read it. “Contestant Five and her manager are close.” Paper-clipped to it, as evidence, was a picture of my hand.
 005 It was beautiful handwriting. I had the feeling I’d seen it already that morning, and I couldn’t think where.
 @club Akane skeptical
-006 Akane|“Close.” That’s the entire charge?
+006 Akane|“Close”? To him? That’s the entire charge?
 @club Chair neutral
 007 Chair|There’s only the one line on the form.
 @club Chair skeptical
@@ -34,7 +34,7 @@
 019 [askher] The chair typed that. I sat there and listened to every letter.
 @club Akane happy
 020 [strictly] Dave|I carry things. It’s mostly boxes.
-021 [strictly] Akane|He’s very good on stairs.
+021 [strictly] Akane|He’s very good on stairs. That’s the whole list.
 @club Chair skeptical
 022 Chair|And where was the manager at eight o’clock this morning?
 @club -
@@ -48,7 +48,7 @@
 @club Yumi shy
 027 [tea] Yumi|He was with me, actually.
 028 [tea] The typewriter stopped.
-029 [tea] Yumi|And Ken. And an electric fan.
+029 [tea] Yumi|And Ken. And an electric fan. I’m sure nobody here is calling the fan a liar.
 @club Rina talking
 030 [booth] Rina|He was with me.
 031 [booth] The typewriter stopped.
@@ -57,26 +57,28 @@
 @club Emiko happy
 033 [walk] Emiko|He was with me!
 034 [walk] The typewriter stopped.
-035 [walk] Emiko|We went for a walk. It took ninety seconds.
+035 [walk] Emiko|We went for a walk! It took ninety seconds! It was very wholesome!
 @club Hikari neutral
 036 [paper] Hikari|He was with me.
 037 [paper] The typewriter stopped.
 038 [paper] Hikari|From eight until eight twenty. I can give you the minutes.
 @club Rina determined
-039 Rina|If a report’s worth twenty votes, I’d like to know how many I’m allowed to file.
+039 Rina|If a report’s worth twenty votes, darling, I’d like to know how many I’m allowed to file.
 @club Emiko determined
-040 Emiko|I could do one on everybody in this room by two o’clock.
+040 Emiko|I could do one on everybody in this room by two o’clock! I’ve got material!
 @club Hikari skeptical
-041 Hikari|There’s also a comma missing in Rule Eleven. As it’s typed, we’re only forbidden to be involved with the crown.
+041 Hikari|There is also a comma missing in Rule Eleven. As it is typed, we are only forbidden to be involved with the crown.
 @club Yumi neutral
-042 Yumi|Would the committee like some tea?
-043 The chair looked at the four of them, and at the clock, and at a stack of blank forms that suddenly didn’t seem very tall.
+042 Yumi|Would the committee like some tea? I made it myself. You’d have to trust me.
+043 The chair looked at the four of them, and then she looked at how many blank forms she had left.
 @club Chair neutral
 044 Chair|One warning, Contestant Five. And a note that the rule will be discussed.
 @club Akane surprised
-045 Akane|You didn’t have to do that. Any of you.
+045 Akane|I didn’t ask you to do that. Any of you.
 @club Rina skeptical
-046 Rina|Of course we did. He’s been seen with every one of us.
-047 It got quiet. I could hear them all doing the same arithmetic. Then, one at a time, five contestants turned and looked at me.
-@club Will happy
-048 From the back of the hall, Will gave me a big thumbs up. I took a great interest in the typewriter.
+046 Rina|We didn’t do it for you, darling. That rule could land on any of us. He’s been seen with every one of us.
+047 It got quiet. I think they were all working it out at the same time. They looked at each other first, and nobody was smiling. Then all five of them looked at me.
+@club Akane skeptical
+049 Akane|I leave you alone for one hour.
+@club -
+048 From the back of the hall, Will gave me a big thumbs up. It didn’t help.

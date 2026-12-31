@@ -8,17 +8,17 @@
 @night Akane thinking
 006 [helpakane] Akane|My father’s a surveyor. When I was six he let me hold the other end of the tape. I thought I was holding up the whole road.
 @night Akane shy
-007 [helpakane] Akane|He’s never seen the point of any of this. The dresses. He says, “You’ve got a good head, what do you want a crown on it for?” I never came up with an answer.
+007 [helpakane] Akane|He’s never seen the point of any of this. The dresses. He says, “You’ve got a good head, what do you want a crown on it for?” I never came up with an answer. I’m still mad about it.
 008 [helpakane] Dave|What would you tell him?
 @night Akane determined
 009 [helpakane] Akane|That it’s my head.
 010 [helpakane] She bought a corn soup and a coffee and stood there holding both of them, trying to decide which of us was colder.
 @night Akane shy
-011 [helpakane] Akane|I practiced that walk for two years before I signed up. In socks. My roommate thought we had mice.
+011 [helpakane] Akane|I practiced that walk for two years before I signed up. In socks. My roommate thought we had mice. Go ahead. Laugh.
 012 [helpakane] Dave|Would you show me? In socks?
 013 [helpakane] She looked up the path, and down the path. She took off her shoes and handed them to me. She did it right there on the paving stones, all the way to the library door and back, under nine lamps that weren’t on.
-014 [helpakane] It was a very good walk. It was the best one I ever saw her do, including the one with the crown.
-015 [helpakane] Akane|If anybody files a report about that I’m going to say you were holding my shoes for structural reasons.
+014 [helpakane] It was a very good walk. I still think it was better than the one she did at the final.
+015 [helpakane] Akane|If anybody files a report about that, I’ll say you stole my shoes.
 @court Yumi happy
 016 [helpyumi] Yumi|He’s been in that hedge since seven. I brought him a rice ball. He said, “Thank you, stranger.”
 017 [helpyumi] It was her one free afternoon. I’d thought we might go somewhere. She wanted to lie on the grass and not go anywhere, so we did that.
@@ -35,10 +35,10 @@
 024 [helpyumi] I laughed so hard that the hedge asked if everything was all right.
 025 [helpyumi] Yumi|You’re not disappointed?
 026 [helpyumi] Dave|I’ve never liked anybody more in my life.
-027 [helpyumi] I’d said it before I looked at it. She put a blade of grass on my sleeve, very carefully, next to the elbow, and didn’t say anything for quite some time.
+027 [helpyumi] I’d said it before I thought about it. She put a blade of grass on my sleeve, very carefully, next to the elbow, and didn’t say anything for a while.
 @night Rina happy
 028 [helprina] Rina|He followed us through frozen foods. He pretended to be interested in a squid.
-029 [helprina] We washed up in the clubroom sink. She’d never dried a pot before. She did it as if there might be a test.
+029 [helprina] We washed up in the clubroom sink. She’d never dried a pot before. She did both sides twice.
 @night Rina thinking
 030 [helprina] Rina|Do you know what I’m worth? I do. There’s a figure. My father’s accountant told me when I was sixteen, for a school project.
 031 [helprina] Dave|What did you do?
@@ -52,8 +52,8 @@
 037 [helprina] Rina|I’m being very romantic. I don’t think you’re appreciating how hard this is.
 038 [helprina] Out in the hall somebody dropped a squid. It turned out he’d bought it. He hadn’t wanted to be rude to the man.
 @night Emiko happy
-039 [helpemiko] Emiko|He joined the tour! At the ticket machine! He asked you a question in a French accent!
-040 [helpemiko] We sat on the top step with two cans of coffee and a packet of mustard. The umbrella was between us, standing up, like a third person who wasn’t going to say anything.
+039 [helpemiko] Emiko|He joined the TOUR! At the ticket machine! He asked you a question in a French accent!
+040 [helpemiko] We sat on the top step with two cans of coffee and a packet of mustard. She’d stood the umbrella up between us.
 @night Emiko thinking
 041 [helpemiko] Emiko|I keep boxes. I’ve been here two years, and I’ve still got four that I never opened. In case we move.
 042 [helpemiko] Dave|What’s in them?
@@ -69,17 +69,17 @@
 050 [helphikari] Hikari|He was in the poetry section. He was holding the newspaper upside down.
 051 [helphikari] We walked back the long way. She still had my arm. She’d stopped mentioning it.
 @night Hikari thinking
-052 [helphikari] Hikari|People think I’m not frightened of anything. It’s the glasses. I correct them so they won’t look at me. If you find the mistake first, everybody looks at the mistake.
+052 [helphikari] Hikari|People think I am not frightened of anything. It is the glasses. I correct them so they will not look at me. If you find the mistake first, everybody looks at the mistake.
 053 [helphikari] Dave|I looked at you.
 @night Hikari shy
 054 [helphikari] Hikari|Yes. I noticed that. I looked for the mistake for about three weeks.
-055 [helphikari] There was a cat on a wall. She stopped, and said good evening to it, quite formally, and it seemed to expect it.
-056 [helphikari] Hikari|I wrote the story last October. The woman on the platform. I didn’t know who she was waiting for. I’d given him a hat, and I’d given him a cough. None of it was right.
-057 [helphikari] Hikari|Then somebody came and sat down in a clubroom and read every sign on the wall, and checked his pockets for a pen he didn’t have. I went home and took out the hat.
+055 [helphikari] There was a cat on a wall. She stopped and said good evening to it.
+056 [helphikari] Hikari|I wrote the story last October. The woman on the platform. I did not know who she was waiting for. I had given him a hat, and I had given him a cough. None of it was right.
+057 [helphikari] Hikari|Then somebody came and sat down in a clubroom and read every sign on the wall, and checked his pockets for a pen he did not have. I went home and took out the hat.
 058 [helphikari] I couldn’t think of one thing to say. I’ve gone over it a good deal since then, and I still can’t.
 @night Hikari happy
-059 [helphikari] Hikari|That’s all right. You wait very well.
+059 [helphikari] Hikari|That is all right. You wait very well.
 @night Will shy
-060 Will|I got eleven pages of notes. Nobody took a single picture of you. I also learned a lot about you guys. I’ll never tell anybody.
+060 Will had eleven pages of notes, and nobody had taken a single picture of us. He said he’d learned a lot, and that he’d take it with him to Arlington.
 @evening -
 061 I put the day in the notebook. I’d started a page in the back for things that didn’t fit in the front, and it was getting to be the longer list.

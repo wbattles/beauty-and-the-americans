@@ -1,17 +1,17 @@
 @evening -
-002 At six the clubroom smelled like warm dust and convenience store croquettes. Somebody had glued the squashed paper crowns back together and lined them up along the windowsill to dry.
+002 At six the clubroom smelled like warm dust and convenience store croquettes. Somebody had glued the squashed paper crowns back together and lined them up on the sill.
 @evening Will determined
-003 Will came in carrying the new standings face down against his chest. He’d been practicing a drumroll in the hall. I could tell because he’d dropped the paper twice.
+003 Will came in with the new standings face down against his chest. He’d been practicing a drumroll in the hall. He’d dropped the paper twice.
 @evening Akane skeptical
-004 Akane|Just put it down, Will.
+004 Akane|Put it down, Will, or I’ll staple it to you.
 005 !board
 @evening Akane thinking
-006 [intro] Akane|Still fifth. But look at that little mark. That’s us gaining on fourth for the first time all day.
+006 [intro] Akane|Still fifth. But look at that little mark. That’s us gaining on fourth for the first time all day. Don’t look proud. You held a marker.
 007 [intro] She’d written “I want my twenty minutes back” on the inside of her wrist. I watched her trace it with her finger.
 @evening Akane determined
 008 [intro] Akane|I’m keeping that line for tomorrow. If I freeze up I can always read my hand.
 @evening Akane neutral
-009 [tea] Akane|Fifth. One step closer, though. The evening boxes are already coming in.
+009 [tea] Akane|Fifth. One step closer, though. The evening boxes are already coming in. I suppose that was you.
 @evening -
 010 [tea] A message from Yumi lit up my phone. It was a picture of Ken holding a card with a big number one on it.
 011 [tea] Yumi|Guess who gets the first question tomorrow? He’s been rehearsing on the fan.
@@ -24,9 +24,9 @@
 051 [paper] Akane|Fifth. One step closer, though. The paper isn’t even out until morning. I think the printers voted.
 @evening -
 052 [paper] My phone lit up on the table. It was the first message I’d ever gotten with a semicolon in it.
-053 [paper] Hikari|The paper comes out at eight; I will be at the board. I’d like you to see it before anybody else does.
+053 [paper] Hikari|The paper comes out at eight; I will be at the board. I would like you to see it before anybody else does.
 @evening Akane surprised
-012 [booth] Akane|Fourth. We’re fourth. Somebody check that I’m reading this thing the right way up.
+012 [booth] Akane|Fourth. We’re fourth. Somebody check that I’m reading this thing the right way up. Not Dave.
 @evening Akane happy
 013 [booth] She turned it upside down herself, just to be sure. My phone buzzed against the table.
 @evening -
@@ -34,53 +34,52 @@
 @evening Will neutral
 015 [booth] I slid the phone into my pocket. Across from me Will was already drawing a tiny staircase from fourth to first.
 @evening Will talking
-017 Will|I’ve got to go. Emiko found a place that sells old maps and I said I’d meet her before they close.
+017 Will|Gotta roll. Emiko found a guy who sells old maps. I’m gonna haggle, Dave. Like my forefathers.
 @evening Will happy
-034 [parts] Will|I checked with Emiko. She’s willing to take me in one piece.
+034 [parts] Will|I checked with Emiko. She’ll take me in one piece. No returns.
 @evening Will shy
-035 [ask] Will|They’ve got room for one more. I told them I’d ask you first.
+035 [ask] Will|They’ve got room for one more. I said I’d ask you first. That’s democracy.
 036 [ask] Dave|Thanks for asking. Go on. I’ll finish up here.
 @evening Will neutral
-037 [pitch] Will|I got Akane a box of staples. She’s doubled her staff.
-018 Dave|Did you figure out the bus?
+037 [pitch] Will|I got Akane five thousand staples. I just doubled her staff.
 @evening Will shy
-019 Will|Hikari’s coming to make sure I get on it.
+018 Dave|Did you figure out the bus?
+019 Will|Hikari’s gonna walk me to it. She said, “Like a dog.”
 @evening -
-020 He took two croquettes and left at a speed I usually associated with a fire drill.
+020 He took two croquettes and ran.
 @evening Akane shy
-022 [apology] Akane|About what you said at the board. I appreciated the apology. You’d be amazed how many people try to explain to me why I should’ve thought it was funny.
+022 [apology] Akane|About what you said at the board. I appreciated the apology. People usually explain to me why I should’ve thought it was funny. I’m not going to say that twice, so I hope you were listening.
 023 [apology] Dave|I had a whole explanation ready. Luckily I couldn’t remember the word for fire extinguisher.
 @evening Akane skeptical
-024 [honest] Akane|About that second opinion you offered. The photographer’s coming at nine. I told him you’d be there.
-025 [honest] Dave|I stand by my professional assessment of the fire extinguisher.
+024 [honest] Akane|About that second opinion you offered. The photographer’s coming at nine. You can say it to his face. I already told him you would.
+025 [honest] Dave|I’ll tell him. He could’ve at least moved the fire extinguisher.
 @evening Akane talking
-038 [restart] Akane|I timed you after we started over. You made it six hours without offending me.
+038 [restart] Akane|I timed you after we started over. You went six hours without offending me. I was starting to get bored.
 039 [restart] Dave|Personal best. Do I get a certificate?
 @evening Akane happy
-026 She laughed. It was a quick, surprised sound, like she’d just caught herself doing something against the rules.
+026 She laughed, and then she looked annoyed about it.
 @evening Akane talking
-027 Akane|Here. I made you a copy of tomorrow’s schedule. I put all your important things in red.
+027 Akane|Here. Tomorrow’s schedule. I put everything you could possibly ruin in red. I had ink left over. That’s the only reason it’s neat.
 @evening -
 028 I unfolded the sheet. Nine, photographs. Nine thirty, sound check. Ten, live campus interview with Akane Ito.
-029 There was a red star beside the last item. I tilted the paper toward the window to make absolutely sure I was reading the small print correctly.
+029 The last one had a red star next to it. There was a name under it in small print, and I held it up to the window to make sure.
 @evening Akane neutral
 030 Dave|“Host … Dave”?
 @evening Akane talking
-032 Akane|You said you wanted to tell two hundred people. How’s your microphone technique?
-040 I’d held a microphone once, at my cousin’s wedding. The video was still a sensitive subject.
+032 Akane|You said you wanted to tell two hundred people. So tell them. How’s your microphone technique?
+040 I’d held a microphone once, at my cousin’s wedding. We don’t watch the video.
 ?mic
 +rehearse Can we practice before we go live?
 +first You pick the first question.
 +feedback Do you count karaoke?
 @evening Akane neutral
 041 [rehearse] Dave|Can we practice before we go live? I’d like to get my first panic attack out of the way in private.
-042 [rehearse] Akane|Eight thirty. Just us. I get nervous too.
+042 [rehearse] Akane|Eight thirty. Just us. I get nervous too. Repeat that and you’re fired.
 @evening Akane determined
 043 [first] Dave|You pick the first question. What do you wish somebody would ask you?
 044 [first] Akane|How long it takes me to get home. I can take it from there.
 @evening Akane happy
 045 [feedback] Dave|Do you count karaoke? I’ve cleared a room in under a minute.
-046 [feedback] Akane|Perfect. We’ll let you sing when we need the studio back.
-@evening Akane happy
-047 Somewhere out there, the man who’d told her we were very reasonably priced was eating both croquettes.
+046 [feedback] Akane|Perfect. We’ll have you sing if we ever need the building evacuated.
+047 Will had gotten me into this, and he was off somewhere eating both croquettes.
 033 I opened my green notebook to Things I Can Do By Myself. Under “work the shower,” in very small letters, I wrote “find a new best friend.”

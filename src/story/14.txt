@@ -5,15 +5,15 @@
 004 Akane|She’s so calm. She doesn’t want anything. I’d probably vote for her myself.
 005 Dave|I wouldn’t know what to put on her flyer.
 @court Akane skeptical
-006 Akane|I’ve had six letters answered by people who were very nice to me and hadn’t read them. Now it’s four hundred people.
+006 Akane|I’ve had six letters answered by people who were very nice to me and hadn’t read them. Now it’s four hundred people being nice to me, and they weren’t listening either.
 @court Akane talking
-007 [honest] Akane|You’re the blunt one. Go ahead. What would you say to them?
+007 [honest] Akane|You’re the blunt one. You were rude enough at the board. What would you say to them?
 008 [honest] Dave|The same thing you said. You had it right the first time.
 @court Akane neutral
 009 She rolled her rice ball wrapper into a tube, looked down the tube at the clock tower, and unrolled it again.
 @court Akane determined
 010 Akane|I’m not going to explain it. I’m going to say it again. All of it, today, before the board closes.
-011 She looked at me. Management was being consulted.
+011 She looked at me like I was supposed to say something. I kept forgetting I was the manager.
 ?answer
 +tape Let’s find the recording.
 +aloud Say it out loud, right where you said it.
@@ -28,10 +28,10 @@
 015 [tape] Akane|That’s all I want.
 @court Akane skeptical
 016 [aloud] Dave|Say it out loud, right where you said it.
-017 [aloud] Akane|With no microphone?
+017 [aloud] Akane|With no microphone? Are you stupid?
 018 [aloud] Dave|You close a library for a living.
 @court Akane happy
-019 [aloud] Akane|You’ve never heard me close a library.
+019 [aloud] Akane|...You’ve never heard me close a library.
 @court Akane skeptical
 020 [printed] Dave|Put it up on paper. Nobody can trim the front off a piece of paper.
 021 [printed] Akane|They can if they’ve got scissors.
@@ -39,13 +39,13 @@
 @board -
 023 At ten to five the photographer came across the grass holding her new picture flat between two pieces of cardboard, like a pizza.
 @board Akane shy
-024 Same eyebrows. Same mouth. From six feet away you could tell that somebody was in trouble, and that she already liked them anyway.
-025 I felt my ears get warm. I decided that it was the sun.
+024 Same eyebrows, same mouth. She was yelling at somebody, but you could tell she liked them.
+025 I was the one she’d been yelling at. My ears got warm.
 @board Akane neutral
-026 She pushed the thumbtack through the corner with the flat of her thumb. The fire extinguisher went into her bag, between two library books.
+026 She pushed the thumbtack through the corner with the flat of her thumb. The old picture, with the fire extinguisher, went into her bag between two library books.
 027 Dave|You’re keeping that?
 @board Akane talking
-028 Akane|It’s a very good picture of a cord.
+028 Akane|It’s a very good picture of a cord. Don’t touch my bag.
 @board -
 029 About thirty people had turned up. A lot of them had their phones out already. I recognized the tennis racket.
 030 [tape] We plugged in the loudspeaker and played the tape. It got as far as “I’m supposed to say I don’t care about winning.” Then Akane reached over and switched it off, and climbed up on the melon box.
@@ -64,10 +64,10 @@
 @board Akane surprised
 040 The train was gone by the time she got to “please.” Everybody heard that one just fine.
 @board Akane shy
-041 Somebody started to laugh, and then a lot of people did, and it wasn’t the kind I’d heard the day before. I counted nine phones in the air. I wished them luck with the scissors.
+041 Somebody started to laugh, and then a lot of people did, and it wasn’t mean this time. I counted nine phones in the air. I figured they couldn’t all cut off the front.
 @board Akane neutral
 042 Student|So you do care.
-043 Akane|A lot.
+043 Akane|A lot. Keep up.
 044 The girl with the tennis racket thought it over.
 045 Student|Okay.
 046 She didn’t say what kind of okay it was. She went off across the grass, hitting an imaginary ball every few steps.

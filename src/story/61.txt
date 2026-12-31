@@ -14,14 +14,32 @@
 @night Will happy
 010 Will came down the hill at a quarter to nine with everybody else behind him.
 011 Akane had the stapler. Rina had a cake. Yumi had cushions, Hikari had the late edition, and Emiko was carrying the umbrella straight up over her head.
-012 Will|I didn’t volunteer anybody. I told them where you were. They volunteered themselves!
+~tender
+012 Will|I did NOT volunteer anybody! I told ’em where you were! They volunteered themselves!
 013 They were all running against each other, and there was one day left. They sat down in a row on the grass with their backs against the ballot box.
 @night Akane thinking
-014 Akane|Tomorrow somebody’s going to win, and four of us are going to have to be big about it.
+014 Akane|The day after tomorrow one of us is going to win, and the other four are going to have to be big about it. I’m telling you now, I’ll be horrible.
 @night Rina happy
-015 Rina|I’ve been practicing. Watch. “No, no, I’m thrilled.”
+015 Rina|I’ve been practicing, darlings. Watch. “No, no, I’m thrilled.”
 @night Emiko happy
-016 Emiko|That was terrible! You looked like you’d been stabbed!
+016 Emiko|That was TERRIBLE! You looked like you’d been stabbed!
+@night Rina neutral
+019 Rina|I had last fall’s minutes amended, by the way. It now says, “Competing item, lamps, A. Ito. Should have won.”
+@night Akane surprised
+020 Akane|You can’t amend last year’s minutes.
+@night Rina happy
+021 Rina|I took slides.
+@night Akane happy
+022 Akane made the kettle noise and put her forehead down on her knees. When she came up again she was wiping her eyes, and she told Rina that she was still the worst person on the hill. Rina said thank you.
+@night Yumi happy
+023 Yumi|That’s a quarter of an hour you’ve been sitting next to me, Akane. Nobody made you. I’m throwing out the list.
+@night Akane shy
+024 Akane|I was cold. ...Throw it out quietly.
+@night Hikari happy
+025 Hikari|I have no corrections.
+@night Emiko surprised
+026 Emiko|Is she sick? Yumi, is she SICK?
+~
 @night -
 017 At nine o’clock the chair came down with a flashlight, sealed the box with wax, and wrote the time on it by hand.
 018 Then we all walked down to the station together, in the dark, in the middle of the path. It took a lot longer than eleven minutes.

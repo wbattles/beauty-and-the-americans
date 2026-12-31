@@ -1,13 +1,13 @@
 @club Rina neutral
 002 The next morning there was coffee in room 204 and four people who weren’t asking me anything.
 @club Emiko thinking
-003 Emiko|You look different. Doesn’t he look different?
+003 Emiko|You look different! Doesn’t he look different? He looks different!
 @club Hikari neutral
-004 Hikari|He’s got the same shirt on as yesterday. I say that as an observation.
+004 Hikari|He has the same shirt on as yesterday. I say that as an observation.
 @club Yumi shy
 005 [rideyumi] Yumi|We went to Chiba. It was research.
 @club Akane skeptical
-006 [rideyumi] Akane|What did you find out?
+006 [rideyumi] Akane|All night? What did you find out?
 @club Yumi happy
 007 [rideyumi] Yumi|There are frogs.
 008 [rideyumi] She poured me a cup without looking up. It was exactly how I take it. I’d never told her how I take it.
@@ -17,14 +17,39 @@
 010 [linerina] Yumi|You’ve got a blister.
 @club Rina happy
 011 [linerina] Rina|I’ve got two!
-012 [linerina] She put her foot right up on the committee’s table to show us. It was the proudest I’d seen her.
+012 [linerina] She put her foot right up on the committee’s table to show us. She was really proud of them.
 @club Akane thinking
-013 Akane|I’ve lived here three years and I’ve never done anything like that. I go to work and I go to class and I write to people.
+013 Akane|I’ve lived here three years and I’ve never done anything like that. I go to work and I go to class and I write to people who don’t write back.
 @club Hikari thinking
 014 Hikari|I once stayed on a train to finish a chapter. I ended up in Nagano.
 015 They all turned and looked at her.
 @club Hikari shy
 016 Hikari|It was a long chapter.
+@club Emiko happy
+019 Emiko|Print it! “Miss Yoshida misses her stop!” Correction number one!
+@club Hikari neutral
+020 Hikari|It was not an error. I chose to stay on.
+~blue
+@club Emiko skeptical
+021 Emiko|Oh. So when it’s you, it’s a choice.
+@club Emiko neutral
+022 She didn’t even say it loud. Rina put down her cup.
+@club Emiko determined
+023 Emiko|Nineteen, and then eleven. People bring them on the tour, Hikari. A man read me number seven while I was still talking.
+@club Hikari surprised
+024 Hikari|They were accurate.
+@club Emiko determined
+025 Emiko|I KNOW they were accurate! You sit next to me every single day! You could have just TOLD me!
+@club -
+026 She picked up her umbrella. She smiled at all of us, out of habit, and I could see her notice she was doing it. Then she went down the stairs.
+@club Hikari thinking
+027 Hikari|I believed that I was helping her.
+@club Akane neutral
+028 Akane|Everybody who’s ever ruined my week believed that.
+@club Hikari neutral
+029 It was about the nicest I’d ever heard her be to anybody. Hikari turned her clipboard over, so the paper was face down.
+~
+@club Will neutral
+017 Nobody knew what to do next, so Will taped a sheet of paper up by the sink, next to the rules. He wrote “Things Nobody’s Done” across the top and handed out pens.
 @club Will happy
-017 Will|I’m putting up a sheet! “Things Nobody’s Done.” Everybody write one down!
-018 He taped it by the sink, next to the rules. By lunch there were nineteen things on it, and three of them were in handwriting I knew. One of those just said “be late on purpose.”
+018 By lunch there were nineteen things on it, and three of them were in handwriting I knew. One of those just said “be late on purpose.” Another one, very small and very straight, said “tell her first.”

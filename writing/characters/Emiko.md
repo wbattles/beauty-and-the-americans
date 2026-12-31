@@ -6,7 +6,7 @@ International Studies. Ginger ponytail and yellow sweatshirt. Third in the openi
 
 ## Voice and behavior
 
-Uses mock titles and very pointed questions. Speeds up when she sees an opportunity. Give her expertise and the ability to laugh at her own brochure mix-up. Avoid treating enthusiasm as ignorance.
+Exclamation marks, tangents and other people’s secrets. She repeats things she promised not to. When she is really hurt the exclamation points stop, as at 34-021. Dave learns to hear the difference (19-044). Give her expertise. Avoid treating enthusiasm as ignorance.
 
 > There. Now, Your Majesty, explain to me again how a person can discover a place where people already live.
 
@@ -23,5 +23,7 @@ She asks Dave what kind of tourist he is at 4-068. On lost she wants him up fron
 ## Chapters 3 to 24
 
 Her family moved eight times and she still has unopened boxes. The city guides turn her down. She builds one short tour of the campus hill for newcomers.
+
+Conflict: Hikari prints corrections of her tours. She laughs it off at 4-061 and 19-043, breaks at 34-021 and gets a printed apology at 36-020.
 
 Evidence in the script includes 4-004, 4-008, 4-017, 4-061. See [art and expressions](ART.md). Unspecified history, family, tastes and exact ages remain open.

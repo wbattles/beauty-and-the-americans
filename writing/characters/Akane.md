@@ -6,7 +6,7 @@ Engineering, its first contestant in nine years. Long chestnut hair, red ribbon,
 
 ## Voice and behavior
 
-Short corrections, specific numbers, concrete terms. Uses humor once she feels heard. Protects her work by insisting on the last word. Avoid writing anger as her only emotion.
+A tsundere. She insults first, then does the kind thing, then denies it. Short cutting sentences and exact numbers. She calls Dave an idiot and never lets a compliment stand (“That wasn’t a compliment. It was an observation about a cord,” 9-058). When something really matters she stops insulting and says it plainly, as at 14-006, 46-013 and 67-008. Never cruel about somebody’s looks or background, and never meaner than the moment earns.
 
 > And take it down again.
 
@@ -23,5 +23,7 @@ She turns down six pleasant portraits and picks the one that shows her giving an
 ## Chapters 3 to 24
 
 She learns the path belongs to the Bureau of Waterways, collects 419 names and gets the lamps kept on. She bans the cartoon of herself and warns Dave once. If he helps somebody else she is angry until Wednesday, stays in the race and hires Will. Her father is a surveyor who does not see the point of the crown.
+
+Conflict: she lost last fall’s lights money to Rina (18-030, 19-032), and has turned Yumi’s friendship down eleven times (4-037). Both thaw, at 26-020 and 61-024.
 
 Evidence in the script includes 2-024, 3-020, 3-027, 3-038, 3-040. See [art and expressions](ART.md). Unspecified history, family, tastes and exact ages remain open.

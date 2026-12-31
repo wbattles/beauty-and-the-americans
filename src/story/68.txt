@@ -13,7 +13,7 @@
 @stage Akane determined
 009 [first] Akane|I’d like to start with how long it takes me to get home. Eleven minutes. Twenty-six in the dark. I used to leave out the second number.
 @stage Akane neutral
-010 [aloud] The microphone squealed. She moved it to one side, like a chair, and did the rest without it. They heard her in the parking lot.
+010 [aloud] The microphone squealed. She moved it out of the way and did the rest without it. They heard her in the parking lot.
 @stage Akane determined
 011 Akane|I’d put in lights. Nine lamps and a switch. I found out who signs for them. I’ve got four hundred and nineteen names, and I’d like to thank the person who fell in before me.
 @stage Yumi determined
@@ -23,8 +23,8 @@
 @stage Emiko determined
 014 Emiko|I’d put a map. With “you are here” on it. And a phone number for anybody who just got here and doesn’t know where here is.
 @stage Hikari determined
-015 Hikari|I’d print something by somebody who has never been printed. I wouldn’t change a word.
+015 Hikari|I would print something by somebody who has never been printed. I would not change a word.
 @stage Hikari shy
-016 Hikari|I’d want to.
+016 Hikari|I would want to.
 @stage Will shy
 017 Will was next to me. He was crying already, and nobody had won anything.

@@ -374,3 +374,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+-----------------------------------------------------------
+Music
+-----------------------------------------------------------
+club, evening, festival, rivalry, tender, blue, stage and beach were written for
+this game and rendered with GeneralUser GS 2.0.3 by S. Christian Collins, whose
+license allows its use for music creation, private or commercial. The soundfont
+itself is not included.

@@ -1,7 +1,8 @@
+~tender
 @night Will neutral
 002 Will|So I’ve got a question, and I’m not going to help. What do you want?
 003 [adventure] I still had the receipt in my wallet. It hadn’t faded at all.
-004 Nobody had asked me that when I’d landed, and if they had, I’d have shown them the list.
+004 Nobody asked me that when I got here. I’d have just shown them the list.
 ?want
 +wanther I want her to win, and I want to be there after.
 +wantstay I want to stay past September.
@@ -13,7 +14,7 @@
 @night Will neutral
 008 [wantstay] Dave|I want to stay past September.
 @night Will surprised
-009 [wantstay] Will|I’ve got the form! I’ve had it since May! I didn’t fill in anything, I swear, I just picked it up!
+009 [wantstay] Will|I’ve got the FORM! I’ve had it since May! I didn’t fill in anything, I swear to God, I just picked it up!
 @night Will neutral
 010 [wantthis] Dave|I want this. The whole mess.
 @night Will happy

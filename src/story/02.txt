@@ -1,56 +1,76 @@
 @board -
-002 By lunchtime the next day I’d added “work the shower” and penciled in “find the registrar.” Our orientation map had been drawn by somebody with a very generous idea of north.
-003 We’d gone around the same brick building twice when Will spotted a crowd under the cherry trees.
-@board Will talking
-004 Will|Information board. Bet there’s a map.
-@board -
-005 There was a map. Somebody had pinned five glossy portraits over it, in a row under a gold paper crown.
-006 I could just make out YOU ARE HERE between a pearl earring and a very expensive-looking curl.
-@board Will thinking
-007 Will|Spring Queen. Annual university beauty pageant. Voting open to all students. Hey, you can vote once a day.
-008 Dave|How much of that did you read and how much did your phone read?
-@board Will shy
-009 Will|It was a collaboration.
+002 By lunch the next day I’d added “work the shower” to my list. We still hadn’t found the registrar.
+003 We’d walked around the same brick building twice when Will saw a crowd under the cherry trees.
+@board Photos all
+005 It was a campus map, finally, except somebody had pinned five big photos over it. There was a gold paper crown on top.
+007 The banner said “Spring Queen.” I needed my phone for the rest. “Seventieth annual university beauty pageant. Five contestants, one from each faculty.”
+@board Will happy
+060 Will|You VOTE for the queen? Dave! That’s the only kind of queen I’d ACCEPT!
+@board Photos all
+061 From what I could work out, it was mostly an election. Every student got one paper vote a day until June, and then there was one big night at the end with the gowns.
+062 They counted the votes every evening and hung the photos in order, so everybody could see who was losing.
+@board Photos Rina
+063 Rina Suzuki, Commerce, was in first. She was laughing like she’d just bought the camera.
+@board Photos Hikari
+064 Then Hikari Yoshida, Letters. Somebody had fixed two typos on her name card in red pen. I’m pretty sure it was her.
+@board Photos Emiko
+065 Emiko Tanaka, International Studies, was laughing so hard her eyes were shut.
+@board Photos Yumi
+066 Yumi Takahashi, Nursing, had her hands folded under a flowering tree. Her card said she’d remember everyone who voted for her, and everyone who didn’t.
+@board Photos Akane
+067 Akane Ito, Engineering, was last. One corner of her photo had come loose.
+015 She was in front of a fire extinguisher with her mouth open, and she looked like she was about to hit somebody.
 @board Akane neutral
-011 A volunteer with a red ribbon in her hair was kneeling by the board, fishing a thumbtack out of a crack in the pavement. I held out my hand for the stack of flyers she was balancing.
-@board Akane talking
-012 Akane|Thanks. Don’t bend those. I just got them flat.
-@board -
-013 I tucked them against my chest and studied the little brass numbers beside the photos. First place had a tiny paper bouquet. Fifth had a wet corner curling up in the sun.
-014 Everybody else had picked a pretty spot for a portrait. Flowers, a flight of stone steps, that kind of thing.
-015 Number five was in front of a fire extinguisher. Her eyebrows were pulled tight and her mouth was halfway open. I leaned in to read the name.
-@board Akane neutral
-016 Dave|Hey, can I ask you something about Akane Ito?
-@board Akane talking
-017 Akane|Oh. Sure. What do you want to know?
+068 A girl with a red ribbon in her hair was on her knees under it, looking for a thumbtack. I figured she was a volunteer.
 @board Akane skeptical
-018 Dave|Why does the girl in last place look so furious? Did somebody tell her the results before they took the picture?
+012 Akane|You’re in my light. No, don’t leave, hold these. If you bend one you’re buying it.
+069 She handed me about two hundred flyers.
+@board Akane neutral
+016 Dave|Can I ask you something about Akane Ito?
+@board Akane thinking
+017 Akane|What about her?
+@board Akane neutral
+018 Dave|Why does she look so mad? Did they tell her she was in last place before they took the picture?
+074 That was a whole joke, in Japanese. I looked over to see if Will had caught it.
+@board Akane skeptical
+075 Akane|Say that again.
+076 I figured it was my accent, so I said it again, slower, and pointed at the picture.
 @board Will surprised
-020 Will stopped trying to translate a parking permit. I remember that very clearly because he’d been making a little humming noise, and suddenly I could hear birds.
-@board Akane surprised
-022 Akane|Somebody was standing on the power cord.
-023 She stood up beside me. I looked from the red ribbon in the picture to the red ribbon about eight inches from my nose.
+020 Will had been humming the national anthem. He stopped.
+@board Akane determined
+023 She stood up. She had the same red ribbon as the girl in the picture.
+022 Akane|I understood it the first time.
+070 Dave|Oh. You’re her.
 @board Akane skeptical
-024 Akane|I was saying, “Please get off the power cord.”
-025 I’d learned three different ways to apologize for stepping on a foot. My textbook had been criminally silent on the subject of insulting a woman to her own face while holding two hundred copies of it.
+024 Akane|I wasn’t even mad at the camera. The photographer’s assistant was standing on the power cord, so all the lights were off, and he’s just looking around like, huh, weird.
+@board Akane angry
+071 Akane|So I yell, “Please get off the power cord!” and he jumps, the lights come back on, and the photographer takes the picture. That was it. We only got one each.
+@board Akane skeptical
+072 I looked at the picture again. You could pretty much see her saying “cord.”
+025 I knew how to say sorry for stepping on somebody’s foot. That was as far as I’d practiced.
 ?reply
 +apology I’m sorry. That was a lousy thing to say.
 +honest Honestly? You deserve a better photo.
 +restart Can we start over? I’m Dave.
-030 [apology] Dave|I’m sorry. That was a lousy thing to say. Even if you’d been somebody else.
+030 [apology] Dave|I’m sorry. That was a lousy thing to say.
 @board Akane determined
-031 [apology] Akane|Especially if I’d been somebody else. At least this way I get to hear it.
-032 [apology] She took the flyers back. For a second I thought she was going to make me apologize to each of them individually.
+031 [apology] Akane|You said it twice. And you looked at your friend to see if he was laughing.
+032 [apology] He wasn’t. I didn’t think that would help.
 @board Akane thinking
-033 [honest] Dave|Honestly? You deserve a better photo. I’ve known you for about a minute and I’d already have trouble picking you out of that lineup.
+077 [apology] Akane|Fix those flyers. They’re crooked.
+033 [honest] Dave|Honestly? You deserve a better photo.
 @board Akane surprised
-034 [honest] Akane|Funny. That’s almost word for word what I told the photographer. He said it captured my spirit.
-035 [honest] Dave|I’d be happy to give him a second opinion.
+034 [honest] Akane|That’s what I told the photographer. He said it captured my spirit. I told him to take another one and he hid.
+035 [honest] Dave|I could go give him a second opinion.
 @board Akane shy
-038 [restart] Dave|Can we start over? I’m Dave. I’m usually good for a whole minute before I offend somebody.
+078 [honest] Akane|You just gave me yours twice.
+038 [restart] Dave|Can we start over? I’m Dave. I can usually go a whole minute before I offend somebody.
 @board Akane talking
-039 [restart] Akane|Akane. I’d shake your hand, but you’re holding my entire campaign.
-040 [restart] Dave|Nice to meet you. I like you better in person.
+039 [restart] Akane|You got about thirty seconds. I’m Akane Ito. You’ve read about me.
+040 [restart] Dave|Nice to meet you.
+@board Akane shy
+073 [restart] Akane|No it isn’t. Hold those flat.
 @board Akane neutral
-036 She pushed the tack through the corner of her picture with the flat of her thumb.
-037 Akane|Well. If a total stranger can see it from six feet away, at least I know I’m right.
+036 She pushed the tack through the corner of her own photo with the flat of her thumb. Then she went through the flyers I was holding and counted something.
+@board Akane skeptical
+037 Akane|You bent eleven.

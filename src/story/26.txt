@@ -1,20 +1,32 @@
 @festival -
-002 There was one table left that nobody could fold. It had a bent leg. It took all five of them.
+002 There was one table left that nobody could fold. It had a bent leg. It took all five of them, and they’d gone most of two weeks without standing that close together.
 @festival Akane determined
-003 Akane|It’s the pin. Somebody lift. No, up.
+003 Akane|It’s the pin. Somebody lift. No, up. Up! Has none of you ever seen a table?
 @festival Rina talking
 004 Rina|I know a man who does tables.
 @festival Akane skeptical
-005 Akane|I’m a woman who does tables. Hold this.
+005 Akane|I’m a woman who does tables. Hold this. With your hand, Suzuki.
 @festival Yumi happy
-006 She got it with the little screwdriver out of her pencil case. The leg went in with a bang, and they all sat down on the ground at once, as if it had been holding them up.
+006 She got it with the little screwdriver out of her pencil case. The leg went in with a bang, and they all just sat down on the ground.
 @festival Emiko happy
-007 Emiko|I’m so tired I can’t feel my face. Is it still doing it?
+007 Emiko|I’m so tired I can’t feel my face! Is it still doing it?
 @festival Hikari neutral
-008 Hikari|It’s stopped. It looks very nice.
-009 Somebody had half a bag of roasted chestnuts. It went around. Nobody was in first place or fifth. There were just ten sore feet in a row.
+008 Hikari|It has stopped. It looks very nice.
+009 Somebody had half a bag of roasted chestnuts. It went around. Nobody was talking about who was in first. They’d all taken their shoes off. Emiko and Hikari had left a gap between them.
+@festival Rina neutral
+015 Rina|I had somebody find it, you know. Your proposal. For the lamps.
+@festival Akane skeptical
+016 Akane|And?
+@festival Rina thinking
+017 Rina|It was a page and a half, and it was better than mine. I had slides.
+@festival Akane surprised
+018 Akane|Is that supposed to be an apology?
+@festival Rina shy
+019 Rina|No, darling. I don’t know how to do those. I’m having somebody look into it.
+@festival Akane neutral
+020 Akane peeled a chestnut and looked at it for a while. Then she held it out sideways, without turning her head, and Rina took it.
 @festival Yumi thinking
-010 Yumi|You know we were supposed to hate each other. My aunt asked me which one was the mean one.
+010 Yumi|You know, my aunt asked me which one of us was the mean one.
 @festival Rina skeptical
 011 Rina|What did you say?
 @festival Yumi happy

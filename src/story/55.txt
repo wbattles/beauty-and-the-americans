@@ -3,15 +3,15 @@
 @club Chair neutral
 003 Chair|The floor is open. Please don’t all...
 @club Rina determined
-004 Rina|There have been forty-one reports since this rule was written. I’ve read them. Six are about people holding a door.
+004 Rina|There have been forty-one reports since this rule was written, and I’ve had them read. Six are about people holding a door.
 @club Emiko talking
-005 Emiko|There was one on the professor with the drainpipe! In 1961! For waving!
+005 Emiko|There was one on the professor with the drainpipe! In 1961! For WAVING!
 @club Hikari neutral
-006 Hikari|There are two grammatical errors in the rule. I’ve stopped wanting to fix them. I’d like it taken out.
+006 Hikari|There are two grammatical errors in the rule. I have stopped wanting to fix them. I would like it taken out.
 @club Yumi neutral
-007 Yumi|I’ve got thirty people in a tea club who are afraid to sit next to each other.
+007 Yumi|I’ve got thirty people in a tea club who are afraid to sit next to each other. I’ve been very patient about it. I’d like to stop.
 @club Akane determined
-008 Akane|Nobody should have to choose between a crown and lunch.
+008 Akane|Nobody should have to choose between a crown and lunch. It’s a stupid rule.
 @club -
 009 The chair had stopped typing. Somebody asked if the managers had anything to say. All five of the women turned around.
 ?hearing2

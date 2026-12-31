@@ -1,20 +1,21 @@
 @evening Will neutral
 002 The night before the final I ironed a shirt. I ironed it again. I was looking around for something else to iron when Will took the iron out of my hand.
-003 Will|I’d like to take you someplace. You can say no. It’s got a bench.
+003 Will|I wanna take you someplace. You can say no. It’s got a bench.
+~tender
 @night Will neutral
 004 It was the roof of our building. He’d dragged a bench up there. I don’t know how. It wasn’t ours.
 @night Will shy
-005 Will|Four flights. I measured the door wrong. How is it?
+005 Will|Four flights. I measured the door wrong. What’s she get?
 006 I sat on it. It rocked a little. You could see the whole hill, and the trains.
 007 Dave|Eight.
 @night Will happy
-008 Will|Eight!
+008 Will|EIGHT!
 009 He’d brought sandwiches and the cardboard tube. He’d gotten the map back from Akane, and he spread it out on our knees.
 @night Will thinking
-010 Will|There’s a place on here called “Good Spot.” Somebody just wrote it on. A hundred and fifty years ago. No reason.
+010 Will|There’s a place on here called “Good Spot.” Somebody just wrote it on. A hundred and fifty years ago. No reason. That’s the best review I ever read.
 011 It was about where the information board is.
 @night Will shy
-012 Will|I had this whole picture of how it was going to be. You and me, seeing Japan. There were going to be more temples.
+012 Will|I had this whole picture of how it was gonna be. You and me, seeing Japan. There were gonna be more temples.
 013 Dave|I had a picture too. There was nobody in it.
 @night Will neutral
 014 Will|How was it?
@@ -25,4 +26,4 @@
 018 Dave|Thirty-six of them. You couldn’t say no to a man with a box.
 @night Will shy
 019 Will|I couldn’t say no. But you stayed up with them, Dave. Eleven nights. I’d fall asleep and you’d be sitting there with a lamp. Nobody volunteered you for that.
-020 I’d forgotten that part. I’d been telling that story for years as something that had happened to me.
+020 I’d forgotten that part. When I tell that story I always leave it out.

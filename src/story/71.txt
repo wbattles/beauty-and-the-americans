@@ -3,12 +3,12 @@
 @board Akane neutral
 003 [akanewin] It was Rina, Yumi, Emiko and Hikari. They had a folder. They’d made copies.
 @board Akane surprised
-004 [akanewin] Akane|Those are my letters.
+004 [akanewin] Akane|Those are my letters. Did you steal my letters?
 @board Yumi happy
-005 [akanewin] Yumi|You said you’d be at the winner’s door. We thought somebody should be at yours.
+005 [akanewin] Yumi|You said you’d be at the winner’s door. We thought somebody should be at yours. I picked the lock.
 @board Akane determined
 006 [notakanewin] It was Akane. She had last night’s hair and a folder under her arm.
-007 [notakanewin] Akane|Congratulations. I said I’d be here. I made copies.
+007 [notakanewin] Akane|Congratulations. I’m still furious. I said I’d be here. I made copies.
 008 [notakanewin] Nobody who knew her was surprised. There was already a kettle on, and a chair pulled out.
 @board Akane talking
 009 It took both sides of the page. A map, a room, a blank line, a paragraph with a mistake in it. In the middle there were nine small circles running down a hill.
@@ -16,7 +16,7 @@
 @night Will happy
 011 On the last Friday in June a man in a gray jumpsuit came with a ladder. The drain lady held it for him. There must have been three hundred people standing on that path at one minute to eight.
 @night Akane shy
-012 Akane|It’s going to be off by a second or something. It won’t be right.
+012 Akane|It’s going to be off by a second or something. It won’t be right. If they go off I’m climbing up there myself.
 013 At eight o’clock nothing happened. That was the thing we’d all come to see. The lamps were on, and it got to be eight, and they stayed on.
 @night Akane happy
 014 Nobody cheered at first. Then a girl I’d never seen before said good night, and walked down the hill all by herself, not hurrying, looking at her phone.

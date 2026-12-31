@@ -1,37 +1,40 @@
 @court Will happy
-002 There really were three benches. Will had looked into it.
+002 There really were three benches. Will had scouted it.
 003 [bench] I tried all three while he unwrapped the sandwiches. The first one rocked. The second one had a view, but it was of a wall.
-004 [bench] Will|Third one, right? Tell me it’s the third one.
+004 [bench] Will|Third one. Tell me it’s the third one.
 005 [bench] Dave|Seven and a half. It loses points for the pigeon.
-006 Dave|Akane’s been writing to the university about that path for a year.
+006 Dave|Akane’s been writing to the university about that path for a year. And it isn’t the university’s.
 @court Will thinking
-007 Will|And it isn’t the university’s.
-008 Dave|Six letters. They were all very polite, and not one of them said “wrong address.”
-009 I could have called her right then. I had the phone in my hand. Then I thought about how many people had told Akane things this week that they’d found out about her.
+008 Six letters. They’d all been answered very politely, and not one of the answers had said “wrong address.”
+009 I could have called her right then. I had the phone in my hand. But people had been springing things on her all week, and I wanted to do it right.
 ?tellher
 +callnow Call her now.
 +bringmap Bring her the map.
 +drawit Send her a drawing of a ditch.
 010 [callnow] I called. She was whispering, because of the desk. I told her. There was a silence, and then a very loud noise.
 @court Akane surprised
-011 [callnow] Akane|I just slammed a dictionary. In a library. I have to go and apologize to myself.
+011 [callnow] Akane|I just slammed a dictionary. In a library. I have to go and throw myself out.
 @court Will thinking
 012 [bringmap] Dave|Will, can we borrow this? I’d like her to see it on the table. I think she ought to find the line herself.
 @court Will happy
-013 [bringmap] Will|She can keep it as long as she wants. I paid extra.
+013 [bringmap] Will|She can keep it long as she wants. I paid extra.
 @court Will thinking
 014 [drawit] I drew a hill, a station and a ditch, and in the ditch I wrote “Bureau of Waterways.” I sent her a picture of it.
 @court Akane thinking
-015 [drawit] Akane|“Is this about my sock?”
+015 [drawit] Akane|“Is this about my sock? I will find where you live.”
 016 [drawit] Dave|“In a way.”
 @court Akane surprised
-017 [drawit] Akane|“Come to the library right now. Bring whoever knows.”
+017 [drawit] Akane|“Library. Now. Bring whoever knows. Run.”
 @evening Akane surprised
-018 By the time we got back she had closed up the desk. The curator told her about Culvert Eleven. She told it beautifully.
+018 By the time we got back she had closed up the desk. The curator told her all about Culvert Eleven. It took a while. I don’t think she gets asked very often.
 019 Akane put her finger on the top of the hill and ran it all the way down the blue line without lifting it.
 020 Akane|I fell into a canal.
 @evening Akane thinking
-021 Akane|I’ve been writing to the wrong people for a year. And every one of them wrote back to say how much they valued my letter.
+021 Akane|I’ve been writing to the wrong people for a year. And every one of those idiots wrote back to say how much they valued my letter.
+@evening Akane skeptical
+030 Akane|And that meeting last fall. The lights money. I lost it to Rina’s slides, and it wouldn’t even have helped. The path was never theirs to fix. Nobody tells her that. Nobody ever tells her that.
+@evening Emiko shy
+031 Emiko was standing right behind her, with a hand over her own mouth. I should have paid more attention to that.
 @evening Akane determined
 022 Akane|I’ll need a new envelope.
 @evening Emiko happy
@@ -40,9 +43,9 @@
 024 [frontseat] Emiko|Fourteen, Dave. I counted them four times on the way home. You were the only one I didn’t have to count.
 @evening Hikari neutral
 025 Hikari|I found eleven errors. It was a wonderful day.
+@evening Emiko happy
+032 Emiko laughed louder than anybody. Then she put her sandwich back in its wrapper and folded the wrapper up small.
 @evening Will happy
 026 Will tried out both halves of the last sandwich and gave me the better one.
-027 Will|You had fun. I saw you. You asked the drain lady a follow-up question.
-028 Dave|I’d like that kept off the record.
 @evening -
 029 That night I got out the notebook. Under Things I Can Do By Myself I looked for something to put down about the day, and I couldn’t find a single part of it that fit.

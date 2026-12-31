@@ -15,9 +15,9 @@
 011 [blankcover] Printer|You want two thousand of nothing?
 012 [blankcover] Dave|Yes, please. Good paper.
 @evening Akane surprised
-013 [blankcover] She called me back at ten after six, out of breath. I told her. There was a long pause with a train in it.
+013 [blankcover] She called me back at ten after six, out of breath. I told her. There was a long pause. I could hear a train.
 @evening Akane shy
-014 [blankcover] Akane|Blank’s good. People can draw on it.
+014 [blankcover] Akane|Blank’s good. People can draw on it. ...You did what I asked. I had a whole speech ready for if you hadn’t. What am I supposed to do with it now?
 @evening -
 015 [owncover] Dave|Have you got a pencil? “I do care.” No picture. Put it small.
 016 [owncover] It was already up on the board in her own hand. She’d said it over a train to thirty people. I wasn’t giving away anything she hadn’t.
@@ -25,7 +25,7 @@
 017 [owncover] Akane|You used something I’d already said.
 018 [owncover] Dave|You can still take it down. He’s holding the plates until I call him back.
 @evening Akane shy
-019 [owncover] Akane|...No. Leave it. It’s the right size.
+019 [owncover] Akane|...No. Leave it. It’s the right size. Don’t sound so relieved.
 @evening -
 020 [overruleagain] I said yes. I told myself it was for her. It’s surprising how good a thing like that sounds when there’s nobody else in the room.
 @evening Akane neutral
@@ -37,7 +37,7 @@
 @evening Akane neutral
 025 [notcollapse&overruleagain] Akane|Then you’re going to stand in that shop until midnight and put a blank sheet over every single one. I’ll be holding the glue.
 @board Akane neutral
-026 [collapse] She didn’t yell. I’d have given anything for a siren. She went to the board, and put her thumb under the tack, and took down the picture with the cord.
+026 [collapse] She didn’t yell. I wish she had. She went to the board, and put her thumb under the tack, and took down the picture with the cord.
 027 [collapse] Akane|I told you once. I wasn’t being dramatic. I was telling you what I’d do.
 @board Will neutral
 028 [collapse] The council had already sent the cover to the newspapers. By Sunday it was on a breakfast show. “American Manager Overrules Beauty Queen.” There was a panel. One of them had a pointer.
@@ -48,4 +48,4 @@
 032 [collapse] In the notebook I wrote “ask,” and I underlined it. I pressed hard.
 033 [collapse] !end collapse
 @night -
-034 [notcollapse] I walked home past the board. The terrible picture was still up there, holding its corner. It didn’t look angry to me at all anymore. It looked like somebody who’d been interrupted.
+034 [notcollapse] I walked home past the board. Akane’s picture was still up there. I’d walked by it so many times by then that it didn’t even look angry to me.

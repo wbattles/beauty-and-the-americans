@@ -1,18 +1,36 @@
 @club Akane neutral
 002 On Thursday afternoon Akane called everybody to room 204, wrote one thing on the whiteboard and underlined it. “No more Angry-chan.”
 @club Akane determined
-003 Akane|I’ve thought about it. I took four days. People like her, and I understand why. She’s loud and she never means it. I mean it. So she can’t have my face.
+003 Akane|I’ve thought about it. I took four days. People like her, and I understand why. She’s loud and she never means it. When I’m mean to somebody, I mean it. So she can’t have my face.
 @club Akane neutral
 004 [overrule] Akane|The shirts are in the bicycle shed. I’m going to turn them inside out and give them to the rugby club.
 @club Akane shy
-005 [waitforher] Akane|The bowlers sent me a thank-you card. I’ve got it on the refrigerator.
+005 [waitforher] Akane|The bowlers sent me a thank-you card. It’s on the refrigerator. It’s the only fan mail I’ve ever liked.
 006 [runtoher] Akane|I found that shirt you had in your lap. I’m using it to clean my bicycle.
+~rivalry
 @club Emiko talking
-007 Emiko|You’ll lose the people who only voted for the cartoon.
+007 Emiko|But you’ll lose everybody who only voted for the cartoon!
 @club Akane neutral
 008 Akane|Then I’ll lose them.
+@club Rina skeptical
+012 Rina|Don’t be childish, darling. You’ve finally got something people want, and you’re throwing it out of the window because your feelings are hurt.
+@club Akane determined
+013 Akane|You’d let them sell your face?
 @club Rina neutral
-009 Nobody argued. Rina got up and closed the window, as if somebody might hear us being sensible.
+014 Rina|I’ve been on the company calendar since I was six. I’m usually February. One gets used to it.
+@club Akane thinking
+015 It got very quiet. Akane had been about to say something. I watched her put it back.
+@club Akane neutral
+016 Akane|That’s the saddest thing I’ve ever heard, and you said it like a weather report.
+@club Rina surprised
+017 Rina|Did I?
+@club Yumi happy
+018 Yumi|I’d just like five minutes with whoever drew it.
+@club Hikari neutral
+019 Hikari|She does not mean to talk.
+~
+@club Rina thinking
+009 Rina got up and closed the window. She stood there a moment with her back to us. “No more Angry-chan,” she said, trying it out.
 @club Will determined
-010 [notakane] Will|You heard her. As her manager, I’m on it. I’ve already taken down three. I’ve got glue in my hair.
-011 [helpakane] Will|I’ll do the gym. I’ve already got glue in my hair.
+010 [notakane] Will|You heard the lady. I’m her manager, I’m on it. I’ve got glue in my hair already.
+011 [helpakane] Will|I’ll do the gym. I’ve got glue in my hair already.

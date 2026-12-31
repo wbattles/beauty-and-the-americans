@@ -7,7 +7,7 @@
 005 Akane|Dave?
 006 [myhand] Dave|I’m on your left. I’m going to stand up now, and I’m going to walk behind you to the shelf. That’s my hand on your chair.
 @dark Akane shy
-007 [myhand] Akane|You’re telling me first.
+007 [myhand] Akane|You’re telling me first. ...Good. So you can be trained.
 008 [myhand] Dave|I said I would.
 @dark Akane surprised
 009 [whatnow] Dave|What do you want me to do?
@@ -17,11 +17,11 @@
 @dark Akane surprised
 012 [orders] Dave|I’ve got a flashlight on my phone. It’s on six percent.
 @dark Akane determined
-013 [orders] Akane|Turn it off. We’ll want it later.
+013 [orders] Akane|Turn it off. We’ll want it later. Honestly.
 @dark Hikari thinking
-014 Hikari|It’s the substation. The paper ran a piece on it. It was very dull. I’m sorry now that I cut it.
+014 Hikari|It is the substation. The paper ran a piece on it. It was very dull. I am sorry now that I cut it.
 @dark Hikari shy
-015 [weather] Hikari|“Cloudy, clearing by evening. Winds light from the south.” It’s the only thing I know by heart.
+015 [weather] Hikari|“Cloudy, clearing by evening. Winds light from the south.” It is the only thing I know by heart.
 016 [weather] Dave|“Cloudy, still.”
 017 [weather] Hikari|That was a good edition.
 @dark Akane determined

@@ -9,21 +9,21 @@
 006 [edit] Akane|You gave me the marker once. On the introduction. Here.
 007 [edit] She held it out. It was her page for the final.
 @evening Akane shy
-008 [edit] Akane|One line. You can take out one line, or put one in. I won’t say anything.
+008 [edit] Akane|One line. You can take out one line, or put one in. I won’t say anything. I’ll want to.
 009 [edit] I read it four times. I took out “sorry to go on.”
 @evening Hikari thinking
-010 [signed] Hikari|You don’t still have that copy of the paper. With my initials.
+010 [signed] Hikari|You do not still have that copy of the paper. With my initials.
 011 [signed] I could have said something smooth. I got it out of my notebook. It had gone soft along the folds.
 @evening Hikari shy
-012 [signed] Hikari|You’re not supposed to carry them around. The ink comes off.
+012 [signed] Hikari|You are not supposed to carry them around. The ink comes off.
 013 [signed] Dave|It hasn’t yet.
 @evening Hikari thinking
-014 [lastword] Hikari|I’ve written forty-nine words about the final. I need one more. You gave me the last one once, and I’ve never been easy about it.
+014 [lastword] Hikari|I have written forty-nine words about the final. I need one more. You gave me the last one once, and I have never been easy about it.
 015 [lastword] Dave|“Still.”
 @evening Hikari happy
-016 [lastword] Hikari|I’d already put it in. I wanted to see if you’d know.
+016 [lastword] Hikari|I had already put it in. I wanted to see if you would know.
 @evening Will thinking
-017 Will|The chair and the armband guy are sitting on the fountain. They’re not talking. They’ve got one sandwich.
+017 Will came in and told me that the chair and the boy with the armband were out on the fountain. They weren’t talking. They had one sandwich between them.
 018 Dave|Did you take a picture?
 @evening Will shy
-019 Will|I turned around and stood in front of them. I’m the chaperone.
+019 Will|I turned around and stood in front of ’em. That’s what a chaperone’s for.

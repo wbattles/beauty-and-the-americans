@@ -6,9 +6,9 @@ Letters. Blue-black bob, glasses and navy blazer. Second at the board. Spots the
 
 ## Voice and behavior
 
-Waits for an opening and supplies one precise detail. Her corrections are dry and useful. A blush or a question can reveal uncertainty. Avoid omniscience or perpetual contempt.
+No contractions, ever, except inside a quotation. Exact, literal and brief. She corrects first and notices the feeling afterwards. Her warmth comes out as an accurate statement. Avoid omniscience or perpetual contempt.
 
-> It’s the number of the bus. You’ll want the stop after the bridge.
+> It is the number of the bus. You will want the stop after the bridge.
 
 Voice sample from 4-024. Check the decision ledger for its path.
 
@@ -23,5 +23,7 @@ She listens for Dave’s answer at 4-069. On footnotes she warms to him. In Chap
 ## Chapters 3 to 24
 
 She reads romances with a horse in them. Her grandmother’s letters were corrected after her death, so she fixes only printed things. She reads her own story aloud and keeps one mistake in it.
+
+Conflict: she prints thirty corrections of Emiko’s tours believing it helps (34-026). She prints one more, about the paper’s own omission (36-020).
 
 Evidence in the script includes 4-012, 4-014, 4-020, 4-024. See [art and expressions](ART.md). Unspecified history, family, tastes and exact ages remain open.

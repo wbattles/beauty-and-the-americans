@@ -1,5 +1,5 @@
 @board -
-002 At nine o’clock there was a white bedsheet clipped across half the information board. It covered the map. I was beginning to take that personally.
+002 At nine o’clock there was a white bedsheet clipped over half the information board. It was the half with the map. I still hadn’t gotten to look at that map.
 003 The photographer wore a vest with eleven pockets and was going through them, one at a time, looking for a lens cap.
 @board Akane neutral
 004 Akane stood in front of the sheet with her hands folded. She’d ironed the ribbon. I hadn’t known you could do that.
@@ -11,29 +11,29 @@
 008 [honest] Dave|I think it did. I think her spirit wanted somebody to get off the cord.
 @board Akane talking
 009 [apology] Photographer|Is he with you?
-010 [apology] Akane|He’s my manager. He’s already apologized.
-011 [apology] The photographer looked like he’d have enjoyed knowing what for.
+010 [apology] Akane|He’s my manager. He’s already apologized. He gets a lot of practice.
+011 [apology] The photographer looked like he wanted to ask what for.
 @board Akane happy
 012 [restart] Photographer|And you are?
 013 [restart] Dave|Dave.
-014 [restart] Akane|He’s very good at that part.
+014 [restart] Akane|That’s the part he’s good at. It’s downhill from there.
 @board Akane neutral
 015 He handed me a silver reflector the size of a trampoline and told me to bounce a little sun at her. I got a man on a bicycle, then a pigeon, then Akane.
 @board Akane thinking
-016 [booth] Akane|I sat at the new table for ten minutes on my way here. I can see the clock. Somebody asked me where the line starts.
+016 [booth] Akane|I sat at the new table for ten minutes on my way here. I can see the clock. It’s perfect. I hate that she was right. Somebody asked me where the line starts.
 017 [booth] Dave|What did you tell them?
 018 [booth] Akane|I told them they were it.
 @board Akane determined
-019 [photo] Akane|There was a man here with a sponge. I told him it was a petition.
+019 [photo] Akane|There was a man here with a sponge. You weren’t around to sit on him. I told him it was a petition.
 020 [photo] Dave|Is it?
 021 [photo] Akane|It is now.
 @board Akane shy
-022 [find] Akane|Somebody’s been writing under my picture. Did you see that?
+022 [find] Akane|Somebody’s been writing under my picture. Did you see that? Don’t lie. You’re terrible at it.
 023 [find] Dave|I thought you’d want to find it by yourself.
 024 [find] She looked at the wooden frame for a while, then at me. The photographer told her to hold that, and she stopped immediately.
 @board Akane surprised
 025 [count] Dave|Eleven people wrote on your frame. I counted.
-026 [count] Akane|Twelve. I just put mine in.
+026 [count] Akane|Twelve. I just put mine in. Learn to count.
 @board Akane happy
 043 [walk] Akane|A girl stopped me on the way here and asked if I was the last stop on the tour.
 044 [walk] Dave|What did you tell her?
@@ -43,9 +43,9 @@
 @board Akane neutral
 027 Photographer|Chin down. Lovely. Now think of something pleasant.
 @board Akane skeptical
-028 Akane thought of something pleasant. You could see what it was costing her.
+028 Akane tried. It looked like it hurt.
 @board Akane thinking
-029 He turned the camera around to show us. Six small Akanes, all very nice, all with their chins at precisely the same angle.
+029 He turned the camera around to show us. There were six of them. She looked nice in every one, and she looked exactly the same in every one.
 030 Photographer|Which one?
 031 He was asking me.
 ?picture
@@ -54,17 +54,17 @@
 +job What does the picture have to do?
 @board Akane determined
 032 [yours] Dave|Ask her. It’s her face.
-033 [yours] Akane|Thank you. None of them.
+033 [yours] Akane|Correct, for once. None of them.
 @board Akane shy
 034 [laugh] Dave|The third one. You’re about to laugh.
-035 [laugh] Akane|That’s when you hit the pigeon. I’ll send that one to my mother. It’s not for the board.
+035 [laugh] Akane|That’s when you hit the pigeon. I wasn’t laughing with you. I’ll send that one to my mother. It’s not for the board.
 @board Akane thinking
 036 [job] Dave|What does the picture have to do?
 037 [job] Akane|Make somebody stop walking.
 038 [job] We looked at the six of them again. Nobody in there was going to hold up traffic.
 @board Akane neutral
-039 Akane|They’re good pictures. She looks very well rested.
+039 Akane|They’re good pictures. She looks very well rested. I’d like to slap her.
 @board Akane talking
 040 Akane|I’d just like one that looks like me on purpose.
-041 The photographer checked his watch, then sat down on his camera case with the air of a man who’d been told that before.
+041 The photographer looked at his watch and sat down on his camera case.
 042 Photographer|I’ve got until ten.

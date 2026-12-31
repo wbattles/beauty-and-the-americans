@@ -1,0 +1,2118 @@
+diff -ru a/src/story/01.txt b/src/story/01.txt
+--- a/src/story/01.txt	2026-12-30 23:52:51.603040328 -0600
++++ b/src/story/01.txt	2026-12-30 23:52:51.604551116 -0600
+@@ -1,15 +1,15 @@
+ @airport -
+ 002 I came to Japan with three goals.
+-003 One, learn enough Japanese to stop getting the little packet of mustard with my coffee. I’d been told this was a very specific problem with my pronunciation.
+-004 Two, pass everything on my exchange timetable with a comfortable, unremarkable B.
++003 One, learn enough Japanese to stop getting a packet of mustard with my coffee. It had happened four times at the place near my house, and I still don’t know what I was saying.
++004 Two, get a B in all my classes. I wasn’t trying to impress anybody.
+ 005 Three, spend six quiet months someplace where nobody knew me well enough to ask me for a favor.
+ @airport Will neutral
+ 006 I brought Will.
+ @airport Will talking
+ 007 Will|Dave. DAVE. Look up. That’s a Boeing, brother. Those are made in America.
+-008 I looked up. Through the glass at Narita, a white jet was peeling off the runway into a sky the color of a swimming pool. Will had one palm pressed to the window and the other one over his heart.
++008 I looked up. We’d just gotten off the plane at Narita, and a white jet was taking off outside the window. Will had one hand on the glass and the other one over his heart.
+ 009 Will|That was us ten minutes ago.
+-030 My watch still had Chicago time on it. By either country’s standards, Will was way off.
++030 My watch was still on Chicago time, but I knew it had been a lot longer than ten minutes.
+ ?window
+ +clock We spent an hour in immigration.
+ +thanks Thanks for taking the middle seat.
+@@ -25,12 +25,12 @@
+ 033 [ocean] Dave|Want me to wake you up for the ocean on the way home?
+ 034 [ocean] Will|You bet I do. You slept through a whale. She was the size of a Costco.
+ @airport Will neutral
+-012 I’d known him since we were eleven. Once, because Will couldn’t say no to a man with a box, we’d been responsible for the care and feeding of thirty-six ducklings.
+-038 Will is the most American person I’ve ever met, and I’m from there. He’d declared a bottle of ranch dressing at customs. He’d been proud to.
+-013 He’d taken the middle seat all the way from Chicago so I could sleep against the wall. He’d woken me up five times to see the ocean.
++012 I’d known him since we were eleven. Once a guy with a box asked Will if he wanted some ducklings, and Will can’t say no to people, so we ended up raising thirty-six of them.
++038 Will is the most American person I know, and I’m from there. He’d brought a bottle of ranch dressing, and when he declared it at customs he saluted the guy.
++013 He’d taken the middle seat all the way from Chicago so I could sleep against the wall. He’d also woken me up five times to see the ocean.
+ @airport Will determined
+ 014 Will|You feel that? We go through those doors, and something’s gonna happen to us so big they put it on a commemorative plate.
+-015 The doors slid apart for a man with a floor polisher. I had about four seconds to set the tone for our entire semester.
++015 The doors opened, and it was a guy with a floor polisher. Will was still looking at me like I was supposed to say something.
+ ?arrival
+ +quiet Let’s try for pleasantly uneventful.
+ +adventure Okay. One adventure.
+@@ -46,14 +46,14 @@
+ @airport Will shy
+ 035 [together] Dave|I’m glad we came together. I’d probably still be at the gate checking my pockets.
+ 036 [together] Will|You did check your pockets, right? Because I’ve got two passports.
+-037 [together] He handed me mine. I decided to let the sentiment stand.
++037 [together] He handed me mine. I was still glad he came.
+ @airport -
+ 024 At the train counter I asked for two tickets, caught the question about reserved seats, and answered it.
+ 025 The clerk passed me the tickets. Will tried to tip her. She followed us for eleven yards to give it back.
+ @airport Will skeptical
+ 026 Will|Look at you. That’s a smile. Somebody call the news.
+ @airport Will happy
+-027 Dave|I’ve been practicing that exchange since January. She did her part exactly right.
++027 Dave|I’ve been practicing that since January. She said all the right lines.
+ @airport -
+-028 On the train I took out my little green notebook. Under the heading Things I Can Do By Myself, I wrote “get to campus.”
+-029 It was a good list. Short, easy to maintain. I stuck the ticket between the pages and went to sleep.
++028 On the train I took out my green notebook. I had a page in it called Things I Can Do By Myself, and I wrote “get to campus.”
++029 It was a pretty short list. I stuck the ticket between the pages and went to sleep.
+diff -ru a/src/story/03.txt b/src/story/03.txt
+--- a/src/story/03.txt	2026-12-30 23:52:51.603071467 -0600
++++ b/src/story/03.txt	2026-12-30 23:52:51.604592604 -0600
+@@ -3,7 +3,7 @@
+ 003 I waited for the two campaign managers to introduce themselves.
+ @board Will happy
+ 004 Will|I’m Will. That’s Dave. We’re very reasonably priced and we have never lost a war. Don’t look that up.
+-048 Will had just quoted a price for my labor.
++048 I hadn’t agreed to any of this.
+ ?volunteer
+ +parts One of us is about to be available for parts.
+ +ask Ask me first, Will.
+@@ -25,14 +25,14 @@
+ 057 Akane|Listen, because I’m saying this once. It’s ten weeks. One vote a day, from anybody who can be bothered. So you go out and get noticed. A manager does whatever I haven’t got enough hands for.
+ 058 Akane|Then in June there’s one big night. Gowns, one question on a stage, and they count the entire box out loud. Most paper gets the crown. That’s the whole thing.
+ @board Akane neutral
+-010 That knocked out the best argument I had, which was that I didn’t understand it. She took my map, sighed at it and drew a little star just past the fountain.
++010 I’d been about to say I didn’t know how it worked, and now I did. She took my map, sighed at it and drew a star just past the fountain.
+ @board Akane talking
+ 011 Akane|Student services. They’re at lunch until one. You can carry a box until then. You look like you can.
+ @board -
+-012 The box was behind the board. It had once held twelve large melons, and from the weight of it a few were still in there.
++012 The box was behind the board. It was an old melon box, and it was so heavy I thought there might still be melons in it.
+ 013 !board
+ @board Akane thinking
+-014 She showed me the tally sheet before we left. Five candidates. Four tidy columns of tick marks and one little patch of fence next to her name.
++014 She showed me the tally sheet before we left. The other four each had a long column of tick marks. Hers had about half a row.
+ 015 Dave|How far behind fourth are you?
+ @board Akane skeptical
+ 016 Akane|Seven votes yesterday. Three this morning. Then the entire tennis club went to lunch together, and if you ask me again I’ll scream.
+@@ -40,7 +40,7 @@
+ 056 Akane|Nobody in Engineering had signed up in nine years. So I signed myself up. Half of them don’t know they get a vote. They can build a bridge, and they can’t read a poster.
+ 017 Dave|Is there a prize? A scholarship or something?
+ 018 Akane|A sash, a very ugly watch, and the entire back page of the alumni magazine.
+-019 She said the last part like she was describing a villa on the Mediterranean.
++019 She said the magazine part a lot slower than the rest.
+ @board Akane neutral
+ 020 Akane|My mother’s got every issue since she graduated. In December she reads the class notes to me over the phone. I know more about a dentist in Osaka than I do about my cousins. Don’t you dare say that’s sweet.
+ @board Akane talking
+@@ -49,7 +49,7 @@
+ @board Akane determined
+ 024 Akane|Lights. Come here. Keep up.
+ @court Akane neutral
+-026 She pointed down a narrow path behind the library. At the bottom of the hill I could see a little strip of silver where the trains went by.
++026 She pointed down a narrow path behind the library. At the bottom of the hill I could see the train tracks.
+ @court Akane talking
+ 027 Akane|Last class lets out at nine. The lights along there go off at eight. I work the desk upstairs and every night I walk somebody down to the station with my phone out.
+ @court Akane determined
+@@ -59,13 +59,13 @@
+ 060 Dave|Because she’s in first place?
+ 061 Akane|Because she had slides.
+ @court Akane surprised
+-029 From around the corner came a remarkably good imitation of an air raid siren. A guy in a windbreaker had a flyer up against his face.
++029 Then somebody around the corner started making a siren noise. It was a guy in a windbreaker, and he had one of her flyers up against his face.
+ 030 Student|Vote Ito! She’ll scream at your landlord for you!
+ @court -
+ 031 His friend folded another one into a cone and yelled through it.
+-032 I’d handed them the joke. Maybe they’d have come up with it on their own, but I’d been standing right there giving a demonstration.
++032 That was my joke, pretty much. I’d said it an hour ago, twice, right in front of everybody.
+ @court Akane thinking
+-033 Akane was looking down the hill. She’d gone very still, except for her thumb working at the packing tape.
++033 Akane kept looking down the hill like she hadn’t heard. She was picking at the packing tape with her thumb.
+ 034 Dave|How many people take that path?
+ @court Akane neutral
+ 035 Akane|On a weeknight? Two hundred. Why? Are you going to be funny about it?
+@@ -80,7 +80,7 @@
+ @court Akane shy
+ 062 Akane|And this isn’t me being grateful. The box is heavy. That’s all this is.
+ @court Will happy
+-043 Will had the other end of the box now. He was treating it like a fourth-and-goal.
++043 Will already had the other end of the box. He was calling out football plays.
+ 044 [quiet] Will|Pleasantly uneventful, huh?
+ 045 [quiet] Dave|I’m still expecting that sandwich.
+ 046 [adventure] Will|So. You want me to hang on to that receipt?
+diff -ru a/src/story/04.txt b/src/story/04.txt
+--- a/src/story/04.txt	2026-12-30 23:52:51.603083770 -0600
++++ b/src/story/04.txt	2026-12-30 23:52:51.604608864 -0600
+@@ -1,21 +1,21 @@
+ @club -
+ 002 After registration I followed the sound of Will losing an argument to a second-floor clubroom. The melon box was open on the table. Inside were five thousand small paper crowns.
+ @club Emiko talking
+-003 A girl in yellow was fitting one over his ears. I knew the laugh from the board. Third place.
++003 A girl in yellow was fitting one over his ears. She was the one laughing with her eyes shut on the board, in third place.
+ @club Emiko skeptical
+ 004 Emiko|There. Now, Your Majesty, explain to me again how a person can discover a place where people already live.
+ @club Will shy
+ 005 Will|We do it all the time. We’re kind of known for it.
+ @club Emiko happy
+ 006 Emiko|Ha! Oh, I’m going to enjoy you! I’m keeping this one! Does he belong to anybody?
+-007 I checked the door to make sure I had the right room. Number 204, spring pageant committee. Somebody had added “and assorted refugees” in pencil.
++007 I checked the number on the door twice. It said 204, spring pageant committee, and under that somebody had written “and assorted refugees” in pencil.
+ @club Emiko talking
+ 008 Emiko|You must be the other American! Emiko Tanaka, International Studies, third place, don’t tell me if it’s changed! I’m giving a practice tour of the city museum on Saturday, and he’s going to be my difficult tourist! He’s a natural!
+-009 Dave|He’s done some professional work in that field.
++009 Dave|He’s been practicing his whole life.
+ @club Hikari skeptical
+ 012 Hikari|It will be a difficult tour. You are going to the wrong museum.
+ @club Hikari neutral
+-013 A woman in glasses reached between them for a pair of scissors. I knew the severe blue jacket from the board. Second place.
++013 A woman in glasses reached between them for a pair of scissors. It was Hikari Yoshida, second place, in the same blue jacket as her picture.
+ @club Hikari talking
+ 014 Hikari|That is the brochure for the maritime museum. The city museum has a special exhibition on municipal drains.
+ @club Emiko shy
+@@ -28,12 +28,12 @@
+ 020 Hikari|You still want me there? After the last one?
+ @club Emiko happy
+ 061 Emiko|Of course I do! It was only nineteen corrections! In the newspaper! Under my name!
+-095 She was beaming. She held it a second too long, the way you hold a door for somebody who turns out not to be coming.
++095 She was still smiling. She kept it up a little longer than you would if you meant it.
+ @club Hikari neutral
+ 021 Hikari|Send me the time. I will see whether I can clear my schedule of other people’s mistakes.
+ @club Emiko skeptical
+ 068 Emiko|And you! What kind of tourist are you?
+-069 She’d turned the brochure on me like a flashlight.
++069 She was pointing the brochure at me.
+ ?tourist
+ +lost The kind who gets lost.
+ +footnotes The kind who reads every sign.
+@@ -46,7 +46,7 @@
+ 072 [footnotes] Dave|The kind who reads every sign. Including the one about the fire exit.
+ @club Hikari shy
+ 073 [footnotes] Hikari|There is usually a mistake in that one.
+-074 [footnotes] It was the first time she’d looked at me over the glasses instead of through them. I felt like I’d been moved to a better shelf.
++074 [footnotes] She looked up at me for the first time since I’d come in. I think I’d said something right.
+ @club Will happy
+ 075 [bench] Dave|The kind who finds the bench.
+ 076 [bench] Will|He rates ’em. Out of ten. It’s like traveling with a judge.
+@@ -55,21 +55,21 @@
+ @club Will shy
+ 023 Will|Dave. DAVE. Is that her number?
+ @club Hikari shy
+-062 A little pink crept up over the rims of her glasses. I became extremely interested in the paper.
++062 Hikari’s face went pink. I looked at the paper so I wouldn’t have to look at her.
+ @club Hikari thinking
+ 024 Hikari|It is the number of the bus. You will want the stop after the bridge.
+ @club Hikari determined
+ 063 Hikari|And do not let him off when he sees the boats. I can already tell.
+ @club Hikari skeptical
+-025 I tried to laugh it off and breathed in at the wrong moment. By the time I got out into the hall I was coughing so hard I could see little flecks of light.
++025 I laughed, and it went down the wrong way. By the time I got out into the hall I was coughing so hard I had to hold on to the wall.
+ @court -
+-027 Somebody put a cold can of green tea against the inside of my wrist. I took it on instinct.
++027 Somebody put a cold can of green tea in my hand.
+ @court Yumi talking
+ 028 Yumi|Small sips, please. I’m off duty, and I’d so hate to have to restrain you.
+ 029 Dave|Thank you. I’ll get you another one.
+ @court Yumi shy
+ 030 Yumi|You can get the next round. Yumi Takahashi, Nursing. I’m the one on the board who looks like she’s about to sneeze.
+-031 I’d have known her anywhere. The girl under the flowering tree, perfectly at peace with the world.
++031 She was the one under the flowering tree. I hadn’t thought she was about to sneeze. I’d thought she looked really peaceful.
+ ?portrait
+ +profound I thought you were contemplating something profound.
+ +pretty You’re the first face I remembered.
+@@ -85,7 +85,7 @@
+ @court Yumi talking
+ 067 [trick] Yumi|I was doing long division. If you look closely, you can see where I lost the remainder.
+ @court Yumi neutral
+-034 We sat on the steps. Through the window above us I could hear Emiko laughing at something Hikari had said. I couldn’t hear Hikari laughing at all.
++034 We sat on the steps. The window was open above us, and I could hear Emiko laughing at something Hikari had said. I couldn’t hear Hikari laughing.
+ @court Yumi thinking
+ 035 Yumi|Akane says you’re going to help her. Has she been horrible to you yet?
+ 036 Dave|She said I couldn’t even be wrong correctly.
+@@ -104,17 +104,17 @@
+ @court Rina happy
+ 045 Rina|Let’s start there.
+ @court Rina thinking
+-046 She flattened a site plan against my knee and drew a brisk red circle beside the fountain. I knew the pearl earrings from the board.
++046 She flattened a map of the campus against my knee and drew a red circle next to the fountain. It took me a second, but she was the one in first place.
+ @court Rina neutral
+ 047 Rina|Rina Suzuki, Commerce. First place, but you knew that. I’m coordinating the stalls tomorrow. Tell little Akane I can get her out from behind the bicycle shed. She’d only have to say please.
+ 048 Dave|You’re winning. Why would you give her a better spot?
+ @court Rina skeptical
+ 049 Rina|Because beating a girl who’s behind a bicycle shed does nothing for me, darling. When I win, I’d like people to have had a good look at the alternative.
+-050 She clicked my pen shut and tucked it behind her ear. It had survived three semesters and a washing machine.
++050 She clicked my pen shut and tucked it behind her ear. I’d had that pen for three semesters.
+ @court Rina talking
+ 051 Rina|Find me by the fountain before five. Bring a pair of hands. They needn’t be good ones.
+ @club Akane neutral
+-053 Back upstairs, Akane had cleared a space on the table exactly the size of my notebook.
++053 Back upstairs, Akane had cleared off a spot at the table for me. She said it was for the box.
+ @club Akane skeptical
+ 097 Dave|Rina Suzuki says you can have a spot by the fountain if you say please.
+ @club Akane determined
+@@ -123,7 +123,7 @@
+ 100 Akane|I know it’s a better spot! That’s why I’m mad!
+ @club -
+ 079 There was a typed sheet of rules taped up beside the sink. Rule Four said all votes would be counted on paper, forever. Rule Six said a contestant could have a manager.
+-080 Rule Eleven said that until the crown was awarded she couldn’t be romantically involved with him, or with anybody else. Twenty votes off. Not per offense. Per report.
++080 Rule Eleven said that until the crown was awarded she couldn’t be romantically involved with him, or with anybody else. It cost twenty votes every time somebody reported it.
+ @club Akane skeptical
+ 081 Dave|Who checks up on Rule Eleven?
+ 082 Akane|Everybody. That’s what’s wrong with it.
+@@ -139,7 +139,7 @@
+ 055 Dave|Which one would you pick?
+ @club Akane determined
+ 056 Akane|I hired a manager. Manage.
+-057 I had sixty minutes, five perfectly reasonable plans and, as I discovered when I reached into my pocket, no pen.
++057 I had an hour and five places to be. I went to write that down, and Rina still had my pen.
+ ?task
+ +intro Rewrite the introduction with Akane.
+ +tea Listen in at Yumi’s tea club.
+diff -ru a/src/story/05.txt b/src/story/05.txt
+--- a/src/story/05.txt	2026-12-30 23:52:51.603097676 -0600
++++ b/src/story/05.txt	2026-12-30 23:52:51.604626918 -0600
+@@ -1,7 +1,7 @@
+ @club Akane neutral
+ 002 [intro] Dave|Can I borrow something to write with?
+ 003 [intro] Akane’s pencil case held two rubber bands, a train pass and a small screwdriver. We used the purple marker tied to the whiteboard.
+-004 [intro] Her introduction was six lines long. I read it twice, just in case I’d missed a verb the first time through.
++004 [intro] Her introduction was six lines long. I read it twice, and I still couldn’t have told you what it was about.
+ @club Akane skeptical
+ 005 [intro] Dave|“In pursuit of the realization of a more welcoming campus environment.” Do you actually talk like this?
+ @club Akane happy
+@@ -18,7 +18,7 @@
+ 012 [intro] Akane|About halfway down I put my foot in a ditch. I had to ride the train with one white sock and one brown one. Tell anybody that and they’ll never find you.
+ 013 [intro] Dave|I’m guessing the ditch didn’t make it into the letters.
+ @club Akane determined
+-015 [intro] She took the marker out of my hand and drew me the ditch. There was a little stick figure at the bottom with an impressively foul mouth.
++015 [intro] She took the marker out of my hand and drew me the ditch. There was a little stick figure at the bottom, swearing.
+ @club Akane thinking
+ 016 [intro] Akane|You know what really makes me mad? For a month after that I took the long way around. Twenty extra minutes. I’d sit on the train adding them up.
+ @club Akane determined
+@@ -42,7 +42,7 @@
+ @club Akane happy
+ 022 [intro] She wrote it in big purple letters. Below it she put the times, the path, and exactly who she planned to call the morning after the pageant.
+ @club Akane thinking
+-023 [intro] I suggested we include the stick figure. She considered it seriously, then drew a little crown on its head and tore it off for me to keep.
++023 [intro] I said we should put the stick figure in. She thought about it, then drew a little crown on its head and tore it off for me to keep.
+ @club Akane skeptical
+ 024 [intro] Akane|It’s a private edition. Show it to anybody and I’ll say you broke in.
+ @club Akane neutral
+@@ -50,11 +50,11 @@
+ @club -
+ 026 [intro] A student had stopped, one foot on the pedal of his bike, to read all the way to the bottom.
+ @tea Yumi neutral
+-028 [tea] Yumi gave me a tray and a very important position by the door. My duties included keeping it from sliding shut on a small electric fan.
++028 [tea] Yumi gave me a tray and put me by the door. I had to keep it from sliding shut on a small electric fan.
+ @tea Yumi talking
+ 029 [tea] Yumi|The latch is broken. If the fan goes over, pull the plug first. We’ve learned a lot this week.
+ @tea -
+-030 [tea] Six people sat around a low table. I’d expected a lecture on how to hold a bowl. Instead I got a heated discussion of the last local to Chiba.
++030 [tea] Six people sat around a low table. I’d thought somebody was going to show me how to hold the bowl, but they were all arguing about the last local train to Chiba.
+ 031 [tea] A student with a bicycle helmet in his lap put up his hand.
+ @tea Yumi thinking
+ 032 [tea] Student|If we start at seven, I can stay for twenty minutes. Is that rude?
+@@ -62,15 +62,15 @@
+ 033 [tea] Yumi|It’s twenty minutes more than I get to see you now, Ken. I’ll take it.
+ 034 [tea] She drew a line straight down the middle of her carefully inked schedule and wrote “come when you can” across both halves.
+ @tea Yumi surprised
+-035 [tea] When the talk turned to the pageant I leaned in a little too far. Three cups slid together with a noise like a very small car accident.
++035 [tea] When they started talking about the pageant I leaned in too far and knocked three cups into each other.
+ @tea Ken neutral
+ 036 [tea] Ken|Are you taking a poll back there?
+ @tea Yumi surprised
+-037 [tea] Dave|Apparently I’m conducting it with percussion. I’m helping Akane Ito. Do you know her?
++037 [tea] Dave|Kind of. I’m helping Akane Ito. Do you know her?
+ @tea Ken happy
+ 038 [tea] Ken|Library desk? She found my wallet. I didn’t realize she was running.
+ @tea Ken neutral
+-039 [tea] I showed him the flyer. He turned it over and checked the back, which was already more attention than I’d given it.
++039 [tea] I showed him the flyer. He read the front, and then he turned it over to see if there was anything on the back.
+ 040 [tea] Ken|Where do I vote if I get here after five?
+ @tea Yumi thinking
+ 041 [tea] I looked at Yumi. She reached under the table and brought out a blue envelope with a slot cut in the front.
+@@ -86,10 +86,10 @@
+ @tea Ken neutral
+ 048 [tea] Ken|You think she’d answer something about the library?
+ @tea Yumi neutral
+-050 [tea] Yumi poured me the last cup. We got nine whole minutes to sit by the fan. I could see why she wanted twenty.
++050 [tea] Yumi poured me the last cup, and we sat by the fan for nine minutes. I don’t think she’d sat down all day.
+ @tea Yumi thinking
+ 081 [tea] Yumi|I’ve got one opening on the evening shift. How attached are you to that spot by the door?
+-082 [tea] The fan rattled against my ankle. Apparently I’d passed the interview.
++082 [tea] I guess that had been a job interview.
+ ?shift
+ +fan I think the fan’s starting to trust me.
+ +company I’d come back for the company.
+@@ -107,15 +107,15 @@
+ 052 [booth] Rina was standing on the rim of the fountain holding one end of a very long tape measure. She tossed me the reel.
+ @court Rina talking
+ 053 [booth] Rina|Walk toward the bakery, darling. Stop when somebody yells at you.
+-054 [booth] I made it about nine yards before a man in a floury apron leaned out of a service door and gave me a vigorous opinion.
++054 [booth] I got about nine yards before a man in a floury apron leaned out of a door and yelled at me to get out of the way.
+ @court Rina happy
+ 055 [booth] Rina|Excellent. That’s the delivery lane. Now we know, and he’s cross with you instead of me.
+ 056 [booth] Dave|Does the university know you’re doing this?
+ @court Rina skeptical
+ 057 [booth] Rina|The university gave me a map from 1998. According to them we’re both in a pond.
+ @court Rina thinking
+-058 [booth] The space by the fountain belonged to the photography society. They needed shade for a screen. We needed foot traffic.
+-059 [booth] Behind the bicycle shed was a long, blank wall in perfect shade. There was also the small matter of getting eighty folding chairs over there.
++058 [booth] The space by the fountain belonged to the photography society. They wanted shade, so people could see their screen. We wanted people.
++059 [booth] Behind the bicycle shed there was a long blank wall that was in the shade all day. The only problem was getting eighty folding chairs over there.
+ 060 [booth] Dave|When you said a pair of hands, were you picturing a forklift?
+ @court Rina determined
+ 061 [booth] Rina|I’ve already got the rugby club. I need somebody to hold the other end of this and not have opinions.
+@@ -125,9 +125,9 @@
+ 063 [booth] At the end of the last row I found my pen clipped to the collar of her jacket. She followed my eyes down.
+ @court Rina shy
+ 064 [booth] Rina|Oh, dear. Have I been acquiring again?
+-065 [booth] Dave|I was hoping to negotiate a prisoner exchange.
++065 [booth] Dave|That’s my pen.
+ @court Rina neutral
+-066 [booth] She handed it back with a printed transfer form. Both societies had signed. I took a picture and sent it to Akane with a view of the spot from the bakery.
++066 [booth] She gave it back, along with a transfer form. Both societies had already signed it. I took a picture and sent it to Akane, with a view of the spot from the bakery.
+ @court -
+ 067 [booth] Akane|Fine. Take it. I didn’t say please, and you’re not to tell her I said thank you. Make sure I can see the clock from there.
+ @court Rina neutral
+@@ -135,7 +135,7 @@
+ 069 [booth] Dave|Perfect view. What do I owe you?
+ @court Rina talking
+ 071 [booth] Rina|One favor. Tomorrow morning. I get fifteen minutes of your time and you leave your phone in your bag.
+-089 [booth] Fifteen minutes was unusually precise.
++089 [booth] I couldn’t think what anybody would want me for that took exactly fifteen minutes.
+ ?favor
+ +shoes Should I wear shoes I can get chalk on?
+ +date Are you asking me on a date?
+@@ -151,7 +151,7 @@
+ 093 [limits] Rina|There goes my grand piano. Fine. Just you and me.
+ 074 [booth] I signed. By the time the bell rang we had a table by the fountain and two curious customers asking when Akane would be there.
+ @court Rina shy
+-075 [booth] Rina dusted a white handprint off my shoulder. It was nice having a mystery I could time to the minute.
++075 [booth] Rina dusted a white handprint off my shoulder and told me not to be late.
+ @court Emiko happy
+ 094 [walk] Emiko was waiting by the fountain with a closed umbrella held straight up over her head. There wasn’t a cloud in the sky.
+ @court Emiko talking
+@@ -187,11 +187,11 @@
+ @court Emiko surprised
+ 113 [tired] Dave|Don’t you ever get tired? Being that cheerful at people?
+ 114 [tired] Emiko|Nobody asks me that.
+-115 [tired] She put the umbrella up and stood under it for a minute in the perfect sunshine. There was room for two, so I stood under it too.
++115 [tired] She put the umbrella up and stood under it for a minute, even though it was sunny. There was room for two, so I stood under it too.
+ @court -
+ 116 [walk] By five o’clock I’d given away every flyer I had. A man I’d never seen before asked me what time the next tour was.
+ @club Hikari neutral
+-117 [paper] Akane went down to stand guard over the board. Hikari laid a page proof on the table and squared it against the edge. Between the lost bicycles and the weather there was a small white rectangle.
++117 [paper] Akane went down to guard the board. Hikari put a page of the paper on the table. Between the lost bicycles and the weather there was a small empty space.
+ @club Hikari talking
+ 118 [paper] Hikari|Two inches. Fifty words.
+ 119 [paper] Dave|What was in it before?
+@@ -205,17 +205,17 @@
+ 124 [paper] Hikari’s pencil stopped moving.
+ 125 [paper] Hikari|Write that one.
+ @club -
+-126 [paper] It came to forty-nine words. I called Akane and read them to her over the phone. There was a pause long enough to have its own page number.
++126 [paper] It came to forty-nine words. I called Akane and read them to her over the phone. She didn’t say anything for a while.
+ 127 [paper] Akane|You noticed that? ...That’s so creepy. Fine. Print it. Leave in the thumb.
+ @club Hikari neutral
+-128 [paper] That left us one word. Hikari gave it more thought than I’d given the other forty-nine.
++128 [paper] That left us one word. Hikari thought about it for a long time.
+ ?fiftieth
+ +lastword You choose it.
+ +poem What was wrong with the comma?
+ +weather Let the weather have it.
+ @club Hikari determined
+ 129 [lastword] Dave|You choose it.
+-130 [lastword] She wrote “still” in front of the last sentence. “Still, she put it back up.” It was a much better sentence. I felt like somebody had straightened my collar.
++130 [lastword] She wrote “still” in front of the last sentence. “Still, she put it back up.” It was a much better sentence.
+ @club Hikari shy
+ 131 [poem] Dave|What was wrong with the comma?
+ 132 [poem] Hikari|It was a love poem. The comma made him sound unsure.
+@@ -225,4 +225,4 @@
+ 135 [weather] Dave|Let the weather have it. All it’s got is “cloudy.”
+ 136 [weather] Hikari|“Cloudy, still.” I will allow it.
+ @club -
+-137 [paper] At two minutes to five she took the page down the hall at a dead run. She ran the way she did everything else, as though somebody had made an error.
++137 [paper] At two minutes to five she grabbed the page and ran it down the hall. She was a lot faster than I would have guessed.
+diff -ru a/src/story/06.txt b/src/story/06.txt
+--- a/src/story/06.txt	2026-12-30 23:52:51.603112945 -0600
++++ b/src/story/06.txt	2026-12-30 23:52:51.604646314 -0600
+@@ -46,28 +46,28 @@
+ 018 Dave|Did you figure out the bus?
+ 019 Will|Hikari’s gonna walk me to it. She said, “Like a dog.”
+ @evening -
+-020 He took two croquettes and left at a speed I usually associated with a fire drill.
++020 He took two croquettes and ran.
+ @evening Akane shy
+ 022 [apology] Akane|About what you said at the board. I appreciated the apology. People usually explain to me why I should’ve thought it was funny. I’m not going to say that twice, so I hope you were listening.
+ 023 [apology] Dave|I had a whole explanation ready. Luckily I couldn’t remember the word for fire extinguisher.
+ @evening Akane skeptical
+ 024 [honest] Akane|About that second opinion you offered. The photographer’s coming at nine. You can say it to his face. I already told him you would.
+-025 [honest] Dave|I stand by my professional assessment of the fire extinguisher.
++025 [honest] Dave|I’ll tell him. He could’ve at least moved the fire extinguisher.
+ @evening Akane talking
+ 038 [restart] Akane|I timed you after we started over. You went six hours without offending me. I was starting to get bored.
+ 039 [restart] Dave|Personal best. Do I get a certificate?
+ @evening Akane happy
+-026 She laughed. It was a quick, surprised sound, like she’d just caught herself doing something against the rules.
++026 She laughed, and then she looked annoyed about it.
+ @evening Akane talking
+ 027 Akane|Here. Tomorrow’s schedule. I put everything you could possibly ruin in red. I had ink left over. That’s the only reason it’s neat.
+ @evening -
+ 028 I unfolded the sheet. Nine, photographs. Nine thirty, sound check. Ten, live campus interview with Akane Ito.
+-029 There was a red star beside the last item. I tilted the paper toward the window to make sure I was reading the small print correctly.
++029 The last one had a red star next to it. There was a name under it in small print, and I held it up to the window to make sure.
+ @evening Akane neutral
+ 030 Dave|“Host … Dave”?
+ @evening Akane talking
+ 032 Akane|You said you wanted to tell two hundred people. So tell them. How’s your microphone technique?
+-040 I’d held a microphone once, at my cousin’s wedding. The video was still a sensitive subject.
++040 I’d held a microphone once, at my cousin’s wedding. We don’t watch the video.
+ ?mic
+ +rehearse Can we practice before we go live?
+ +first You pick the first question.
+@@ -81,5 +81,5 @@
+ @evening Akane happy
+ 045 [feedback] Dave|Do you count karaoke? I’ve cleared a room in under a minute.
+ 046 [feedback] Akane|Perfect. We’ll have you sing if we ever need the building evacuated.
+-047 Somewhere out there, the man who’d told her we were very reasonably priced was eating both croquettes.
++047 Will had gotten me into this, and he was off somewhere eating both croquettes.
+ 033 I opened my green notebook to Things I Can Do By Myself. Under “work the shower,” in very small letters, I wrote “find a new best friend.”
+diff -ru a/src/story/07.txt b/src/story/07.txt
+--- a/src/story/07.txt	2026-12-30 23:52:51.603126320 -0600
++++ b/src/story/07.txt	2026-12-30 23:52:51.604662876 -0600
+@@ -1,5 +1,5 @@
+ @court -
+-002 I slept about four hours that night. The other four I spent hosting a flawless live interview on my ceiling.
++002 I slept about four hours that night. The rest of the time I lay there doing the interview in my head. I was great in my head.
+ 003 By five to eight I was crossing campus with the schedule in my pocket, folded so the red star faced in.
+ @court Rina neutral
+ 004 [booth] Rina was on the bench facing the fountain with a paper bag in her lap. She checked the clock tower, then me.
+@@ -10,7 +10,7 @@
+ 007 [booth] Rina|It does. I’d just like to watch.
+ 008 [booth] She waited until I’d buckled the strap before she let the fifteen minutes start.
+ @court Rina thinking
+-009 [shoes] She took in my green corduroy jacket, the one with the suede elbows. I’d paid nine dollars for it and it had never once let me down.
++009 [shoes] She looked at my green corduroy jacket, the one with the suede elbows. I’d paid nine dollars for it.
+ 010 [shoes] Rina|So that’s what you like. Oh, darling. It looks like it knows how to play the banjo.
+ @court Rina skeptical
+ 011 [date] Dave|Just so I know. Is this the date, or the interview for the date?
+@@ -26,7 +26,7 @@
+ 018 [booth] I stopped with the roll halfway to my mouth.
+ @court Rina thinking
+ 019 [booth] Rina|Four people stopped me between the gate and this bench. One of them needed a van. But you’ve already got your table. I thought, there’s somebody with nothing left to ask me for.
+-020 [booth] It was a nice theory. I’d been about four seconds from asking her for an extension cord.
++020 [booth] It was a nice idea. I’d been about four seconds from asking her for an extension cord.
+ ?breakfast
+ +morning What would you do with a free morning?
+ +bread Then let’s just eat.
+@@ -38,14 +38,14 @@
+ 024 [morning] Rina|You don’t know until you get to the front. That’s the part I’d like.
+ @court Rina neutral
+ 025 [bread] Dave|Then let’s just eat.
+-026 [bread] We ate. A man came by hosing down the paving stones, and she lifted both feet to let the water go under without breaking off her inspection of the roll.
++026 [bread] We ate. A man came by hosing down the paving stones, and she lifted both feet to let the water go under and kept eating.
+ @court Rina shy
+ 027 [bread] Rina|You’re very good at this.
+ @court Rina surprised
+ 028 [cord] Dave|I have to be honest. I was about to ask you for an extension cord.
+ @court Rina happy
+ 029 [cord] Rina|Thank you for telling me. No.
+-030 [cord] It was the friendliest no I’d ever been given. We both seemed to enjoy it.
++030 [cord] She looked so happy about it that I didn’t mind.
+ @court Rina neutral
+ 031 [booth] At a quarter past she folded the bag into a neat square and stood up. I’d have sworn we had five minutes left.
+ @court Rina talking
+@@ -67,7 +67,7 @@
+ 040 [photo] Akane|Don’t let anybody clean that. If somebody comes at it with a sponge, sit on him.
+ 041 [find] I got as far as taking out my phone. Then I put it back. It was her line. She ought to get to walk up on this herself.
+ 042 [count] Eleven. I went down the frame twice to be sure, and copied every one of them onto the back of my schedule.
+-043 [count] It seemed like the least a person could do for a number.
++043 [count] I didn’t know what I was going to do with them. I just thought somebody should write them down.
+ @tea -
+ 044 [tea] The tea room door slid open at a touch. Somebody had fixed the broken latch by taking it off.
+ @tea Yumi happy
+@@ -113,13 +113,13 @@
+ 079 [walk] Dave|Couldn’t you just walk it?
+ @court Emiko skeptical
+ 080 [walk] Emiko|...Quietly?
+-081 [walk] She said it the way I’d have said “skydiving.”
++081 [walk] I don’t think she’d ever tried it.
+ @court Emiko happy
+ 082 [lead] Emiko|You’re my department. What does the department think?
+ 083 [drainpipe] Dave|He left his shoes at the bottom. Side by side.
+ 084 [drainpipe] Emiko|See? I leaned in! I know how it ends and I leaned in!
+ @court Emiko shy
+-085 [tired] She’d started to put the big smile on for me. Then she looked at me and left it off. It was a nice face without it.
++085 [tired] She’d started to put the big smile on for me, and then she didn’t bother. I liked her better without it.
+ @court Emiko neutral
+ 086 [walk] We stood at the near end of the ninety seconds and looked across.
+ ?gap
+@@ -128,7 +128,7 @@
+ +asking Ask them something.
+ @court Emiko surprised
+ 087 [hush] Dave|Let’s try it quietly.
+-088 [hush] We walked. You could hear the fountain, and then you couldn’t, and then very faintly there was something else. She made it to second sixty-one before she grabbed my sleeve.
++088 [hush] We walked. After a while you couldn’t hear the fountain anymore, and there was something else, way off. She made it sixty-one seconds before she grabbed my sleeve.
+ @court Emiko shy
+ 089 [hush] Emiko|There’s a train in it. Has that always been there?
+ @court Emiko determined
+@@ -144,7 +144,7 @@
+ @board Hikari neutral
+ 097 [paper] Hikari was at the information board with a stack of newspapers, still warm. She’d already folded mine open to page three.
+ @board Hikari shy
+-098 [lastword] “Still, she put it back up.” It looked different in print. It looked like somebody else had been careful with it.
++098 [lastword] “Still, she put it back up.” It was strange seeing it in the paper. It looked like somebody else had written it.
+ @board Hikari skeptical
+ 099 [poem] Hikari|I called the poet. He can have his comma. He cried, which I thought was excessive.
+ @board Hikari happy
+@@ -180,7 +180,7 @@
+ 065 [rehearse] At eight thirty Akane had two chairs facing each other in room 204. On the table between them, standing on end, was a stapler.
+ @club Akane talking
+ 066 [rehearse] Akane|That’s the microphone.
+-067 [rehearse] I leaned in. I said good morning, and I said my name, and then for a remarkably long time I didn’t say anything.
++067 [rehearse] I leaned in. I said good morning, and I said my name, and then I couldn’t think of one other thing to say.
+ 068 [rehearse] Dave|There it is. That’s the panic attack.
+ @club Akane thinking
+ 069 [rehearse] Akane|How long do they last? Roughly. I’ve got a schedule.
+diff -ru a/src/story/08.txt b/src/story/08.txt
+--- a/src/story/08.txt	2026-12-30 23:52:51.603143652 -0600
++++ b/src/story/08.txt	2026-12-30 23:52:51.604679747 -0600
+@@ -1,5 +1,5 @@
+ @board -
+-002 At nine o’clock there was a white bedsheet clipped across half the information board. It covered the map. I was beginning to take that personally.
++002 At nine o’clock there was a white bedsheet clipped over half the information board. It was the half with the map. I still hadn’t gotten to look at that map.
+ 003 The photographer wore a vest with eleven pockets and was going through them, one at a time, looking for a lens cap.
+ @board Akane neutral
+ 004 Akane stood in front of the sheet with her hands folded. She’d ironed the ribbon. I hadn’t known you could do that.
+@@ -12,7 +12,7 @@
+ @board Akane talking
+ 009 [apology] Photographer|Is he with you?
+ 010 [apology] Akane|He’s my manager. He’s already apologized. He gets a lot of practice.
+-011 [apology] The photographer looked like he’d have enjoyed knowing what for.
++011 [apology] The photographer looked like he wanted to ask what for.
+ @board Akane happy
+ 012 [restart] Photographer|And you are?
+ 013 [restart] Dave|Dave.
+@@ -28,7 +28,7 @@
+ 020 [photo] Dave|Is it?
+ 021 [photo] Akane|It is now.
+ @board Akane shy
+-022 [find] Akane|Somebody’s been writing under my picture. Did you see that? Don’t lie. You’ve got a face like a window.
++022 [find] Akane|Somebody’s been writing under my picture. Did you see that? Don’t lie. You’re terrible at it.
+ 023 [find] Dave|I thought you’d want to find it by yourself.
+ 024 [find] She looked at the wooden frame for a while, then at me. The photographer told her to hold that, and she stopped immediately.
+ @board Akane surprised
+@@ -43,9 +43,9 @@
+ @board Akane neutral
+ 027 Photographer|Chin down. Lovely. Now think of something pleasant.
+ @board Akane skeptical
+-028 Akane thought of something pleasant. You could see what it was costing her.
++028 Akane tried. It looked like it hurt.
+ @board Akane thinking
+-029 He turned the camera around to show us. Six small Akanes, all very nice, all with their chins at precisely the same angle.
++029 He turned the camera around to show us. There were six of them. She looked nice in every one, and she looked exactly the same in every one.
+ 030 Photographer|Which one?
+ 031 He was asking me.
+ ?picture
+@@ -66,5 +66,5 @@
+ 039 Akane|They’re good pictures. She looks very well rested. I’d like to slap her.
+ @board Akane talking
+ 040 Akane|I’d just like one that looks like me on purpose.
+-041 The photographer checked his watch, then sat down on his camera case with the air of a man who’d been told that before.
++041 The photographer looked at his watch and sat down on his camera case.
+ 042 Photographer|I’ve got until ten.
+diff -ru a/src/story/09.txt b/src/story/09.txt
+--- a/src/story/09.txt	2026-12-30 23:52:51.603154733 -0600
++++ b/src/story/09.txt	2026-12-30 23:52:51.604702961 -0600
+@@ -7,7 +7,7 @@
+ @board Producer skeptical
+ 006 Producer|I put my hand up. You put yours up, where she can see it. She holds still, the train goes, you put it down.
+ @board -
+-007 I put my hand up. I put it down. It was the first part of the job I’d felt qualified for.
++007 I put my hand up. I put it down. That part I could do.
+ 008 [booth] I wrote TRAIN across the top of my schedule. It was good to have my own pen back.
+ 009 [intro] I felt in my pocket for something to write with. Rina still had my pen. The producer lent me a pencil with somebody’s teeth marks in it, and I wrote TRAIN across the top of my schedule.
+ 010 [tea] I’d have written that down, but as far as I knew my pen was still behind Rina’s ear. I borrowed a pencil off the table and put TRAIN across the top of my schedule.
+@@ -37,14 +37,14 @@
+ @board Akane thinking
+ 024 [label] Akane held the paper up against the sun and read what was underneath. It took her a while. She put it away in her cardigan pocket and drank the tea.
+ @board Yumi shy
+-025 [invite] Yumi came across the paving stones at nine thirty-four, carrying the thermos in front of her like a lit candle.
++025 [invite] Yumi came across the paving stones at nine thirty-four, holding the thermos in both hands.
+ 026 [invite] Yumi|It’s only tea. If I were up to something, you’d already be asleep.
+ @board Akane surprised
+ 027 [invite] Akane|Don’t you have your own table to run? Over there? Away from me?
+ @board Yumi talking
+ 028 [invite] Yumi|I left a sign on it. “Come when you can.”
+ @board Akane shy
+-029 [invite] Akane looked at the thermos, and then she moved her bag off the other chair. It was my chair. I went and took a great interest in the loudspeaker.
++029 [invite] Akane looked at the thermos, and then she moved her bag off the other chair. It was my chair. I went and stood by the loudspeaker.
+ @board Producer neutral
+ 030 [tea] Producer|The first audience question goes to a Ken.
+ @board Akane surprised
+@@ -81,12 +81,12 @@
+ 048 I knew that face. Until then I’d only ever seen it in front of a fire extinguisher.
+ 049 Akane|Dave. Please get off the power cord.
+ 050 I looked down. I was standing on it with both feet.
+-051 Something clicked. It wasn’t the plug. The photographer lowered his camera.
++051 I heard a click. The photographer had taken a picture.
+ @board Akane surprised
+ 052 Nobody said anything for a second. Then Akane made a noise like a kettle, and put her forehead down on the table, and her shoulders started to shake.
+ @board Akane happy
+ 053 Akane|Let me see it. Let me see it! Dave, move your giant head!
+-054 It was the same picture. Same eyebrows, same mouth. Only this time one corner of it had already started to give.
++054 It was the same picture. Same eyebrows, same mouth. Only this time you could see she was about to laugh.
+ 055 Photographer|I did say. Her spirit.
+ @board Akane determined
+ 056 Akane|That one. That’s the one I want.
+diff -ru a/src/story/10.txt b/src/story/10.txt
+--- a/src/story/10.txt	2026-12-30 23:52:51.603170773 -0600
++++ b/src/story/10.txt	2026-12-30 23:52:51.604719472 -0600
+@@ -1,5 +1,5 @@
+ @board Akane neutral
+-002 At ten the tower clock struck, the red light came on, and every word I’d ever learned in either language got up and quietly left the room.
++002 At ten the clock struck, the red light came on, and I forgot how to talk in both languages.
+ 003 I’d said I wanted to tell two hundred people. There were about forty. Forty was plenty.
+ 004 [rehearse] I looked at the microphone and thought as hard as I could about a stapler.
+ @board Akane talking
+@@ -19,19 +19,19 @@
+ @board Akane determined
+ 016 Akane|The lights on the station path go off at eight. The last class gets out at nine. I’ve written six letters about that hour.
+ 017 She didn’t raise her voice. In the back, people had stopped shuffling their feet so they could hear the numbers.
+-018 I had a follow-up question. I looked at it, and I looked at her, and I turned the page over.
++018 I had another question ready. I didn’t ask it. She was doing fine without me.
+ @board Akane thinking
+ 019 [intro] She turned her wrist up on the table. She didn’t need to read it. I think she just wanted to know it was there.
+ @board Akane determined
+ 020 [intro] Akane|For a while I took the long way around instead. I used to sit on the train and add it up. I want my twenty minutes back.
+-021 [intro] She left out the ditch. I kept a perfectly straight face on its behalf.
++021 [intro] She left out the ditch. I didn’t say anything about it either.
+ @board Akane shy
+ 022 [count] Dave|There are twelve people’s numbers written on the board behind us. I’d recommend reading them.
+ 023 [count] Akane|One of them is mine. It’s the neat one.
+ @board -
+ 024 The producer pointed at the microphone on the stand out front. Audience.
+ @board Ken neutral
+-025 [tea] Ken stepped up to it with his bicycle helmet on. He’d folded his question so many times it opened like a road map.
++025 [tea] Ken stepped up to it with his bicycle helmet on. He’d folded his question up so small that it took him a while to get it open.
+ 026 [tea] Ken|You found my wallet once. That’s not the question. The question is, why does the library desk stay open later than the lights?
+ @board Akane happy
+ 027 [tea] Akane|The green one. With the ferry ticket.
+@@ -92,7 +92,7 @@
+ 050 Akane|I’m supposed to say I don’t care about winning.
+ 051 The producer’s hand went up. A second later I heard it, way down at the bottom of the hill.
+ 052 I put my hand up. Akane saw it and stopped.
+-053 It wasn’t a long train. She sat there with her chin lifted, looking down toward the sound of it, and the wind got hold of the end of her ribbon. Nobody so much as coughed.
++053 It wasn’t a long train. She sat there with her chin up, looking down the hill toward the sound, and the wind got hold of the end of her ribbon. Nobody said anything.
+ 054 [rehearse] Her hand was lying flat on the table, right beside mine. It didn’t tap.
+ 055 I remember thinking it was the best eight seconds of the whole broadcast.
+ 056 I put my hand down.
+@@ -105,7 +105,7 @@
+ 060 Akane|And if somebody else wins, I’ll be at her door the next morning with my letters. I’ll make copies.
+ @board Akane neutral
+ 061 Dave|That was Akane Ito. Vote for anybody you like. She’d like it to be her.
+-062 The red light went off. I looked down at my hands. They were just lying there, like anybody’s hands.
++062 The red light went off. My hands were shaking. I hadn’t noticed until then.
+ @board Akane happy
+ 063 Akane|You weren’t terrible.
+ 064 Dave|I hardly said anything.
+diff -ru a/src/story/11.txt b/src/story/11.txt
+--- a/src/story/11.txt	2026-12-30 23:52:51.603182646 -0600
++++ b/src/story/11.txt	2026-12-30 23:52:51.604735211 -0600
+@@ -2,7 +2,7 @@
+ 002 Will|That was INCREDIBLE! That was the Super Bowl! And you just stood there!
+ 003 Dave|Thanks. I worked on it. How was the map shop?
+ @board Will thinking
+-004 Will looked at the cardboard tube as if it might want to answer for him.
++004 Will looked down at the cardboard tube.
+ 005 Will|I’ll tell you when I’ve figured out what happened.
+ @board Will shy
+ 006 [quiet] He dug around in his hoodie and came up with a sandwich in plastic wrap. White bread. Somebody had cut the crusts off.
+@@ -26,7 +26,7 @@
+ @board Emiko happy
+ 063 Emiko|“Good”! She said “good”! Two years of my tours and I’ve never gotten a “good”! I got “audible” once!
+ @board Hikari talking
+-051 They both seemed to be waiting for me to say something. That didn’t usually happen with Will standing right there.
++051 They were both looking at me. Usually when Will’s around, people look at Will.
+ ?visitors
+ +saturday Room for a second tourist on Saturday?
+ +corrections Can I see the note?
+@@ -37,7 +37,7 @@
+ 053 [saturday] Emiko|I’ll get you your own crown. If anybody asks, it’s educational.
+ @board Will happy
+ 054 [saturday] Will|HELL yes! Dave, you’re gonna love these drains!
+-055 [saturday] He was already grinning at me like I’d won something.
++055 [saturday] Will gave me a big thumbs up behind her back. He thinks nobody can see him when he does that.
+ @board Hikari surprised
+ 056 [corrections] Dave|Can I see the note?
+ @board Hikari shy
+@@ -55,10 +55,10 @@
+ 014 She was on the campus feed. Four hundred people had watched it already.
+ @board Will thinking
+ 017 He held the phone where we could both see. It was eight seconds long.
+-018 “I don’t care about winning,” said Akane, very small and very clear. Then she lifted her chin and looked off down the hill, and the wind took her ribbon. Then it started over.
++018 “I don’t care about winning,” Akane said on the phone. Then she lifted her chin and looked off down the hill, and the wind blew her ribbon around. Then it started over.
+ @board Will skeptical
+ 019 Will|That’s not how it went. They cut the front off. I was standing right there!
+-020 It was a beautiful shot. That was the awful part. Whoever took it had only trimmed off the front.
++020 It was a really nice shot, too. They’d just cut off the first part of the sentence.
+ 021 Down in the corner there was a hand. It went up, palm out, and she went quiet. I watched it go up three times before I recognized the sleeve.
+ @board Will neutral
+ 022 They liked her, mostly. “Finally, somebody with some class.” There were a lot of flowers after that one.
+@@ -85,9 +85,9 @@
+ 032 [correct] I got my own phone out and wrote four sentences without stopping. They were good. I was starting on the fifth when I remembered who gets to read everything before it goes up.
+ 033 [correct] I put my thumb on the delete key and held it there until they were gone.
+ @board -
+-034 I carried Will’s phone across the paving stones in both hands, like something that might spill.
++034 I took Will’s phone over to her. I walked pretty slowly.
+ @board Akane happy
+-035 She was laughing at something one of them had said. I’d have paid a lot of money to let her finish.
++035 She was laughing at something one of them had said. I almost turned around.
+ 036 Dave|Akane. There’s something you should see. It isn’t what you said.
+ @board Akane neutral
+ 037 She watched it. She watched it again. The third time through, her thumb found the corner of the phone case and started working at it.
+@@ -102,4 +102,4 @@
+ 043 Akane|Nobody answers this until I know what I want to say.
+ 044 Dave|Okay.
+ @board -
+-045 I took out the schedule to see what we were supposed to do next. Nine. Nine thirty. Ten, with a red star beside it. Below that it was just paper.
++045 I took out the schedule to see what we were supposed to do next. Nine. Nine thirty. Ten, with a red star beside it. There wasn’t anything after that.
+diff -ru a/src/story/12.txt b/src/story/12.txt
+--- a/src/story/12.txt	2026-12-30 23:52:51.603195770 -0600
++++ b/src/story/12.txt	2026-12-30 23:52:51.604797709 -0600
+@@ -3,7 +3,7 @@
+ 003 Dave|The producer had a rule about trains. Her hand goes up, my hand goes up, you stop. That’s the quiet part.
+ @board Akane thinking
+ 004 Akane|I thought you needed a minute. I was being nice. That’s what I get.
+-005 I’d been told exactly what to do when the train came. It hadn’t crossed my mind to ask what it would look like without the train.
++005 I’d been told exactly what to do when a train came. It never occurred to me to tell her.
+ ?signal
+ +myhand That was my hand. I’m sorry.
+ +orders I was only following the rule.
+@@ -14,7 +14,7 @@
+ @board Akane skeptical
+ 008 [orders] Dave|I was only following the rule.
+ 009 [orders] Akane|So was I.
+-010 [orders] I’d have given a lot to be told off in more words than that.
++010 [orders] I’d have felt better if she’d yelled.
+ @board Akane thinking
+ 011 [whatnow] Dave|What do you want me to do?
+ 012 [whatnow] Akane|I don’t know yet. Stand there. Don’t hover.
+@@ -33,9 +33,9 @@
+ 020 [correct] Akane|What was the fifth one going to be?
+ 021 [correct] Dave|“Ask Akane.”
+ @board Akane shy
+-022 [stay] Akane|Emiko says you told her you had to get back to me. Don’t say things like that in front of Emiko. It’s like telling a siren.
++022 [stay] Akane|Emiko says you told her you had to get back to me. Don’t say things like that in front of Emiko. She’ll put it on the tour.
+ 023 [stay] Dave|I did have to.
+-024 [stay] She nodded as if I’d confirmed the time of a train.
++024 [stay] She didn’t have anything to say to that. That doesn’t happen a lot.
+ @board Akane neutral
+ 025 [photo] Akane|Send me that picture again. The one with all the numbers on it. I want something better to look at than you.
+ @board Will determined
+@@ -58,7 +58,7 @@
+ @board Akane happy
+ 038 [story] Akane|There’s a drawing. It’s of you. It’s very unkind. I saved it.
+ @board Akane neutral
+-039 A girl with a tennis racket stopped in front of the table. I’d never seen her before, but she was smiling at Akane as if they’d been in a play together.
++039 A girl with a tennis racket stopped in front of the table. I’d never seen her before, but she was smiling at Akane like they were old friends.
+ 040 Student|I saw your video. I just think it’s so great that you don’t care.
+ @board Akane surprised
+ 041 Akane had “thank you” about halfway out. I watched her catch it.
+@@ -66,7 +66,7 @@
+ 042 Akane|What if I did?
+ 043 Student|Did what?
+ 044 Akane|Care.
+-045 The girl laughed as though that was more of the same thing. Then she went over to the ballot box, and wrote something down, and put it in.
++045 The girl laughed like that was a joke. Then she went over to the ballot box, wrote something down and put it in.
+ @board Akane skeptical
+ 046 Akane|I think she just voted for me.
+ 047 Dave|She voted for somebody.
+diff -ru a/src/story/13.txt b/src/story/13.txt
+--- a/src/story/13.txt	2026-12-30 23:52:51.603207923 -0600
++++ b/src/story/13.txt	2026-12-30 23:52:51.604825270 -0600
+@@ -70,15 +70,15 @@
+ 041 Hikari|There is also a comma missing in Rule Eleven. As it is typed, we are only forbidden to be involved with the crown.
+ @club Yumi neutral
+ 042 Yumi|Would the committee like some tea? I made it myself. You’d have to trust me.
+-043 The chair looked at the four of them, and at the clock, and at a stack of blank forms that suddenly didn’t seem very tall.
++043 The chair looked at the four of them, and then she looked at how many blank forms she had left.
+ @club Chair neutral
+ 044 Chair|One warning, Contestant Five. And a note that the rule will be discussed.
+ @club Akane surprised
+ 045 Akane|I didn’t ask you to do that. Any of you.
+ @club Rina skeptical
+ 046 Rina|We didn’t do it for you, darling. That rule could land on any of us. He’s been seen with every one of us.
+-047 It got quiet. I could hear them all doing the same arithmetic. They looked at each other first, and nobody was smiling. Then, one at a time, five contestants turned and looked at me.
++047 It got quiet. I think they were all working it out at the same time. They looked at each other first, and nobody was smiling. Then all five of them looked at me.
+ @club Akane skeptical
+ 049 Akane|I leave you alone for one hour.
+ @club -
+-048 From the back of the hall, Will gave me a big thumbs up. I took a great interest in the typewriter.
++048 From the back of the hall, Will gave me a big thumbs up. It didn’t help.
+diff -ru a/src/story/14.txt b/src/story/14.txt
+--- a/src/story/14.txt	2026-12-30 23:52:51.603220166 -0600
++++ b/src/story/14.txt	2026-12-30 23:52:51.604842222 -0600
+@@ -5,7 +5,7 @@
+ 004 Akane|She’s so calm. She doesn’t want anything. I’d probably vote for her myself.
+ 005 Dave|I wouldn’t know what to put on her flyer.
+ @court Akane skeptical
+-006 Akane|I’ve had six letters answered by people who were very nice to me and hadn’t read them. Now it’s four hundred people. It’s like being buried in pillows.
++006 Akane|I’ve had six letters answered by people who were very nice to me and hadn’t read them. Now it’s four hundred people being nice to me, and they weren’t listening either.
+ @court Akane talking
+ 007 [honest] Akane|You’re the blunt one. You were rude enough at the board. What would you say to them?
+ 008 [honest] Dave|The same thing you said. You had it right the first time.
+@@ -13,7 +13,7 @@
+ 009 She rolled her rice ball wrapper into a tube, looked down the tube at the clock tower, and unrolled it again.
+ @court Akane determined
+ 010 Akane|I’m not going to explain it. I’m going to say it again. All of it, today, before the board closes.
+-011 She looked at me. Management was being consulted.
++011 She looked at me like I was supposed to say something. I kept forgetting I was the manager.
+ ?answer
+ +tape Let’s find the recording.
+ +aloud Say it out loud, right where you said it.
+@@ -39,10 +39,10 @@
+ @board -
+ 023 At ten to five the photographer came across the grass holding her new picture flat between two pieces of cardboard, like a pizza.
+ @board Akane shy
+-024 Same eyebrows. Same mouth. From six feet away you could tell that somebody was in trouble, and that she already liked them anyway.
+-025 I felt my ears get warm. I decided that it was the sun.
++024 Same eyebrows, same mouth. She was yelling at somebody, but you could tell she liked them.
++025 I was the one she’d been yelling at. My ears got warm.
+ @board Akane neutral
+-026 She pushed the thumbtack through the corner with the flat of her thumb. The fire extinguisher went into her bag, between two library books.
++026 She pushed the thumbtack through the corner with the flat of her thumb. The old picture, with the fire extinguisher, went into her bag between two library books.
+ 027 Dave|You’re keeping that?
+ @board Akane talking
+ 028 Akane|It’s a very good picture of a cord. Don’t touch my bag.
+@@ -64,7 +64,7 @@
+ @board Akane surprised
+ 040 The train was gone by the time she got to “please.” Everybody heard that one just fine.
+ @board Akane shy
+-041 Somebody started to laugh, and then a lot of people did, and it wasn’t the kind I’d heard the day before. I counted nine phones in the air. I wished them luck with the scissors.
++041 Somebody started to laugh, and then a lot of people did, and it wasn’t mean this time. I counted nine phones in the air. I figured they couldn’t all cut off the front.
+ @board Akane neutral
+ 042 Student|So you do care.
+ 043 Akane|A lot. Keep up.
+diff -ru a/src/story/15.txt b/src/story/15.txt
+--- a/src/story/15.txt	2026-12-30 23:52:51.603232369 -0600
++++ b/src/story/15.txt	2026-12-30 23:52:51.604858874 -0600
+@@ -1,5 +1,5 @@
+ @evening -
+-002 At six o’clock Will did his drumroll. He’d been practicing. It was no better, but there was more of it.
++002 At six o’clock Will did his drumroll. He’d been practicing. It wasn’t any better, but it was longer.
+ 003 !board
+ @evening Akane neutral
+ 004 Akane|I’m exactly where I was yesterday. All that yelling, and I’m exactly where I was.
+@@ -16,7 +16,7 @@
+ @evening Will determined
+ 011 Will|It’s got me. I’m the chaperone. I bought a whistle.
+ @evening Akane happy
+-012 Akane laughed before she could stop herself. She glared at both of us, as if we’d picked her pocket, and went off to her shift. Will looked at the whistle with new respect.
++012 Akane laughed, and then she glared at both of us and went off to her shift. Will was very pleased with the whistle.
+ @evening -
+ 013 Then my phone buzzed. It buzzed five times in a row.
+ 014 Akane wanted to know if I’d stolen her marker or just died with it. Yumi said there was tea left, and that she’d remember who came. Rina was asking what I’d charge to be a witness. Emiko had sent a drawing of a man with no hands and nine exclamation points. Hikari had sent one sentence, corrected.
+@@ -35,7 +35,7 @@
+ @evening Yumi shy
+ 021 [toyumi] Dave|“Save me a cup. I have to bring Will. He’s got a whistle.”
+ 022 [toyumi] Yumi|“He can sit by the door. It’s so much quieter on the other side of the room.”
+-023 [toyumi] I read that a second time to see whether it said what I thought it said. It was very hard to tell with Yumi. I think that was the point.
++023 [toyumi] I read that one twice. I couldn’t tell if she was flirting with me or just wanted Will out of the way.
+ @evening Rina thinking
+ 024 [torina] Dave|“No charge. I didn’t even say anything.”
+ 025 [torina] Rina|“I noticed. People usually do, darling. At length.”
+@@ -43,7 +43,7 @@
+ @evening Emiko happy
+ 027 [toemiko] Dave|“You left out my hands.”
+ 028 [toemiko] Emiko|“You had them in your pockets! I only draw what I can document!”
+-029 [toemiko] She’d made me a little taller than I am. I decided not to mention it to the historian.
++029 [toemiko] She’d made me a little taller than I am. I didn’t point it out.
+ @evening Hikari shy
+ 030 [tohikari] “No contestant shall be involved, with anybody, until the crown is awarded.”
+ 031 [tohikari] Dave|“What did you change?”
+diff -ru a/src/story/16.txt b/src/story/16.txt
+--- a/src/story/16.txt	2026-12-30 23:52:51.603242889 -0600
++++ b/src/story/16.txt	2026-12-30 23:52:51.604874994 -0600
+@@ -1,5 +1,5 @@
+ @court -
+-002 On Saturday at nine I was at the bus stop with a sandwich, a hat and an open mind. Nobody else was there but the schedule.
++002 On Saturday at nine I was at the bus stop with a sandwich and a hat. Nobody else was.
+ @court Will happy
+ 003 Will|You made it! I told everybody you would! Then I told ’em I’d ask you!
+ 004 [clock] Dave|You’re an hour late.
+@@ -16,13 +16,13 @@
+ @court Will shy
+ 036 Hikari told me later she’d never seen anybody lose to a man who was giving in.
+ @court Emiko happy
+-013 Emiko came around the corner under the umbrella. Behind her were six strangers, a family with a stroller, and Hikari, who was carrying a clipboard like a shield.
++013 Emiko came around the corner under the umbrella. Behind her were six strangers, a family with a stroller, and Hikari, who’d brought a clipboard.
+ 014 Emiko|Good morning, everybody! Today we’ll be visiting the DRAINS!
+-015 Nobody left. I put that down to the umbrella.
++015 Nobody left. I was kind of surprised.
+ @court Emiko talking
+ 037 Emiko|And that’s Hikari! She’s here to write down everything I get wrong! Everybody wave at the clipboard!
+ @court Hikari neutral
+-038 Everybody waved. Hikari looked as if she’d have liked to correct the wave.
++038 Everybody waved. Hikari wrote something down.
+ @court Emiko talking
+ 016 [saturday] Emiko|Your Majesty! And your other Majesty!
+ 017 [saturday] She put a paper crown on my head. It was one of the good ones. She’d written “Tourist, second class” on the inside, where only I would know.
+diff -ru a/src/story/17.txt b/src/story/17.txt
+--- a/src/story/17.txt	2026-12-30 23:52:51.603253308 -0600
++++ b/src/story/17.txt	2026-12-30 23:52:51.604891104 -0600
+@@ -21,7 +21,7 @@
+ 011 [invent] Emiko|Ward survey, 1794, page thirty! I’ve got a photocopy! Would you like to hold it?
+ 012 [invent] He held it for the rest of the tour. She caught my eye over his shoulder, and I thought about how close I’d come to telling her to make something up.
+ @court Emiko talking
+-013 The museum was a low brick building with a very large manhole cover over the door. The woman at the desk stood up when she saw us. I had the impression she hadn’t had fourteen of anything in a long time.
++013 The museum was a low brick building with a very large manhole cover over the door. The woman at the desk stood up when she saw us. I don’t think they got a lot of groups.
+ 014 Curator|You’re all here on purpose?
+ @court Emiko happy
+ 015 Emiko|All of us!
+@@ -42,7 +42,7 @@
+ @court Emiko skeptical
+ 024 Emiko|Your Majesty, WHICH cowboy?
+ @court Will happy
+-026 He wouldn’t embarrass him by name. A little boy in the stroller laughed so hard he got the hiccups. By the end of the hall the whole group was asking about the cowboy, and Emiko was answering as him.
++026 Will wouldn’t say. He didn’t want to embarrass the guy. A little boy in the stroller laughed so hard he got the hiccups. By the end of the hall the whole group was asking about the cowboy, and Emiko was answering as him.
+ @court -
+ 027 There was one long room at the end with nothing in it but a map of the city, floor to ceiling, with all the buried water drawn in blue. For once Emiko didn’t have a story ready. Hikari didn’t have a correction.
+ 028 I ended up standing between the two of them, looking at it.
+@@ -55,7 +55,7 @@
+ 030 [whytours] Emiko|We moved eight times before I was twelve. Every time, I was the new girl who didn’t know where anything was.
+ @court Emiko talking
+ 031 [whytours] Emiko|So I’d learn it. All of it, in a week. And then somebody would ask me the way, and I’d live there.
+-032 [whytours] She’d said it lightly. I noticed she’d put the umbrella down to say it.
++032 [whytours] She said it like it was nothing. But she’d put the umbrella down.
+ @court -
+ 033 [whyfix] Dave|Do you ever just leave a mistake in?
+ @court Hikari thinking
+diff -ru a/src/story/18.txt b/src/story/18.txt
+--- a/src/story/18.txt	2026-12-30 23:52:51.603265421 -0600
++++ b/src/story/18.txt	2026-12-30 23:52:51.604911773 -0600
+@@ -6,7 +6,7 @@
+ 006 Dave|Akane’s been writing to the university about that path for a year. And it isn’t the university’s.
+ @court Will thinking
+ 008 Six letters. They’d all been answered very politely, and not one of the answers had said “wrong address.”
+-009 I could have called her right then. I had the phone in my hand. Then I thought about how many people had told Akane things this week that they’d found out about her.
++009 I could have called her right then. I had the phone in my hand. But people had been springing things on her all week, and I wanted to do it right.
+ ?tellher
+ +callnow Call her now.
+ +bringmap Bring her the map.
+@@ -26,7 +26,7 @@
+ @court Akane surprised
+ 017 [drawit] Akane|“Library. Now. Bring whoever knows. Run.”
+ @evening Akane surprised
+-018 By the time we got back she had closed up the desk. The curator told her about Culvert Eleven. She told it beautifully.
++018 By the time we got back she had closed up the desk. The curator told her all about Culvert Eleven. It took a while. I don’t think she gets asked very often.
+ 019 Akane put her finger on the top of the hill and ran it all the way down the blue line without lifting it.
+ 020 Akane|I fell into a canal.
+ @evening Akane thinking
+diff -ru a/src/story/19.txt b/src/story/19.txt
+--- a/src/story/19.txt	2026-12-30 23:52:51.603276181 -0600
++++ b/src/story/19.txt	2026-12-30 23:52:51.604934085 -0600
+@@ -30,7 +30,7 @@
+ @club Rina determined
+ 035 Rina|You could have brought slides.
+ @club -
+-036 Nobody moved. The radiator said something and thought better of it.
++036 Nobody said anything. Will had the whistle in his hand, and I think he was considering it.
+ @club Yumi happy
+ 037 Yumi|While we’re all being honest. Somebody taped a sign to my tea room. “Reserved, Suzuki, Champagne Lounge.” I took it down. I’ve saved the tape, in case Rina would like it back on something.
+ @club Rina skeptical
+@@ -45,10 +45,10 @@
+ 042 Hikari|They were errors.
+ @club Emiko happy
+ 043 Emiko|Ha ha! No, that’s great! That’s so great!
+-044 I’d known her a week, and I could already tell when one of those exclamation points was holding something up.
++044 I’d known her a week, and I could already tell she was upset. She gets louder.
+ @club Chair skeptical
+ 045 Chair|Are you all finished?
+-046 Five women said no. It was the only thing they’d agreed on all morning.
++046 All five of them said no.
+ ~
+ @club Chair neutral
+ 013 Chair|The petition is approved. The champagne is not.
+@@ -57,7 +57,7 @@
+ 016 [exact] Dave|It was a good question.
+ @club Chair shy
+ 017 [exact] Chair|Most people tidy them up.
+-018 [exact] She looked pleased about it. Then she looked annoyed at having looked pleased.
++018 [exact] She looked pleased about it, and then she went back to looking annoyed.
+ @club Chair neutral
+ 019 As she packed up I noticed her hands. There was ink all over her first two fingers. It seemed like a lot of ink for somebody who typed.
+ @club Akane happy
+diff -ru a/src/story/20.txt b/src/story/20.txt
+--- a/src/story/20.txt	2026-12-30 23:52:51.603288134 -0600
++++ b/src/story/20.txt	2026-12-30 23:52:51.604955525 -0600
+@@ -12,7 +12,7 @@
+ 008 [tea] Rina|It leaks. I’ve ruined two blouses. I kept thinking, he must really like this pen.
+ @court Rina shy
+ 009 [walk] Rina|I believe this belongs to you, darling.
+-010 [walk] It was my pen. It had been gone so long I’d started to speak of it in the past tense.
++010 [walk] It was my pen. It had been gone so long I’d bought another one.
+ @court Rina talking
+ 011 [walk] Rina|I signed three contracts with it. It’s had a much better week than either of us.
+ @court Rina shy
+@@ -20,7 +20,7 @@
+ 013 [paper] It was my pen. I’d gotten so used to Hikari’s pencil that I looked at it for a second before I knew what it was.
+ @court Rina talking
+ 014 [paper] Rina|I heard you were seeing a pencil. I thought I’d better act.
+-015 [booth] Rina|I’m not here to borrow your pen. I’d like that noted.
++015 [booth] Rina|I’m not here to borrow your pen, darling. For once.
+ 016 [booth] Dave|It misses you.
+ @court Rina happy
+ 017 [booth] Rina|I’m sure it does.
+diff -ru a/src/story/21.txt b/src/story/21.txt
+--- a/src/story/21.txt	2026-12-30 23:52:51.603298503 -0600
++++ b/src/story/21.txt	2026-12-30 23:52:51.604976625 -0600
+@@ -22,7 +22,7 @@
+ @court Yumi happy
+ 047 Yumi|I could arrange that.
+ @court -
+-011 They’d stopped looking at me. They’d stopped looking at each other, too. They were all looking at different trees. It had gotten so quiet I could hear Will not saying anything.
++011 They’d stopped looking at me, and they weren’t looking at each other either. It got really quiet. Even Will wasn’t saying anything.
+ 012 Whoever I helped tomorrow would be who I worked with at the festival. Nobody had said so. Everybody knew it.
+ ?partner
+ +withakane Rule lines with Akane.
+@@ -33,7 +33,7 @@
+ ~
+ 013 [withakane] Dave|I like soup.
+ @evening Akane neutral
+-014 [withakane] She’d overstated the soup. But we did rule four hundred lines, and around two hundred and fifty we got into a rhythm, where I’d finish one and she’d already have the paper moved.
++014 [withakane] The soup was bad. But we did rule four hundred lines, and around two hundred and fifty we got a rhythm going, where I’d finish one and she’d already have the paper moved.
+ @evening Akane thinking
+ 015 [withakane] Akane|I do this kind of thing by myself so I’ll know it was done right. You’re the first person I haven’t sent home.
+ 016 [withakane] Dave|Is it done right?
+@@ -66,7 +66,7 @@
+ @evening Emiko shy
+ 032 [withemiko] Emiko|Is it too much? People tell me it’s a bit much. They say it in a nice voice.
+ 033 [withemiko] Dave|I’d follow it.
+-034 [withemiko] She had yellow paint on her nose, and she left it there all night. I think she thought I hadn’t noticed, and I think I’d made it too obvious that I had.
++034 [withemiko] She had yellow paint on her nose all night. I never told her. I kept looking at it, though, so I think she knew.
+ @court -
+ 035 [withhikari] Dave|I’ll read. You follow.
+ @evening Hikari neutral
+diff -ru a/src/story/22.txt b/src/story/22.txt
+--- a/src/story/22.txt	2026-12-30 23:52:51.603311748 -0600
++++ b/src/story/22.txt	2026-12-30 23:52:51.604999828 -0600
+@@ -1,5 +1,5 @@
+ @festival -
+-002 Our cherry trees were a late variety, and they were very stubborn about it. When the lanterns went up on Friday there were still petals coming down in the soup.
++002 The cherry trees on our hill bloom late. When the lanterns went up on Friday there were still petals coming down in the soup.
+ @festival Akane determined
+ 003 Akane’s stall was a table, a stack of paper, nine pens on strings, and the terrible picture in a frame.
+ 004 [booth] The baker signed first. Under “time you walk” he put “4 a.m.” Akane had saved him the top line.
+@@ -9,16 +9,16 @@
+ 007 [withakane] Akane|That’s one. Three hundred and ninety-nine to go. Stand up straight. You represent me.
+ @festival Yumi happy
+ 008 [withyumi] Yumi|You’re with me. Apron’s on the hook. If anybody faints, step over them. I’ll get to it.
+-009 [withyumi] She’d put me on tea. I’d carried those cushions, so I knew every one of them personally, and I stood there hoping people would sit on them nicely.
++009 [withyumi] She’d put me on tea. I’d carried a lot of those cushions up the stairs, so I kept checking how people were sitting on them.
+ @festival Rina happy
+ 010 [withrina] Rina|Walk with me, darling. Look at people’s feet.
+ 011 [withrina] I looked. Hundreds of feet went right by the bakery, over the cable, around the fountain. Not one of them tripped. She’d taped down all nine of mine.
+ @festival Emiko happy
+ 012 [withemiko] Emiko|They’re following it, Dave! They’re following the SIGN!
+-013 [withemiko] They were. They’d come under nine feet of yellow paint, look up, and laugh, and then they’d come over to find out where they were.
++013 [withemiko] They were. People would walk under nine feet of yellow paint, look up and laugh, and then they’d come over and ask her where they were.
+ @festival Hikari neutral
+ 014 [withhikari] Hikari|Page forty-one. Watch.
+-015 [withhikari] A man stopped under a lantern to read the fire marshal’s notice. Halfway down, he started to smile and didn’t seem to know why. I’d never been so proud of anything I hadn’t changed a word of.
++015 [withhikari] A man stopped under a lantern to read the fire marshal’s notice. Halfway down he started smiling. I don’t know if he could hear the Texan or not.
+ @festival -
+ 016 [credit] Akane came across the grass to the tea stall with Yumi’s thermos. She’d washed it, and filled it.
+ @festival Akane shy
+@@ -68,7 +68,7 @@
+ @festival Yumi talking
+ 040 [tea] Yumi|Dave, there’s a place by the door. I’ve been keeping it for you. I had to be quite unpleasant to a man. But I think Ken needs it.
+ 041 [tea] Dave|He can have it. I know the fan.
+-042 [tea] Ken sat down in my spot. The fan turned and looked at me over his shoulder.
++042 [tea] Ken sat down in my spot. He said thank you to the fan.
+ @festival Yumi shy
+ 043 [toyumi] Yumi|There’s a quiet side behind the screen. I kept it empty for an hour. Then a baby needed it.
+ 044 [toyumi] Dave|How’s the baby?
+diff -ru a/src/story/23.txt b/src/story/23.txt
+--- a/src/story/23.txt	2026-12-30 23:52:51.603324372 -0600
++++ b/src/story/23.txt	2026-12-30 23:52:51.605024745 -0600
+@@ -9,7 +9,7 @@
+ 007 [withakane] Dave|Is it?
+ @festival Akane happy
+ 008 [withakane] Akane|I read the rules twice. There’s nothing in there about being bad at it. Which I’m not. You can stop nodding.
+-009 [withakane] She got sauce on her cardigan and looked at it as though it had asked for a permit. Then she let me have the end of her squid. I understood that this was not a small thing.
++009 [withakane] She got sauce on her cardigan and swore at it. Then she let me have the end of her squid. I don’t think she does that for a lot of people.
+ @tea Yumi neutral
+ 010 [withyumi] She sat down on an overturned crate behind the stall. She’d made lunch for eleven volunteers. She hadn’t made any for herself.
+ 011 [withyumi] I’d bought two bowls of noodles, on the theory that somebody would turn out to need one.
+@@ -18,7 +18,7 @@
+ 013 [withyumi] Dave|It’s got your name on it. I had him write it on the lid.
+ @tea Yumi thinking
+ 014 [withyumi] Yumi|I keep trying to think who I should give it to.
+-015 [withyumi] She ate it. All of it. She ate like somebody getting away with something. When a boy put his head around the curtain to ask her where the napkins were, she looked at him over the rim of the bowl and pointed.
++015 [withyumi] She ate all of it. A boy put his head around the curtain to ask her where the napkins were, and she kept eating and pointed.
+ @tea Yumi happy
+ 016 [withyumi] Yumi|I’ve never pointed before. That was marvelous.
+ @festival Rina skeptical
+@@ -35,7 +35,7 @@
+ 024 [withemiko] We ran. She named everything we went past. The octopus man, the mask lady, the drum that was older than the building. By the soy sauce corn she’d slowed down to a walk.
+ @festival Emiko thinking
+ 025 [withemiko] Emiko|I always do the talking so I never eat anything. Is it good?
+-026 [withemiko] I gave her the corn. She shut her eyes, and for the first time since I’d met her there wasn’t one word coming out of her.
++026 [withemiko] I gave her the corn. She shut her eyes and didn’t say a word until it was gone.
+ @festival Emiko shy
+ 027 [withemiko] Emiko|I’ve told people about this corn for two years. I said it was “a local favorite.”
+ 028 [withemiko] Dave|And?
+diff -ru a/src/story/24.txt b/src/story/24.txt
+--- a/src/story/24.txt	2026-12-30 23:52:51.603336995 -0600
++++ b/src/story/24.txt	2026-12-30 23:52:51.605049762 -0600
+@@ -1,5 +1,5 @@
+ @festival Emiko happy
+-002 Emiko took a tour out every hour on the hour. By three o’clock the tours had tours.
++002 Emiko took a tour out every hour on the hour. By three o’clock people were lining up for the one after next.
+ 003 [asking] She’d hung a string of cards along the edge of the station path. “How do you get home?” There were sixty of them by afternoon, turning in the wind. People read them on their way by, and then took a pen.
+ @festival Emiko talking
+ 004 [walk] Emiko|And for the last stop, I hand you over to an expert! Dave, tell them the dark part!
+@@ -26,7 +26,7 @@
+ 016 She signed, and hit an invisible ball in the direction of the fountain.
+ @festival Will happy
+ 017 [backseat] Will|Dave! I found the OTHER MITTEN!
+-018 [backseat] I’d never seen anybody so happy about anything. An hour later he’d found the kid.
++018 [backseat] He was so happy about it that people clapped. An hour later he’d found the kid.
+ @festival Rina thinking
+ 019 They lit the lanterns at six. Every one of the women had a crowd around her by then. I found I kept looking over the tops of people’s heads.
+ ?lookfor
+@@ -39,7 +39,7 @@
+ @festival Akane happy
+ 021 [lookakane] Akane|There you are! Hold this end! What are you smiling at? Hold it!
+ @festival Rina thinking
+-022 [lookyumi] She was behind the counter with three people talking to her at once, and she was listening to all of them. She saw me looking and lifted one finger off a teacup. It was about the smallest wave I’ve ever been given.
++022 [lookyumi] She was behind the counter with three people talking to her at once, and she was listening to all of them. She saw me looking and waved with one finger, because she was holding a teacup.
+ @festival Yumi shy
+ 023 [lookyumi] Yumi|You looked thirsty.
+ @festival Rina thinking
+@@ -47,11 +47,11 @@
+ @festival Rina happy
+ 025 [lookrina] Rina|What? I was listening.
+ @festival Rina thinking
+-026 [lookemiko] I couldn’t see her, but I could see the umbrella. It was going up and down over the crowd like it was looking for somebody too. Then it stopped, and pointed.
++026 [lookemiko] I couldn’t see her, but I could see the umbrella going up and down over the crowd. Then it stopped, and pointed.
+ @festival Emiko surprised
+ 027 [lookemiko] Emiko|There! Found him!
+ @festival Rina thinking
+-028 [lookhikari] She was reading, standing up, in the middle of the loudest hundred square feet in Japan. She turned the page, looked straight at me, and turned the page back.
++028 [lookhikari] She was standing in the middle of all that noise, reading. She turned the page, looked up at me, and turned the page back.
+ @festival Hikari shy
+ 029 [lookhikari] Hikari|I had lost my place.
+ @festival -
+diff -ru a/src/story/25.txt b/src/story/25.txt
+--- a/src/story/25.txt	2026-12-30 23:52:51.603350010 -0600
++++ b/src/story/25.txt	2026-12-30 23:52:51.605069349 -0600
+@@ -1,12 +1,12 @@
+ @night -
+-002 By nine the lanterns were out and most of the crowd had gone down the hill. It turned out that a festival is about one part festival and four parts folding tables.
++002 By nine the lanterns were out and most of the crowd had gone down the hill. That left us with the folding tables. There were a lot of folding tables.
+ @night Will happy
+ 003 Will|I’ve got the chairs. Go on. Go help who you’re helping.
+ @night Akane talking
+ 006 At the top of the path Akane was sorting people into a line. The lamps had gone off at eight, like always. There were twenty-six of them going down, and every one had a phone out.
+ 007 Akane|Nobody by themselves! If you’re fast, slow down! If you’re slow, you’re in front! If you’re drunk, you’re with me, and you’ll regret it!
+-008 [intro] The boy with the good headlight rolled out in front, as slow as a parade.
+-009 From where I stood it looked like a string of lights had gotten up and started walking home on its own.
++008 [intro] The boy with the good headlight went out in front, really slowly.
++009 From the top you couldn’t see the people. You could just see all the phones going down the hill.
+ @night Rina happy
+ 010 [shoes] Rina|I’d know that dreadful jacket anywhere. I saw it from the far side of the festival and I thought, well, somebody’s enjoying himself.
+ 011 [shoes] Dave|It’s the elbows.
+@@ -16,7 +16,7 @@
+ 013 [bread] Rina|There’s one melon roll left.
+ 014 [bread] We split it and stacked the last of the stall frames without saying anything. When it was done she looked around at all that empty grass.
+ @night Rina shy
+-015 [bread] Rina|That was the best hour of my week. Don’t tell the week.
++015 [bread] Rina|That was the best hour of my week, darling, and it was chores.
+ @night Rina talking
+ 016 [booth] Rina|I’m closing the bakery lane by myself, darling. I’m not asking. There isn’t any favor in it. I just thought I’d say so out loud and see what happened.
+ 017 [booth] Dave|I’ll walk over with you.
+diff -ru a/src/story/26.txt b/src/story/26.txt
+--- a/src/story/26.txt	2026-12-30 23:52:51.603360670 -0600
++++ b/src/story/26.txt	2026-12-30 23:52:51.605091290 -0600
+@@ -7,12 +7,12 @@
+ @festival Akane skeptical
+ 005 Akane|I’m a woman who does tables. Hold this. With your hand, Suzuki.
+ @festival Yumi happy
+-006 She got it with the little screwdriver out of her pencil case. The leg went in with a bang, and they all sat down on the ground at once, as if it had been holding them up.
++006 She got it with the little screwdriver out of her pencil case. The leg went in with a bang, and they all just sat down on the ground.
+ @festival Emiko happy
+ 007 Emiko|I’m so tired I can’t feel my face! Is it still doing it?
+ @festival Hikari neutral
+ 008 Hikari|It has stopped. It looks very nice.
+-009 Somebody had half a bag of roasted chestnuts. It went around. Nobody was in first place or fifth. There were just ten sore feet in a row, and a gap between Emiko’s and Hikari’s about as wide as a newspaper.
++009 Somebody had half a bag of roasted chestnuts. It went around. Nobody was talking about who was in first. They’d all taken their shoes off. Emiko and Hikari had left a gap between them.
+ @festival Rina neutral
+ 015 Rina|I had somebody find it, you know. Your proposal. For the lamps.
+ @festival Akane skeptical
+@@ -24,7 +24,7 @@
+ @festival Rina shy
+ 019 Rina|No, darling. I don’t know how to do those. I’m having somebody look into it.
+ @festival Akane neutral
+-020 Akane peeled a chestnut. She looked at it for some time. Then she held it out sideways, without turning her head, and Rina took it. I’ve seen treaties with less in them.
++020 Akane peeled a chestnut and looked at it for a while. Then she held it out sideways, without turning her head, and Rina took it.
+ @festival Yumi thinking
+ 010 Yumi|You know, my aunt asked me which one of us was the mean one.
+ @festival Rina skeptical
+diff -ru a/src/story/27.txt b/src/story/27.txt
+--- a/src/story/27.txt	2026-12-30 23:52:51.603371891 -0600
++++ b/src/story/27.txt	2026-12-30 23:52:51.605112550 -0600
+@@ -22,7 +22,7 @@
+ 012 [nearly] Dave|You’re so close now.
+ @evening Akane neutral
+ 013 [nearly] Akane|Yes. That’s what everybody says.
+-014 [nearly] It was the correct thing to say. I could tell because it landed exactly like a brochure.
++014 [nearly] It was what you’re supposed to say. She went back to sorting.
+ @evening Akane thinking
+ 015 [withakane] At ten we walked down the hill. I had the phone out, and she had the stapler. She said it was for protection. I asked from what. She said, “You.”
+ @tea Yumi neutral
+@@ -87,7 +87,7 @@
+ +showme Give me the tenth tour. The short one.
+ +cheerup Come on. Where’s that smile?
+ 047 [turnoff] Dave|You can stop being glad now. I’ll stay.
+-048 [turnoff] She let her whole face go. It was like watching somebody put down two suitcases.
++048 [turnoff] She stopped smiling. I hadn’t noticed how much work it was until she quit.
+ @court Emiko neutral
+ 049 [turnoff] Emiko|My feet hurt. I didn’t like the man in the hat. I’m hungry.
+ 050 [turnoff] Dave|Go on.
+@@ -98,10 +98,10 @@
+ 053 [showme] She thought about it. Then she pointed the umbrella at the spot on the rim right next to her.
+ 054 [showme] Emiko|This is where I sat down. End of tour.
+ 055 [cheerup] Dave|Come on. Where’s that smile?
+-056 [cheerup] It came right up, like a light in a refrigerator. I was sorry the minute I saw it.
++056 [cheerup] It came right back, the big one. I was sorry I’d asked.
+ 057 [withemiko] She fell asleep on the bus with paint still on her wrist. When her stop came, she thanked the driver, the bus and me, in that order.
+ @evening Hikari neutral
+-058 [withhikari] She was taking down the leftover programs. There were two hundred and six. She squared each stack with her palms like she was tucking it in.
++058 [withhikari] She was packing up the leftover programs. There were two hundred and six. She straightened every stack before she put it in the box.
+ @evening Hikari thinking
+ 059 [withhikari] Hikari|Nobody noticed page nineteen.
+ 060 [withhikari] Dave|What’s on page nineteen?
+diff -ru a/src/story/28.txt b/src/story/28.txt
+--- a/src/story/28.txt	2026-12-30 23:52:51.603383843 -0600
++++ b/src/story/28.txt	2026-12-30 23:52:51.605134070 -0600
+@@ -19,9 +19,9 @@
+ 011 Hikari sat down at the end, opened a book, and looked at the clock.
+ 012 Hikari|I assumed everybody would be here by now. You are all late.
+ @evening Hikari thinking
+-031 Emiko took the chair farthest from hers. I’d never seen Emiko choose a chair before. She usually just landed.
++031 Emiko took the chair farthest from hers. Usually she just sat wherever.
+ @evening Will happy
+-013 I looked at Will. He was counting chairs with tremendous satisfaction.
++013 I looked at Will. He was counting chairs, and he looked very pleased.
+ 014 Will|In the grand scheme of things, Dave, two is a very small number.
+ @evening Akane talking
+ 015 Akane|What’s he failing?
+diff -ru a/src/story/29.txt b/src/story/29.txt
+--- a/src/story/29.txt	2026-12-30 23:52:51.603393892 -0600
++++ b/src/story/29.txt	2026-12-30 23:52:51.605152375 -0600
+@@ -41,11 +41,11 @@
+ @evening Rina shy
+ 026 [askback] Dave|I’d rather know how you all are.
+ @evening Akane skeptical
+-027 [askback] Akane|That’s not an answer. That’s a tray you’re hiding behind. Coward.
++027 [askback] Akane|That’s not an answer. You just changed the subject. Coward.
+ @evening Yumi happy
+-028 [askback] Yumi|It is, though. I taught him that.
++028 [askback] Yumi|I do that. I think he got it from me.
+ @evening Will happy
+-029 Then the cake was gone and it was time to pack up. There was some difficulty about who I’d be walking down with. Everybody had remembered that she was going my way.
++029 Then the cake was gone and it was time to pack up, and all five of them turned out to be going my way.
+ ?walkdown
+ +thrakane Akane has the desk to lock.
+ +thryumi Yumi has an early shift.
+@@ -56,7 +56,7 @@
+ @evening Akane shy
+ 031 [thrakane] Akane|You can tell me if it’s too many. You’d be wrong, but you can tell me.
+ @evening Will happy
+-032 [thryumi] I carried the thermos. She walked with her eyes half closed and one hand on my sleeve, the way you’d hold a banister.
++032 [thryumi] I carried the thermos. She walked with her eyes half closed, holding on to my sleeve.
+ @evening Yumi shy
+ 033 [thryumi] Yumi|I’m only resting my eyes. Tell me about the curbs.
+ @evening Rina happy
+@@ -64,7 +64,7 @@
+ 035 [thrrina] She insisted on taking one side of it. It weighed about two pounds.
+ @evening Emiko happy
+ 036 [thremiko] Emiko|If we go left at the bakery, we’ll be completely lost by ten!
+-037 [thremiko] We were. It was a very good left.
++037 [thremiko] We were. I didn’t mind.
+ @evening Hikari shy
+ 038 [thrhikari] Hikari|They are not heavy. I brought extra.
+ 039 [thrhikari] It took me half the hill to work out what she’d said.
+diff -ru a/src/story/31.txt b/src/story/31.txt
+--- a/src/story/31.txt	2026-12-30 23:52:51.603415343 -0600
++++ b/src/story/31.txt	2026-12-30 23:52:51.605197900 -0600
+@@ -19,11 +19,11 @@
+ 010 [darkakane&intro] Akane|Yes, well. You’re the only one. Don’t get a big head about it.
+ @night Akane talking
+ 011 [darkakane&find] Akane|Give me that flashlight.
+-012 [darkakane&find] She walked me over to the board and lit up the bottom of the frame. She read me all of them out loud, one after another, like names. There were fifty-one now.
++012 [darkakane&find] She walked me over to the board and lit up the bottom of the frame. She read me all of them out loud, one after another. There were fifty-one now.
+ @night Akane shy
+ 013 [darkakane&find] Akane|You left it for me to find. I never said thank you. That was it, just now. You missed it.
+ @night Akane neutral
+-014 [darkakane] At the top she stopped to get her breath and turned around. Without any lights on the hill you could see an unreasonable number of stars.
++014 [darkakane] At the top she stopped to get her breath and turned around. With all the lights out there were a lot more stars than usual.
+ @night Akane thinking
+ 015 [darkakane] Akane|I hate that it’s pretty.
+ ?hill
+@@ -73,7 +73,7 @@
+ @dark Hikari neutral
+ 040 [teasehorse] Hikari|I also read train schedules. You may forget both.
+ @dark Hikari shy
+-041 [darkhikari] The lights came back at ten to eleven, all at once, and we were sitting a good deal closer together than I’d remembered. She found something to correct in 1974.
++041 [darkhikari] The lights came back at ten to eleven, all at once, and we were sitting a lot closer together than when we’d started. She picked up 1974 and found something to correct in it.
+ 042 [darkhikari] Out in the hall there was a photograph I’d never noticed. A lot of men in hats around a brass plate at the top of the station path. Hikari read me the caption. “Culvert Eleven, opened for the public good.”
+ @dark Hikari surprised
+ 043 [darkhikari] Hikari|There is a plate. Akane has been locking her bicycle to it.
+diff -ru a/src/story/32.txt b/src/story/32.txt
+--- a/src/story/32.txt	2026-12-30 23:52:51.603426984 -0600
++++ b/src/story/32.txt	2026-12-30 23:52:51.605218098 -0600
+@@ -1,18 +1,18 @@
+ @court -
+-002 Midterms came and went. I got a B. It was comfortable and unremarkable and I’d worked very hard for it, and I carried it around all day looking for somebody to show.
++002 Midterms came and went. I got a B. I’d worked really hard for it, and I carried it around all day looking for somebody to show.
+ @court Will happy
+ 003 Will|I got a B too! We MATCH! Let’s go do something illegal!
+ 004 [quiet] Dave|I was thinking of an evening where nothing happens.
+ @court Will shy
+ 005 [quiet] Will|Oh. Right. Sure. You did order that, at the airport. You’ve been real patient about it.
+-006 [quiet] He took his hoodie and went out, and he closed the door quietly, which must have cost him something.
++006 [quiet] He took his hoodie and went out. He even closed the door quietly.
+ 007 [quiet] I had it for about an hour. A sandwich, a book, nothing. It was exactly what I’d come here for. I kept looking up to say something to somebody.
+ @court Will happy
+ 008 [adventure] Dave|I think we’re on our adventure, Will. I think it’s been going for a month.
+ @court Will shy
+ 009 [together] Will|I’d have flunked without you here. I’m saying it once.
+ @court Yumi neutral
+-010 Yumi was at the bottom of the steps with her bag over her shoulder. She had a night off. She said it the way you’d say you’d found a wallet.
++010 Yumi was at the bottom of the steps with her bag over her shoulder. She had a night off, and she didn’t seem to know what to do with it.
+ @court Yumi shy
+ 011 Yumi|I’m riding the last local out to Chiba and back. I want to see how long Ken’s trip really is. It’ll be extremely boring. I’d hate for you to be somewhere more exciting.
+ @court Rina neutral
+diff -ru a/src/story/33.txt b/src/story/33.txt
+--- a/src/story/33.txt	2026-12-30 23:52:51.603437785 -0600
++++ b/src/story/33.txt	2026-12-30 23:52:51.605239719 -0600
+@@ -44,9 +44,9 @@
+ 026 [rideyumi] Yumi|You’re harder. You look like somebody who got off at the wrong stop and decided not to mention it.
+ 027 [rideyumi] Dave|What gave it away?
+ 028 [rideyumi] Yumi|You haven’t asked me once what time we get back.
+-029 [rideyumi] She fell asleep somewhere around the eighth stop, straight up, with her hands folded, like the portrait. Two stops later her head came down on my shoulder. I sat still. I’ve never done anything so carefully in my life.
++029 [rideyumi] She fell asleep somewhere around the eighth stop, sitting straight up with her hands folded. Two stops later her head came down on my shoulder. I didn’t move.
+ @train -
+-030 [rideyumi] I missed our station by two stops. It wasn’t an accident.
++030 [rideyumi] I saw our station go by, and I let it. We went two stops too far.
+ @night Rina neutral
+ 031 [linerina] It was a long line. There were grandmothers in it, and a man with a parrot. Rina didn’t have her clipboard. She kept reaching for it.
+ @night Rina thinking
+@@ -74,11 +74,11 @@
+ 043 [buyone] Dave|You could buy a rabbit now.
+ @night Rina neutral
+ 044 [buyone] Rina|Yes. I could buy a rabbit.
+-045 [buyone] She said it as if I’d read it to her off a price tag.
++045 [buyone] She said it politely. I’d kind of missed the point.
+ @night Rina shy
+ 046 [linerina] The grandmother in front of us turned around and offered us each a candy. Rina reached for her purse, and I saw her stop.
+ 047 [linerina] Rina|Thank you.
+-048 [linerina] She unwrapped it. She held the wrapper as if there might be a form on the back.
++048 [linerina] She unwrapped it, and then she looked at both sides of the wrapper.
+ 049 [linerina] Dave|You’re doing fine.
+ @night Rina thinking
+ 050 [linerina] Rina|I had a birthday party when I was ten. Forty children. I found out later my father’s office had sent the invitations. To the clients.
+@@ -88,7 +88,7 @@
+ 053 [linerina] At a quarter to eleven we got to the front. It was a window with a very old man in it. He was sharpening kitchen scissors. That was the entire thing.
+ @night Rina happy
+ 054 [linerina] Rina|Dave. I don’t have any scissors!
+-055 [linerina] I’ve never seen anybody so happy. She bought a pair from the woman behind us, just so she’d have something to hand him.
++055 [linerina] She was thrilled. She bought a pair from the woman behind us, just so she’d have something to hand him.
+ @night -
+ 056 [linerina] I walked her all the way back around the corner. When we got to the end of where the line had been, we stopped, out of habit.
+ @evening Will happy
+diff -ru a/src/story/34.txt b/src/story/34.txt
+--- a/src/story/34.txt	2026-12-30 23:52:51.603450338 -0600
++++ b/src/story/34.txt	2026-12-30 23:52:51.605262041 -0600
+@@ -17,7 +17,7 @@
+ 010 [linerina] Yumi|You’ve got a blister.
+ @club Rina happy
+ 011 [linerina] Rina|I’ve got two!
+-012 [linerina] She put her foot right up on the committee’s table to show us. It was the proudest I’d seen her.
++012 [linerina] She put her foot right up on the committee’s table to show us. She was really proud of them.
+ @club Akane thinking
+ 013 Akane|I’ve lived here three years and I’ve never done anything like that. I go to work and I go to class and I write to people who don’t write back.
+ @club Hikari thinking
+@@ -33,7 +33,7 @@
+ @club Emiko skeptical
+ 021 Emiko|Oh. So when it’s you, it’s a choice.
+ @club Emiko neutral
+-022 There wasn’t an exclamation point anywhere in it. Rina put down her cup.
++022 She didn’t even say it loud. Rina put down her cup.
+ @club Emiko determined
+ 023 Emiko|Nineteen, and then eleven. People bring them on the tour, Hikari. A man read me number seven while I was still talking.
+ @club Hikari surprised
+@@ -47,7 +47,7 @@
+ @club Akane neutral
+ 028 Akane|Everybody who’s ever ruined my week believed that.
+ @club Hikari neutral
+-029 It was about the kindest voice I’d heard her use on anybody. Hikari turned her clipboard over, so the paper was face down.
++029 It was about the nicest I’d ever heard her be to anybody. Hikari turned her clipboard over, so the paper was face down.
+ ~
+ @club Will neutral
+ 017 Nobody knew what to do next, so Will taped a sheet of paper up by the sink, next to the rules. He wrote “Things Nobody’s Done” across the top and handed out pens.
+diff -ru a/src/story/35.txt b/src/story/35.txt
+--- a/src/story/35.txt	2026-12-30 23:52:51.603460848 -0600
++++ b/src/story/35.txt	2026-12-30 23:52:51.605280155 -0600
+@@ -15,7 +15,7 @@
+ 010 [schedule] Yumi|You read the whole timetable?
+ 011 [schedule] Dave|I skimmed Kyoto.
+ @tea Akane neutral
+-012 [fan] The fan started to smoke at half past seven. Three people jumped up. I went for the plug first, without even thinking, and Yumi looked at me across the room as if I’d recited a poem.
++012 [fan] The fan started to smoke at half past seven. Three people jumped up. I pulled the plug first, because that’s what she’d told me to do on the first day. Yumi saw me do it.
+ @tea Yumi shy
+ 013 [company] Yumi|I’ve put you on the schedule. I had to call it something. It says “company, 7 to 10.”
+ @tea Rina talking
+diff -ru a/src/story/36.txt b/src/story/36.txt
+--- a/src/story/36.txt	2026-12-30 23:52:51.603471328 -0600
++++ b/src/story/36.txt	2026-12-30 23:52:51.605298459 -0600
+@@ -4,7 +4,7 @@
+ 003 An old man had come in off the street. He’d seen the light. He drove the number eleven bus, and he said that in thirty years it was the first time he’d ever gotten off at our stop.
+ 004 Yumi|Would you like to sit by the window or by the fan?
+ 005 Driver|By whoever’s talking.
+-006 She put him by Emiko. It was the best piece of nursing I’d seen yet. He knew where every canal in the city had been, because he’d driven over all of them, and he could tell by the bump.
++006 She put him by Emiko, which was exactly right. He knew where every canal in the city had been, because he’d driven over all of them, and he could tell by the bump.
+ @tea Emiko surprised
+ 007 Emiko|There’s a bump?
+ 008 Driver|There’s a bump at the top of your hill. By the library. I always thought it was a root.
+@@ -17,7 +17,7 @@
+ 012 Hikari|I would put it in the two inches.
+ 013 Ken fell asleep at a quarter to nine, sitting up, with his helmet on. Somebody turned the radio down. After a while a nursing student I’d never seen before went and got a blanket, and put it over him, and nobody said a word.
+ @tea Hikari shy
+-019 At nine Hikari crossed the room with a page proof and held it out to Emiko at the full length of her arm, like somebody feeding a horse.
++019 At nine Hikari crossed the room with a page proof and held it out to Emiko at arm’s length.
+ @tea Emiko neutral
+ 020 “Correction,” it said. “This newspaper has listed thirty errors in the tours of Miss Emiko Tanaka. It neglected to mention that they are the best thing on this campus. The editor regrets the omission.”
+ @tea Emiko shy
+@@ -25,7 +25,7 @@
+ @tea Hikari shy
+ 022 Hikari|I checked it.
+ @tea Emiko happy
+-023 Emiko hugged her so hard that her glasses came off. The clipboard had been somewhere between them. It never really recovered.
++023 Emiko hugged her so hard that her glasses came off. The clipboard was in between them, and it got bent.
+ @tea Yumi shy
+ 014 Yumi was watching from the doorway with an empty tray. It was my old spot. I moved over.
+ 015 Yumi|I did that. I mean, I didn’t do that. She just got up and did it.
+diff -ru a/src/story/37.txt b/src/story/37.txt
+--- a/src/story/37.txt	2026-12-30 23:52:51.603481136 -0600
++++ b/src/story/37.txt	2026-12-30 23:52:51.605317775 -0600
+@@ -75,6 +75,6 @@
+ @tea Hikari neutral
+ 039 [surefine] Dave|I’m sure it’s great.
+ 040 [surefine] Hikari|You have not read it.
+-041 [surefine] There wasn’t much I could say to that. She was, as usual, correct.
++041 [surefine] I didn’t have anything to say to that.
+ @evening Will happy
+ 042 Will was asleep on the couch in his shoes. He’d left a note on the last croquette. “I didn’t eat this. I want you to know how close it was.”
+diff -ru a/src/story/38.txt b/src/story/38.txt
+--- a/src/story/38.txt	2026-12-30 23:52:51.603494892 -0600
++++ b/src/story/38.txt	2026-12-30 23:52:51.605337172 -0600
+@@ -27,7 +27,7 @@
+ 017 [bench] He took off his hat.
+ ~rivalry
+ @beach Akane determined
+-018 Then there was the watermelon. You blindfold somebody, spin them around, and hand them a stick, and everybody yells directions. The winner got to sit next to the grill. It seemed to me like a pretty fair picture of the whole semester.
++018 Then there was the watermelon. You blindfold somebody, spin them around, and hand them a stick, and everybody yells directions. The winner got to sit next to the grill.
+ 019 Akane|Left! Left! Your OTHER left! Are you doing this on purpose?
+ @beach Rina happy
+ 020 Rina|Straight ahead, darling! I’ve got two hundred yen on straight ahead!
+@@ -67,4 +67,4 @@
+ @beach Will determined
+ 036 Will|Well! Washington crossed the Delaware!
+ @beach -
+-037 He went in up to his knees. He made a sound I’d only ever heard from a teakettle. He went in the rest of the way because we were all watching.
++037 He went in up to his knees and screamed. Then he went in the rest of the way, because we were all watching.
+diff -ru a/src/story/39.txt b/src/story/39.txt
+--- a/src/story/39.txt	2026-12-30 23:52:51.603507285 -0600
++++ b/src/story/39.txt	2026-12-30 23:52:51.605361247 -0600
+@@ -55,7 +55,7 @@
+ @beach Rina neutral
+ 029 [gooddesk] Rina|No. That’s just what my father says.
+ @beach Emiko neutral
+-030 [shoreemiko] She’d sat down where the sand got hard, with the umbrella stuck in the ground next to her like a flag on the moon.
++030 [shoreemiko] She’d sat down where the sand got hard, with the umbrella stuck in the ground next to her.
+ @beach Emiko thinking
+ 031 [shoreemiko] Emiko|I don’t know anything about this beach! I didn’t look it up! It’s making me itch!
+ @beach Emiko shy
+@@ -76,13 +76,13 @@
+ 038 [digdrain] Dave|Let’s dig a canal.
+ @beach Emiko happy
+ 039 [digdrain] Emiko|With a culvert!
+-040 [digdrain] We dug for an hour. It was municipal in scope. When the water came down it and turned the corner, she grabbed me around the neck and then remembered the rule, and shook my hand.
++040 [digdrain] We dug for an hour. It was a really big canal. When the water came down it and turned the corner, she grabbed me around the neck and then remembered the rule, and shook my hand.
+ @beach Emiko skeptical
+ 041 [askphone] Dave|Want me to look it up?
+ @beach Emiko neutral
+ 042 [askphone] Emiko|No. That’s all right. I can do that at home.
+ @train Will shy
+-043 On the train back they all fell asleep, one after another, like lights going off in a building. Will still had two coats on. There was sand in his eyebrows.
++043 On the train back they all fell asleep, one after another. Will still had two coats on. There was sand in his eyebrows.
+ 044 Will|Hey, Dave? Which one were you listening to? When you had the blindfold on?
+ 045 Dave|I don’t know.
+ @train Will happy
+diff -ru a/src/story/40.txt b/src/story/40.txt
+--- a/src/story/40.txt	2026-12-30 23:52:51.603518106 -0600
++++ b/src/story/40.txt	2026-12-30 23:52:51.605382136 -0600
+@@ -28,4 +28,4 @@
+ 021 [date] We sat on the rim of the fountain. At sixteen minutes neither of us said anything about it.
+ @festival Akane talking
+ 022 Akane|There are two weeks left. The committee closes manager changes on Monday. Whoever’s name is on the form, that’s who stands next to you at the final. I’m only telling you because you never read anything.
+-023 I’d been a manager for almost two months, and I’d never once thought of it as something I could be asked to do on purpose.
++023 I’d been a manager for almost two months. Will had signed me up for it. I’d never really thought about who I’d pick.
+diff -ru a/src/story/41.txt b/src/story/41.txt
+--- a/src/story/41.txt	2026-12-30 23:52:51.603528886 -0600
++++ b/src/story/41.txt	2026-12-30 23:52:51.605401613 -0600
+@@ -19,7 +19,7 @@
+ +athikari I was looking at Hikari.
+ 010 [atakane] Akane was telling the photographer where to stand. She was wearing a carp. She’d already moved the woman twice, and the light was better both times.
+ 011 [atyumi] Yumi had given her hat to a crying baby and was wearing the baby’s. It was about the size of a teacup. She’d forgotten it was there.
+-012 [atrina] Rina’s was an octopus. She’d put it on very straight. She was holding her chin up under it as if it had come from Paris, and trying hard not to breathe.
++012 [atrina] Rina’s was an octopus. She’d put it on very straight, and she had her chin up, and she was trying hard not to laugh.
+ 013 [atemiko] Emiko had on three. She was counting us out loud, to make sure we’d all be in it, and she’d left herself out. I put up a finger. “Seven,” she said. “Oh! Seven!”
+ 014 [athikari] Hikari had chosen a rabbit. She stood at the end with the cork gun over her shoulder and one paper ear hanging down in front of her glasses. She was blowing it out of the way.
+ @festival -
+diff -ru a/src/story/42.txt b/src/story/42.txt
+--- a/src/story/42.txt	2026-12-30 23:52:51.603539646 -0600
++++ b/src/story/42.txt	2026-12-30 23:52:51.605422121 -0600
+@@ -46,7 +46,7 @@
+ 023 [helpakane] Akane|That’s the least romantic thing anybody’s ever...
+ @fireworks Akane shy
+ 024 [helpakane] Akane|Oh.
+-025 [helpakane] The biggest one went up right over the clock tower. She didn’t look at it. She’d gotten hold of my sleeve, about where the elbow patch was, and she was holding on to it as if we had a lot of stairs ahead of us.
++025 [helpakane] The biggest one went up right over the clock tower. She didn’t look at it. She’d gotten hold of my sleeve, about where the elbow patch was, and she didn’t let go.
+ @fireworks Yumi neutral
+ 026 [helpyumi] I found her by the tea stall, folding a cloth that was already folded.
+ 027 [helpyumi] Dave|You asked me how attached I was to that spot by the door.
+@@ -62,7 +62,7 @@
+ 034 [helprina] Dave|No.
+ @fireworks Rina shy
+ 035 [helprina] Rina|I had an answer ready. It was a very generous answer.
+-036 [helprina] The biggest one went up, and she jumped a foot in the air and grabbed me. She never let me see that she’d been scared of them the whole night.
++036 [helprina] The biggest one went up, and she jumped a foot in the air and grabbed me. She told me later she’d been scared of them the whole night.
+ @fireworks Emiko neutral
+ 037 [helpemiko] I followed the umbrella. She’d put it up, in case of sparks.
+ 038 [helpemiko] Dave|I’ll be there for the part you don’t know. I don’t know most of it, so I’d be a lot of help.
+@@ -71,7 +71,7 @@
+ 040 [helpemiko] Dave|That’s all right.
+ @fireworks Emiko shy
+ 041 [helpemiko] Emiko|This is it. This is the part.
+-042 [helpemiko] The biggest one went up. It was very bright. I got a good look at somebody who had no idea what came next, and was so glad about it that she forgot to hold up the umbrella.
++042 [helpemiko] The biggest one went up. It was very bright. She forgot to hold up the umbrella. She just stood there laughing.
+ @fireworks Hikari neutral
+ 043 [helphikari] I’d borrowed a pencil. I gave her back the card.
+ 044 [helphikari] She read it. She turned it over, in case there was something on the back, and then she read the front again.
+diff -ru a/src/story/43.txt b/src/story/43.txt
+--- a/src/story/43.txt	2026-12-30 23:52:51.603553232 -0600
++++ b/src/story/43.txt	2026-12-30 23:52:51.605445565 -0600
+@@ -8,7 +8,7 @@
+ 007 Photographer|It’s from my picture. The first one.
+ 008 [yours] Photographer|I didn’t give it to them. I ask her now, about everything. I asked her last week if it was going to rain.
+ 009 [laugh] Photographer|I’d have been glad to give them the pigeon.
+-010 [job] Photographer|People do stop walking for it. I looked. They just don’t start thinking.
++010 [job] Photographer|People do stop walking for it. I looked. Then they buy a sticker.
+ @board Hikari skeptical
+ 011 Hikari|It is not signed. I would like to speak to whoever drew it.
+ @board Hikari determined
+diff -ru a/src/story/44.txt b/src/story/44.txt
+--- a/src/story/44.txt	2026-12-30 23:52:51.603564683 -0600
++++ b/src/story/44.txt	2026-12-30 23:52:51.605464310 -0600
+@@ -15,7 +15,7 @@
+ 008 [waitforher] Dave|No signature. She said not until she’s thought about it.
+ 009 [waitforher] Printer|It’s your funeral.
+ 010 [waitforher] Dave|It’s her face.
+-011 [waitforher] He took his box back down the stairs. I sat and looked at the clock for forty-one minutes, feeling every one of the four hundred.
++011 [waitforher] He took his box back down the stairs. I sat and looked at the clock for forty-one minutes and thought about four hundred shirts.
+ 012 [runtoher] I sat on the floor outside the engineering lab with a shirt in my lap. She came out at two minutes to four and nearly stepped on me.
+ @club Akane surprised
+ 013 [runtoher] Akane|You could have signed it. It’s my name on the shirt, but it’s yours on the form. Get off the floor.
+@@ -23,7 +23,7 @@
+ @club Akane determined
+ 015 [runtoher] Akane|Then no. Tell the bowlers congratulations. ...You sat on this floor for forty minutes? You idiot. You’ve got dust all over you. Hold still.
+ @club -
+-016 [overrule] I signed it. It took about a second. My pen worked beautifully.
++016 [overrule] I signed it. It took about a second.
+ 017 [overrule] Will didn’t say anything. He straightened the pile of paper next to him, and then he straightened it again.
+ @club Akane neutral
+ 018 [overrule] Akane came in at five past four, happy, with ink on her chin. She’d done well. Then she saw the box.
+diff -ru a/src/story/45.txt b/src/story/45.txt
+--- a/src/story/45.txt	2026-12-30 23:52:51.603575383 -0600
++++ b/src/story/45.txt	2026-12-30 23:52:51.605484749 -0600
+@@ -12,14 +12,14 @@
+ 007 [helphikari] Hikari|It is addressed to me. There are no errors in it. I have looked.
+ @evening -
+ 008 Inside was a photograph. It had been taken from behind, in the dark, with the sky lit up. It was two people standing very close together, and one of them had suede elbows.
+-009 There was no name on the report. It was written in pencil, in block letters, by nobody.
++009 There was no name on the report. It was written in pencil, in block letters.
+ @evening Akane determined
+ 010 [helpakane] Akane|I had a warning already. So it’s twenty votes. For a jacket.
+ @evening Will shy
+ 011 [notakane] Will|Oughta be a warning. But the rule says “the manager,” and that’s you, Dave. The warning was already yours. I wanted to sue.
+ @evening -
+ 012 !board
+-013 Twenty votes would have been a lot on any day. She read the slip once more, and folded it, and I could see her thinking about how many cups or tours or pages or phone calls twenty votes was.
++013 Twenty votes would have been a lot on any day. She read the slip once more and folded it. I could see her working out how long it would take to get them back.
+ 014 Dave|I could stay away until the final. If that’s better for you.
+ 015 I meant it. I’d have hated it. She took a while to answer, and I kept my mouth shut and let her.
+ ?careful
+diff -ru a/src/story/47.txt b/src/story/47.txt
+--- a/src/story/47.txt	2026-12-30 23:52:51.603596914 -0600
++++ b/src/story/47.txt	2026-12-30 23:52:51.605522941 -0600
+@@ -5,7 +5,7 @@
+ 004 [helpakane] She walked in from Periodicals. She’d practiced it in a hallway, and you could tell how wide the hallway was. She got to the lamp, turned around, and forgot everything she’d ever known.
+ @library Akane surprised
+ 005 [helpakane] Akane|Don’t. Don’t you dare.
+-006 [helpakane] I didn’t. It was one of the longest minutes of my life. She looked at the floor, then at the lamp. Then she laughed and just told me about the first book she’d ever checked out.
++006 [helpakane] I didn’t. It went on for a while. She looked at the floor, then at the lamp. Then she laughed and just told me about the first book she’d ever checked out.
+ @library Akane shy
+ 007 [helpakane] Akane|It was about bridges. I kept it for nine weeks. I’ve owed the library four hundred yen since I was eighteen. I work here. If you tell them I’ll drown you.
+ ?rehearsal
+@@ -50,14 +50,14 @@
+ 027 [eatfirst] She ate the whole thing. I don’t think she’d had anything since noon. When she got to the end she told me all of it, and it took until the mail came.
+ 028 [toohard] Dave|That sounds too hard.
+ @evening Yumi neutral
+-029 [toohard] Yumi|It’s not too hard. It’s just hard.
++029 [toohard] Yumi|It’s my job, Dave.
+ @evening Yumi shy
+-030 [helpyumi] She fell asleep sitting on the step with the chopsticks still in her hand. I got them away from her. I was late to class. I’d have been late to a coronation.
++030 [helpyumi] She fell asleep sitting on the step with the chopsticks still in her hand. I got them away from her. I was late to class.
+ @court Rina neutral
+ 031 [helprina] Rina wanted to go to a supermarket. An ordinary one. She’d put on what she thought of as a disguise, which was the same outfit without the pearls.
+ @court Rina happy
+ 032 [helprina] Rina|There’s a whole aisle of just noodles, Dave!
+-033 [helprina] We had two thousand yen and a list. She read every price out loud. She put back the good tofu because it was over budget, and I’ve never seen anybody so thrilled to be told no by a tofu.
++033 [helprina] We had two thousand yen and a list. She read every price out loud. She had to put back the good tofu because it was over budget, and she was thrilled. She said nothing had ever been over budget before.
+ @court Rina thinking
+ 034 [helprina] Rina|My mother used to do this. Before. She’d let me push the cart. She used to hum.
+ ?market
+@@ -118,11 +118,11 @@
+ +fromseat Tell her the first line from my seat.
+ +holdglasses Go up and hand her the glasses.
+ +applaud Start the applause.
+-067 [fromseat] I knew it by heart. I hadn’t meant to learn it. I said it the way I’d say it to nobody, “He was late, and she was glad of it,” and she put the paper down.
+-068 [fromseat] She did the rest from memory, to the third row, a little to the left. That was me.
++067 [fromseat] I knew it by heart. I hadn’t meant to learn it. I said it from my seat, not very loud, “He was late, and she was glad of it,” and she put the paper down.
++068 [fromseat] She did the rest from memory, facing about where I was sitting.
+ 069 [holdglasses] I walked them up to her. It was four steps. She put them on, looked at eleven people, and turned bright red to the collar. She read all four pages that way.
+ 070 [applaud] I clapped. A couple of people joined in to be nice. She waited for us to stop, and read it quickly, and sat down.
+-071 [helphikari] It was a story about a woman on a platform. Nothing happened in it. When it was over, an old man in the front blew his nose for quite some time.
++071 [helphikari] It was a story about a woman on a platform. Nothing happened in it. When it was over, an old man in the front blew his nose for a while.
+ @night Hikari shy
+ 072 [helphikari] Hikari|There was an error on page three. I left it in.
+ 073 [helphikari] She’d taken my arm to get across the street. We’d been across it for three blocks.
+diff -ru a/src/story/48.txt b/src/story/48.txt
+--- a/src/story/48.txt	2026-12-30 23:52:51.603617112 -0600
++++ b/src/story/48.txt	2026-12-30 23:52:51.605545403 -0600
+@@ -17,7 +17,7 @@
+ 011 [helpakane] Akane|I practiced that walk for two years before I signed up. In socks. My roommate thought we had mice. Go ahead. Laugh.
+ 012 [helpakane] Dave|Would you show me? In socks?
+ 013 [helpakane] She looked up the path, and down the path. She took off her shoes and handed them to me. She did it right there on the paving stones, all the way to the library door and back, under nine lamps that weren’t on.
+-014 [helpakane] It was a very good walk. It was the best one I ever saw her do, including the one with the crown.
++014 [helpakane] It was a very good walk. I still think it was better than the one she did at the final.
+ 015 [helpakane] Akane|If anybody files a report about that, I’ll say you stole my shoes.
+ @court Yumi happy
+ 016 [helpyumi] Yumi|He’s been in that hedge since seven. I brought him a rice ball. He said, “Thank you, stranger.”
+@@ -35,10 +35,10 @@
+ 024 [helpyumi] I laughed so hard that the hedge asked if everything was all right.
+ 025 [helpyumi] Yumi|You’re not disappointed?
+ 026 [helpyumi] Dave|I’ve never liked anybody more in my life.
+-027 [helpyumi] I’d said it before I looked at it. She put a blade of grass on my sleeve, very carefully, next to the elbow, and didn’t say anything for quite some time.
++027 [helpyumi] I’d said it before I thought about it. She put a blade of grass on my sleeve, very carefully, next to the elbow, and didn’t say anything for a while.
+ @night Rina happy
+ 028 [helprina] Rina|He followed us through frozen foods. He pretended to be interested in a squid.
+-029 [helprina] We washed up in the clubroom sink. She’d never dried a pot before. She did it as if there might be a test.
++029 [helprina] We washed up in the clubroom sink. She’d never dried a pot before. She did both sides twice.
+ @night Rina thinking
+ 030 [helprina] Rina|Do you know what I’m worth? I do. There’s a figure. My father’s accountant told me when I was sixteen, for a school project.
+ 031 [helprina] Dave|What did you do?
+@@ -53,7 +53,7 @@
+ 038 [helprina] Out in the hall somebody dropped a squid. It turned out he’d bought it. He hadn’t wanted to be rude to the man.
+ @night Emiko happy
+ 039 [helpemiko] Emiko|He joined the TOUR! At the ticket machine! He asked you a question in a French accent!
+-040 [helpemiko] We sat on the top step with two cans of coffee and a packet of mustard. The umbrella was between us, standing up, like a third person who wasn’t going to say anything.
++040 [helpemiko] We sat on the top step with two cans of coffee and a packet of mustard. She’d stood the umbrella up between us.
+ @night Emiko thinking
+ 041 [helpemiko] Emiko|I keep boxes. I’ve been here two years, and I’ve still got four that I never opened. In case we move.
+ 042 [helpemiko] Dave|What’s in them?
+@@ -73,7 +73,7 @@
+ 053 [helphikari] Dave|I looked at you.
+ @night Hikari shy
+ 054 [helphikari] Hikari|Yes. I noticed that. I looked for the mistake for about three weeks.
+-055 [helphikari] There was a cat on a wall. She stopped, and said good evening to it, quite formally, and it seemed to expect it.
++055 [helphikari] There was a cat on a wall. She stopped and said good evening to it.
+ 056 [helphikari] Hikari|I wrote the story last October. The woman on the platform. I did not know who she was waiting for. I had given him a hat, and I had given him a cough. None of it was right.
+ 057 [helphikari] Hikari|Then somebody came and sat down in a clubroom and read every sign on the wall, and checked his pockets for a pen he did not have. I went home and took out the hat.
+ 058 [helphikari] I couldn’t think of one thing to say. I’ve gone over it a good deal since then, and I still can’t.
+diff -ru a/src/story/49.txt b/src/story/49.txt
+--- a/src/story/49.txt	2026-12-30 23:52:51.603628803 -0600
++++ b/src/story/49.txt	2026-12-30 23:52:51.605566182 -0600
+@@ -30,7 +30,7 @@
+ 021 [helpemiko] There were thirty people at the fountain for the four o’clock, and Emiko was sitting behind the hedge with her shoes off.
+ 022 [helpemiko] Emiko|The city guides said no. They said I was “a great deal of fun.”
+ 023 [helpemiko] Dave|You’ll feel better once you get going. Come on. They’re all waiting. You’re never down.
+-024 [helpemiko] I’d meant it to be nice. She looked at me as if I’d asked her for a ticket.
++024 [helpemiko] I’d meant it to be nice. She just looked at me.
+ @court Emiko shy
+ 025 [helpemiko] Emiko|No. I’m never down. You’re right.
+ 026 [helpemiko] She put the smile on, picked up the umbrella, and gave thirty people a wonderful hour. She never looked over at me once.
+diff -ru a/src/story/51.txt b/src/story/51.txt
+--- a/src/story/51.txt	2026-12-30 23:52:51.603651035 -0600
++++ b/src/story/51.txt	2026-12-30 23:52:51.605606998 -0600
+@@ -5,7 +5,7 @@
+ ?flight
+ +staying Close the laptop.
+ +packs Take the seat on Thursday’s flight.
+-004 [staying] I closed it. It was dark in there for a second, and then I could hear Will snoring, right on the beat.
++004 [staying] I closed it. It was dark in there, and I could hear Will snoring.
+ 005 [staying] I got up and moved his alarm clock to where he’d be able to reach it.
+ @airport -
+ 006 [packs] On Thursday I was at the airport by nine with one bag. I’d left a note on the counter. It was a good note. I’d rewritten it until it didn’t say anything.
+diff -ru a/src/story/52.txt b/src/story/52.txt
+--- a/src/story/52.txt	2026-12-30 23:52:51.603661655 -0600
++++ b/src/story/52.txt	2026-12-30 23:52:51.605625353 -0600
+@@ -30,7 +30,7 @@
+ 019 Hikari|She does not mean to talk.
+ ~
+ @club Rina thinking
+-009 Rina got up and closed the window, as if somebody might hear us being sensible. She stood there a moment with her back to us. “No more Angry-chan,” she said to the glass, trying it out.
++009 Rina got up and closed the window. She stood there a moment with her back to us. “No more Angry-chan,” she said, trying it out.
+ @club Will determined
+ 010 [notakane] Will|You heard the lady. I’m her manager, I’m on it. I’ve got glue in my hair already.
+ 011 [helpakane] Will|I’ll do the gym. I’ve got glue in my hair already.
+diff -ru a/src/story/53.txt b/src/story/53.txt
+--- a/src/story/53.txt	2026-12-30 23:52:51.603672035 -0600
++++ b/src/story/53.txt	2026-12-30 23:52:51.605644339 -0600
+@@ -5,7 +5,7 @@
+ @court Akane talking
+ 004 Akane|Whatever you’ve got with her on it, turn it inside out! Shirts, towels, I don’t care! Then it’s just a shirt!
+ @court Yumi happy
+-005 It’s an odd thing to sit on the grass with forty enormous men turning their clothes inside out. They were very delicate about it. One of them was humming.
++005 So I sat on the grass with forty enormous men while they turned their clothes inside out. They were very careful about it. One of them was humming.
+ @court Akane thinking
+ 006 The one next to me had an Angry-chan sticker on his water bottle. He was working at it with his thumbnail. Akane watched him do it.
+ 007 Akane|You can leave it, if you like it. It’s your bottle.
+@@ -19,7 +19,7 @@
+ @court Hikari neutral
+ 013 Hikari|That is a better story than the cartoon.
+ @court Akane determined
+-014 Akane|It’s not a story. It’s a Thursday.
++014 Akane|Shut up. It’s just Thursday.
+ @court Emiko shy
+ 015 Emiko|I bought a mug. I’m sorry. I thought it was cute, and then I saw your face.
+ @court Akane happy
+diff -ru a/src/story/54.txt b/src/story/54.txt
+--- a/src/story/54.txt	2026-12-30 23:52:51.603684187 -0600
++++ b/src/story/54.txt	2026-12-30 23:52:51.605668033 -0600
+@@ -15,7 +15,7 @@
+ 011 [blankcover] Printer|You want two thousand of nothing?
+ 012 [blankcover] Dave|Yes, please. Good paper.
+ @evening Akane surprised
+-013 [blankcover] She called me back at ten after six, out of breath. I told her. There was a long pause with a train in it.
++013 [blankcover] She called me back at ten after six, out of breath. I told her. There was a long pause. I could hear a train.
+ @evening Akane shy
+ 014 [blankcover] Akane|Blank’s good. People can draw on it. ...You did what I asked. I had a whole speech ready for if you hadn’t. What am I supposed to do with it now?
+ @evening -
+@@ -37,7 +37,7 @@
+ @evening Akane neutral
+ 025 [notcollapse&overruleagain] Akane|Then you’re going to stand in that shop until midnight and put a blank sheet over every single one. I’ll be holding the glue.
+ @board Akane neutral
+-026 [collapse] She didn’t yell. I’d have given anything for a siren. She went to the board, and put her thumb under the tack, and took down the picture with the cord.
++026 [collapse] She didn’t yell. I wish she had. She went to the board, and put her thumb under the tack, and took down the picture with the cord.
+ 027 [collapse] Akane|I told you once. I wasn’t being dramatic. I was telling you what I’d do.
+ @board Will neutral
+ 028 [collapse] The council had already sent the cover to the newspapers. By Sunday it was on a breakfast show. “American Manager Overrules Beauty Queen.” There was a panel. One of them had a pointer.
+@@ -48,4 +48,4 @@
+ 032 [collapse] In the notebook I wrote “ask,” and I underlined it. I pressed hard.
+ 033 [collapse] !end collapse
+ @night -
+-034 [notcollapse] I walked home past the board. The terrible picture was still up there, holding its corner. It didn’t look angry to me at all anymore. It looked like somebody who’d been interrupted.
++034 [notcollapse] I walked home past the board. Akane’s picture was still up there. I’d walked by it so many times by then that it didn’t even look angry to me.
+diff -ru a/src/story/58.txt b/src/story/58.txt
+--- a/src/story/58.txt	2026-12-30 23:52:51.603744280 -0600
++++ b/src/story/58.txt	2026-12-30 23:52:51.605755127 -0600
+@@ -4,7 +4,7 @@
+ @board Akane surprised
+ 004 [helpakane] Akane|It hasn’t aired?
+ 005 [helpakane] Dave|You get to read everything first.
+-006 [helpakane] She played it standing up, with her head down. It was forty seconds long. I’d never heard anything go on for so long.
++006 [helpakane] She played it standing up, with her head down. It was forty seconds long. It felt a lot longer.
+ ?mendakane
+ +hercall If you don’t want it out there, I’ll give you the tape.
+ +airit I’d like them to hear it.
+@@ -25,7 +25,7 @@
+ 015 [evenfunny] Dave|I left out the good part.
+ @board Akane skeptical
+ 016 [evenfunny] Akane|Dave.
+-017 [evenfunny] She aired it. She just didn’t look as if she’d enjoyed it.
++017 [evenfunny] She aired it. I don’t think she liked it much.
+ @board Akane shy
+ 018 [helpakane] Akane|You can say the cord thing to me. When it’s just us. I like it when it’s just us. Repeat that and I’ll have you deported.
+ @tea Yumi neutral
+@@ -60,7 +60,7 @@
+ @court Rina skeptical
+ 035 [helprina] Rina|What did they say?
+ 036 [helprina] Dave|That I’d filled in the wrong form. Then that I’d filled in the right one. It’s a very nice line. There’s a man with a parrot.
+-037 [helprina] She was trying not to smile. She was losing.
++037 [helprina] She was trying not to smile.
+ ?mendrina
+ +uncount Could I go back to not being counted?
+ +dinnerout I’ve got eleven hundred yen. Want to see how far it goes?
+@@ -90,7 +90,7 @@
+ +wrongme I got you wrong. You’re down sometimes.
+ +backon Tomorrow you’ll be back at it.
+ 051 [nothingto] Dave|You don’t have to say anything. I wasn’t waiting.
+-052 [nothingto] She put her head on my shoulder like somebody setting down a bag. “It was one letter,” she said after a while. “It was only one letter, and I’d bought a jacket.”
++052 [nothingto] She put her head on my shoulder. “It was one letter,” she said after a while. “It was only one letter, and I’d bought a jacket.”
+ 053 [wrongme] Dave|I got you wrong. You’re down sometimes.
+ @court Emiko shy
+ 054 [wrongme] Emiko|I made sure you did. I’m very thorough.
+diff -ru a/src/story/59.txt b/src/story/59.txt
+--- a/src/story/59.txt	2026-12-30 23:52:51.603757916 -0600
++++ b/src/story/59.txt	2026-12-30 23:52:51.605779182 -0600
+@@ -1,5 +1,5 @@
+ @court -
+-002 We didn’t do anything special after that. I want to put it down anyway, because I’d have missed it if I’d been looking for something special.
++002 We didn’t do anything special after that. I’m putting it down anyway.
+ @night Akane neutral
+ 003 [helpakane] I walked down with the nine o’clock group. There were forty of them now. The boy with the headlight went ahead. Akane was at the back, and I was at the back with her.
+ @night Akane thinking
+@@ -14,14 +14,14 @@
+ 010 [helpakane] Dave|What would I do?
+ @night Akane happy
+ 011 [helpakane] Akane|Hold the other end of the tape. And stop grinning.
+-012 [helpakane] Down at the bottom the train came in, lit up from end to end. Neither of us got on it. She said there’d be another one. She’s the only person I know who could make that sound like an invitation.
++012 [helpakane] Down at the bottom the train came in. Neither of us got on it. She said there’d be another one.
+ @tea Yumi neutral
+ 013 [helpyumi] On Sunday she came over with nothing in her hands. She stood in our kitchen, looking for something to wipe.
+ 014 [helpyumi] Dave|Sit down. I’m making eggs.
+ @tea Yumi skeptical
+ 015 [helpyumi] Yumi|You’re doing it on high.
+ 016 [helpyumi] Dave|I’m doing it the wrong way. It’s my kitchen.
+-017 [helpyumi] She sat on her hands. I could see her watching the pan. One of the eggs went. She made a small noise, like somebody seeing a car go off a bridge.
++017 [helpyumi] She sat on her hands. I could see her watching the pan. One of the eggs broke, and she made a small noise.
+ @tea Yumi happy
+ 018 [helpyumi] Yumi|I didn’t say anything!
+ 019 [helpyumi] Dave|You were wonderful.
+@@ -44,7 +44,7 @@
+ 030 [helprina] Rina|I hid! Did you see that? I’ve never hidden from anybody in my life!
+ 031 [helprina] Dave|He needed a van.
+ 032 [helprina] Rina|I know he did!
+-033 [helprina] She stayed down there a good deal longer than she had to. You could smell the bakery. I’d have sat on that bench until they came and took it out.
++033 [helprina] She stayed down there a lot longer than she had to. You could smell the bakery. I’d have stayed there all day.
+ @court Emiko neutral
+ 034 [helpemiko] On Wednesday she took the boots to be mended. The yellow ones. She said they weren’t for anybody. She just thought they ought to be ready.
+ @court Emiko thinking
+@@ -82,4 +82,4 @@
+ 055 Dave|What is it?
+ 056 Will|No idea. I just wanted to see how it felt to ask.
+ 057 !board
+-058 Second. I looked at the board for some time. It was the first list I’d ever cared about that didn’t have me on it.
++058 She was in second. I stood there and looked at the board for a while. I really wanted her to win.
+diff -ru a/src/story/61.txt b/src/story/61.txt
+--- a/src/story/61.txt	2026-12-30 23:52:51.603784235 -0600
++++ b/src/story/61.txt	2026-12-30 23:52:51.605817794 -0600
+@@ -18,7 +18,7 @@
+ 012 Will|I did NOT volunteer anybody! I told ’em where you were! They volunteered themselves!
+ 013 They were all running against each other, and there was one day left. They sat down in a row on the grass with their backs against the ballot box.
+ @night Akane thinking
+-014 Akane|Tomorrow one of us is going to win, and the other four are going to have to be big about it. I’m telling you now, I’ll be horrible.
++014 Akane|The day after tomorrow one of us is going to win, and the other four are going to have to be big about it. I’m telling you now, I’ll be horrible.
+ @night Rina happy
+ 015 Rina|I’ve been practicing, darlings. Watch. “No, no, I’m thrilled.”
+ @night Emiko happy
+diff -ru a/src/story/62.txt b/src/story/62.txt
+--- a/src/story/62.txt	2026-12-30 23:52:51.603795747 -0600
++++ b/src/story/62.txt	2026-12-30 23:52:51.605836079 -0600
+@@ -1,10 +1,10 @@
+ @evening -
+-002 At seven the phone rang. It was four in the morning in Chicago. My mother gets up early when she’s worried, and she gets up earlier when she’s curious.
++002 At seven that evening the phone rang. It was five in the morning in Chicago. My mother gets up early when she’s worried about something.
+ 003 Mother|Will’s mother says you’re in a beauty pageant.
+ 004 Dave|I’m not in it, Mom. I’m helping.
+ 005 Mother|You said you were going to keep to yourself.
+ 006 Dave|I know what I said.
+-007 There was a noise on the line, like a cup being set down.
++007 I heard her put her coffee down.
+ 008 Mother|You used to do that when you were little. You’d say, “I’m not playing.” And you’d go stand right next to the game.
+ 009 I didn’t have anything to say to that. I looked at the wall. Somebody had put up the picture from the fireworks. I was still wearing the radish.
+ 010 Mother|Which one is she?
+diff -ru a/src/story/63.txt b/src/story/63.txt
+--- a/src/story/63.txt	2026-12-30 23:52:51.603808170 -0600
++++ b/src/story/63.txt	2026-12-30 23:52:51.605853712 -0600
+@@ -26,4 +26,4 @@
+ 018 Dave|Thirty-six of them. You couldn’t say no to a man with a box.
+ @night Will shy
+ 019 Will|I couldn’t say no. But you stayed up with them, Dave. Eleven nights. I’d fall asleep and you’d be sitting there with a lamp. Nobody volunteered you for that.
+-020 I’d forgotten that part. I’d been telling that story for years as something that had happened to me.
++020 I’d forgotten that part. When I tell that story I always leave it out.
+diff -ru a/src/story/64.txt b/src/story/64.txt
+--- a/src/story/64.txt	2026-12-30 23:52:51.603820463 -0600
++++ b/src/story/64.txt	2026-12-30 23:52:51.605867467 -0600
+@@ -2,7 +2,7 @@
+ @night Will neutral
+ 002 Will|So I’ve got a question, and I’m not going to help. What do you want?
+ 003 [adventure] I still had the receipt in my wallet. It hadn’t faded at all.
+-004 Nobody had asked me that when I’d landed, and if they had, I’d have shown them the list.
++004 Nobody asked me that when I got here. I’d have just shown them the list.
+ ?want
+ +wanther I want her to win, and I want to be there after.
+ +wantstay I want to stay past September.
+diff -ru a/src/story/65.txt b/src/story/65.txt
+--- a/src/story/65.txt	2026-12-30 23:52:51.603834700 -0600
++++ b/src/story/65.txt	2026-12-30 23:52:51.605881364 -0600
+@@ -1,5 +1,5 @@
+ @stage -
+-002 The main hall held twelve hundred people. All of them had come. You could hear them through the curtain, like the ocean when you’re nearly at it.
++002 The main hall held twelve hundred people. All of them had come. You could hear them through the curtain.
+ @stage Producer skeptical
+ 003 Producer|Two rules. When the red light’s on, so are you. And whoever’s standing near that orange cord, don’t.
+ @stage -
+diff -ru a/src/story/66.txt b/src/story/66.txt
+--- a/src/story/66.txt	2026-12-30 23:52:51.603850770 -0600
++++ b/src/story/66.txt	2026-12-30 23:52:51.605894699 -0600
+@@ -1,10 +1,10 @@
+ @stage -
+-002 Half an hour before the curtain somebody put her head around a door and said she needed a manager. It didn’t sound like an emergency. It sounded like somebody trying to make it not sound like one.
++002 Half an hour before the curtain somebody put her head around a door and said she needed a manager. She said it wasn’t an emergency. She said that three times.
+ ~tender
+ @stage Akane shy
+-003 [helpakane] Her dress was dark red. It went all the way to the floor, and she was standing in the middle of it as though it were a parade float and somebody had told her not to wave.
++003 [helpakane] Her dress was dark red. It went all the way to the floor, and she was standing in the middle of the room with her arms out, like she was afraid to touch it.
+ 004 [helpakane] Akane|Well? Say something. You’re the one who’s supposed to be good at pictures.
+-005 [helpakane] I’d learned a number of words for this. None of them reported for duty.
++005 [helpakane] I’d learned a few words for this. I couldn’t remember any of them.
+ 006 [helpakane] Dave|I’d stop my bike.
+ @stage Akane happy
+ 007 [helpakane] Akane|You haven’t got a bike, stupid.
+@@ -16,14 +16,14 @@
+ 011 [helpyumi] Her dress was pale green, and there were safety pins in her mouth. She’d fixed everybody else’s hem. Her own was coming down on one side.
+ 012 [helpyumi] Yumi|It’s fine. Nobody’ll see it.
+ 013 [helpyumi] Dave|Give me a pin.
+-014 [helpyumi] I’d never pinned anything in my life. I got down on the floor and did it one inch at a time. She stood absolutely still, with her hands held out from her sides like somebody being measured for wings.
++014 [helpyumi] I’d never pinned anything in my life. I got down on the floor and did it one inch at a time. She held her arms out and didn’t move.
+ @stage Yumi thinking
+ 015 [helpyumi] Yumi|Nobody’s done my hem since I was seven.
+ 016 [helpyumi] Dave|How is it?
+ @stage Yumi shy
+ 017 [helpyumi] Yumi|It’s terrible. It’s all over the place. Don’t you dare touch it.
+ @stage Rina shy
+-018 [helprina] Her dress was the color of the inside of a shell. It must have cost more than our building. She had two people doing her hair and she’d just asked them to go get some air.
++018 [helprina] Her dress was a pale, pearly color. It must have cost more than our building. She had two people doing her hair and she’d just asked them to go get some air.
+ 019 [helprina] Rina|I had a joke about what it cost. I’ve put it back.
+ 020 [helprina] Dave|You look like you. With less room to sit down.
+ @stage Rina surprised
+@@ -33,7 +33,7 @@
+ @stage Rina happy
+ 024 [helprina] Rina|I wondered if you’d notice! They’re the only things I’m wearing that I picked out by myself!
+ @stage Emiko shy
+-025 [helpemiko] Her dress was yellow. Of course it was. She was in front of a mirror with her hair half up, and she wasn’t smiling at it. She was just looking.
++025 [helpemiko] Her dress was yellow. She was in front of a mirror with her hair half up, and she wasn’t smiling at it. She was just looking.
+ @stage Emiko thinking
+ 026 [helpemiko] Emiko|I was trying to see what I look like when I’m not saying hello.
+ 027 [helpemiko] Dave|And?
+diff -ru a/src/story/67.txt b/src/story/67.txt
+--- a/src/story/67.txt	2026-12-30 23:52:51.603863114 -0600
++++ b/src/story/67.txt	2026-12-30 23:52:51.605911400 -0600
+@@ -58,13 +58,13 @@
+ @stage Hikari neutral
+ 035 [hikarifell] Hikari|It is not ready. I would want another draft.
+ @stage -
+-036 [fellshort] I said, “Sure. After.” It was a perfectly sensible thing to say. I’ve thought about it a good deal since.
++036 [fellshort] I said, “Sure. After.” I’ve thought about that a lot since then.
+ 037 [fellshort] Then the red light came on.
+ ~
+-038 [won] I’d rehearsed a lot of things in my life. The train counter. The panic attack. I hadn’t rehearsed this. I opened my mouth, and what came out was the truth, in two languages, with a mistake in it.
+-039 [won] Then I noticed how quiet it was. There’d been twelve hundred people out there, making a noise like the ocean. It had stopped.
+-040 [won] I looked down. I was standing on the orange cord. I wasn’t unplugging it. I was standing on the switch.
++038 [won] I’d had a whole speech planned. I didn’t use any of it. I just told her, in two languages, and I got one of the verbs wrong.
++039 [won] Then I noticed how quiet it was. There were twelve hundred people out there, and they’d all stopped talking.
++040 [won] I looked down. I was standing on the orange cord, right on the switch.
+ @stage Producer skeptical
+ 041 [won] Producer|You’ve been live for a minute and ten.
+ @stage -
+-042 [won] On the far side of the curtain somebody let out a whoop. I’d have known it anywhere.
++042 [won] On the other side of the curtain somebody yelled, “YES!” It was Will.
+diff -ru a/src/story/68.txt b/src/story/68.txt
+--- a/src/story/68.txt	2026-12-30 23:52:51.603876519 -0600
++++ b/src/story/68.txt	2026-12-30 23:52:51.605927370 -0600
+@@ -13,7 +13,7 @@
+ @stage Akane determined
+ 009 [first] Akane|I’d like to start with how long it takes me to get home. Eleven minutes. Twenty-six in the dark. I used to leave out the second number.
+ @stage Akane neutral
+-010 [aloud] The microphone squealed. She moved it to one side, like a chair, and did the rest without it. They heard her in the parking lot.
++010 [aloud] The microphone squealed. She moved it out of the way and did the rest without it. They heard her in the parking lot.
+ @stage Akane determined
+ 011 Akane|I’d put in lights. Nine lamps and a switch. I found out who signs for them. I’ve got four hundred and nineteen names, and I’d like to thank the person who fell in before me.
+ @stage Yumi determined
+diff -ru a/src/story/69.txt b/src/story/69.txt
+--- a/src/story/69.txt	2026-12-30 23:52:51.603890836 -0600
++++ b/src/story/69.txt	2026-12-30 23:52:51.605943771 -0600
+@@ -12,7 +12,7 @@
+ @stage Chair neutral
+ 010 [akanewin] Chair|Akane Ito. Engineering.
+ @stage Akane surprised
+-011 [akanewin] In the ninth row four hundred engineers stood up at precisely the same time.
++011 [akanewin] In the ninth row four hundred engineers all stood up at once.
+ 012 [akanewin] Akane|Me?
+ 013 [akanewin] The crown didn’t fit. She had to hold it on. There was a sash, and the ugliest watch I’ve ever seen. She got to the microphone, looked out at twelve hundred people, and her eyebrows pulled tight, and her mouth came open.
+ @stage Akane happy
+diff -ru a/src/story/70.txt b/src/story/70.txt
+--- a/src/story/70.txt	2026-12-30 23:52:51.603904181 -0600
++++ b/src/story/70.txt	2026-12-30 23:52:51.605958158 -0600
+@@ -16,7 +16,7 @@
+ @stage Yumi shy
+ 012 [yumiwin] Yumi|I should help with the cups.
+ 013 [yumiwin] Dave|There are nine people doing cups.
+-014 [yumiwin] She looked. There were. She’d trained every one of them. She put both arms around my neck and hung there, off the floor a little, with her eyes shut, and we didn’t so much dance as stand somewhere warm.
++014 [yumiwin] She looked. There were. She’d trained every one of them. She put both arms around my neck and shut her eyes. We didn’t really dance. We just stood there.
+ @stage Yumi happy
+ 015 [yumiwin] Yumi|Dave? I’m so tired. I’m having such a good time.
+ @stage Rina happy
+@@ -27,7 +27,7 @@
+ 019 [emikowin] Emiko|Which way does it go?
+ 020 [emikowin] Dave|I don’t know. I thought you knew.
+ 021 [emikowin] Emiko|I haven’t got a CLUE!
+-022 [emikowin] So we went the wrong way around. After a while the whole floor had turned to go with us. She didn’t point at one thing. She had her cheek on my jacket, and when I looked down she was only listening to it.
++022 [emikowin] So we went the wrong way around. After a while the whole floor had turned to go with us. She didn’t point at one thing. She had her cheek on my jacket and her eyes closed.
+ @stage Hikari shy
+ 023 [hikariwin] Hikari|I have read about this. A great deal. It is usually described as “swirling.”
+ 024 [hikariwin] Dave|I can’t swirl.
+diff -ru a/src/story/72.txt b/src/story/72.txt
+--- a/src/story/72.txt	2026-12-30 23:52:51.603927935 -0600
++++ b/src/story/72.txt	2026-12-30 23:52:51.605986281 -0600
+@@ -15,7 +15,7 @@
+ 010 [akanewin] She kissed me, under the ninth lamp, with everybody on the eight fifty-two looking out the window. She had the crown in her bag. It dug into my ribs. I wouldn’t have moved for anything.
+ 011 [akanewin] Then she leaned back and looked at my face for a while, the way she’d looked at that picture.
+ 012 [akanewin] Akane|Don’t move, idiot. That’s the one I want.
+-013 [akanewin] I got out the notebook. There was one line left on the page called Things I Can Do By Myself. I wrote “walk home,” and then I crossed it out. It takes two, if you want to do it right.
++013 [akanewin] I got out the notebook. There was one line left on the page called Things I Can Do By Myself. I wrote “walk home,” and then I crossed it out. I didn’t do that by myself anymore.
+ ~
+ 014 [akanewin] !end akanewin
+ ~tender
+@@ -31,7 +31,7 @@
+ 020 [yumiwin] Yumi|What have you got today?
+ 021 [yumiwin] I showed her. It was a week, in four colors. It was mostly white. She’d put her name in a lot of it.
+ 022 [yumiwin] Yumi|Come here. Closer. I’m too tired to be polite.
+-023 [yumiwin] She kissed me, and she tasted like tea and salt. Upstairs somebody’s alarm clock went off. It was the start of the day, for other people.
++023 [yumiwin] She kissed me, and she tasted like tea and salt. Upstairs somebody’s alarm clock went off.
+ 024 [yumiwin] I’d had a list, once, of Things I Can Do By Myself. She asked to see it. She read it through, and next to “work the shower” she wrote, “Rims need practice.”
+ ~
+ 025 [yumiwin] !end yumiwin
+@@ -93,10 +93,10 @@
+ ~blue
+ @night -
+ 064 [fellshort] When everybody had gone I went back up to put the chairs away. There were a lot of them. We’d stayed friends, she and I. We’d both said “after,” and then after had come, and it was a very nice conversation.
+-065 [akanefell] She’d said, “I needed you to know me a little better than that by now.” She said it gently. She gave me back my pen. I hadn’t known she had it.
+-066 [yumifell] She’d said, “I kept waiting to be tired in front of you. I never quite got there.” Then she’d asked if I was eating enough.
+-067 [rinafell] She’d said, “I’d have liked not to know how it came out.” Then she shook my hand, with both of hers, for a long time.
+-068 [emikofell] She’d said, “I think I gave you the tour. I meant to let you in the building.” Then she hugged me so hard my hat came off.
++065 [akanefell] She’d said, “I thought you’d know me a little better by now.” She wasn’t mad. She gave me back my pen. I hadn’t known she had it.
++066 [yumifell] She’d said, “I was still being nice to you. I kept waiting to stop.” Then she’d asked if I was eating enough.
++067 [rinafell] She’d said, “I think we were both being very careful, darling.” Then she shook my hand, with both of hers, for a long time.
++068 [emikofell] She’d said, “I kept giving you the tour. I didn’t know how to stop.” Then she hugged me so hard my hat came off.
+ 069 [hikarifell] She’d said, “It’s a good draft.” I knew what that meant by then. It meant it was a draft.
+ @cg-will -
+ 070 [fellshort] Will was on the front steps with a bag of croquettes. He moved over.

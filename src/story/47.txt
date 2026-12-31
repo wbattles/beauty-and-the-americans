@@ -1,13 +1,13 @@
 @library Akane neutral
 002 [helpakane] Akane wanted to rehearse. She put a chair in the middle of the empty library and told me to sit on it.
 @library Akane determined
-003 [helpakane] Akane|You’re not allowed to help. No notes. If I’m terrible, you just sit there and I’m terrible.
+003 [helpakane] Akane|You’re not allowed to help. No notes. If I’m terrible, you just sit there and I’m terrible, and then we never speak of it.
 004 [helpakane] She walked in from Periodicals. She’d practiced it in a hallway, and you could tell how wide the hallway was. She got to the lamp, turned around, and forgot everything she’d ever known.
 @library Akane surprised
-005 [helpakane] Akane|Don’t.
-006 [helpakane] I didn’t. It was one of the longest minutes of my life. She looked at the floor, then at the lamp. Then she laughed and just told me about the first book she’d ever checked out.
+005 [helpakane] Akane|Don’t. Don’t you dare.
+006 [helpakane] I didn’t. It went on for a while. She looked at the floor, then at the lamp. Then she laughed and just told me about the first book she’d ever checked out.
 @library Akane shy
-007 [helpakane] Akane|It was about bridges. I kept it for nine weeks. I’ve owed the library four hundred yen since I was eighteen.
+007 [helpakane] Akane|It was about bridges. I kept it for nine weeks. I’ve owed the library four hundred yen since I was eighteen. I work here. If you tell them I’ll drown you.
 ?rehearsal
 +wantedto I wanted to help so much I sat on my hands.
 +bridges Tell me about the bridges.
@@ -19,7 +19,7 @@
 @library Akane shy
 011 [bridges] Dave|Tell me about the bridges.
 @library Akane happy
-012 [bridges] Akane|Do you want the short answer?
+012 [bridges] Akane|You don’t really want to know. ...Do you want the short answer?
 013 [bridges] I didn’t. It was dark out when she got to suspension.
 @library Akane shy
 014 [onenote] Dave|Can I give you just one note?
@@ -50,14 +50,14 @@
 027 [eatfirst] She ate the whole thing. I don’t think she’d had anything since noon. When she got to the end she told me all of it, and it took until the mail came.
 028 [toohard] Dave|That sounds too hard.
 @evening Yumi neutral
-029 [toohard] Yumi|It’s not too hard. It’s just hard.
+029 [toohard] Yumi|It’s my job, Dave.
 @evening Yumi shy
-030 [helpyumi] She fell asleep sitting on the step with the chopsticks still in her hand. I got them away from her. I was late to class. I’d have been late to a coronation.
+030 [helpyumi] She fell asleep sitting on the step with the chopsticks still in her hand. I got them away from her. I was late to class.
 @court Rina neutral
 031 [helprina] Rina wanted to go to a supermarket. An ordinary one. She’d put on what she thought of as a disguise, which was the same outfit without the pearls.
 @court Rina happy
 032 [helprina] Rina|There’s a whole aisle of just noodles, Dave!
-033 [helprina] We had two thousand yen and a list. She read every price out loud. She put back the good tofu because it was over budget, and I’ve never seen anybody so thrilled to be told no by a tofu.
+033 [helprina] We had two thousand yen and a list. She read every price out loud. She had to put back the good tofu because it was over budget, and she was thrilled. She said nothing had ever been over budget before.
 @court Rina thinking
 034 [helprina] Rina|My mother used to do this. Before. She’d let me push the cart. She used to hum.
 ?market
@@ -81,7 +81,7 @@
 @evening Rina shy
 044 [helprina] We cooked it on the hot plate in the clubroom. It was terrible. She had three bowls, and washed the pot herself, and asked me not to tell anybody how to do it faster.
 @court Emiko surprised
-045 [helpemiko] Emiko|You’re giving me a tour? Of what?
+045 [helpemiko] Emiko|You’re giving ME a tour? Of what?
 046 [helpemiko] Dave|Things I can do by myself.
 047 [helpemiko] I’d borrowed the umbrella. I took her to the ticket machine, and to the shower I’d learned to work. I showed her the registrar’s window, and the spot where I’d gone around the library twice.
 @court Emiko happy
@@ -109,20 +109,20 @@
 @evening Hikari neutral
 062 [helphikari] The reading was in the back of a used bookstore. There were eleven chairs. Hikari had put her name down, and this time she’d done it in ink.
 @evening Hikari thinking
-063 [helphikari] Hikari|If I leave, I’d like you to let me.
+063 [helphikari] Hikari|If I leave, I would like you to let me.
 064 [helphikari] Dave|All right.
 @evening Hikari shy
-065 [helphikari] Hikari|If I only look as if I’m leaving, I’d like you not to.
+065 [helphikari] Hikari|If I only look as if I am leaving, I would like you not to.
 066 [helphikari] She got up there. She took her glasses off so she couldn’t see us, and then she couldn’t see the page. She stood there holding four sheets of paper out at the end of her arm.
 ?eleven
 +fromseat Tell her the first line from my seat.
 +holdglasses Go up and hand her the glasses.
 +applaud Start the applause.
-067 [fromseat] I knew it by heart. I hadn’t meant to learn it. I said it the way I’d say it to nobody, “He was late, and she was glad of it,” and she put the paper down.
-068 [fromseat] She did the rest from memory, to the third row, a little to the left. That was me.
+067 [fromseat] I knew it by heart. I hadn’t meant to learn it. I said it from my seat, not very loud, “He was late, and she was glad of it,” and she put the paper down.
+068 [fromseat] She did the rest from memory, facing about where I was sitting.
 069 [holdglasses] I walked them up to her. It was four steps. She put them on, looked at eleven people, and turned bright red to the collar. She read all four pages that way.
 070 [applaud] I clapped. A couple of people joined in to be nice. She waited for us to stop, and read it quickly, and sat down.
-071 [helphikari] It was a story about a woman on a platform. Nothing happened in it. When it was over, an old man in the front blew his nose for quite some time.
+071 [helphikari] It was a story about a woman on a platform. Nothing happened in it. When it was over, an old man in the front blew his nose for a while.
 @night Hikari shy
 072 [helphikari] Hikari|There was an error on page three. I left it in.
 073 [helphikari] She’d taken my arm to get across the street. We’d been across it for three blocks.

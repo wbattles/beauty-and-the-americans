@@ -14,6 +14,10 @@ Start with [CURRENT_PROGRESS](CURRENT_PROGRESS.md). [STORY_BIBLE](STORY_BIBLE.md
 | How do real campus pageants work? | [Research and liberties](RESEARCH.md) |
 | How do I start a scene? | [Scene worksheet](chapters/TEMPLATE.md) |
 
+## Drafting a scene with several agents
+
+`.claude/workflows/scene.js` is a Claude Code workflow for one scene. One agent works out what everybody wants and hides. Three write separate versions. Two critics read them, one of them with only the page and no background. Each version is then revised once. It uses nine agents and changes no files. Ask for it by name, with the scene number, the facts that must survive and the user's notes. The user picks a version before anything goes into src/story.
+
 ## Commands from the project root
 
 - `npm run writing:brief -- 2` prints the chapter card, matching witnesses, open commitments due by that chapter and source references. Add `task=booth favor=limits mic=rehearse` to narrow it. The tool infers prerequisites. Unspecified outcomes remain alternatives.

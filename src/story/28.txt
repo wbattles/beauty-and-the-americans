@@ -1,43 +1,53 @@
 @evening Will determined
-002 Midterms were a week off. Will announced that he’d organized a quiet study session for the two of us in room 204.
+002 Midterms were a week off. Will announced that he’d organized a quiet study session, just us two, in room 204.
 @evening Will shy
-003 [ask] Will|Somebody else asked if you’d study with her. I told her I’d have to check. So I’m checking. It’s kind of a long list.
+003 [ask] Will|Somebody else asked if you’d study with her. I said I’d have to check. So I’m checking. It’s kind of a long list.
 @evening Will thinking
-004 [parts] Will|I may have promised to be in two places at seven. You’d just have to be me in one of them.
+004 [parts] Will|I may have promised to be two places at seven. You just gotta be me in one of ’em.
 005 [parts] Dave|What does being you involve?
 @evening Will happy
-006 [parts] Will|Mostly nodding!
+006 [parts] Will|Mostly high fives.
 @evening Akane neutral
-007 Akane was already there. She said it was her room.
+007 Akane was already there. She said it was her room and we were trespassing.
 @evening Yumi neutral
 008 Yumi came in at five after with a thermos. She said she’d just been passing by. We were on the second floor.
 @evening Rina neutral
 009 Rina had brought a cake. It had seven forks.
 @evening Emiko happy
-010 Emiko|Is this the study group? I heard it was very small and private!
+010 Emiko|Is this the study group? I heard it was very small and PRIVATE!
 @evening Hikari neutral
 011 Hikari sat down at the end, opened a book, and looked at the clock.
-012 Hikari|I assumed everybody would be here by now. You’re all late.
+012 Hikari|I assumed everybody would be here by now. You are all late.
+@evening Hikari thinking
+031 Emiko took the chair farthest from hers. Usually she just sat wherever.
 @evening Will happy
-013 I looked at Will. He was counting chairs with tremendous satisfaction.
+013 I looked at Will. He was counting chairs, and he looked very pleased.
 014 Will|In the grand scheme of things, Dave, two is a very small number.
 @evening Akane talking
-015 Akane|What’s he studying?
+015 Akane|What’s he failing?
 @evening Yumi talking
 016 Yumi|Economics. He’s worried about the second half.
 @evening Rina skeptical
 017 Rina|He told you he was worried?
 @evening Yumi shy
-018 Yumi|He sighed.
+018 Yumi|He sighed. One learns to listen.
+~rivalry
+@evening Akane skeptical
+032 Akane|I’m the one he works for. If he’s going to sigh, he can sigh at me.
+@evening Rina happy
+033 Rina|Perhaps you frighten him, darling.
+@evening Akane determined
+034 Akane|Good!
+~
 @evening Emiko determined
-019 Emiko|Then we’ll each teach him something. Ten minutes apiece!
+019 Emiko|Then we’ll each teach him something! Ten minutes apiece! Winner keeps him! ...I mean, winner gets cake!
 020 Nobody had asked me. I raised my hand, and Hikari told me to put it down.
 @evening Rina talking
 021 Rina taught me supply and demand. She used the cake. She let me have one piece, and then she let everybody else look at it.
 @evening Rina happy
 022 Rina|Now what would you pay for the second one?
 @evening Akane determined
-023 Akane taught me a pie chart of who holds the national debt. She drew it as a ditch.
+023 Akane taught me a pie chart of who holds the national debt. She drew it as a ditch. She said if I failed it would reflect on her. Then I noticed that somebody had sharpened all of my pencils.
 @evening Yumi talking
 024 Yumi taught me to breathe out before I read a question. I don’t think it was on the syllabus. It’s the only thing I still remember.
 @evening Emiko happy
@@ -47,5 +57,5 @@
 027 Hikari|You already know this. You write down the right answer, and then you put a question mark after it.
 028 [corrections] She slid a book across the table to me. It was the one from the broadcast.
 @evening Hikari shy
-029 [corrections] Hikari|You can borrow it. You’ll have to ignore what’s in the margins.
+029 [corrections] Hikari|You can borrow it. You will have to ignore what is in the margins.
 030 [corrections] I didn’t ignore what was in the margins. There was a new one next to “He waits.” It said, “Still.”

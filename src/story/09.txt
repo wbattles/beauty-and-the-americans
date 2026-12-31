@@ -7,7 +7,7 @@
 @board Producer skeptical
 006 Producer|I put my hand up. You put yours up, where she can see it. She holds still, the train goes, you put it down.
 @board -
-007 I put my hand up. I put it down. It was the first part of the job I’d felt qualified for.
+007 I put my hand up. I put it down. That part I could do.
 008 [booth] I wrote TRAIN across the top of my schedule. It was good to have my own pen back.
 009 [intro] I felt in my pocket for something to write with. Rina still had my pen. The producer lent me a pencil with somebody’s teeth marks in it, and I wrote TRAIN across the top of my schedule.
 010 [tea] I’d have written that down, but as far as I knew my pen was still behind Rina’s ear. I borrowed a pencil off the table and put TRAIN across the top of my schedule.
@@ -18,7 +18,7 @@
 @board Akane neutral
 012 [feedback] I gave her the first two lines of the song from my cousin’s wedding. A window closed on the second floor of the library.
 @board Akane happy
-013 [feedback] Akane|Eleven seconds. You told me a minute.
+013 [feedback] Akane|Eleven seconds. You told me a minute. You can’t even be bad on time.
 @board Producer neutral
 014 [first] Producer|What’s your first question?
 @board Akane determined
@@ -37,14 +37,14 @@
 @board Akane thinking
 024 [label] Akane held the paper up against the sun and read what was underneath. It took her a while. She put it away in her cardigan pocket and drank the tea.
 @board Yumi shy
-025 [invite] Yumi came across the paving stones at nine thirty-four, carrying the thermos in front of her like a lit candle.
-026 [invite] Yumi|It’s tea. I’m not up to anything.
+025 [invite] Yumi came across the paving stones at nine thirty-four, holding the thermos in both hands.
+026 [invite] Yumi|It’s only tea. If I were up to something, you’d already be asleep.
 @board Akane surprised
-027 [invite] Akane|Don’t you have your own table to run?
+027 [invite] Akane|Don’t you have your own table to run? Over there? Away from me?
 @board Yumi talking
 028 [invite] Yumi|I left a sign on it. “Come when you can.”
 @board Akane shy
-029 [invite] Akane looked at the thermos, and then she moved her bag off the other chair. It was my chair. I went and took a great interest in the loudspeaker.
+029 [invite] Akane looked at the thermos, and then she moved her bag off the other chair. It was my chair. I went and stood by the loudspeaker.
 @board Producer neutral
 030 [tea] Producer|The first audience question goes to a Ken.
 @board Akane surprised
@@ -60,7 +60,7 @@
 +story Can I tell them how we met?
 @board Akane talking
 035 [dry] Dave|Her name, the library desk, one question. I’d like to be out of the way by a minute past.
-036 [dry] Akane|Put in that I’m trying to win. People tend to leave that out.
+036 [dry] Akane|Put in that I’m trying to win. People leave that out. They think they’re being kind.
 @board Akane surprised
 037 [hers] Dave|Akane should introduce herself. I’ll say good morning and point.
 038 [hers] Akane|Use your whole hand. One finger looks like you’re picking me out of a lineup.
@@ -76,23 +76,22 @@
 @board Akane talking
 045 Akane|Good morning. My name is Akane I—
 046 The loudspeaker went dead. The producer smacked it with the flat of her hand. Nothing.
-@board Akane skeptical
+@board Akane angry
 047 Akane had turned all the way around in her chair. Her eyebrows were pulled tight and her mouth was halfway open.
 048 I knew that face. Until then I’d only ever seen it in front of a fire extinguisher.
-@board Akane determined
 049 Akane|Dave. Please get off the power cord.
 050 I looked down. I was standing on it with both feet.
-051 Something clicked. It wasn’t the plug. The photographer lowered his camera.
+051 I heard a click. The photographer had taken a picture.
 @board Akane surprised
 052 Nobody said anything for a second. Then Akane made a noise like a kettle, and put her forehead down on the table, and her shoulders started to shake.
 @board Akane happy
-053 Akane|Let me see it. Let me see it!
-054 It was the same picture. Same eyebrows, same mouth. Only this time one corner of it had already started to give.
+053 Akane|Let me see it. Let me see it! Dave, move your giant head!
+054 It was the same picture. Same eyebrows, same mouth. Only this time you could see she was about to laugh.
 055 Photographer|I did say. Her spirit.
 @board Akane determined
 056 Akane|That one. That’s the one I want.
 057 Dave|You’re sure? It’s the same face.
 @board Akane shy
-058 Akane|Last time nobody got off the cord.
+058 Akane|Last time nobody got off the cord. ...That wasn’t a compliment. It was an observation about a cord.
 @board -
 059 He promised her a print by the end of the day. I plugged us back in and stood on the grass, where I couldn’t hurt anybody.

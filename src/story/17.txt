@@ -3,26 +3,30 @@
 @court Hikari skeptical
 003 Hikari|Keep walking, please.
 @court Will surprised
-004 Will|There are boats, though.
+004 Will|There are BOATS, though.
 @court Emiko talking
-005 Emiko|Everything you’re standing on used to be water. If you’d been here two hundred years ago you’d be up to your necks, and I’d be charging you for a ferry.
-006 [lost] Emiko|And now our pathfinder, who gets lost for a living, will take the front.
+005 Emiko|Everything you’re standing on used to be water! Two hundred years ago you’d be up to your necks, and I’d be charging you for a ferry!
+006 [lost] Emiko|And now our pathfinder, who gets lost for a living, will take the front!
 007 [lost] I turned left when I should have turned right. We came out in a little yard behind a noodle shop, where an old man lifted up a wooden hatch and showed us the canal. It was right there, still running, in the dark.
 @court Emiko surprised
-008 [lost] Emiko|I’ve walked past this place eleven times. I’ve never once gone the wrong way.
+008 [lost] Emiko|I’ve walked past this place eleven times! I’ve never once gone the wrong way!
 009 [lost] She wrote it into the route in ink.
 @court Emiko talking
 010 [invent] A man in a fishing vest folded his arms and said that couldn’t be right about the ferry.
+@court Hikari neutral
+047 Hikari|Two hundred and thirty.
+@court Emiko happy
+048 Emiko|She means two hundred and THIRTY years ago! Thank you, Hikari! That’s one!
 @court Emiko determined
-011 [invent] Emiko|Ward survey, 1794, page thirty. I’ve got a photocopy. Would you like to hold it?
+011 [invent] Emiko|Ward survey, 1794, page thirty! I’ve got a photocopy! Would you like to hold it?
 012 [invent] He held it for the rest of the tour. She caught my eye over his shoulder, and I thought about how close I’d come to telling her to make something up.
 @court Emiko talking
-013 The museum was a low brick building with a very large manhole cover over the door. The woman at the desk stood up when she saw us. I had the impression she hadn’t had fourteen of anything in a long time.
+013 The museum was a low brick building with a very large manhole cover over the door. The woman at the desk stood up when she saw us. I don’t think they got a lot of groups.
 014 Curator|You’re all here on purpose?
 @court Emiko happy
 015 Emiko|All of us!
 @court Hikari happy
-016 [midseat] Hikari|One of us has been looking forward to it since Tuesday. I won’t say who.
+016 [midseat] Hikari|One of us has been looking forward to it since Tuesday. I will not say who.
 @court Emiko happy
 017 [footnotes] I like to read every sign, so I was the last one out of the first room. I read the one about the brick culvert, and then I read it again.
 018 [footnotes] Dave|Hikari? It says 1872 here, and 1827 on the one by the door.
@@ -30,16 +34,15 @@
 019 [footnotes] Hikari|Where?
 020 [footnotes] She read them both. Then she sat down on a bench that was part of the exhibit.
 @court Hikari shy
-021 [footnotes] Hikari|Nobody has ever found one before me. I don’t know what to do with my face.
+021 [footnotes] Hikari|Nobody has ever found one before me. I do not know what to do with my face.
 @court Emiko happy
 022 Will had been good for almost an hour. Then he put his hand up.
 @court Will thinking
-023 Will|If a Roman had gotten here by boat, though. Where would he have parked?
+023 Will|Serious question. Which of these could you get a cowboy down?
 @court Emiko skeptical
-024 Emiko|Your Majesty, which Roman?
+024 Emiko|Your Majesty, WHICH cowboy?
 @court Will happy
-025 Will|I’m not going to embarrass him by name.
-026 A little boy in the stroller laughed so hard he got the hiccups. By the end of the hall the whole group was asking about the Roman, and Emiko was answering as him.
+026 Will wouldn’t say. He didn’t want to embarrass the guy. A little boy in the stroller laughed so hard he got the hiccups. By the end of the hall the whole group was asking about the cowboy, and Emiko was answering as him.
 @court -
 027 There was one long room at the end with nothing in it but a map of the city, floor to ceiling, with all the buried water drawn in blue. For once Emiko didn’t have a story ready. Hikari didn’t have a correction.
 028 I ended up standing between the two of them, looking at it.
@@ -52,15 +55,15 @@
 030 [whytours] Emiko|We moved eight times before I was twelve. Every time, I was the new girl who didn’t know where anything was.
 @court Emiko talking
 031 [whytours] Emiko|So I’d learn it. All of it, in a week. And then somebody would ask me the way, and I’d live there.
-032 [whytours] She’d said it lightly. I noticed she’d put the umbrella down to say it.
+032 [whytours] She said it like it was nothing. But she’d put the umbrella down.
 @court -
 033 [whyfix] Dave|Do you ever just leave a mistake in?
 @court Hikari thinking
 034 [whyfix] Hikari|My grandmother wrote my mother letters. They were full of mistakes. After she died my mother paid somebody to copy them out properly.
 @court Hikari neutral
-035 [whyfix] Hikari|They’re perfect now. She doesn’t sound like anybody.
+035 [whyfix] Hikari|They are perfect now. She does not sound like anybody.
 @court Hikari shy
-036 [whyfix] Hikari|So I only fix printed things. Never letters. I’d like that kept between us.
+036 [whyfix] Hikari|So I only fix printed things. Never letters. I would like that kept between us.
 @court -
 037 [whymap] Dave|Will, get the map out. Let’s see what five thousand yen looks like next to that one.
 @court Will happy
@@ -68,13 +71,13 @@
 @court -
 039 Will unrolled the thing on the floor, because there was finally a floor big enough. It was brown and soft and about a hundred and fifty years old.
 @court Emiko surprised
-040 Emiko|Will. This isn’t the harbor. This is our hill.
+040 Emiko|Will! This isn’t the harbor! This is our HILL!
 041 She knelt down at one corner, and Hikari knelt down at the other. There wasn’t any university on it. There was a hill, some fields, and one thin blue line running straight down to where the station would be.
 042 Dave|That’s the path.
 @court Hikari surprised
-043 Hikari|That’s a canal.
+043 Hikari|That is a canal.
 044 Curator|Culvert Eleven. It’s still under there. Everything on top of a culvert belongs to the Bureau of Waterways. Has since the Meiji era. People are always forgetting.
 @court Will shy
-045 Will|So I didn’t overpay?
+045 Will|So I won.
 @court Hikari happy
-046 Hikari|I’m not ready to say that.
+046 Hikari|I am not ready to say that.

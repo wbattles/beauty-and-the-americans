@@ -10,6 +10,8 @@ import {
   rank,
   restart,
   score,
+  settle,
+  soundtrack,
   pictures,
   portrait,
   start,
@@ -147,7 +149,7 @@ test("Act I lines reachable and art present", () => {
   }
 });
 
-test("each cast member has eight portraits in playable dialogue", () => {
+test("each cast member uses every everyday expression in playable dialogue", () => {
   for (const actor of ["Akane", "Emiko", "Hikari", "Will", "Rina", "Yumi"]) {
     const moods = new Set(
       lines
@@ -156,7 +158,8 @@ test("each cast member has eight portraits in playable dialogue", () => {
         )
         .map((line) => line.mood),
     );
-    assert.equal(moods.size, 8, actor);
+    assert.equal(moods.size, actor === "Akane" ? 9 : 8, actor);
+    assert.equal(moods.has("angry"), actor === "Akane", actor);
   }
 });
 
@@ -230,4 +233,50 @@ test("every delivered picture is used", () => {
     .map((f) => f.slice(0, -5))
     .filter((f) => !used.has(f));
   assert.deepEqual(unused, []);
+});
+
+test("Emiko and Yumi are heard of before they are seen", () => {
+  const at = (id: string) => lines.find((l) => l.id === id)!;
+  assert.equal(at("4-002").actor, "-");
+  assert.equal(at("4-003").actor, "Emiko");
+  assert.match(at("4-003").text, /girl in yellow/);
+  assert.equal(at("4-027").actor, "-");
+  assert.equal(at("4-028").actor, "Yumi");
+  assert.match(at("4-028").text, /Small sips/);
+  // Yumi is not on stage in Chapter 1 before then.
+  const before = lines.slice(0, lines.indexOf(at("4-028")));
+  assert.ok(before.every((l) => l.actor !== "Yumi"));
+});
+
+test("all five photographs are shown at the board", () => {
+  const shown = lines.flatMap((l) => (l.scene === 2 && l.photos) || []);
+  assert.equal(shown[0], "all");
+  for (const name of ["Rina", "Hikari", "Emiko", "Yumi", "Akane"])
+    assert.ok(shown.includes(name), name);
+});
+
+test("every line has music and every piece is used", () => {
+  const used = new Set(lines.map(soundtrack));
+  for (const name of used)
+    assert.ok(existsSync("public/assets/" + name + ".mp3"), name);
+  const pieces = readdirSync("public/assets").filter(
+    (f) => f.endsWith(".mp3") && f !== "click.mp3",
+  );
+  assert.equal(used.size, pieces.length);
+});
+
+test("a save on a deleted line reopens its scene", () => {
+  const held = { ...start(lines), scene: 2, id: "2-008" };
+  assert.equal(settle(lines, held)?.id, "2-002");
+  const kept = { ...held, id: "2-012" };
+  assert.equal(settle(lines, kept), kept);
+  assert.equal(settle(lines, { ...held, scene: 99, id: "99-001" }), null);
+});
+
+test("Hikari uses no contractions and Will leaves room for others", () => {
+  for (const l of lines)
+    if (l.speaker === "Hikari" && !/[“”]/.test(l.text))
+      assert.doesNotMatch(l.text, /\b\w+(n’t|’(m|re|ve|ll|d))\b/, l.id);
+  const said = (name: string) => lines.filter((l) => l.speaker === name).length;
+  assert.ok(said("Will") < said("Akane") / 2);
 });

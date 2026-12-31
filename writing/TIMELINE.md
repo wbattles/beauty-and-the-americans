@@ -5,6 +5,7 @@ Times are local to the story. Use relative days until the calendar is establishe
 | When | Where | What Dave can establish |
 | --- | --- | --- |
 | Before arrival | Chicago and flight | Will and Dave have known each other since eleven. Dave has practiced the ticket exchange since January. |
+| Last fall | Student council | One lights project gets the money. Rina’s stage lights beat Akane’s path lamps. |
 | Day 1 | Narita, train | Goals, Will’s optimism, two tickets and the green notebook. No firm arrival hour. |
 | Day 2 around lunch | Board by library | Registration map, five portraits, Akane encounter. Student services reopens at one. |
 | Day 2 before registration | Library and path overlook | Will offers their help. Dave hears about six letters and sees mockery. The desk shift and station walks are reported past events. |

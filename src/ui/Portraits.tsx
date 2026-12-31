@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { cast, dressed } from "../engine/game";
+import { cast, dressed, outfits } from "../engine/game";
 
 // Supporting cast, with only the expressions they have.
 const others: Record<string, string[]> = {
@@ -18,14 +18,15 @@ const everyday = [
   "determined",
   "shy",
 ];
-const outfits = ["festival", "beach", "final"].flatMap((outfit) =>
-  dressed.map((mood) => outfit + "-" + mood),
-);
 
-export function Portraits() {
+export function Portraits({ worn }: { worn: string[] }) {
   const [actor, select] = useState(cast[0]);
   const [pose, setPose] = useState(0);
-  const poses = others[actor] ?? [...everyday, ...outfits];
+  const poses = others[actor] ?? [
+    ...everyday,
+    ...(actor === "Akane" ? ["angry"] : []),
+    ...worn.flatMap((outfit) => dressed.map((mood) => outfit + "-" + mood)),
+  ];
   const move = (delta: number) =>
     setPose((pose + delta + poses.length) % poses.length);
   return (
@@ -59,6 +60,9 @@ export function Portraits() {
       <div className="caption" aria-live="polite">
         {poses[pose].replace("-", " · ")} · {pose + 1} / {poses.length}
       </div>
+      {worn.length < outfits.length && (
+        <p>New outfits appear here once you’ve seen them in the story.</p>
+      )}
     </div>
   );
 }

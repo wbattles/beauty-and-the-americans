@@ -1,15 +1,15 @@
 @airport -
 002 I came to Japan with three goals.
-003 One, learn enough Japanese to stop getting the little packet of mustard with my coffee. I’d been told this was a very specific problem with my pronunciation.
-004 Two, pass everything on my exchange timetable with a comfortable, unremarkable B.
+003 One, learn enough Japanese to stop getting a packet of mustard with my coffee. It had happened four times at the place near my house, and I still don’t know what I was saying.
+004 Two, get a B in all my classes. I wasn’t trying to impress anybody.
 005 Three, spend six quiet months someplace where nobody knew me well enough to ask me for a favor.
 @airport Will neutral
 006 I brought Will.
 @airport Will talking
-007 Will|Dave. Look up.
-008 I looked up. Through the glass at Narita, a white jet was peeling off the runway into a sky the color of a swimming pool. Will had his nose practically pressed to the window.
+007 Will|Dave. DAVE. Look up. That’s a Boeing, brother. Those are made in America.
+008 I looked up. We’d just gotten off the plane at Narita, and a white jet was taking off outside the window. Will had one hand on the glass and the other one over his heart.
 009 Will|That was us ten minutes ago.
-030 My watch still had Chicago time on it. By either country’s standards, Will was way off.
+030 My watch was still on Chicago time, but I knew it had been a lot longer than ten minutes.
 ?window
 +clock We spent an hour in immigration.
 +thanks Thanks for taking the middle seat.
@@ -20,16 +20,17 @@
 011 [clock] Will|In the grand scheme of things.
 @airport Will shy
 031 [thanks] Dave|Thanks for taking the middle seat. I know how much you wanted that view.
-032 [thanks] Will|I got the view. I just had to lean across a guy who snores.
+032 [thanks] Will|A man gives up the window for his brother, Dave. It’s in the Constitution.
 @airport Will skeptical
 033 [ocean] Dave|Want me to wake you up for the ocean on the way home?
-034 [ocean] Will|Absolutely. I still can’t believe you missed the whale.
+034 [ocean] Will|You bet I do. You slept through a whale. She was the size of a Costco.
 @airport Will neutral
-012 I’d known him since we were eleven. Once, because Will couldn’t say no to a man with a box, we’d been responsible for the care and feeding of thirty-six ducklings.
+012 I’d known him since we were eleven. Once a guy with a box asked Will if he wanted some ducklings, and Will can’t say no to people, so we ended up raising thirty-six of them.
+038 Will is the most American person I know, and I’m from there. He’d brought a bottle of ranch dressing, and when he declared it at customs he saluted the guy.
 013 He’d taken the middle seat all the way from Chicago so I could sleep against the wall. He’d also woken me up five times to see the ocean.
 @airport Will determined
-014 Will|You get this feeling? Like the minute we go through those doors, something incredible’s going to happen to us?
-015 The doors slid apart for a man with a floor polisher. I had about four seconds to set the tone for our entire semester.
+014 Will|You feel that? We go through those doors, and something’s gonna happen to us so big they put it on a commemorative plate.
+015 The doors opened, and it was a guy with a floor polisher. Will was still looking at me like I was supposed to say something.
 ?arrival
 +quiet Let’s try for pleasantly uneventful.
 +adventure Okay. One adventure.
@@ -37,24 +38,22 @@
 @airport Will shy
 019 [quiet] Dave|Let’s try for pleasantly uneventful. You know, a nice train ride. Maybe a sandwich with the crusts cut off.
 @airport Will happy
-020 [quiet] Will|I can get behind that. You have to admit, though, it’s a pretty great place to have a sandwich.
+020 [quiet] Will|Fine. But that’s gonna be the greatest sandwich in the history of the world.
 @airport Will thinking
 021 [adventure] Dave|Okay. One adventure. Keep the receipt in case we need to return it.
 @airport Will talking
-022 [adventure] Will|You heard him, Japan. One really good one. Take your time deciding.
+022 [adventure] Will|You heard the man, Japan! One adventure! Supersize it!
 @airport Will shy
 035 [together] Dave|I’m glad we came together. I’d probably still be at the gate checking my pockets.
 036 [together] Will|You did check your pockets, right? Because I’ve got two passports.
-037 [together] He handed me mine. I decided to let the sentiment stand.
-@airport Will neutral
-023 He got the cart moving. A wheel rattled once per revolution, like a playing card in the spokes of a bike.
+037 [together] He handed me mine. I was still glad he came.
 @airport -
-024 At the train counter I asked for two tickets, caught the question about reserved seats, and answered without checking my phone.
-025 The clerk passed me the tickets. I stood there grinning at them until Will steered me away by the shoulders.
+024 At the train counter I asked for two tickets, caught the question about reserved seats, and answered it.
+025 The clerk passed me the tickets. Will tried to tip her. She followed us for eleven yards to give it back.
 @airport Will skeptical
-026 Will|You know, for a guy who spent the whole flight telling me how little he wants to do here, you’ve got a pretty serious smile going.
+026 Will|Look at you. That’s a smile. Somebody call the news.
 @airport Will happy
-027 Dave|I’ve been practicing that exchange since January. She did her part exactly right.
+027 Dave|I’ve been practicing that since January. She said all the right lines.
 @airport -
-028 On the train I took out my little green notebook. Under the heading Things I Can Do By Myself, I wrote “get to campus.”
-029 It was a good list. Short, easy to maintain. I stuck the ticket between the pages and went to sleep.
+028 On the train I took out my green notebook. I had a page in it called Things I Can Do By Myself, and I wrote “get to campus.”
+029 It was a pretty short list. I stuck the ticket between the pages and went to sleep.

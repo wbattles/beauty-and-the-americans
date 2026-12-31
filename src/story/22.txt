@@ -1,46 +1,46 @@
 @festival -
-002 Our cherry trees were a late variety, and they were very stubborn about it. When the lanterns went up on Friday there were still petals coming down in the soup.
+002 The cherry trees on our hill bloom late. When the lanterns went up on Friday there were still petals coming down in the soup.
 @festival Akane determined
 003 Akane’s stall was a table, a stack of paper, nine pens on strings, and the terrible picture in a frame.
 004 [booth] The baker signed first. Under “time you walk” he put “4 a.m.” Akane had saved him the top line.
 005 [withakane] Akane|Ready?
 006 [withakane] I was standing where a manager stands, a half step back and to the left. I’d found it by accident. It turned out to be the spot where she could look over without turning her head.
 @festival Akane happy
-007 [withakane] Akane|That’s one. Three hundred and ninety-nine to go.
+007 [withakane] Akane|That’s one. Three hundred and ninety-nine to go. Stand up straight. You represent me.
 @festival Yumi happy
-008 [withyumi] Yumi|You’re with me. Apron’s on the hook. If anybody faints, that’s extra.
-009 [withyumi] She’d put me on tea. I’d carried those cushions, so I knew every one of them personally, and I stood there hoping people would sit on them nicely.
+008 [withyumi] Yumi|You’re with me. Apron’s on the hook. If anybody faints, step over them. I’ll get to it.
+009 [withyumi] She’d put me on tea. I’d carried a lot of those cushions up the stairs, so I kept checking how people were sitting on them.
 @festival Rina happy
-010 [withrina] Rina|Walk with me. Look at people’s feet.
+010 [withrina] Rina|Walk with me, darling. Look at people’s feet.
 011 [withrina] I looked. Hundreds of feet went right by the bakery, over the cable, around the fountain. Not one of them tripped. She’d taped down all nine of mine.
 @festival Emiko happy
-012 [withemiko] Emiko|They’re following it, Dave! They’re following the sign!
-013 [withemiko] They were. They’d come under nine feet of yellow paint, look up, and laugh, and then they’d come over to find out where they were.
+012 [withemiko] Emiko|They’re following it, Dave! They’re following the SIGN!
+013 [withemiko] They were. People would walk under nine feet of yellow paint, look up and laugh, and then they’d come over and ask her where they were.
 @festival Hikari neutral
 014 [withhikari] Hikari|Page forty-one. Watch.
-015 [withhikari] A man stopped under a lantern to read the fire marshal’s notice. Halfway down, he started to smile and didn’t seem to know why. I’d never been so proud of anything I hadn’t changed a word of.
+015 [withhikari] A man stopped under a lantern to read the fire marshal’s notice. Halfway down he started smiling. I don’t know if he could hear the Texan or not.
 @festival -
 016 [credit] Akane came across the grass to the tea stall with Yumi’s thermos. She’d washed it, and filled it.
 @festival Akane shy
-017 [credit] Akane|It’s soup. I don’t do tea. It’s a very good thermos.
+017 [credit] Akane|It’s soup. I don’t do tea. It’s a very good thermos. That’s not a compliment to you.
 @festival Yumi surprised
 018 [credit] Yumi|You kept it a week.
 @festival Akane skeptical
-019 [credit] Akane|I was going to return it when you were sick. You’re never sick. It’s very annoying.
+019 [credit] Akane|I was going to return it when you were sick. You’re never sick. It’s infuriating.
 @festival -
 020 [invite] The first place Akane went on her break was Yumi’s. She put her bag down on the other chair without asking.
 @festival Akane talking
-021 [invite] Akane|I’m not up to anything. It’s tea.
+021 [invite] Akane|I’m not up to anything. It’s tea. I was thirsty. Yours was closest.
 @festival Yumi happy
-022 [invite] Yumi|That’s my line.
-023 [invite] They both laughed, and then they both looked at me to see if I’d gotten it. I had. It was nice to be asked.
+022 [invite] Yumi|I’m crossing out number eleven.
+023 [invite] It took me a second. She’d told me about a list, on some steps, my second day. Akane had turned her down eleven times. That made it ten.
 @festival -
 024 [label] Yumi had a folded piece of paper tucked in her apron. It was her own note, the one from the lid. Akane had written something under the part that was crossed out.
 025 [label] Dave|What does it say?
 @festival Yumi shy
 026 [label] Yumi|“Drink this.”
 @festival Akane shy
-027 [label] Akane|It’s a nursing matter.
+027 [label] Akane|It’s a nursing matter. Mind your own business.
 @festival Akane talking
 028 [booth] Akane|I sent Yumi some of the fountain crowd. I had too many.
 @festival Yumi surprised
@@ -48,7 +48,7 @@
 @festival Yumi shy
 030 [intro] Yumi|Akane came by before we opened. She fixed my sign. She said it was driving her crazy.
 @festival Akane skeptical
-031 [intro] Akane|It was hanging by one nail. Anybody would have done it.
+031 [intro] Akane|It was hanging by one nail. I had a hammer. It doesn’t mean we’re friends.
 @festival Yumi happy
 032 [intro] Yumi|It’s been hanging by one nail since October.
 @festival Yumi shy
@@ -60,20 +60,20 @@
 @festival Yumi shy
 036 [paper] Yumi|I read what you wrote about Akane’s thumbtack. I cut it out. She caught me pinning it up over the sink.
 @festival Akane shy
-037 [paper] Akane|She used one of my tacks. I couldn’t really object.
+037 [paper] Akane|She used one of my tacks. I went over there to yell at her about it. I stayed for the cake.
 @festival Ken happy
 038 [tea] Ken|Is this a bad time?
 @festival Ken neutral
 039 [tea] Ken had his helmet on. He was holding a cup in each hand and there was nowhere left to sit.
 @festival Yumi talking
-040 [tea] Yumi|Dave, there’s a place by the door. I’ve been keeping it for you, but I think Ken needs it.
+040 [tea] Yumi|Dave, there’s a place by the door. I’ve been keeping it for you. I had to be quite unpleasant to a man. But I think Ken needs it.
 041 [tea] Dave|He can have it. I know the fan.
-042 [tea] Ken sat down in my spot. The fan turned and looked at me over his shoulder.
+042 [tea] Ken sat down in my spot. He said thank you to the fan.
 @festival Yumi shy
 043 [toyumi] Yumi|There’s a quiet side behind the screen. I kept it empty for an hour. Then a baby needed it.
 044 [toyumi] Dave|How’s the baby?
 @festival Yumi happy
 045 [toyumi] Yumi|Very well rested. I was jealous of both of you.
 @festival Will determined
-046 Will|Chaperone coming through! Excuse me! Leave room for the rules!
+046 Will|Chaperone comin’ through! Leave room for Abraham Lincoln!
 047 He’d been given the job of the whole festival’s lost and found. He had a whistle, a box and one mitten.

@@ -213,6 +213,32 @@ h2 {
   background-color: #8e837e;
   isolation: isolate;
 }
+.stage {
+  animation: appear 0.8s;
+}
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-size: cover;
+  background-position: center;
+}
+/* The new place fades in over the old one. People cross-fade. */
+.fade > * {
+  animation: appear 0.45s;
+}
+.fade > .backdrop {
+  animation-duration: 0.9s;
+}
+.leaving {
+  pointer-events: none;
+}
+.leaving > .actor {
+  animation: appear 0.4s reverse forwards;
+}
+.leaving > .backdrop {
+  animation: none;
+}
 .stage:before {
   content: "";
   position: absolute;
@@ -259,7 +285,6 @@ footer svg,
   left: 50%;
   transform: translateX(-50%);
   filter: drop-shadow(0 4px 9px #41193738);
-  animation: appear 0.25s;
 }
 @keyframes appear {
   from {
@@ -372,6 +397,76 @@ footer {
   bottom: calc(50% - 85px);
   max-height: 55%;
   overflow: auto;
+}
+.photos {
+  position: absolute;
+  left: 50%;
+  top: 11%;
+  transform: translate(-50%);
+  width: min(96%, 1080px);
+  padding: 16px 20px 20px;
+  border-radius: 14px;
+  background: #e9d3b0;
+  border: 6px solid #a06c44;
+  box-shadow: 0 10px 40px #21193655;
+}
+.photos > div {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+.photos figure {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 7px 7px 0;
+  background: #fffefb;
+  box-shadow: 0 4px 10px #41193740;
+  transition: 0.4s;
+}
+.photos figure:nth-child(even) {
+  rotate: 1.2deg;
+}
+.photos figure:nth-child(odd) {
+  rotate: -1deg;
+}
+.photos .on {
+  scale: 1.13;
+  z-index: 1;
+}
+.photos .off {
+  opacity: 0.55;
+}
+.photos img {
+  display: block;
+  width: 100%;
+  height: min(34dvh, 270px);
+  object-fit: cover;
+  object-position: center top;
+  background: #cdbfae center / cover;
+}
+.photos .Yumi img {
+  background-image: url(/assets/court.webp);
+}
+.photos .Rina img {
+  background-image: url(/assets/stage.webp);
+}
+.photos .Emiko img {
+  background-image: url(/assets/board.webp);
+}
+.photos .Hikari img {
+  background-image: url(/assets/library.webp);
+}
+.photos figcaption {
+  padding: 7px 2px 9px;
+  text-align: center;
+  font-size: clamp(11px, 1.15vw, 16px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+.photos b {
+  color: var(--pink);
 }
 .board > div,
 .slot,
@@ -713,15 +808,51 @@ input {
   .title.finale {
     background-size: cover;
   }
-  .stage.cg-will,
+  .backdrop.at-cg-will,
   .title.cg-will {
     background-position: 23% center;
   }
   /* The group picture has people out to both edges, so show all of it. */
-  .stage.cg-hats {
+  .backdrop.at-cg-hats {
     background-size: 100% auto;
     background-position: center 24%;
     background-repeat: no-repeat;
     background-color: #1a1f45;
+  }
+}
+@media (max-aspect-ratio: 1/1) {
+  .photos {
+    top: 9%;
+    padding: 10px;
+  }
+  .photos > div {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .photos figure {
+    flex: 0 0 calc(33% - 6px);
+    padding: 4px 4px 0;
+  }
+  .photos img {
+    height: min(18dvh, 150px);
+  }
+}
+@media (max-height: 600px) and (min-aspect-ratio: 1/1) {
+  .photos {
+    top: 54px;
+    padding: 6px 12px 8px;
+  }
+  .photos img {
+    height: min(27dvh, 160px);
+  }
+  .photos small {
+    display: none;
+  }
+  .photos > div {
+    margin-top: 0;
+  }
+  .photos figcaption {
+    padding: 2px;
   }
 }

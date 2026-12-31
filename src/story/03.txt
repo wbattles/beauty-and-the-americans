@@ -1,85 +1,90 @@
 @board Will talking
-002 Will|Good news, then. You’ve just found yourself two campaign managers.
+002 Will|Ma’am, this is your lucky day. You just got yourself two American campaign managers.
 003 I waited for the two campaign managers to introduce themselves.
 @board Will happy
-004 Will|I’m Will. This is Dave. We’re very reasonably priced.
-048 Will had just quoted a price for my labor. In his defense, he knew exactly what I’d earned last summer.
+004 Will|I’m Will. That’s Dave. We’re very reasonably priced and we have never lost a war. Don’t look that up.
+048 I hadn’t agreed to any of this.
 ?volunteer
 +parts One of us is about to be available for parts.
 +ask Ask me first, Will.
 +pitch Let’s hear what Akane needs.
 @board Will surprised
 005 [parts] Dave|One of us is about to be available for parts.
-049 [parts] Will|He means me. All original parts, one careful owner.
+049 [parts] Will|He means me. All-American parts, one careful owner.
 @board Will shy
 050 [ask] Dave|Ask me first, Will. I’d like a vote on what I do with my afternoons.
-051 [ask] Will|Right. Sorry, Dave. I can help, Akane. He gets to decide for himself.
+051 [ask] Will|Right. Free country. I’m in, Akane. He gets his own vote.
 @board Akane thinking
 052 [pitch] Dave|Let’s hear what Akane needs. For all we know she’s got a staff of twenty.
-053 [pitch] Akane|I’ve got a stapler. Sometimes it works.
+053 [pitch] Akane|I’ve got a stapler. Sometimes it works. So it’s ahead of you two.
 @board Akane skeptical
-007 Akane|Do either of you know anything about running a pageant campaign?
+007 Akane|Do either of you know one single thing about running a pageant campaign?
 008 Dave|An hour ago I thought this building was the library.
-@board Akane neutral
-009 Akane|It is the library.
-010 That knocked out the best argument I had. She looked at my map, turned it a quarter turn and drew a little star just past the fountain.
+009 Akane|It is the library. You can’t even be wrong correctly.
 @board Akane talking
-011 Akane|Student services. They’ll be at lunch until one. You can help me carry a box in the meantime.
+057 Akane|Listen, because I’m saying this once. It’s ten weeks. One vote a day, from anybody who can be bothered. So you go out and get noticed. A manager does whatever I haven’t got enough hands for.
+058 Akane|Then in June there’s one big night. Gowns, one question on a stage, and they count the entire box out loud. Most paper gets the crown. That’s the whole thing.
+@board Akane neutral
+010 I’d been about to say I didn’t know how it worked, and now I did. She took my map, sighed at it and drew a star just past the fountain.
+@board Akane talking
+011 Akane|Student services. They’re at lunch until one. You can carry a box until then. You look like you can.
 @board -
-012 The box was behind the board. It had started life as a container for twelve large melons, and from the weight of it I assumed a few were still in there.
+012 The box was behind the board. It was an old melon box, and it was so heavy I thought there might still be melons in it.
 013 !board
 @board Akane thinking
-014 She showed me the tally sheet before we left. Five candidates. Four tidy columns of tick marks and one little patch of fence next to her name.
+014 She showed me the tally sheet before we left. The other four each had a long column of tick marks. Hers had about half a row.
 015 Dave|How far behind fourth are you?
 @board Akane skeptical
-016 Akane|Seven votes yesterday. Three this morning. Then the entire tennis club went to lunch together and now I don’t want to know.
+016 Akane|Seven votes yesterday. Three this morning. Then the entire tennis club went to lunch together, and if you ask me again I’ll scream.
 @board Akane talking
-056 Akane|Every faculty sends one girl. I’m Engineering. We hadn’t sent anybody in nine years, so I signed myself up. Half of them don’t know they get a vote.
+056 Akane|Nobody in Engineering had signed up in nine years. So I signed myself up. Half of them don’t know they get a vote. They can build a bridge, and they can’t read a poster.
 017 Dave|Is there a prize? A scholarship or something?
-@board Akane talking
 018 Akane|A sash, a very ugly watch, and the entire back page of the alumni magazine.
-019 She said the last part like she was describing a villa on the Mediterranean.
+019 She said the magazine part a lot slower than the rest.
 @board Akane neutral
-020 Akane|My mother’s got every issue since she graduated. In December she reads the class notes to me over the phone. I know more about a dentist in Osaka than I do about my cousins.
-021 We stopped to let two guys in matching windbreakers take a picture of the board.
+020 Akane|My mother’s got every issue since she graduated. In December she reads the class notes to me over the phone. I know more about a dentist in Osaka than I do about my cousins. Don’t you dare say that’s sweet.
 @board Akane talking
 022 Akane|Last year’s winner used her page to get instruments for the jazz band. Somebody actually sent them a double bass. By mail.
 023 Dave|What would you ask for?
 @board Akane determined
-024 Akane|Lights. Come here a second.
+024 Akane|Lights. Come here. Keep up.
 @court Akane neutral
-026 She pointed down a narrow path running behind the library. At the bottom of the hill I could see a little strip of silver where the trains went by.
+026 She pointed down a narrow path behind the library. At the bottom of the hill I could see the train tracks.
 @court Akane talking
 027 Akane|Last class lets out at nine. The lights along there go off at eight. I work the desk upstairs and every night I walk somebody down to the station with my phone out.
 @court Akane determined
 028 Akane|I’ve sent six letters. I get a very nice reply every time. I’m curious what kind of reply I’d get with a crown on my head.
+@court Akane skeptical
+059 Akane|Last fall the student council had the money for exactly one set of lights. They bought new ones for the stage. So that Rina Suzuki can sparkle.
+060 Dave|Because she’s in first place?
+061 Akane|Because she had slides.
 @court Akane surprised
-029 From around the corner came a remarkably good imitation of an air raid siren. One of the guys had a flyer up against his face.
+029 Then somebody around the corner started making a siren noise. It was a guy in a windbreaker, and he had one of her flyers up against his face.
 030 Student|Vote Ito! She’ll scream at your landlord for you!
 @court -
-031 His friend folded another flyer into a cone and yelled through it. I felt the cardboard handles cutting into my fingers.
-032 I’d handed them the joke. Maybe they’d have come up with it on their own, but I’d been standing right there giving a free demonstration.
+031 His friend folded another one into a cone and yelled through it.
+032 That was my joke, pretty much. I’d said it an hour ago, twice, right in front of everybody.
 @court Akane thinking
-033 Akane was looking down the hill. She’d gone very still, except for her thumb working a little rip in the packing tape.
+033 Akane kept looking down the hill like she hadn’t heard. She was picking at the packing tape with her thumb.
 034 Dave|How many people take that path?
 @court Akane neutral
-035 Akane|On a weeknight? Two hundred. Why?
+035 Akane|On a weeknight? Two hundred. Why? Are you going to be funny about it?
 036 Dave|Because I’d like to tell two hundred people what you just told me. If you’ll have me.
-@court Akane surprised
-037 She looked straight at me for long enough that I started wondering whether I’d said it right.
 @court Akane determined
-038 Akane|I want to win, Dave. I like the dresses. I’ve practiced the walk in my hallway. You can leave that part in when you tell people.
+038 Akane|Don’t make me sound noble. I want to win, Dave. I like the dresses. I’ve practiced the walk in my hallway. You can leave that part in when you tell people. Laugh, and I’ll use the stapler.
 039 Dave|Deal. You get to read everything before it goes up.
 @court Akane skeptical
 040 Akane|And take it down again.
 @court Akane neutral
 041 Dave|And take it down again.
+@court Akane shy
+062 Akane|And this isn’t me being grateful. The box is heavy. That’s all this is.
 @court Will happy
-043 Will had the other end of the box now. We made it all the way to the fountain before he let himself speak.
+043 Will already had the other end of the box. He was calling out football plays.
 044 [quiet] Will|Pleasantly uneventful, huh?
 045 [quiet] Dave|I’m still expecting that sandwich.
-046 [adventure] Will|So. Should I hang on to the receipt?
+046 [adventure] Will|So. You want me to hang on to that receipt?
 047 [adventure] Dave|Let’s see how heavy the next box is.
 @court Will shy
-054 [together] Will|Still glad we came together?
+054 [together] Will|Still glad we came together, brother?
 055 [together] Dave|Ask me again when we get to the stairs. You’re taking the heavy end.

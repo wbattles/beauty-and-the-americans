@@ -6,7 +6,7 @@ Nursing. Long dark braid, sage dress. Initially fourth. Helps Dave with green te
 
 ## Voice and behavior
 
-Offers a small remedy before asking a question. Dry humor about pollen and practical hospitality. She will change a timetable to include someone. Avoid making her a permanent caretaker for Dave.
+Perfectly sweet, faintly threatening. She is polite about everything and forgets nothing. She keeps a list (4-037). The threats are never explained and never carried out. Avoid making her a permanent caretaker for Dave.
 
 > It’s twenty minutes more than I get to see you now, Ken. I’ll take it.
 
@@ -23,5 +23,7 @@ Tea only. She sends or brings Akane a thermos and says plainly that she wants to
 ## Chapters 3 to 24
 
 Her evening session fills a room for forty with sixty-two. Her mother is a night nurse. She is angrier and more ambitious than her flyer says, and she tells only Dave.
+
+Conflict: she keeps count of Akane’s refusals (4-037) and defends the tea room from Rina (19-037). She throws the list out at 61-023.
 
 Evidence in the script includes 4-028, 4-037, 4-039, 5-033. See [art and expressions](ART.md). Unspecified history, family, tastes and exact ages remain open.

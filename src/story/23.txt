@@ -1,15 +1,15 @@
 @festival Will determined
 002 At two o’clock Will blew his whistle at me and said it was my lunch hour. He had a clipboard. He’d given himself a clipboard.
 @festival Akane skeptical
-003 [withakane] Akane|I don’t take lunch.
+003 [withakane] Akane|I don’t take lunch. Lunch is for people who are winning.
 004 [withakane] Dave|I’ve got two sticks of grilled squid and I can only hold so many.
 005 [withakane] We ate them behind the board, where nobody could sign anything. She’d never seen the back of it before. Neither had I. It was just wood.
 @festival Akane thinking
 006 [withakane] Akane|Nine years of nobody from Engineering. You know what they told me when I signed up? “Is that allowed?”
 007 [withakane] Dave|Is it?
 @festival Akane happy
-008 [withakane] Akane|I read the rules twice. There’s nothing in there about being bad at it.
-009 [withakane] She got sauce on her cardigan and looked at it as though it had asked for a permit. Then she let me have the end of her squid. I understood that this was not a small thing.
+008 [withakane] Akane|I read the rules twice. There’s nothing in there about being bad at it. Which I’m not. You can stop nodding.
+009 [withakane] She got sauce on her cardigan and swore at it. Then she let me have the end of her squid. I don’t think she does that for a lot of people.
 @tea Yumi neutral
 010 [withyumi] She sat down on an overturned crate behind the stall. She’d made lunch for eleven volunteers. She hadn’t made any for herself.
 011 [withyumi] I’d bought two bowls of noodles, on the theory that somebody would turn out to need one.
@@ -18,7 +18,7 @@
 013 [withyumi] Dave|It’s got your name on it. I had him write it on the lid.
 @tea Yumi thinking
 014 [withyumi] Yumi|I keep trying to think who I should give it to.
-015 [withyumi] She ate it. All of it. She ate like somebody getting away with something. When a boy put his head around the curtain to ask her where the napkins were, she looked at him over the rim of the bowl and pointed.
+015 [withyumi] She ate all of it. A boy put his head around the curtain to ask her where the napkins were, and she kept eating and pointed.
 @tea Yumi happy
 016 [withyumi] Yumi|I’ve never pointed before. That was marvelous.
 @festival Rina skeptical
@@ -26,28 +26,28 @@
 018 [withrina] Dave|You try to win a goldfish and you don’t.
 019 [withrina] She paid three hundred yen for a paper scoop. It melted. She paid three hundred more. By the fifth one she’d rolled up her sleeves and there was a crowd.
 @festival Rina determined
-020 [withrina] Rina|It’s rigged. It’s beautifully rigged. The paper’s too thin by just that much. I’d like to shake his hand.
+020 [withrina] Rina|It’s rigged. Oh, it’s beautifully rigged. The paper’s too thin by just that much. I’d like to hire him.
 021 [withrina] She didn’t get a fish. She shook the man’s hand. He gave her a fish for being such a good sport, and she turned around and gave it to the little girl behind us, and then she stood there looking at her own empty bag.
 @festival Rina shy
 022 [withrina] Rina|I didn’t get a receipt or anything. I just handed it over.
 @festival Emiko happy
-023 [withemiko] Emiko|Fifteen minutes! We can see all of it if we run!
+023 [withemiko] Emiko|Fifteen minutes! We can see all of it if we RUN!
 024 [withemiko] We ran. She named everything we went past. The octopus man, the mask lady, the drum that was older than the building. By the soy sauce corn she’d slowed down to a walk.
 @festival Emiko thinking
 025 [withemiko] Emiko|I always do the talking so I never eat anything. Is it good?
-026 [withemiko] I gave her the corn. She shut her eyes, and for the first time since I’d met her there wasn’t one word coming out of her.
+026 [withemiko] I gave her the corn. She shut her eyes and didn’t say a word until it was gone.
 @festival Emiko shy
 027 [withemiko] Emiko|I’ve told people about this corn for two years. I said it was “a local favorite.”
 028 [withemiko] Dave|And?
 @festival Emiko happy
 029 [withemiko] Emiko|It’s so much better than that!
 @festival Hikari neutral
-030 [withhikari] Hikari|There’s a stall with used books. I’ve allotted twelve minutes. The other three are for walking.
+030 [withhikari] Hikari|There is a stall with used books. I have allotted twelve minutes. The other three are for walking.
 031 [withhikari] We used all fifteen, and then nine more. She went along the spines with one finger. She’d stop, and take one out, and hold it, and put it back a little straighter than she’d found it.
 @festival Hikari shy
 032 [withhikari] Hikari|People write in them. Look. “To Kenji, so you’ll have something to do.” I wonder if he did it.
 033 [withhikari] I bought it. It was fifty yen. It was a history of fences.
 @festival Hikari surprised
-034 [withhikari] Hikari|You can’t possibly want that.
+034 [withhikari] Hikari|You cannot possibly want that.
 035 [withhikari] Dave|I’d like to know what Kenji was up against.
 036 [withhikari] She laughed out loud. She looked around to see who’d done it.

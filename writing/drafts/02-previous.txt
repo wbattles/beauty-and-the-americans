@@ -1,0 +1,72 @@
+@board -
+002 By lunchtime the next day I’d added “work the shower” and penciled in “find the registrar.” Our map had been drawn by somebody with a generous idea of north.
+003 We’d gone around the same brick building twice when Will spotted a crowd under the cherry trees.
+@board Photos all
+005 There was a map. Somebody had pinned five glossy portraits over it, in a row under a gold paper crown.
+007 “Spring Queen,” said the banner. I read the rest out loud, with my phone for the hard words. “Seventieth annual university beauty pageant. Five contestants, one from each faculty. One queen, crowned in June.”
+@board Will happy
+060 Will|A beauty pageant? At a COLLEGE? And they said we had freedom!
+@board Photos all
+061 It wasn’t like the ones on TV back home. The gowns only came out for one night, at the end. Until then it was closer to an election.
+062 Every student got one paper vote a day until June. The count went up here every evening, with the faces in order, so that everybody on the way to lunch could see who was losing.
+@board Photos Rina
+063 In first place, Rina Suzuki, Faculty of Commerce. She was laughing as if she’d just bought the camera.
+@board Photos Hikari
+064 Second, Hikari Yoshida, Letters. Glasses, navy blazer. She looked like she’d found a mistake in the photographer.
+@board Photos Emiko
+065 Third, Emiko Tanaka, International Studies, laughing so hard that her eyes were shut. I doubted she knew it had been taken.
+@board Photos Yumi
+066 Fourth, Yumi Takahashi, Nursing. She was under a flowering tree with her hands folded, perfectly at peace with the world.
+@board Photos Akane
+067 And number five. Akane Ito, Engineering. A wet corner of her was curling up in the sun.
+015 Everybody else had picked a pretty spot. She was in front of a fire extinguisher. Her eyebrows were pulled tight and her mouth was halfway open, as if she were yelling at somebody just out of the frame.
+@board Akane neutral
+068 A volunteer with a red ribbon in her hair was kneeling at the foot of the board, digging a thumbtack out of the pavement. I didn’t look at her very carefully. I’d like that noted.
+@board Akane skeptical
+012 Akane|You’re blocking my light. If you’re going to stand there, hold these. Bend one and you’re buying it.
+069 It was a stack of flyers. I tucked them against my chest.
+@board Akane neutral
+016 Dave|Hey, can I ask you something about Akane Ito?
+@board Akane thinking
+017 Akane|...What about her?
+@board Akane skeptical
+018 Dave|Why does the girl in last place look so furious? Did somebody tell her the results before they took the picture?
+@board Will surprised
+020 Will stopped humming the national anthem. I remember that very clearly, because suddenly I could hear birds.
+@board Akane skeptical
+022 Akane|Because somebody was standing on the power cord.
+@board Akane surprised
+023 She stood up beside me. I looked from the red ribbon in the picture to the red ribbon about eight inches from my nose.
+@board Akane skeptical
+070 Dave|The what?
+@board Akane determined
+024 Akane|The power cord. For the photographer’s lights. His assistant was standing on it, and every time that idiot shifted his feet, the whole room went black.
+@board Akane angry
+071 Akane|So I yelled, “Please get off the power cord!” And that’s when the other idiot took the picture. One shot. No retakes.
+@board Akane skeptical
+072 I looked again. Once you knew, you couldn’t miss it. It was the face of a person in the middle of the word “cord.”
+025 I’d learned three ways to apologize for stepping on a foot. My textbook had been silent on insulting a woman to her own face while holding two hundred copies of it.
+?reply
++apology I’m sorry. That was a lousy thing to say.
++honest Honestly? You deserve a better photo.
++restart Can we start over? I’m Dave.
+030 [apology] Dave|I’m sorry. That was a lousy thing to say. Even if you’d been somebody else.
+@board Akane determined
+031 [apology] Akane|Especially if I’d been somebody else. Somebody else might have cried. I’m only deciding where to hide you.
+032 [apology] She took the flyers back. For a second I thought she was going to make me apologize to each of them individually.
+@board Akane thinking
+033 [honest] Dave|Honestly? You deserve a better photo. I’ve known you for about a minute and I’d already have trouble picking you out of that lineup.
+@board Akane surprised
+034 [honest] Akane|That’s almost word for word what I told the photographer. He said it captured my spirit. Stop looking pleased. I didn’t say you were smart.
+035 [honest] Dave|I’d be happy to give him a second opinion.
+@board Akane shy
+038 [restart] Dave|Can we start over? I’m Dave. I’m usually good for a whole minute before I offend somebody.
+@board Akane talking
+039 [restart] Akane|Akane. You get one. Most people don’t. And stop crushing my entire campaign.
+040 [restart] Dave|Nice to meet you. I like you better in person.
+@board Akane shy
+073 [restart] Akane|Nobody asked you.
+@board Akane neutral
+036 She pushed the tack through the corner of her picture with the flat of her thumb.
+@board Akane skeptical
+037 Akane|Well. If some lost tourist can see it from six feet away, then I was right and the photographer’s a fool. That’s the only reason I’m still talking to you.

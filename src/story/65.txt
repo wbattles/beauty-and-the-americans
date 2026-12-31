@@ -1,5 +1,5 @@
 @stage -
-002 The main hall held twelve hundred people. All of them had come. You could hear them through the curtain, like the ocean when you’re nearly at it.
+002 The main hall held twelve hundred people. All of them had come. You could hear them through the curtain.
 @stage Producer skeptical
 003 Producer|Two rules. When the red light’s on, so are you. And whoever’s standing near that orange cord, don’t.
 @stage -
@@ -7,21 +7,27 @@
 @stage Rina happy
 005 They’d all dressed. I’d seen them every day for two months, and I walked right by three of them.
 @stage Emiko surprised
-006 Emiko|I can’t sit down in this! I’ve been leaning on things since four!
+006 Emiko|I can’t sit down in this! I’ve been leaning on things since FOUR!
 @stage Yumi happy
-007 Yumi|Small sips, everybody.
+007 Yumi|Small sips, everybody. I’ve got one free hand tonight and I don’t want to have to choose.
 @stage Hikari neutral
-008 Hikari|There’s an error in the program. It’s blank. I’ve looked at every page. It’s perfect.
+008 Hikari|There is an error in the program. It is blank. I have looked at every page. It is perfect.
+@stage Rina happy
+016 Rina|If I have to lose, darling, I’d prefer it to be to you. I’d much prefer not to lose.
+@stage Akane skeptical
+017 Akane|Your eyeliner’s crooked, Suzuki. Hold still.
+@stage Akane neutral
+018 It wasn’t crooked. I was standing right there. She fixed it anyway, with the side of her thumb, and it took her about a minute, and neither of them said a word.
 @stage Akane shy
 009 [owncover] Akane|I’ve signed about ninety of those covers. “I do care.” It’s the only thing on there and people want me to write it again underneath.
 @stage Akane neutral
-010 Akane was standing under the exit sign with her eyes closed, moving her lips. Next to her on the wall there was a fire extinguisher. I didn’t say a word.
+010 Then Akane went and stood under the exit sign with her eyes closed, moving her lips. Next to her on the wall there was a fire extinguisher. I didn’t say a word.
 @stage Akane happy
 011 Akane|I can hear you not saying it.
 @stage Will happy
-012 Will had on a suit. He looked like somebody’s very happy lawyer.
-013 Will|The ballots are in. They closed at six and they’re counting now. Nothing anybody says tonight changes a vote.
+012 Will had on a suit and a flag pin. He looked like he was running for sheriff.
+013 The ballots had closed at six. They were being counted right then, down the hall. Nothing anybody said tonight could move a vote.
 @stage Will thinking
-014 Will|Except Rule Eleven. That one’s good right up to the crown. I asked.
+014 Will|‘Cept Rule Eleven. That one’s good right up to the crown. I asked. Twice.
 @stage Akane shy
 015 [askher] Akane|I told the committee that if anything ever changed I’d fill out the form myself. I’ve had one in my bag since April. It’s only got the one line on it.

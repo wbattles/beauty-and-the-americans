@@ -2,29 +2,29 @@
 002 Akane handed me back Will’s phone with the screen facing down.
 003 Dave|The producer had a rule about trains. Her hand goes up, my hand goes up, you stop. That’s the quiet part.
 @board Akane thinking
-004 Akane|I thought you needed a minute.
-005 I’d been told exactly what to do when the train came. It hadn’t crossed my mind to ask what it would look like without the train.
+004 Akane|I thought you needed a minute. I was being nice. That’s what I get.
+005 I’d been told exactly what to do when a train came. It never occurred to me to tell her.
 ?signal
 +myhand That was my hand. I’m sorry.
 +orders I was only following the rule.
 +whatnow What do you want me to do?
 @board Akane neutral
 006 [myhand] Dave|That was my hand. I’m sorry.
-007 [myhand] Akane|I stopped because I trusted it. I’d do it again. Just tell me about the trains next time.
+007 [myhand] Akane|I stopped because I trusted it. I’d do it again. Don’t look at me like that. Just tell me about the trains next time, idiot.
 @board Akane skeptical
 008 [orders] Dave|I was only following the rule.
 009 [orders] Akane|So was I.
-010 [orders] I’d have given a lot to be told off in more words than that.
+010 [orders] I’d have felt better if she’d yelled.
 @board Akane thinking
 011 [whatnow] Dave|What do you want me to do?
-012 [whatnow] Akane|I don’t know yet. Stand there.
+012 [whatnow] Akane|I don’t know yet. Stand there. Don’t hover.
 013 [whatnow] I stood there. I tried to do it well.
 @board Akane talking
-014 [apology] Akane|You apologized to me yesterday, and you meant it. I’m counting that one toward today.
+014 [apology] Akane|You apologized to me yesterday, and you meant it. I’m counting that one toward today. You’re still in debt.
 @board Akane skeptical
-015 [restart] Akane|And don’t ask me if we can start over. This one’s still going around.
+015 [restart] Akane|And don’t ask me if we can start over. You only got one. This one’s still going around.
 @board Akane shy
-016 [show] Akane|Thanks for walking it over. I’d have hated to hear about it from somebody who liked it.
+016 [show] Akane|You walked it over yourself. ...Fine. Thanks. I’d have hated to hear about it from somebody who liked it.
 @board -
 017 [source] I’d found the cherry blossom account on my own phone. There was a little button on it that said Message. I looked at that button for quite a while before I closed the page.
 @board Akane skeptical
@@ -33,32 +33,32 @@
 020 [correct] Akane|What was the fifth one going to be?
 021 [correct] Dave|“Ask Akane.”
 @board Akane shy
-022 [stay] Akane|Emiko says you told her you had to get back to me.
+022 [stay] Akane|Emiko says you told her you had to get back to me. Don’t say things like that in front of Emiko. She’ll put it on the tour.
 023 [stay] Dave|I did have to.
-024 [stay] She nodded as if I’d confirmed the time of a train.
+024 [stay] She didn’t have anything to say to that. That doesn’t happen a lot.
 @board Akane neutral
-025 [photo] Akane|Would you send me that picture again? The one with all the numbers on it. I’d like something better to look at.
+025 [photo] Akane|Send me that picture again. The one with all the numbers on it. I want something better to look at than you.
 @board Will determined
 026 Will came around the hedge wearing the orange extension cord over one shoulder like a mountain climber.
-027 Will|I’ve written them a reply. It’s eleven paragraphs. There’s a whole section about trains.
+027 Will|I wrote them a reply. It’s eleven paragraphs. It opens with “When in the course of human events.”
 028 Dave|Did you send it?
 @board Will shy
-029 Will|I was going to ask first. This is me asking.
+029 Will|I was gonna ask first. This is me asking.
 @board Akane determined
 030 Akane|Nobody answers it until I know what I want to say.
 @board Will thinking
-031 Will|Okay. Can I answer it out loud? Not to anybody.
-032 Akane|Go ahead.
-033 He went back behind the hedge. We could hear him getting started on the trains.
-@board Will happy
-034 [dry] Will|Somebody down here says, “Her manager told us she was trying to win. I was there.” See? They were listening!
-035 [hers] Will|Somebody down here says, “She said she’d like to win it. It’s the first thing she said.” See? They were listening!
+033 He took it back behind the hedge and read it to the squirrels. We could hear him holding some truths to be self-evident.
+@board Akane thinking
+034 [dry] Somebody at the very bottom had written, “Her manager told us she was trying to win. I was there.” Akane read that one twice.
+035 [hers] Somebody at the very bottom had written, “She said she’d like to win it. It’s the first thing she said.” Akane read that one twice.
+@board Akane skeptical
+036 [story] Akane|Somebody’s found out what you said about my first picture. They’ve got it word for word.
 @board Will surprised
-036 [story] Will|Somebody’s found out what Dave said about your first picture. They’ve got it word for word.
 037 [story] Dave|How does it look?
-038 [story] Will|There’s a drawing.
+@board Akane happy
+038 [story] Akane|There’s a drawing. It’s of you. It’s very unkind. I saved it.
 @board Akane neutral
-039 A girl with a tennis racket stopped in front of the table. I’d never seen her before, but she was smiling at Akane as if they’d been in a play together.
+039 A girl with a tennis racket stopped in front of the table. I’d never seen her before, but she was smiling at Akane like they were old friends.
 040 Student|I saw your video. I just think it’s so great that you don’t care.
 @board Akane surprised
 041 Akane had “thank you” about halfway out. I watched her catch it.
@@ -66,7 +66,7 @@
 042 Akane|What if I did?
 043 Student|Did what?
 044 Akane|Care.
-045 The girl laughed as though that was more of the same thing. Then she went over to the ballot box, and wrote something down, and put it in.
+045 The girl laughed like that was a joke. Then she went over to the ballot box, wrote something down and put it in.
 @board Akane skeptical
 046 Akane|I think she just voted for me.
 047 Dave|She voted for somebody.

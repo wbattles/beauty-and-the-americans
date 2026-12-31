@@ -6,15 +6,15 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **1-036** [together] Will — You did check your pockets, right? Because I’ve got two passports.
 
-**2-024** Akane — I was saying, “Please get off the power cord.”
+**2-024** Akane — I wasn’t even mad at the camera. The photographer’s assistant was standing on the power cord, so all the lights were off, and he’s just looking around like, huh, weird.
 
-**3-002** Will — Good news, then. You’ve just found yourself two campaign managers.
+**3-002** Will — Ma’am, this is your lucky day. You just got yourself two American campaign managers.
 
 **3-050** [ask] Dave — Ask me first, Will. I’d like a vote on what I do with my afternoons.
 
-**3-051** [ask] Will — Right. Sorry, Dave. I can help, Akane. He gets to decide for himself.
+**3-051** [ask] Will — Right. Free country. I’m in, Akane. He gets his own vote.
 
-**3-056** Akane — Every faculty sends one girl. I’m Engineering. We hadn’t sent anybody in nine years, so I signed myself up. Half of them don’t know they get a vote.
+**3-056** Akane — Nobody in Engineering had signed up in nine years. So I signed myself up. Half of them don’t know they get a vote. They can build a bridge, and they can’t read a poster.
 
 **3-018** Akane — A sash, a very ugly watch, and the entire back page of the alumni magazine.
 
@@ -22,39 +22,41 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **3-028** Akane — I’ve sent six letters. I get a very nice reply every time. I’m curious what kind of reply I’d get with a crown on my head.
 
-**3-038** Akane — I want to win, Dave. I like the dresses. I’ve practiced the walk in my hallway. You can leave that part in when you tell people.
+**3-038** Akane — Don’t make me sound noble. I want to win, Dave. I like the dresses. I’ve practiced the walk in my hallway. You can leave that part in when you tell people. Laugh, and I’ll use the stapler.
 
 **3-040** Akane — And take it down again.
 
-**4-008** Emiko — You must be the other American. Emiko Tanaka, International Studies. I’m doing a practice tour of the city museum on Saturday and your friend has volunteered to be a difficult tourist.
+**4-008** Emiko — You must be the other American! Emiko Tanaka, International Studies, third place, don’t tell me if it’s changed! I’m giving a practice tour of the city museum on Saturday, and he’s going to be my difficult tourist! He’s a natural!
 
-**4-014** Hikari — You’ve got the brochure for the maritime museum. The city museum is doing a special exhibition on the history of municipal drains.
+**4-014** Hikari — That is the brochure for the maritime museum. The city museum has a special exhibition on municipal drains.
 
-**4-071** [lost] Emiko — That’s not lost. That’s thorough. You’re walking up front with me.
+**4-061** Emiko — Of course I do! It was only nineteen corrections! In the newspaper! Under my name!
 
-**4-073** [footnotes] Hikari — There’s usually a mistake in that one.
+**4-071** [lost] Emiko — That’s not lost, that’s thorough! You’re walking up front with me!
 
-**4-024** Hikari — It’s the number of the bus. You’ll want the stop after the bridge.
+**4-073** [footnotes] Hikari — There is usually a mistake in that one.
+
+**4-024** Hikari — It is the number of the bus. You will want the stop after the bridge.
 
 **4-064** [pretty] Dave — You’re the first face I remembered. I was hoping I’d get to meet you.
 
-**4-037** Yumi — Good. I’ve been trying to be her friend since October and I’m getting impatient.
+**4-037** Yumi — Oh, good. That means she likes you. I’ve been trying to be her friend since October, and she’s turned me down eleven times. I’m not upset. I’m just keeping a list.
 
-**4-039** Yumi — Tea club. I’m trying to get an evening session going for commuters. We’ve got people from three different faculties coming by today to talk about it.
+**4-039** Yumi — Tea club. I’m starting an evening session for commuters. Rina Suzuki would like our room for a champagne lounge. I told her she was very welcome to try.
 
-**4-050** Dave (narration) — She clicked my pen shut and tucked it behind her ear. I watched it go with some regret. It had survived three semesters and a washing machine.
+**4-050** Dave (narration) — She clicked my pen shut and tucked it behind her ear. I’d had that pen for three semesters.
 
-**4-080** Dave (narration) — Rule Eleven said that until the crown was awarded she couldn’t be romantically involved with him, or with anybody else. It was twenty votes off. Not per offense. Per report.
+**4-080** Dave (narration) — Rule Eleven said that until the crown was awarded she couldn’t be romantically involved with him, or with anybody else. It cost twenty votes every time somebody reported it.
 
-**5-012** [intro] Akane — About halfway down I put my foot in a ditch. I had to ride the train with one white sock and one brown one.
+**5-012** [intro] Akane — About halfway down I put my foot in a ditch. I had to ride the train with one white sock and one brown one. Tell anybody that and they’ll never find you.
 
 **5-017** [intro] Akane — I want my twenty minutes back.
 
-**5-024** [intro] Akane — Private edition. Please observe the artist’s wishes regarding distribution.
+**5-024** [intro] Akane — It’s a private edition. Show it to anybody and I’ll say you broke in.
 
-**5-042** [tea] Yumi — Evening ballot box. The committee gave one to every club. Did they forget to put it on the posters again?
+**5-042** [tea] Yumi — Evening ballot box. The committee’s forgotten to put it on the posters. They forgot last year, too. I’m sure somebody’s very sorry.
 
-**5-045** [tea] Akane — Put one beside everybody’s. I don’t want to spend tomorrow explaining why I own the evening vote.
+**5-045** [tea] Akane — Put one beside everybody’s. I’m going to beat those four fairly. I want to be unbearable about it afterward.
 
 **5-048** [tea] Ken — You think she’d answer something about the library?
 
@@ -64,11 +66,11 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **5-087** [schedule] Dave — Can I bring a train timetable? I think we can get Ken another ten minutes.
 
-**5-066** [booth] Dave (narration) — She handed it back with a printed transfer form. Both societies had signed. I took a picture and sent it to Akane with a view of the spot from the bakery.
+**5-066** [booth] Dave (narration) — She gave it back, along with a transfer form. Both societies had already signed it. I took a picture and sent it to Akane, with a view of the spot from the bakery.
 
-**5-067** [booth] Akane — Yes. Take it. Make sure I can see the clock from there.
+**5-067** [booth] Akane — Fine. Take it. I didn’t say please, and you’re not to tell her I said thank you. Make sure I can see the clock from there.
 
-**5-071** [booth] Rina — One favor. Tomorrow morning. I get fifteen minutes of your time and you have to leave your phone in your bag.
+**5-071** [booth] Rina — One favor. Tomorrow morning. I get fifteen minutes of your time and you leave your phone in your bag.
 
 **5-072** [shoes] Dave — Should I wear shoes I can get chalk on?
 
@@ -76,49 +78,49 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **5-092** [limits] Dave — Fifteen minutes. No more furniture.
 
-**5-100** [walk] Emiko — There are three versions. I picked the true one with the best drainpipe.
+**5-100** [walk] Emiko — There are three versions! I picked the true one with the best drainpipe!
 
 **5-105** [walk] Dave (narration) — So I told them. Eight o’clock, nine o’clock, six letters. I didn’t do it well, and I didn’t have an umbrella, but nobody left.
 
 **5-107** [walk] Emiko — I’ve been trying to find an ending for that route since last fall.
 
-**5-112** [drainpipe] Emiko — Start with his shoes. He left them at the bottom, side by side. Everybody leans in for the shoes.
+**5-112** [drainpipe] Emiko — Okay, so, start with his shoes! He left them at the bottom, side by side! Everybody leans in for the shoes!
 
 **5-114** [tired] Emiko — Nobody asks me that.
 
 **5-123** [paper] Dave (narration) — I had to go back and look. I told her about the thumbtack. How Akane had taken the worst picture of her life and pushed the tack back in with the flat of her thumb.
 
-**5-127** [paper] Akane — You noticed that? Fine. Print it. Leave in the thumb.
+**5-127** [paper] Akane — You noticed that? ...That’s so creepy. Fine. Print it. Leave in the thumb.
 
-**5-134** [poem] Hikari — Then he should have said so. I’d have left it in.
+**5-134** [poem] Hikari — Then he should have said so. I would have left it in.
 
 **6-011** [tea] Yumi — Guess who gets the first question tomorrow? He’s been rehearsing on the fan.
 
 **6-050** [walk] Emiko — Emergency. There is a hole in the middle of my tour. Fountain, eight tomorrow. Bring your ears.
 
-**6-053** [paper] Hikari — The paper comes out at eight; I will be at the board. I’d like you to see it before anybody else does.
+**6-053** [paper] Hikari — The paper comes out at eight; I will be at the board. I would like you to see it before anybody else does.
 
 **6-014** [booth] Rina — Collecting my favor at eight tomorrow. I’ll meet you at the fountain. Fifteen minutes, as agreed.
 
-**6-017** Will — I’ve got to go. Emiko found a place that sells old maps and I said I’d meet her before they close.
+**6-017** Will — Gotta roll. Emiko found a guy who sells old maps. I’m gonna haggle, Dave. Like my forefathers.
 
-**6-035** [ask] Will — They’ve got room for one more. I told them I’d ask you first.
+**6-035** [ask] Will — They’ve got room for one more. I said I’d ask you first. That’s democracy.
 
-**6-019** Will — Hikari’s coming to make sure I get on it.
+**6-019** Will — Hikari’s gonna walk me to it. She said, “Like a dog.”
 
-**6-024** [honest] Akane — About that second opinion you offered. The photographer’s coming at nine. I told him you’d be there.
+**6-024** [honest] Akane — About that second opinion you offered. The photographer’s coming at nine. You can say it to his face. I already told him you would.
 
 **6-028** Dave (narration) — I unfolded the sheet. Nine, photographs. Nine thirty, sound check. Ten, live campus interview with Akane Ito.
 
 **6-041** [rehearse] Dave — Can we practice before we go live? I’d like to get my first panic attack out of the way in private.
 
-**6-042** [rehearse] Akane — Eight thirty. Just us. I get nervous too.
+**6-042** [rehearse] Akane — Eight thirty. Just us. I get nervous too. Repeat that and you’re fired.
 
 **6-044** [first] Akane — How long it takes me to get home. I can take it from there.
 
 **6-045** [feedback] Dave — Do you count karaoke? I’ve cleared a room in under a minute.
 
-**7-010** [shoes] Rina — So that’s what you like. It looks like it knows how to play the banjo.
+**7-010** [shoes] Rina — So that’s what you like. Oh, darling. It looks like it knows how to play the banjo.
 
 **7-013** [limits] Rina — Please note that the bench was already here.
 
@@ -134,15 +136,15 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **7-037** [intro] Dave (narration) — “15.” “10 if I run.” “35, I go around by the post office.” Then one with no number at all. “My sister comes to get me.”
 
-**7-040** [photo] Akane — Don’t let anybody clean that.
+**7-040** [photo] Akane — Don’t let anybody clean that. If somebody comes at it with a sponge, sit on him.
 
-**7-055** [tea] Yumi — For Akane. Her voice goes when she’s nervous. Wait until just before the broadcast. If you’re early she’ll tell you she’s fine.
+**7-055** [tea] Yumi — For Akane. Her voice goes when she’s nervous. Wait until just before the broadcast. If you’re early she’ll tell you she’s fine, and then I’d have to come over there and be firm with her.
 
 **7-059** [credit] Yumi — Good. You can leave out the part about her voice.
 
 **7-089** [hush] Emiko — There’s a train in it. Has that always been there?
 
-**7-096** [walk] Emiko — Same time next emergency.
+**7-096** [walk] Emiko — Same time next emergency!
 
 **7-101** [paper] Dave (narration) — A boy on his way to class stopped with the paper in his hand. He read to the bottom. He looked up at Akane’s picture, and then he reached out and pressed the thumbtack in a little further.
 
@@ -154,15 +156,15 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **7-073** [rehearse] Akane — My hands go cold. Usually I sit on them.
 
-**7-074** [rehearse] Akane — If I get stuck I’ll tap the table twice. Then you ask me the next one. Don’t rescue me. Just ask.
+**7-074** [rehearse] Akane — If I get stuck I’ll tap the table twice. Then you ask me the next one. Don’t rescue me. Just ask. If you rescue me I’ll bite.
 
 **8-006** [honest] Dave — I’m afraid so.
 
-**8-016** [booth] Akane — I sat at the new table for ten minutes on my way here. I can see the clock. Somebody asked me where the line starts.
+**8-016** [booth] Akane — I sat at the new table for ten minutes on my way here. I can see the clock. It’s perfect. I hate that she was right. Somebody asked me where the line starts.
 
-**8-022** [find] Akane — Somebody’s been writing under my picture. Did you see that?
+**8-022** [find] Akane — Somebody’s been writing under my picture. Did you see that? Don’t lie. You’re terrible at it.
 
-**8-026** [count] Akane — Twelve. I just put mine in.
+**8-026** [count] Akane — Twelve. I just put mine in. Learn to count.
 
 **8-045** [walk] Akane — Not if I can help it.
 
@@ -184,7 +186,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **9-024** [label] Dave (narration) — Akane held the paper up against the sun and read what was underneath. It took her a while. She put it away in her cardigan pocket and drank the tea.
 
-**9-029** [invite] Dave (narration) — Akane looked at the thermos, and then she moved her bag off the other chair. It was my chair. I went and took a great interest in the loudspeaker.
+**9-029** [invite] Dave (narration) — Akane looked at the thermos, and then she moved her bag off the other chair. It was my chair. I went and stood by the loudspeaker.
 
 **9-031** [tea] Akane — Wallet Ken?
 
@@ -224,7 +226,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **11-050** Hikari — After that it was good. I made a note.
 
-**11-051** Dave (narration) — They both seemed to be waiting for me to say something. That didn’t usually happen with Will standing right there.
+**11-051** Dave (narration) — They were both looking at me. Usually when Will’s around, people look at Will.
 
 **11-052** [saturday] Dave — Have you got room for a second tourist on Saturday?
 
@@ -232,11 +234,11 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **11-057** [corrections] Dave (narration) — She opened the book and tilted it toward me. In the margin, in very small pencil, it said “He waits.”
 
-**11-018** Dave (narration) — “I don’t care about winning,” said Akane, very small and very clear. Then she lifted her chin and looked off down the hill, and the wind took her ribbon. Then it started over.
+**11-018** Dave (narration) — “I don’t care about winning,” Akane said on the phone. Then she lifted her chin and looked off down the hill, and the wind blew her ribbon around. Then it started over.
 
 **11-062** Dave (narration) — The next one had a lot of little hearts on it. “Who’s the guy? They look close.” I thought about the sheet of paper by the clubroom sink.
 
-**11-031** [source] Will — It doesn’t say. The picture’s just a cherry blossom. They put a little heart on it, Dave. I think they thought they were helping.
+**11-031** [source] Will — Doesn’t say. The picture’s just a cherry blossom. They put a little heart on it. I think they thought they were helping.
 
 **11-033** [correct] Dave (narration) — I put my thumb on the delete key and held it there until they were gone.
 
@@ -246,7 +248,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **12-003** Dave — The producer had a rule about trains. Her hand goes up, my hand goes up, you stop. That’s the quiet part.
 
-**12-029** Will — I was going to ask first. This is me asking.
+**12-029** Will — I was gonna ask first. This is me asking.
 
 **12-030** Akane — Nobody answers it until I know what I want to say.
 
@@ -258,17 +260,17 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **13-044** Chair — One warning, Contestant Five. And a note that the rule will be discussed.
 
-**13-046** Rina — Of course we did. He’s been seen with every one of us.
+**13-046** Rina — We didn’t do it for you, darling. That rule could land on any of us. He’s been seen with every one of us.
 
-**14-026** Dave (narration) — She pushed the thumbtack through the corner with the flat of her thumb. The fire extinguisher went into her bag, between two library books.
+**14-026** Dave (narration) — She pushed the thumbtack through the corner with the flat of her thumb. The old picture, with the fire extinguisher, went into her bag between two library books.
 
 **14-039** Akane — I care about winning! I like the dresses! I want the lights on! I’d like all of it, please!
 
-**15-014** Dave (narration) — Akane wanted to know if I’d walked off with her marker. Yumi said there was tea left. Rina was asking what I’d charge to be a witness. Emiko had sent a drawing of a man with no hands. Hikari had sent one sentence, corrected.
+**15-014** Dave (narration) — Akane wanted to know if I’d stolen her marker or just died with it. Yumi said there was tea left, and that she’d remember who came. Rina was asking what I’d charge to be a witness. Emiko had sent a drawing of a man with no hands and nine exclamation points. Hikari had sent one sentence, corrected.
 
-**15-034** Will — So. Saturday. Emiko’s tour. I told them you might come, and then I told them I’d have to ask you. So I’m asking you.
+**15-034** Will — So. Saturday. Emiko’s tour. I told ’em you’d come, and then I told ’em I’d ask you. So I’m asking you.
 
-**16-002** Dave (narration) — On Saturday at nine I was at the bus stop with a sandwich, a hat and an open mind. Nobody else was there but the schedule.
+**16-002** Dave (narration) — On Saturday at nine I was at the bus stop with a sandwich and a hat. Nobody else was.
 
 **16-017** [saturday] Dave (narration) — She put a paper crown on my head. It was one of the good ones. She’d written “Tourist, second class” on the inside, where only I would know.
 
@@ -276,7 +278,15 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **17-044** Curator — Culvert Eleven. It’s still under there. Everything on top of a culvert belongs to the Bureau of Waterways. Has since the Meiji era. People are always forgetting.
 
-**18-002** Dave (narration) — There really were three benches. Will had looked into it.
+**18-002** Dave (narration) — There really were three benches. Will had scouted it.
+
+**18-030** Akane — And that meeting last fall. The lights money. I lost it to Rina’s slides, and it wouldn’t even have helped. The path was never theirs to fix. Nobody tells her that. Nobody ever tells her that.
+
+**19-030** Rina — It’s a sweet idea, darling. Such a shame about last fall. Although I hear that path was never the university’s to begin with. So I didn’t really cost you anything, did I?
+
+**19-032** Akane — So you do remember. I stood up in that meeting for eight people who walk home in the dark. You stood up for your cheekbones.
+
+**19-037** Yumi — While we’re all being honest. Somebody taped a sign to my tea room. “Reserved, Suzuki, Champagne Lounge.” I took it down. I’ve saved the tape, in case Rina would like it back on something.
 
 **19-019** Dave (narration) — As she packed up I noticed her hands. There was ink all over her first two fingers. It seemed like a lot of ink for somebody who typed.
 
@@ -284,7 +294,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **20-007** [tea] Dave (narration) — It was my pen. The last I’d seen of it, it was going down the steps behind her ear. She’d had the clip straightened.
 
-**20-010** [walk] Dave (narration) — It was my pen. It had been gone so long I’d started to speak of it in the past tense.
+**20-010** [walk] Dave (narration) — It was my pen. It had been gone so long I’d bought another one.
 
 **20-013** [paper] Dave (narration) — It was my pen. I’d gotten so used to Hikari’s pencil that I looked at it for a second before I knew what it was.
 
@@ -294,11 +304,13 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **22-033** [walk] Yumi — Akane walked down to the station with me last night. Me and nine other people.
 
-**24-004** [walk] Emiko — And for the last stop, I hand you over to an expert. Dave, tell them the dark part.
+**24-004** [walk] Emiko — And for the last stop, I hand you over to an expert! Dave, tell them the dark part!
 
-**25-008** [intro] Dave (narration) — The boy with the good headlight rolled out in front, as slow as a parade.
+**24-034** Dave (narration) — Later on she went back over the last ruled sheet to check it, and stopped. Right at the bottom, between two rugby players, it said “Rina Suzuki, Commerce.” Nobody had seen her do it.
 
-**25-016** [booth] Rina — I’m closing the bakery lane by myself. I’m not asking. There isn’t any favor in it. I just thought I’d say so out loud and see what happened.
+**25-008** [intro] Dave (narration) — The boy with the good headlight went out in front, really slowly.
+
+**25-016** [booth] Rina — I’m closing the bakery lane by myself, darling. I’m not asking. There isn’t any favor in it. I just thought I’d say so out loud and see what happened.
 
 **26-012** Yumi — I said it was me.
 
@@ -306,21 +318,25 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **31-026** [darkakane] Akane — It’s been here the whole time. I’ve been locking my bike to it.
 
-**31-043** [darkhikari] Hikari — There’s a plate. Akane’s been locking her bicycle to it.
+**31-043** [darkhikari] Hikari — There is a plate. Akane has been locking her bicycle to it.
+
+**34-023** Emiko — Nineteen, and then eleven. People bring them on the tour, Hikari. A man read me number seven while I was still talking.
 
 **35-009** [schedule] Dave — It’s in the footnote’s footnote. It only runs when there’s a market in Chiba.
 
-**35-012** [fan] Dave (narration) — The fan started to smoke at half past seven. Three people jumped up. I went for the plug first, without even thinking, and Yumi looked at me across the room as if I’d recited a poem.
+**35-012** [fan] Dave (narration) — The fan started to smoke at half past seven. Three people jumped up. I pulled the plug first, because that’s what she’d told me to do on the first day. Yumi saw me do it.
 
 **35-013** [company] Yumi — I’ve put you on the schedule. I had to call it something. It says “company, 7 to 10.”
 
-**35-014** Dave (narration) — By eight there were sixty-two people in a room for forty. Rina was in the hall stacking shoes by size. She said nobody had asked her to and I wasn’t to tell anyone.
+**35-014** Dave (narration) — By eight there were sixty-two people in a room for forty. Rina was in the hall stacking shoes by size. She said it would have made a perfectly good champagne lounge, and that if I told Yumi she was helping she’d have me audited.
+
+**36-020** Dave (narration) — “Correction,” it said. “This newspaper has listed thirty errors in the tours of Miss Emiko Tanaka. It neglected to mention that they are the best thing on this campus. The editor regrets the omission.”
 
 **38-028** [morning] Rina — There’s a line down by the pier! Four people! I’m going to go and stand in it!
 
 **42-003** Dave (narration) — Nobody arranged it. That’s what they all told me later. But in the next twenty minutes, every time one went off, there was somebody else standing next to me.
 
-**43-023** Dave (narration) — She’d looked at me when she said it. I was still the name on the form.
+**43-023** Dave (narration) — She was. I was still the name on the form.
 
 **44-021** [overrule] Akane — There was time. It was no. You didn’t like it. I’m only going to tell you this once, Dave. If you do that again, I’m done, and I’ll take my name off the board myself.
 
@@ -328,17 +344,23 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **52-002** Dave (narration) — On Thursday afternoon Akane called everybody to room 204, wrote one thing on the whiteboard and underlined it. “No more Angry-chan.”
 
+**52-014** Rina — I’ve been on the company calendar since I was six. I’m usually February. One gets used to it.
+
 **55-020** Dave (narration) — She pulled the paper out of the typewriter, turned it over and wrote on the back with a fountain pen. I’d seen it on a question slip, and I’d seen it on a report.
 
 **55-028** Dave (narration) — They voted. It wasn’t close. Rule Eleven was struck out for good, starting next year.
 
-**59-056** Will — I don’t know yet. I just wanted to see how it felt to ask.
+**59-056** Will — No idea. I just wanted to see how it felt to ask.
 
 **60-006** Dave (narration) — By four there was a line outside the ballot room, single file, evenly spaced.
 
+**61-019** Rina — I had last fall’s minutes amended, by the way. It now says, “Competing item, lamps, A. Ito. Should have won.”
+
+**61-023** Yumi — That’s a quarter of an hour you’ve been sitting next to me, Akane. Nobody made you. I’m throwing out the list.
+
 **64-002** Will — So I’ve got a question, and I’m not going to help. What do you want?
 
-**67-042** [won] Dave (narration) — On the far side of the curtain somebody let out a whoop. I’d have known it anywhere.
+**67-042** [won] Dave (narration) — On the other side of the curtain somebody yelled, “YES!” It was Will.
 
 **69-009** [won] Chair — First place won by twenty-one votes. I’ve taken off twenty. That leaves one.
 

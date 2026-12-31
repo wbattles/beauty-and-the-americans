@@ -12,12 +12,12 @@
 @stage Chair neutral
 010 [akanewin] Chair|Akane Ito. Engineering.
 @stage Akane surprised
-011 [akanewin] In the ninth row four hundred engineers stood up at precisely the same time.
+011 [akanewin] In the ninth row four hundred engineers all stood up at once.
 012 [akanewin] Akane|Me?
 013 [akanewin] The crown didn’t fit. She had to hold it on. There was a sash, and the ugliest watch I’ve ever seen. She got to the microphone, looked out at twelve hundred people, and her eyebrows pulled tight, and her mouth came open.
 @stage Akane happy
 014 [akanewin] Akane|Would somebody please get off the power cord?
-015 [akanewin] They were still laughing when she came and got me by the sleeve. She said there was only one vote in it. She said she’d have paid the other nineteen.
+015 [akanewin] They were still laughing when she came and got me by the sleeve. She said there was only one vote in it. She said she’d have paid the other nineteen, and that if I told anybody she’d deny it.
 @stage Chair neutral
 016 [yumiwin] Chair|Yumi Takahashi. Nursing.
 @stage Yumi surprised
@@ -43,11 +43,11 @@
 @stage Chair neutral
 029 [hikariwin] Chair|Hikari Yoshida. Letters.
 @stage Hikari surprised
-030 [hikariwin] Hikari|That can’t be right. Would you check it?
+030 [hikariwin] Hikari|That cannot be right. Would you check it?
 @stage Chair neutral
 031 [hikariwin] Chair|I’ve checked it three times.
 @stage Hikari surprised
-032 [hikariwin] Hikari|Then I’d like to say something. I haven’t written it down. It will have mistakes in it.
+032 [hikariwin] Hikari|Then I would like to say something. I have not written it down. It will have mistakes in it.
 033 [hikariwin] It had four. She left them all in. When she got to the end she looked over at the wings, took off her glasses, and said it was all right, she knew where I was.
 @stage Chair neutral
 034 [fellshort] Chair|Second place, by thirty-one votes.

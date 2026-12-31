@@ -482,7 +482,7 @@ export function conditions(flags: Record<string, string>) {
 }
 // What everybody wears, by scene. The spring festival in Chapters 7 and 8 is in
 // everyday clothes, because the text mentions a cardigan and an apron.
-const outfits: [number, number, string][] = [
+export const outfits: [number, number, string][] = [
   [38, 39, "beach"],
   [40, 42, "festival"],
   [65, 70, "final"],
@@ -499,6 +499,37 @@ export function portrait(line: { scene: number; actor: string; mood: string }) {
   const mood = dressed.includes(line.mood) ? line.mood : "neutral";
   return [line.actor, outfit, mood].join("-");
 }
+// The photograph each contestant has pinned to the board. These borrow portraits
+// until the photographs in writing/ART_NEEDED.md are delivered.
+export const photos: Record<Lead, string> = {
+  Rina: "Rina-happy",
+  Hikari: "Hikari-skeptical",
+  Emiko: "Emiko-happy",
+  Yumi: "Yumi-neutral",
+  Akane: "Akane-angry",
+};
+// The music for each place. A line starting with ~ in the script overrides it
+// until the next one, or until the scene ends.
+const music: Record<string, string> = {
+  airport: "airport",
+  board: "campus",
+  court: "campus",
+  club: "club",
+  tea: "club",
+  library: "club",
+  evening: "evening",
+  night: "evening",
+  dark: "evening",
+  train: "evening",
+  festival: "festival",
+  fireworks: "festival",
+  "cg-hats": "festival",
+  "cg-angrychan": "rivalry",
+  beach: "beach",
+  stage: "stage",
+};
+export const soundtrack = (line: { bg: string; cue: string }) =>
+  line.cue || music[line.bg] || "tender";
 // The picture behind each ending screen and in the gallery.
 export const pictures: Record<string, string> = {
   akanewin: "cg-akane",
@@ -527,6 +558,9 @@ export type Line = {
   choice?: string;
   options: Option[];
   board: boolean;
+  cue: string;
+  // Whose photograph Dave is looking at, or all of them.
+  photos?: string;
   ending?: string;
 };
 // Only somebody close enough asks for Dave’s help.
@@ -542,7 +576,9 @@ export function compile(files: string[]) {
   files.forEach((file, index) => {
     let bg = "",
       actor = "",
-      mood = "";
+      mood = "",
+      cue = "",
+      photos: string | undefined;
     file
       .trim()
       .split(/\r?\n/)
@@ -550,6 +586,12 @@ export function compile(files: string[]) {
         if (!raw) return;
         if (raw.startsWith("@")) {
           [bg, actor, mood = "neutral"] = raw.slice(1).split(" ");
+          photos = actor === "Photos" ? mood : undefined;
+          if (photos) actor = "-";
+          return;
+        }
+        if (raw.startsWith("~")) {
+          cue = raw.slice(1);
           return;
         }
         const last = lines.at(-1)!;
@@ -590,6 +632,8 @@ export function compile(files: string[]) {
           text,
           condition,
           board: body === "!board",
+          cue,
+          photos,
           ending: body.match(/^!end (\w+)$/)?.[1],
           options: [],
         });
@@ -651,6 +695,16 @@ function following(lines: Line[], state: Run) {
   const index = lines.findIndex((l) => l.id === state.id);
   const held = conditions(state.flags);
   return lines.slice(index + 1).find((l) => met(held, l.condition));
+}
+// A save can rest on a line that a later edit removed. Reopen its scene.
+export function settle(lines: Line[], state: Run): Run | null {
+  if (lines.some((l) => l.id === state.id && l.scene === state.scene))
+    return state;
+  const held = conditions(state.flags);
+  const line = lines.find(
+    (l) => l.scene === state.scene && met(held, l.condition),
+  );
+  return line ? { ...state, id: line.id, finished: false } : null;
 }
 // Also the entry point for runs that were completed before the next chapter existed.
 export function proceed(lines: Line[], state: Run): Run | null {

@@ -1,6 +1,6 @@
 @court Will thinking
 002 She’d said a few days. It had been five. I’d written out what I wanted to say, and Will had read it, and he’d handed it back.
-003 Will|It’s good. It’s kind of about you, though.
+003 Will|It’s good. It’s kind of about you, though, chief.
 004 I read it again. He was right. It had the word “I” in it nineteen times.
 @court Will shy
-005 Will|What does she want? I’m not being wise. I’m really asking.
+005 Will|What does SHE want? I’m not being wise. I’m really asking.

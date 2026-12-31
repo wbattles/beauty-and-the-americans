@@ -181,13 +181,37 @@ test("typewriter, tap, and skip stop at unread text", async ({ browser }) => {
   await page.close();
 });
 
+test("outfits stay out of the gallery until they have been worn", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.getByText("Gallery").click();
+  await expect(page.locator(".portraits")).toContainText("1 / 9");
+  await expect(page.locator(".portraits")).toContainText("New outfits appear");
+  await page.evaluate(() =>
+    localStorage.setItem("beauty.v1.read", JSON.stringify(["38-002"])),
+  );
+  await page.reload();
+  await page.getByText("Gallery").click();
+  await expect(page.locator(".portraits")).toContainText("1 / 13");
+  await page.getByLabel("Previous portrait").click();
+  await expect(page.locator(".preview img")).toHaveAttribute("src", /beach/);
+});
+
 test("browse all cast portraits", async ({ page }) => {
+  await page.addInitScript(() =>
+    localStorage.setItem(
+      "beauty.v1.read",
+      JSON.stringify(["38-002", "40-002", "66-002"]),
+    ),
+  );
   await page.goto("/");
   await page.getByText("Gallery").click();
   for (const name of ["Akane", "Emiko", "Hikari", "Will", "Rina", "Yumi"]) {
     await page.getByRole("button", { name, exact: true }).click();
     const poses = new Set();
-    for (let i = 0; i < 20; i++) {
+    const count = name === "Akane" ? 21 : 20;
+    for (let i = 0; i < count; i++) {
       const image = page.locator(".preview img");
       const dimensions = await image.evaluate(async (el: HTMLImageElement) => {
         await el.decode();
@@ -197,8 +221,33 @@ test("browse all cast portraits", async ({ page }) => {
       poses.add(await image.getAttribute("src"));
       await page.getByLabel("Next portrait").click();
     }
-    expect(poses.size).toBe(20);
+    expect(poses.size).toBe(count);
   }
+});
+
+test("the board shows every photograph and the place fades in", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  await page.getByText("Start game").click();
+  for (const choice of ["1", "1"]) {
+    await advanceTo(page, ".choices");
+    await page.keyboard.press(choice);
+  }
+  await advanceTo(page, ".backdrop.at-board");
+  // The airport is still underneath while the campus fades in.
+  await expect(page.locator(".leaving .at-airport")).toHaveCount(1);
+  await expect(page.locator(".leaving")).toHaveCount(0);
+  await expect(page.locator(".backdrop")).toHaveCount(1);
+  const size = await page.locator(".backdrop").boundingBox();
+  expect(size!.width).toBeCloseTo(page.viewportSize()!.width, 0);
+  await advanceTo(page, ".photos");
+  await expect(page.locator(".photos img")).toHaveCount(5);
+  await advanceTo(page, ".photos .Rina.on");
+  await advanceTo(page, ".photos .Akane.on");
+  await advanceTo(page, ".fade:not(.leaving) .actor");
+  await expect(page.locator(".photos")).toHaveCount(0);
 });
 
 test("music repeats on the audio clock without a gap", async ({ page }) => {

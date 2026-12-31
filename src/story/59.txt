@@ -1,27 +1,27 @@
 @court -
-002 We didn’t do anything special after that. I want to put it down anyway, because I’d have missed it if I’d been looking for something special.
+002 We didn’t do anything special after that. I’m putting it down anyway.
 @night Akane neutral
 003 [helpakane] I walked down with the nine o’clock group. There were forty of them now. The boy with the headlight went ahead. Akane was at the back, and I was at the back with her.
 @night Akane thinking
-004 [helpakane] Akane|If I lose, will you be sorry you picked me?
+004 [helpakane] Akane|If I lose, will you be sorry you picked me? Don’t be nice.
 005 [helpakane] Dave|No.
 @night Akane skeptical
-006 [helpakane] Akane|You said that awfully fast.
+006 [helpakane] Akane|You said that awfully fast. Did you even think about it?
 007 [helpakane] Dave|I’ve had it ready since the fire extinguisher.
 008 [helpakane] She walked along for a while, counting under her breath. She does that. I don’t think she knows.
 @night Akane shy
-009 [helpakane] Akane|I was thinking about after. Not the crown. I mean a Tuesday. There’s this bridge I want to look at. It isn’t famous. It’s just very well made.
+009 [helpakane] Akane|I was thinking about after. Not the crown. I mean a Tuesday. There’s this bridge I want to look at. It isn’t famous. It’s just very well made. You’d probably be bored.
 010 [helpakane] Dave|What would I do?
 @night Akane happy
-011 [helpakane] Akane|Hold the other end of the tape.
-012 [helpakane] Down at the bottom the train came in, lit up from end to end. Neither of us got on it. She said there’d be another one. She’s the only person I know who could make that sound like an invitation.
+011 [helpakane] Akane|Hold the other end of the tape. And stop grinning.
+012 [helpakane] Down at the bottom the train came in. Neither of us got on it. She said there’d be another one.
 @tea Yumi neutral
 013 [helpyumi] On Sunday she came over with nothing in her hands. She stood in our kitchen, looking for something to wipe.
 014 [helpyumi] Dave|Sit down. I’m making eggs.
 @tea Yumi skeptical
 015 [helpyumi] Yumi|You’re doing it on high.
 016 [helpyumi] Dave|I’m doing it the wrong way. It’s my kitchen.
-017 [helpyumi] She sat on her hands. I could see her watching the pan. One of the eggs went. She made a small noise, like somebody seeing a car go off a bridge.
+017 [helpyumi] She sat on her hands. I could see her watching the pan. One of the eggs broke, and she made a small noise.
 @tea Yumi happy
 018 [helpyumi] Yumi|I didn’t say anything!
 019 [helpyumi] Dave|You were wonderful.
@@ -44,7 +44,7 @@
 030 [helprina] Rina|I hid! Did you see that? I’ve never hidden from anybody in my life!
 031 [helprina] Dave|He needed a van.
 032 [helprina] Rina|I know he did!
-033 [helprina] She stayed down there a good deal longer than she had to. You could smell the bakery. I’d have sat on that bench until they came and took it out.
+033 [helprina] She stayed down there a lot longer than she had to. You could smell the bakery. I’d have stayed there all day.
 @court Emiko neutral
 034 [helpemiko] On Wednesday she took the boots to be mended. The yellow ones. She said they weren’t for anybody. She just thought they ought to be ready.
 @court Emiko thinking
@@ -68,18 +68,18 @@
 047 [helphikari] Hikari|You looked it up.
 048 [helphikari] She went back to her page. She didn’t turn it for a long time. I could see the top of her ears, and they’d gone red.
 @tea Hikari thinking
-049 [helphikari] Hikari|I’m not good at saying things when they happen. I get there about two days later, with footnotes. I’d like you to know I was very happy on Wednesday.
+049 [helphikari] Hikari|I am not good at saying things when they happen. I get there about two days later, with footnotes. I would like you to know I was very happy on Wednesday.
 050 [helphikari] Dave|What happened on Wednesday?
 @tea Hikari shy
-051 [helphikari] Hikari|Nothing. You brought me a sandwich. I’m only getting to it now.
+051 [helphikari] Hikari|Nothing. You brought me a sandwich. I am only getting to it now.
 @evening Will happy
-052 [gladcame] Will|I signed us up for something! I mean, I signed me up. There’s a space next to it. It’s in pencil.
+052 [gladcame] Will|I signed us up for something! I mean, I signed ME up. There’s a space next to it. It’s in pencil.
 @evening Will determined
-053 [askedme] Will|Rule Twelve. I’d like to volunteer you for something. Would you like to hear what it is before you say yes?
+053 [askedme] Will|Rule Twelve. I’d like to volunteer you for something. You wanna hear what it is before you say yes?
 @evening Will shy
-054 [quietafter] Will|I’m going to the arcade so you can have the place to yourself. I’ll be back at ten. Is ten good? I’m asking.
+054 [quietafter] Will|I’m going to the arcade so you can have the place to yourself. Back at ten. Is ten good? I’m asking.
 @evening Will happy
 055 Dave|What is it?
-056 Will|I don’t know yet. I just wanted to see how it felt to ask.
+056 Will|No idea. I just wanted to see how it felt to ask.
 057 !board
-058 Second. I looked at the board for some time. It was the first list I’d ever cared about that didn’t have me on it.
+058 She was in second. I stood there and looked at the board for a while. I really wanted her to win.

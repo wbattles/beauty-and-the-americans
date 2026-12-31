@@ -1,45 +1,39 @@
-@club Emiko neutral
+@club -
 002 After registration I followed the sound of Will losing an argument to a second-floor clubroom. The melon box was open on the table. Inside were five thousand small paper crowns.
-003 A girl in yellow was fitting one over his ears.
+@club Emiko talking
+003 A girl in yellow was fitting one over his ears. She was the one laughing with her eyes shut on the board, in third place.
 @club Emiko skeptical
 004 Emiko|There. Now, Your Majesty, explain to me again how a person can discover a place where people already live.
 @club Will shy
-005 Will|I said the first European to get there. I distinctly remember thinking the word European.
+005 Will|We do it all the time. We’re kind of known for it.
 @club Emiko happy
-006 Emiko|Thinking it! Oh, I’m going to enjoy you.
-007 I checked the door to make sure I had the right room. Number 204, spring pageant committee. Somebody had added “and assorted refugees” in pencil.
+006 Emiko|Ha! Oh, I’m going to enjoy you! I’m keeping this one! Does he belong to anybody?
+007 I checked the number on the door twice. It said 204, spring pageant committee, and under that somebody had written “and assorted refugees” in pencil.
 @club Emiko talking
-008 Emiko|You must be the other American. Emiko Tanaka, International Studies. I’m doing a practice tour of the city museum on Saturday and your friend has volunteered to be a difficult tourist.
-009 Dave|He’s done some professional work in that field.
-@club Will determined
-010 Will|We’re discussing who got to Japan first. She’s giving it to the Portuguese traders and I’m arguing for a really ambitious Roman.
+008 Emiko|You must be the other American! Emiko Tanaka, International Studies, third place, don’t tell me if it’s changed! I’m giving a practice tour of the city museum on Saturday, and he’s going to be my difficult tourist! He’s a natural!
+009 Dave|He’s been practicing his whole life.
 @club Hikari skeptical
-012 Hikari|You’re both going to have a hard time showing them that at the museum.
+012 Hikari|It will be a difficult tour. You are going to the wrong museum.
 @club Hikari neutral
-013 A woman in glasses reached between them for a pair of scissors. I recognized the severe blue jacket from the board. Second place, Faculty of Letters.
+013 A woman in glasses reached between them for a pair of scissors. It was Hikari Yoshida, second place, in the same blue jacket as her picture.
 @club Hikari talking
-014 Hikari|You’ve got the brochure for the maritime museum. The city museum is doing a special exhibition on the history of municipal drains.
-@club Emiko surprised
-015 For once in my life I got to see the precise instant two people realized they’d wasted an afternoon.
+014 Hikari|That is the brochure for the maritime museum. The city museum has a special exhibition on municipal drains.
 @club Emiko shy
-016 Emiko|I did wonder why there was a manhole cover on the tickets.
-@club Emiko thinking
-060 She turned the brochure sideways. I watched her finger follow a thin blue line across the map.
+016 Emiko|I did wonder why there was a manhole cover on the tickets!
 @club Emiko determined
-017 Emiko|Actually, that’s fantastic. Half the old canals are under our feet. We could walk the route and then go see what’s underneath.
-@club Will talking
-018 Will|I’m in. Do I still get to wear the crown?
+017 Emiko|No, wait, that’s fantastic! Half the old canals are under our feet! We could walk the route! I wonder why nobody’s ever done drains!
 @club Emiko talking
-019 Emiko|You absolutely have to. Hikari, come along. You can do that thing where you wait until I’m finished and then ruin my day.
+019 Emiko|Hikari, you have to come! You can do that thing where you wait until I’m finished and then ruin my day!
 @club Hikari surprised
-020 Hikari|You still want me there?
-@club Emiko neutral
-061 Emiko|Of course. Who else is going to tell me which museum I’m in?
-@club Hikari happy
-021 Hikari|Send me the time. I’ll see if I can clear my schedule of other people’s mistakes.
+020 Hikari|You still want me there? After the last one?
+@club Emiko happy
+061 Emiko|Of course I do! It was only nineteen corrections! In the newspaper! Under my name!
+095 She was still smiling. She kept it up a little longer than you would if you meant it.
+@club Hikari neutral
+021 Hikari|Send me the time. I will see whether I can clear my schedule of other people’s mistakes.
 @club Emiko skeptical
-068 Emiko|And you? What kind of tourist are you?
-069 She’d turned the brochure on me like a flashlight. Hikari had stopped looking for the scissors.
+068 Emiko|And you! What kind of tourist are you?
+069 She was pointing the brochure at me.
 ?tourist
 +lost The kind who gets lost.
 +footnotes The kind who reads every sign.
@@ -47,35 +41,35 @@
 @club Emiko surprised
 070 [lost] Dave|The kind who gets lost. I went around one building twice today.
 @club Emiko happy
-071 [lost] Emiko|That’s not lost. That’s thorough. You’re walking up front with me.
+071 [lost] Emiko|That’s not lost, that’s thorough! You’re walking up front with me!
 @club Hikari surprised
 072 [footnotes] Dave|The kind who reads every sign. Including the one about the fire exit.
 @club Hikari shy
-073 [footnotes] Hikari|There’s usually a mistake in that one.
-074 [footnotes] It was the first time she’d looked at me over the glasses instead of through them. I felt like I’d been moved to a better shelf.
+073 [footnotes] Hikari|There is usually a mistake in that one.
+074 [footnotes] She looked up at me for the first time since I’d come in. I think I’d said something right.
 @club Will happy
 075 [bench] Dave|The kind who finds the bench.
-076 [bench] Will|He does. He rates them.
+076 [bench] Will|He rates ’em. Out of ten. It’s like traveling with a judge.
 @club Hikari neutral
-022 Hikari handed me a neatly folded slip of paper. Will read it over my shoulder, which he does with menus, too.
+022 Hikari handed me a neatly folded slip of paper. Will read it over my shoulder.
 @club Will shy
-023 Will|Dave. Is that her number?
+023 Will|Dave. DAVE. Is that her number?
 @club Hikari shy
-062 A little pink crept up over the rims of her glasses. I became extremely interested in the paper.
+062 Hikari’s face went pink. I looked at the paper so I wouldn’t have to look at her.
 @club Hikari thinking
-024 Hikari|It’s the number of the bus. You’ll want the stop after the bridge.
+024 Hikari|It is the number of the bus. You will want the stop after the bridge.
 @club Hikari determined
-063 Hikari|And don’t let him off when he sees the boats. I can already tell.
+063 Hikari|And do not let him off when he sees the boats. I can already tell.
 @club Hikari skeptical
-025 I tried to laugh it off and breathed in at exactly the wrong moment. By the time I got out into the hall I was coughing so hard I could see little flecks of light.
-@court Yumi neutral
-027 Somebody put a cold can of green tea against the inside of my wrist. I took it on instinct.
+025 I laughed, and it went down the wrong way. By the time I got out into the hall I was coughing so hard I had to hold on to the wall.
+@court -
+027 Somebody put a cold can of green tea in my hand.
 @court Yumi talking
-028 Yumi|Small sips. I once tried to drink through one of Hikari’s introductions and had to change my shirt.
+028 Yumi|Small sips, please. I’m off duty, and I’d so hate to have to restrain you.
 029 Dave|Thank you. I’ll get you another one.
 @court Yumi shy
 030 Yumi|You can get the next round. Yumi Takahashi, Nursing. I’m the one on the board who looks like she’s about to sneeze.
-031 I remembered a girl under a flowering tree, hands folded, looking perfectly at peace with the world.
+031 She was the one under the flowering tree. I hadn’t thought she was about to sneeze. I’d thought she looked really peaceful.
 ?portrait
 +profound I thought you were contemplating something profound.
 +pretty You’re the first face I remembered.
@@ -91,54 +85,61 @@
 @court Yumi talking
 067 [trick] Yumi|I was doing long division. If you look closely, you can see where I lost the remainder.
 @court Yumi neutral
-034 We sat on the steps. Through the open window above us I could hear Will trying to get a straight answer about Saturday from somebody who was running a stapler.
+034 We sat on the steps. The window was open above us, and I could hear Emiko laughing at something Hikari had said. I couldn’t hear Hikari laughing.
 @court Yumi thinking
-035 Yumi|Akane says you’re going to help her. Has she given you the speech about how the five of us can be friends after the results are in?
-036 Dave|She left that out.
+035 Yumi|Akane says you’re going to help her. Has she been horrible to you yet?
+036 Dave|She said I couldn’t even be wrong correctly.
 @court Yumi talking
-037 Yumi|Good. I’ve been trying to be her friend since October and I’m getting impatient.
-038 She turned the empty can between her palms. There was a tiny sketch of a teapot on the side, with a phone number underneath in permanent ink.
+037 Yumi|Oh, good. That means she likes you. I’ve been trying to be her friend since October, and she’s turned me down eleven times. I’m not upset. I’m just keeping a list.
+038 She turned the empty can around. There was a tiny sketch of a teapot on the side, with a phone number underneath in permanent ink.
 @court Yumi determined
-039 Yumi|Tea club. I’m trying to get an evening session going for commuters. We’ve got people from three different faculties coming by today to talk about it.
-040 Yumi|If you want to know what people think of the pageant, come listen. It’s surprisingly easy to disappear when you’re holding a tray.
+039 Yumi|Tea club. I’m starting an evening session for commuters. Rina Suzuki would like our room for a champagne lounge. I told her she was very welcome to try.
+@court Yumi talking
+040 Yumi|We’ve got people from three faculties coming by today. Come and hear what they really think of the pageant. Nobody ever looks at whoever’s holding the tray.
 @court -
-041 I liked the sound of that. I was writing down the number when a pair of polished shoes stopped on the step below me.
+041 I was writing down the number when a pair of polished shoes stopped on the step below me.
 @court Rina talking
-043 Rina|Oh, wonderful. A man with a pen. Can I borrow you?
+043 Rina|Oh, wonderful. A man with a pen. Hold still, darling.
 044 Dave|The pen?
 @court Rina happy
 045 Rina|Let’s start there.
 @court Rina thinking
-046 She flattened a folded site plan against my knee and drew a brisk red circle around a square beside the fountain. I recognized the pearl earrings that had been blocking my route to the registrar.
+046 She flattened a map of the campus against my knee and drew a red circle next to the fountain. It took me a second, but she was the one in first place.
 @court Rina neutral
-047 Rina|Rina Suzuki, Commerce. I’m coordinating the stalls tomorrow. Tell Akane I can get her out from behind the bicycle shed if she wants to move.
-048 Dave|You’re in first place. Why would you give her a better spot?
+047 Rina|Rina Suzuki, Commerce. First place, but you knew that. I’m coordinating the stalls tomorrow. Tell little Akane I can get her out from behind the bicycle shed. She’d only have to say please.
+048 Dave|You’re winning. Why would you give her a better spot?
 @court Rina skeptical
-049 Rina|I spent twenty minutes getting the head of the photography society to come down here. I’d like him to have something to photograph besides the backs of bicycles.
-050 She clicked my pen shut and tucked it behind her ear. I watched it go with some regret. It had survived three semesters and a washing machine.
+049 Rina|Because beating a girl who’s behind a bicycle shed does nothing for me, darling. When I win, I’d like people to have had a good look at the alternative.
+050 She clicked my pen shut and tucked it behind her ear. I’d had that pen for three semesters.
 @court Rina talking
-051 Rina|Find me by the fountain before five. Bring a pair of hands. I’ll find something for them to do.
+051 Rina|Find me by the fountain before five. Bring a pair of hands. They needn’t be good ones.
 @club Akane neutral
-053 Back upstairs, Akane had cleared a space on the table exactly the size of my notebook. The clock over the sink said four.
+053 Back upstairs, Akane had cleared off a spot at the table for me. She said it was for the box.
+@club Akane skeptical
+097 Dave|Rina Suzuki says you can have a spot by the fountain if you say please.
+@club Akane determined
+098 Akane|I’d rather campaign from inside a bicycle.
+@club Akane surprised
+100 Akane|I know it’s a better spot! That’s why I’m mad!
 @club -
-079 There was a sheet of rules taped up beside the sink. It had been done on a real typewriter. Rule Four said all votes would be counted on paper, forever. Rule Six said a contestant could have a manager.
-080 Rule Eleven said that until the crown was awarded she couldn’t be romantically involved with him, or with anybody else. It was twenty votes off. Not per offense. Per report.
+079 There was a typed sheet of rules taped up beside the sink. Rule Four said all votes would be counted on paper, forever. Rule Six said a contestant could have a manager.
+080 Rule Eleven said that until the crown was awarded she couldn’t be romantically involved with him, or with anybody else. It cost twenty votes every time somebody reported it.
 @club Akane skeptical
 081 Dave|Who checks up on Rule Eleven?
 082 Akane|Everybody. That’s what’s wrong with it.
 083 Dave|I’ll do my best to control myself.
 @club Akane talking
-084 Akane|Please do. I haven’t got twenty votes.
+084 Akane|As if I’d waste twenty votes on you. I haven’t got twenty votes.
 @club Emiko determined
-077 Emiko|I’m walking my route in ten minutes. I pick people up as I go. If your new helper wants to hand out flyers, I’ll do the talking.
+077 Emiko|I’m walking my route in ten minutes! It’s like being a bus! If your new helper wants to hand out flyers, I’ll do all the talking!
 @club Hikari neutral
-078 Hikari|The student paper has two empty inches on page three, and it closes at five. I could use somebody who can count to fifty.
+078 Hikari|The student paper has two empty inches on page three. It closes at five. I require somebody who can count to fifty.
 @club Akane talking
-054 Akane|The committee locks the board at five. Tomorrow’s stall assignments too. I could use you here, but those other ideas are good.
+054 Akane|The committee locks the board at five. You could stay here and be useful. Or go and be useful to one of them, if you think it’d help. I don’t care which.
 055 Dave|Which one would you pick?
 @club Akane determined
 056 Akane|I hired a manager. Manage.
-057 I had sixty minutes, five perfectly reasonable plans and, as I discovered when I reached into my pocket, no pen.
+057 I had an hour and five places to be. I went to write that down, and Rina still had my pen.
 ?task
 +intro Rewrite the introduction with Akane.
 +tea Listen in at Yumi’s tea club.

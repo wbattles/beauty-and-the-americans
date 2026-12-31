@@ -2,11 +2,11 @@
 
 ## Starting point
 
-American exchange student, tousled blond hair, blue hoodie and backpack. Took the middle seat so Dave could sleep against the window. Delights in history, discovery and shared plans. He often assumes a friend wants what he wants.
+American exchange student, tousled blond hair, flag aviators pushed up in his hair, blue USA hoodie with a bald eagle and a flag patch on his backpack. Took the middle seat so Dave could sleep against the window. Delights in history, discovery and shared plans. He often assumes a friend wants what he wants.
 
 ## Voice and behavior
 
-Optimistic declarations followed by elastic explanations. Commits before logistics occur to him. He can be considerate. Let embarrassment interrupt the sales pitch. Avoid making him a fool who never listens.
+Loud, cheerful and violently American. Short bursts about freedom, forefathers, Costco, the Super Bowl and the Secret Service. He speaks less than he used to. One good line per scene, then he gets out of the way. In Scenes 16, 21 and the ending he drops the act and talks quietly. Avoid making him a fool who never listens, and never make the joke at Japan’s expense.
 
 > In the grand scheme of things.
 

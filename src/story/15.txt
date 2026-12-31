@@ -1,30 +1,27 @@
 @evening -
-002 At six o’clock Will did his drumroll. He’d been practicing. It was no better, but there was more of it.
+002 At six o’clock Will did his drumroll. He’d been practicing. It wasn’t any better, but it was longer.
 003 !board
 @evening Akane neutral
-004 Akane|I’m exactly where I was yesterday.
+004 Akane|I’m exactly where I was yesterday. All that yelling, and I’m exactly where I was.
 005 Dave|How do you feel about it?
 @evening Akane thinking
 006 Akane|Yesterday I was there because nobody knew who I was.
 @evening Akane shy
-007 Akane|I like it better this way. Don’t tell anybody. I still want to win.
+007 Akane|I like it better this way. Tell anybody and I’ll end you. I still want to win.
 @evening -
 008 She’d stuck her warning up beside the sink with a magnet, right next to the rules. “One (1) report on file.” It had been typed by somebody who really enjoyed parentheses.
 @evening Akane skeptical
-009 Akane|You should probably go. It’s after six, and we’re in a room.
+009 Akane|Go home. It’s after six, we’re in a room, and I’m not losing twenty votes over your face.
 010 Dave|It’s got windows.
 @evening Will determined
 011 Will|It’s got me. I’m the chaperone. I bought a whistle.
 @evening Akane happy
-012 Akane went off to her shift at the desk. We heard her laughing all the way down the stairs. Will looked at the whistle with new respect.
+012 Akane laughed, and then she glared at both of us and went off to her shift. Will was very pleased with the whistle.
 @evening -
 013 Then my phone buzzed. It buzzed five times in a row.
-014 Akane wanted to know if I’d walked off with her marker. Yumi said there was tea left. Rina was asking what I’d charge to be a witness. Emiko had sent a drawing of a man with no hands. Hikari had sent one sentence, corrected.
-@evening Will happy
-015 Will|All five of them?
-016 Dave|It’s campaign business.
-@evening Will thinking
-017 Will|Sure. Which one are you smiling at?
+014 Akane wanted to know if I’d stolen her marker or just died with it. Yumi said there was tea left, and that she’d remember who came. Rina was asking what I’d charge to be a witness. Emiko had sent a drawing of a man with no hands and nine exclamation points. Hikari had sent one sentence, corrected.
+@evening Will surprised
+017 Will|All FIVE? Which one are you smiling at, champ?
 ?message
 +toakane Akane’s.
 +toyumi Yumi’s.
@@ -33,31 +30,31 @@
 +tohikari Hikari’s.
 @evening Akane shy
 018 [toakane] Dave|“I have your marker. I’ll return it in a public place.”
-019 [toakane] Akane|“Bring a witness.”
+019 [toakane] Akane|“Bring a witness. And wipe it off first.”
 020 [toakane] A minute went by. Then, “Or don’t lose it, and give it to me tomorrow.”
 @evening Yumi shy
 021 [toyumi] Dave|“Save me a cup. I have to bring Will. He’s got a whistle.”
-022 [toyumi] Yumi|“He can sit by the door. It’s quieter on the other side of the room.”
-023 [toyumi] I read that a second time to see whether it said what I thought it said. It was very hard to tell with Yumi. I think that was the point.
+022 [toyumi] Yumi|“He can sit by the door. It’s so much quieter on the other side of the room.”
+023 [toyumi] I read that one twice. I couldn’t tell if she was flirting with me or just wanted Will out of the way.
 @evening Rina thinking
 024 [torina] Dave|“No charge. I didn’t even say anything.”
-025 [torina] Rina|“I noticed. People usually do.”
+025 [torina] Rina|“I noticed. People usually do, darling. At length.”
 026 [torina] Then, before I’d thought of an answer, “I liked it. Good night, Dave.”
 @evening Emiko happy
 027 [toemiko] Dave|“You left out my hands.”
-028 [toemiko] Emiko|“You had them in your pockets! I only draw what I can document.”
-029 [toemiko] She’d made me a little taller than I am. I decided not to mention it to the historian.
+028 [toemiko] Emiko|“You had them in your pockets! I only draw what I can document!”
+029 [toemiko] She’d made me a little taller than I am. I didn’t point it out.
 @evening Hikari shy
 030 [tohikari] “No contestant shall be involved, with anybody, until the crown is awarded.”
 031 [tohikari] Dave|“What did you change?”
-032 [tohikari] Hikari|“I added two commas. It’s correct now. It’s also much sadder.”
+032 [tohikari] Hikari|“I added two commas. It is correct now. It is also much sadder.”
 @evening Will happy
 033 Will didn’t say a word. He just put the last croquette on my side of the table.
 @evening Will shy
-034 Will|So. Saturday. Emiko’s tour. I told them you might come, and then I told them I’d have to ask you. So I’m asking you.
+034 Will|So. Saturday. Emiko’s tour. I told ’em you’d come, and then I told ’em I’d ask you. So I’m asking you.
 035 Dave|Is there going to be somewhere to sit?
 @evening Will determined
-036 Will|I looked into it. There are three benches.
+036 There were three benches. He’d scouted them.
 @evening -
 037 I opened up the green notebook. Under “find a new best friend” I wrote “hands in pockets.”
 038 Then I went back up a line, and after “find a new best friend” I put a question mark.

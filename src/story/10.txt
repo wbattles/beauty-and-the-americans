@@ -1,5 +1,5 @@
 @board Akane neutral
-002 At ten the tower clock struck, the red light came on, and every word I’d ever learned in either language got up and quietly left the room.
+002 At ten the clock struck, the red light came on, and I forgot how to talk in both languages.
 003 I’d said I wanted to tell two hundred people. There were about forty. Forty was plenty.
 004 [rehearse] I looked at the microphone and thought as hard as I could about a stapler.
 @board Akane talking
@@ -19,19 +19,19 @@
 @board Akane determined
 016 Akane|The lights on the station path go off at eight. The last class gets out at nine. I’ve written six letters about that hour.
 017 She didn’t raise her voice. In the back, people had stopped shuffling their feet so they could hear the numbers.
-018 I had a follow-up question. I looked at it, and I looked at her, and I turned the page over.
+018 I had another question ready. I didn’t ask it. She was doing fine without me.
 @board Akane thinking
 019 [intro] She turned her wrist up on the table. She didn’t need to read it. I think she just wanted to know it was there.
 @board Akane determined
 020 [intro] Akane|For a while I took the long way around instead. I used to sit on the train and add it up. I want my twenty minutes back.
-021 [intro] She left out the ditch. I kept a perfectly straight face on its behalf.
+021 [intro] She left out the ditch. I didn’t say anything about it either.
 @board Akane shy
 022 [count] Dave|There are twelve people’s numbers written on the board behind us. I’d recommend reading them.
 023 [count] Akane|One of them is mine. It’s the neat one.
 @board -
 024 The producer pointed at the microphone on the stand out front. Audience.
 @board Ken neutral
-025 [tea] Ken stepped up to it with his bicycle helmet on. He’d folded his question so many times it opened like a road map.
+025 [tea] Ken stepped up to it with his bicycle helmet on. He’d folded his question up so small that it took him a while to get it open.
 026 [tea] Ken|You found my wallet once. That’s not the question. The question is, why does the library desk stay open later than the lights?
 @board Akane happy
 027 [tea] Akane|The green one. With the ferry ticket.
@@ -92,7 +92,7 @@
 050 Akane|I’m supposed to say I don’t care about winning.
 051 The producer’s hand went up. A second later I heard it, way down at the bottom of the hill.
 052 I put my hand up. Akane saw it and stopped.
-053 It wasn’t a long train. She sat there with her chin lifted, looking down toward the sound of it, and the wind got hold of the end of her ribbon. Nobody so much as coughed.
+053 It wasn’t a long train. She sat there with her chin up, looking down the hill toward the sound, and the wind got hold of the end of her ribbon. Nobody said anything.
 054 [rehearse] Her hand was lying flat on the table, right beside mine. It didn’t tap.
 055 I remember thinking it was the best eight seconds of the whole broadcast.
 056 I put my hand down.
@@ -100,14 +100,14 @@
 057 Akane|That would be a lie. I care a lot. I like the dresses. I’ve practiced the walk in my hallway.
 @board Akane happy
 058 Akane|A person’s allowed to want a crown and a light bulb.
-059 Somebody way in the back let out a whoop. I’d have known it anywhere. Will had come in late with a cardboard tube under his arm, and he was trying to clap around it.
+059 Somebody way in the back let out a whoop they could have heard in Nebraska. I’d have known it anywhere. Will had come in late with a cardboard tube under his arm, and he was trying to clap around it.
 @board Akane determined
 060 Akane|And if somebody else wins, I’ll be at her door the next morning with my letters. I’ll make copies.
 @board Akane neutral
 061 Dave|That was Akane Ito. Vote for anybody you like. She’d like it to be her.
-062 The red light went off. I looked down at my hands. They were just lying there, like anybody’s hands.
+062 The red light went off. My hands were shaking. I hadn’t noticed until then.
 @board Akane happy
-063 Akane|You were good.
+063 Akane|You weren’t terrible.
 064 Dave|I hardly said anything.
 @board Akane shy
-065 Akane|I noticed that.
+065 Akane|I noticed. It was the best thing about you. As a broadcaster. I meant as a broadcaster.

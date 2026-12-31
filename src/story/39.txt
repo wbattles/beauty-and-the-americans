@@ -1,5 +1,5 @@
 @beach Yumi talking
-002 Yumi got him wrapped up in three coats and a tarp and made him name the days of the week. Hikari read to him. He asked if there was anything with boats in it.
+002 Yumi got him wrapped up in three coats and a tarp and made him name the first five presidents. He did it with his hand over his heart. Hikari read to him. He asked if there was anything with boats in it.
 003 The others had wandered off down the beach. I had a thermos cap of soup in each hand. I’d poured two without deciding who the other one was for.
 ?shore
 +shoreakane Akane, throwing rocks at the sea.
@@ -10,23 +10,23 @@
 005 [shoreakane] Akane|That’s for “we value your input.” That’s for “at this time.” That’s for “a nicer photograph.”
 006 [shoreakane] She took the soup and kept one rock in her hand, turning it over.
 @beach Akane thinking
-007 [shoreakane] Akane|I keep thinking about the back page. What if I win, and I write it, and it’s only a page?
+007 [shoreakane] Akane|I keep thinking about the back page. What if I win, and I write it, and it’s only a page? Don’t be nice about it.
 ?rocks
 +onlypage Then it’s a page that wasn’t there before.
 +throwone Pass me a rock.
 +youllwin You’re going to win. Don’t worry.
 008 [onlypage] Dave|Then it’s a page that wasn’t there before.
 @beach Akane shy
-009 [onlypage] Akane|You should write my speeches.
+009 [onlypage] Akane|...You should write my speeches.
 010 [onlypage] Dave|No, I shouldn’t.
 @beach Akane happy
-011 [onlypage] Akane|No. You shouldn’t. But I like that you had one ready.
+011 [onlypage] Akane|No. You shouldn’t. You’d put in jokes. But I like that you had one ready.
 @beach Akane thinking
 012 [throwone] Dave|Pass me a rock.
-013 [throwone] I threw it for my economics professor. Akane said my form was a disgrace, and stood behind me and moved my elbow. She left her hand there a second longer than the elbow needed.
+013 [throwone] I threw it for my economics professor. Akane said my form was a disgrace to both our countries, and stood behind me and moved my elbow. She left her hand there a second longer than the elbow needed.
 014 [youllwin] Dave|You’re going to win. Don’t worry.
 @beach Akane neutral
-015 [youllwin] Akane|That isn’t what I asked.
+015 [youllwin] Akane|That isn’t what I asked. Do you ever listen, or do you just wait?
 016 [youllwin] She threw the last one without telling me who it was for.
 @beach Rina happy
 017 [shorerina] Rina|It’s horrible! Take your shoes off!
@@ -55,9 +55,9 @@
 @beach Rina neutral
 029 [gooddesk] Rina|No. That’s just what my father says.
 @beach Emiko neutral
-030 [shoreemiko] She’d sat down where the sand got hard, with the umbrella stuck in the ground next to her like a flag on the moon.
+030 [shoreemiko] She’d sat down where the sand got hard, with the umbrella stuck in the ground next to her.
 @beach Emiko thinking
-031 [shoreemiko] Emiko|I don’t know anything about this beach. I didn’t look it up. It’s making me itch.
+031 [shoreemiko] Emiko|I don’t know anything about this beach! I didn’t look it up! It’s making me itch!
 @beach Emiko shy
 032 [shoreemiko&tired] Emiko|I didn’t sleep. I’m telling you because you asked me that time, under the umbrella. If I get tired of being cheerful.
 @beach Emiko thinking
@@ -76,14 +76,14 @@
 038 [digdrain] Dave|Let’s dig a canal.
 @beach Emiko happy
 039 [digdrain] Emiko|With a culvert!
-040 [digdrain] We dug for an hour. It was municipal in scope. When the water came down it and turned the corner, she grabbed me around the neck and then remembered the rule, and shook my hand.
+040 [digdrain] We dug for an hour. It was a really big canal. When the water came down it and turned the corner, she grabbed me around the neck and then remembered the rule, and shook my hand.
 @beach Emiko skeptical
 041 [askphone] Dave|Want me to look it up?
 @beach Emiko neutral
 042 [askphone] Emiko|No. That’s all right. I can do that at home.
 @train Will shy
-043 On the train back they all fell asleep, one after another, like lights going off in a building. Will still had two coats on. There was sand in his eyebrows.
+043 On the train back they all fell asleep, one after another. Will still had two coats on. There was sand in his eyebrows.
 044 Will|Hey, Dave? Which one were you listening to? When you had the blindfold on?
 045 Dave|I don’t know.
 @train Will happy
-046 Will|Yeah, you do. It’s okay. You don’t have to tell me. I just think it’s nice that you do.
+046 Will|Yeah, you do. It’s okay. You don’t have to say.

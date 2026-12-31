@@ -9,29 +9,63 @@
 @club Chair neutral
 006 Chair|There’s also the matter of the station path. Contestant Five has asked to use her stall to collect signatures for the Bureau of Waterways.
 @club Akane determined
-007 Akane|I’ve got the new address and I’d like four hundred names to go with it.
+007 Akane|I’ve got the right address now, and I’d like four hundred names to go with it.
 @club Akane talking
-008 [count] Akane|And I’ve got this. Dave copied it down.
+008 [count] Akane|And I’ve got this. Dave copied it down. It’s the most useful thing he’s ever done.
 009 [count] She laid my schedule on the table, the one from the broadcast. On the back were eleven numbers in my handwriting, and a twelfth in hers.
 010 [count] The chair read down the column. When she got to “My sister comes to get me” she stopped typing.
-011 [pitch] Akane|I made a list of what we need, too. I showed it to my manager first, since he’s the one who asked.
+011 [pitch] Akane|I made a list of what we need, too. I showed it to my manager first, since he’s the one who asked. Don’t look at him. He’ll get ideas.
 012 [pitch] It was a page long. The first thing on it was “a second stapler.” The last was “not to do this by myself.” She’d put them in the same size letters.
+~rivalry
+@club Rina talking
+030 Rina|It’s a sweet idea, darling. Such a shame about last fall. Although I hear that path was never the university’s to begin with. So I didn’t really cost you anything, did I?
+@club Emiko shy
+031 Emiko|I told her that in confidence! I told several people in confidence!
+@club Akane determined
+032 Akane|So you do remember. I stood up in that meeting for eight people who walk home in the dark. You stood up for your cheekbones.
+@club Rina skeptical
+033 Rina|I had no idea who I was up against. The agenda said, “Competing item, lamps.” I assumed it was decorative.
+@club Akane determined
+034 Akane|You could have asked.
+@club Rina determined
+035 Rina|You could have brought slides.
+@club -
+036 Nobody said anything. Will had the whistle in his hand, and I think he was considering it.
+@club Yumi happy
+037 Yumi|While we’re all being honest. Somebody taped a sign to my tea room. “Reserved, Suzuki, Champagne Lounge.” I took it down. I’ve saved the tape, in case Rina would like it back on something.
+@club Rina skeptical
+038 Rina|It’s an empty room with a fan in it.
+@club Yumi talking
+039 Yumi|It’s forty people with a fan in it. Do come and see. I’m sure you’d get home all right.
+@club Hikari neutral
+040 Hikari|The newspaper takes no position. There is, however, a correction on page two. It lists eleven errors in Saturday’s tour.
+@club Emiko surprised
+041 Emiko|You printed them? Again?
+@club Hikari thinking
+042 Hikari|They were errors.
+@club Emiko happy
+043 Emiko|Ha ha! No, that’s great! That’s so great!
+044 I’d known her a week, and I could already tell she was upset. She gets louder.
+@club Chair skeptical
+045 Chair|Are you all finished?
+046 All five of them said no.
+~
 @club Chair neutral
-013 Chair|Approved.
+013 Chair|The petition is approved. The champagne is not.
 014 [exact] The chair stopped beside me on her way to the door.
 015 [exact] Chair|You read a question out on the air last week. Exactly as it was written.
 016 [exact] Dave|It was a good question.
 @club Chair shy
 017 [exact] Chair|Most people tidy them up.
-018 [exact] She looked pleased about it. Then she looked annoyed at having looked pleased.
+018 [exact] She looked pleased about it, and then she went back to looking annoyed.
 @club Chair neutral
 019 As she packed up I noticed her hands. There was ink all over her first two fingers. It seemed like a lot of ink for somebody who typed.
 @club Akane happy
-020 Akane|Four hundred names. I’m going to need more pens.
+020 Akane|Four hundred names. I’m going to need more pens. And I’m going to need them before she gets any slides.
 021 [printed] The page Akane had written out by hand was still up on the board. I’d gone by it that morning to see if anybody had taken the scissors to it.
 022 [printed] Nobody had. But somebody had added a line underneath, in blue. “I like the dresses too.” And under that, in green, “Me three.”
 @club Akane thinking
-023 [job] Akane|These posters. Would you stop walking?
+023 [job] Akane|These posters. Would you stop walking? Be honest. I’ll know.
 024 [job] Dave|I’d slow down.
 @club Akane determined
 025 [job] Akane|Then they’re not done.
@@ -39,4 +73,4 @@
 026 [toakane] Dave|I’ve got something of yours. I was told to do this in public.
 027 [toakane] I gave her the purple marker. Will blew his whistle.
 @club Akane shy
-028 [toakane] Akane|Thank you. I had another one. I just wanted that one back.
+028 [toakane] Akane|I had another one. I just wanted that one back. It’s a good marker. Stop smiling at my marker.

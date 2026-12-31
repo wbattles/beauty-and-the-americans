@@ -4,7 +4,7 @@
 003 [rideyumi] Yumi|Forty-one minutes to his stop. Then the bicycle. If he stays for dessert, he’s home at midnight.
 004 [rideyumi&profound] There was a poster of all five candidates over the door. Somebody had drawn a tissue in Yumi’s hand.
 @train Yumi happy
-005 [rideyumi&profound] Yumi|There. “Contemplating something profound.” You like that picture better than me, I think.
+005 [rideyumi&profound] Yumi|There. “Contemplating something profound.” You like that picture better than me, I think. I could have it taken down.
 @train Yumi shy
 006 [rideyumi&company] Yumi|You said you’d come back for the company. I never knew if you meant the club or me.
 007 [rideyumi&company] Dave|I couldn’t pick the club out of a lineup.
@@ -44,9 +44,9 @@
 026 [rideyumi] Yumi|You’re harder. You look like somebody who got off at the wrong stop and decided not to mention it.
 027 [rideyumi] Dave|What gave it away?
 028 [rideyumi] Yumi|You haven’t asked me once what time we get back.
-029 [rideyumi] She fell asleep somewhere around the eighth stop, straight up, with her hands folded, like the portrait. Two stops later her head came down on my shoulder. I sat still. I’ve never done anything so carefully in my life.
+029 [rideyumi] She fell asleep somewhere around the eighth stop, sitting straight up with her hands folded. Two stops later her head came down on my shoulder. I didn’t move.
 @train -
-030 [rideyumi] I missed our station by two stops. It wasn’t an accident.
+030 [rideyumi] I saw our station go by, and I let it. We went two stops too far.
 @night Rina neutral
 031 [linerina] It was a long line. There were grandmothers in it, and a man with a parrot. Rina didn’t have her clipboard. She kept reaching for it.
 @night Rina thinking
@@ -74,11 +74,11 @@
 043 [buyone] Dave|You could buy a rabbit now.
 @night Rina neutral
 044 [buyone] Rina|Yes. I could buy a rabbit.
-045 [buyone] She said it as if I’d read it to her off a price tag.
+045 [buyone] She said it politely. I’d kind of missed the point.
 @night Rina shy
 046 [linerina] The grandmother in front of us turned around and offered us each a candy. Rina reached for her purse, and I saw her stop.
 047 [linerina] Rina|Thank you.
-048 [linerina] She unwrapped it. She held the wrapper as if there might be a form on the back.
+048 [linerina] She unwrapped it, and then she looked at both sides of the wrapper.
 049 [linerina] Dave|You’re doing fine.
 @night Rina thinking
 050 [linerina] Rina|I had a birthday party when I was ten. Forty children. I found out later my father’s office had sent the invitations. To the clients.
@@ -88,11 +88,11 @@
 053 [linerina] At a quarter to eleven we got to the front. It was a window with a very old man in it. He was sharpening kitchen scissors. That was the entire thing.
 @night Rina happy
 054 [linerina] Rina|Dave. I don’t have any scissors!
-055 [linerina] I’ve never seen anybody so happy. She bought a pair from the woman behind us, just so she’d have something to hand him.
+055 [linerina] She was thrilled. She bought a pair from the woman behind us, just so she’d have something to hand him.
 @night -
 056 [linerina] I walked her all the way back around the corner. When we got to the end of where the line had been, we stopped, out of habit.
 @evening Will happy
-057 Will|You’re late. You’re never late! Was it terrible?
+057 Will|You’re late. You’re never late! Who died?
 058 Dave|Nothing happened. All night.
 @evening Will shy
-059 Will|Buddy. That’s wonderful.
+059 Will|Brother. That’s beautiful.

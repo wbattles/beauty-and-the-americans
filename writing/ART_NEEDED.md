@@ -1,8 +1,25 @@
 # Art needed
 
-All 95 WebP files are in `public/assets/` and in the game. Only the app icon is still missing. See the [generation record](ART_PROMPTS.md) for prompts and project references.
+The 151 WebP files delivered so far are in `public/assets/` and in the game. Six photographs, described first below, and the app icon are still missing. See the [generation record](ART_PROMPTS.md) for prompts and project references.
 
 The whole script is written, so every item here is used in the story.
+
+## Needed now · The photographs on the board
+
+Dave sees the board for the first time in Chapter 1 and studies each photograph in turn (2-005 to 2-015). They are photographs, so each one has its own background and light. Until they arrive the game puts an ordinary portrait in front of a borrowed place.
+
+Size 900 × 1125, upright, WebP, no transparency, under about 200 KB. Head and shoulders, face in the upper half, no text and no frame. The game draws the white border and the name. They are shown small, so keep the background simple. Everyday clothes as in `public/assets/<Name>-neutral.webp`.
+
+| File | What the story says about it |
+| --- | --- |
+| `Photo-Rina.webp` | First place. Laughing as if she has just bought the camera. Pearl earring and a perfect curl. Expensive light |
+| `Photo-Hikari.webp` | Second. Glasses, navy blazer. She looks as if she has found a mistake in the photographer |
+| `Photo-Emiko.webp` | Third. Laughing so hard that her eyes are shut. She does not know it is being taken |
+| `Photo-Yumi.webp` | Fourth. Under a flowering tree with her hands folded, perfectly at peace. She is in fact about to sneeze |
+| `Photo-Akane.webp` | Fifth. In front of a fire extinguisher. Eyebrows pulled tight, mouth halfway open in the middle of the word “cord”. One shot, bad flash. Funny, not ugly |
+| `Photo-Akane-cord.webp` | Her second photograph, from 9-054. The same eyebrows and the same mouth, outdoors by the board, with one corner of the mouth starting to smile. Shown from Chapter 3 on |
+
+To install the first five, change the file names in `photos` in `src/engine/game.ts`, then remove the four `.photos … img` background rules in `src/ui/style.css`. The sixth has no place in the game yet.
 
 ## Match what is already there
 
