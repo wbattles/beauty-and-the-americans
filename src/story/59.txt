@@ -15,6 +15,21 @@
 @night Akane happy
 011 [helpakane] Akane|Hold the other end of the tape. And stop grinning.
 012 [helpakane] Down at the bottom the train came in. Neither of us got on it. She said there’d be another one.
+060 [akanewin] Everybody else got on. The lamps had been off for an hour, and you couldn’t see much past the end of the platform.
+@night Akane thinking
+061 [akanewin] Akane|There’s nobody here.
+062 [akanewin] Dave|No.
+@night Akane skeptical
+063 [akanewin] Akane|I’m just saying. It’s really dark. It’s the only good thing about this stupid path.
+064 [akanewin] Dave|It’s twenty votes.
+@night Akane angry
+065 [akanewin] Akane|I KNOW how many it is! You think I haven’t been counting?
+066 [akanewin] Then she grabbed me by the jacket and kissed me. She did it like she was mad at somebody. About halfway through she forgot to be mad.
+@night Akane shy
+067 [akanewin] Akane|That didn’t happen. If you tell anybody, I’ll say you fell on me.
+068 [akanewin] Dave|Okay.
+069 [akanewin] Akane|...You could fall on me again.
+070 [akanewin] There was a whistle from the bushes, really quiet. “Carry on,” said the bushes. “I’m facing the other way.”
 @tea Yumi neutral
 013 [helpyumi] On Sunday she came over with nothing in her hands. She stood in our kitchen, looking for something to wipe.
 014 [helpyumi] Dave|Sit down. I’m making eggs.
@@ -31,6 +46,19 @@
 022 [helpyumi] Dave|Why the trumpet?
 @tea Yumi happy
 023 [helpyumi] Yumi|Nobody can sleep through it.
+@tea Yumi thinking
+071 [yumiwin] Yumi|Would you do something for me? You can say no. I’d only be sad for about a year.
+072 [yumiwin] Dave|What is it?
+@tea Yumi shy
+073 [yumiwin] Yumi|Lock the door.
+074 [yumiwin] I locked it. When I turned around she was standing right behind me. I hadn’t heard her get up.
+@tea Yumi happy
+075 [yumiwin] Yumi|I’ve thought about who could report us. Will’s at the store. I gave him a long list. And I’ve met your neighbors. They won’t say anything.
+076 [yumiwin] Dave|What did you do to my neighbors?
+077 [yumiwin] Yumi|I brought them soup.
+078 [yumiwin] Then she kissed me, and she wasn’t polite about it at all. I’d left the stove on. She could smell it, and she didn’t go and fix it.
+@tea Yumi surprised
+079 [yumiwin] Yumi|Oh. I’d planned on stopping sooner than that.
 @court Rina neutral
 024 [helprina] She had an hour between two meetings and she gave it to a bench. It was the one by the fountain, the one with the bolts.
 @court Rina thinking
@@ -44,6 +72,20 @@
 030 [helprina] Rina|I hid! Did you see that? I’ve never hidden from anybody in my life!
 031 [helprina] Dave|He needed a van.
 032 [helprina] Rina|I know he did!
+@court Rina shy
+082 [rinawin] Rina|Is anybody looking?
+083 [rinawin] Dave|There’s a pigeon.
+@court Rina thinking
+084 [rinawin] Rina|It’s twenty votes, darling. I worked it out last night. It’s the most expensive thing I’ve ever wanted, and I own a boat.
+085 [rinawin] She kissed me, all scrunched down on that bench where nobody could see us. Her pearls got caught on my button, and we had to stay like that until we got them loose. It took a while. Neither of us was trying very hard.
+@court Rina happy
+086 [rinawin] Rina|I’m not going to ask you what you thought of it.
+087 [rinawin] Dave|Okay.
+@court Rina surprised
+088 [rinawin] Rina|Well, what did you THINK of it?
+089 [rinawin] Dave|I’d stand in line for it.
+090 [rinawin] And there was the snort.
+@court Rina happy
 033 [helprina] She stayed down there a lot longer than she had to. You could smell the bakery. I’d have stayed there all day.
 @court Emiko neutral
 034 [helpemiko] On Wednesday she took the boots to be mended. The yellow ones. She said they weren’t for anybody. She just thought they ought to be ready.
@@ -58,6 +100,17 @@
 @court Emiko happy
 041 [helpemiko] Emiko|Let’s just get wet. I’ve never tried it.
 042 [helpemiko] We got very wet. I can’t recommend it enough.
+091 [emikowin] By the time we got to her door our shoes were full of water. She was telling me about gutters.
+@court Emiko talking
+092 [emikowin] Emiko|And that’s why the pipe’s on the corner, because in 1911 there was this mailman who...
+093 [emikowin] She stopped. I’d never seen her stop in the middle of a mailman.
+@court Emiko shy
+094 [emikowin] Emiko|I’ve got a secret. It’s a really good one. I’m not supposed to tell anybody.
+095 [emikowin] Dave|You’ll tell everybody by nine.
+@court Emiko happy
+096 [emikowin] Emiko|Not this one!
+097 [emikowin] She kissed me. The rain was coming down right in our faces, and we just stood in it.
+098 [emikowin] She didn’t tell anybody, either. It nearly killed her. She came in every morning that week with both hands over her mouth.
 @tea Hikari neutral
 043 [helphikari] We’ve got a system now. She reads at one end of the couch, and I read at the other, and the book goes back and forth on Fridays.
 044 [helphikari] I’d written “Who’s he kidding?” on page sixty. When I got it back there was an arrow. “Himself. See page 9. See also you.”
@@ -72,6 +125,17 @@
 050 [helphikari] Dave|What happened on Wednesday?
 @tea Hikari shy
 051 [helphikari] Hikari|Nothing. You brought me a sandwich. I am only getting to it now.
+@tea Hikari thinking
+099 [hikariwin] Hikari|There is something I would like to do. I have read about it in nine books. They do not agree on where the glasses go.
+100 [hikariwin] Dave|It’s twenty votes.
+@tea Hikari neutral
+101 [hikariwin] Hikari|I know the rule. I have proofread it.
+102 [hikariwin] She took her glasses off, folded them, and put them in the book to keep our place. Then she leaned over and kissed me on the chin.
+@tea Hikari shy
+103 [hikariwin] Hikari|That was a draft. I could not see.
+104 [hikariwin] The second one was a lot better. The third one didn’t need any work.
+@tea Hikari happy
+105 [hikariwin] Hikari|There was no need for the horse.
 @evening Will happy
 052 [gladcame] Will|I signed us up for something! I mean, I signed ME up. There’s a space next to it. It’s in pencil.
 @evening Will determined

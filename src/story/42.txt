@@ -30,6 +30,25 @@
 @fireworks Akane shy
 017 Akane|I’d like to, though. Don’t look at me, look at the fireworks. You got volunteered for this. I want to know what you’d say if nobody was holding your sleeve.
 018 [together] Behind her Will had both hands over his own mouth.
+050 The other four hadn’t gone very far. They were about ten feet away, looking up at the sky. There wasn’t anything in the sky right then.
+@fireworks Emiko surprised
+051 Emiko|What did he SAY? I wasn’t listening! What did he say?
+@fireworks Akane surprised
+052 Akane|Have you all been STANDING there?
+@fireworks Rina neutral
+053 Rina|It’s a public hill, darling. And you asked him with your back turned. It was painful to watch.
+@fireworks Akane surprised
+054 Akane|At least I asked him MYSELF! You’d have sent the man in the tie!
+@fireworks Yumi happy
+055 Yumi|Let’s not fight. He’s only going to pick one of us. Then there’ll be four of us left, and we’ll have the rest of the spring to think about it.
+@fireworks Hikari neutral
+056 Hikari|That was not calming, Yumi.
+@fireworks Yumi happy
+057 Yumi|No, it wasn’t, was it?
+@fireworks Emiko shy
+058 Emiko|Whoever it is, we’re all still going to have lunch, though. Right? On Monday?
+059 Nobody answered her. Then they all remembered somewhere else they had to be, and went and stood there. Akane stayed where she was.
+@fireworks Akane shy
 019 Up on the hill the drum started for the last set. I had a list of things I could do by myself. This wasn’t on it.
 ?route
 +helpakane Akane. I’d have said yes the first day.

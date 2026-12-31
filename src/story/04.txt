@@ -9,19 +9,23 @@
 @club Emiko happy
 006 Emiko|Ha! Oh, I’m going to enjoy you! I’m keeping this one! Does he belong to anybody?
 007 I checked the number on the door twice. It said 204, spring pageant committee, and under that somebody had written “and assorted refugees” in pencil.
+101 There was tape on the floor too. It divided the room into five parts, and Will was standing in three of them.
 @club Emiko talking
 008 Emiko|You must be the other American! Emiko Tanaka, International Studies, third place, don’t tell me if it’s changed! I’m giving a practice tour of the city museum on Saturday, and he’s going to be my difficult tourist! He’s a natural!
 009 Dave|He’s been practicing his whole life.
+@club Emiko skeptical
+102 Emiko|And he likes me, right? You’d know! It’s fine if he doesn’t! But he does, right?
 @club Hikari skeptical
 012 Hikari|It will be a difficult tour. You are going to the wrong museum.
 @club Hikari neutral
 013 A woman in glasses reached between them for a pair of scissors. It was Hikari Yoshida, second place, in the same blue jacket as her picture.
+103 She had an index card in her other hand that said “Hello, my name is Hikari.” She looked at it and put it in her pocket.
 @club Hikari talking
 014 Hikari|That is the brochure for the maritime museum. The city museum has a special exhibition on municipal drains.
 @club Emiko shy
 016 Emiko|I did wonder why there was a manhole cover on the tickets!
 @club Emiko determined
-017 Emiko|No, wait, that’s fantastic! Half the old canals are under our feet! We could walk the route! I wonder why nobody’s ever done drains!
+017 Emiko|No, wait, that’s fantastic! Half the old canals are under our feet! We could walk the route!
 @club Emiko talking
 019 Emiko|Hikari, you have to come! You can do that thing where you wait until I’m finished and then ruin my day!
 @club Hikari surprised
@@ -29,6 +33,10 @@
 @club Emiko happy
 061 Emiko|Of course I do! It was only nineteen corrections! In the newspaper! Under my name!
 095 She was still smiling. She kept it up a little longer than you would if you meant it.
+@club Hikari skeptical
+104 Hikari|You are also standing in my section.
+@club Emiko surprised
+105 Emiko|It’s one toe!
 @club Hikari neutral
 021 Hikari|Send me the time. I will see whether I can clear my schedule of other people’s mistakes.
 @club Emiko skeptical
@@ -85,17 +93,18 @@
 @court Yumi talking
 067 [trick] Yumi|I was doing long division. If you look closely, you can see where I lost the remainder.
 @court Yumi neutral
-034 We sat on the steps. The window was open above us, and I could hear Emiko laughing at something Hikari had said. I couldn’t hear Hikari laughing.
+034 We sat on the steps under the clubroom window.
 @court Yumi thinking
 035 Yumi|Akane says you’re going to help her. Has she been horrible to you yet?
 036 Dave|She said I couldn’t even be wrong correctly.
 @court Yumi talking
 037 Yumi|Oh, good. That means she likes you. I’ve been trying to be her friend since October, and she’s turned me down eleven times. I’m not upset. I’m just keeping a list.
+106 A guy walking by held up his can and said, “Thanks, Yuki!” She told him he was so welcome. Then she got out the list and wrote something on it.
 038 She turned the empty can around. There was a tiny sketch of a teapot on the side, with a phone number underneath in permanent ink.
 @court Yumi determined
 039 Yumi|Tea club. I’m starting an evening session for commuters. Rina Suzuki would like our room for a champagne lounge. I told her she was very welcome to try.
 @court Yumi talking
-040 Yumi|We’ve got people from three faculties coming by today. Come and hear what they really think of the pageant. Nobody ever looks at whoever’s holding the tray.
+040 Yumi|Come by today and hear what people really think of the pageant. Nobody ever looks at whoever’s holding the tray.
 @court -
 041 I was writing down the number when a pair of polished shoes stopped on the step below me.
 @court Rina talking
@@ -105,12 +114,13 @@
 045 Rina|Let’s start there.
 @court Rina thinking
 046 She flattened a map of the campus against my knee and drew a red circle next to the fountain. It took me a second, but she was the one in first place.
+107 The circle came out a little flat on one side, so she took out a second map and did the whole thing over.
 @court Rina neutral
 047 Rina|Rina Suzuki, Commerce. First place, but you knew that. I’m coordinating the stalls tomorrow. Tell little Akane I can get her out from behind the bicycle shed. She’d only have to say please.
 048 Dave|You’re winning. Why would you give her a better spot?
 @court Rina skeptical
 049 Rina|Because beating a girl who’s behind a bicycle shed does nothing for me, darling. When I win, I’d like people to have had a good look at the alternative.
-050 She clicked my pen shut and tucked it behind her ear. I’d had that pen for three semesters.
+050 She clicked my pen shut and tucked it behind her ear.
 @court Rina talking
 051 Rina|Find me by the fountain before five. Bring a pair of hands. They needn’t be good ones.
 @club Akane neutral

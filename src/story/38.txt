@@ -25,6 +25,51 @@
 015 [bench] Will|Is that a nine?
 016 [bench] Dave|It’s a nine.
 017 [bench] He took off his hat.
+040 Nobody had told anybody else that she was bringing lunch. I know that because all five of them put one down in front of me at the same time.
+@beach Akane neutral
+041 Akane|I made too much. It was an accident. Don’t read anything into it.
+042 It had DAVE written on the rice in seaweed. She saw me looking at it.
+@beach Akane shy
+043 Akane|That was ALSO an accident!
+@beach Rina happy
+044 Rina|Mine’s from the hotel, darling. They were closed. They opened.
+@beach Yumi happy
+045 Yumi|I got up at three to make this. You don’t have to finish it. I’d just be able to tell.
+@beach Emiko happy
+046 Emiko|Mine’s got something in it from every town I ever lived in! There were eight! I ate a few of them on the train!
+@beach Hikari neutral
+047 Hikari|The sandwiches are nine centimeters square. One of them is eight and a half. I have put a flag in it.
+@beach Akane surprised
+048 Akane|Yumi! You said you were bringing DRINKS!
+@beach Yumi happy
+049 Yumi|You said you weren’t bringing anything. You said, “Why would I cook for that idiot?”
+@beach Rina neutral
+050 Rina|Let him choose, then. I’m sure none of us would mind.
+051 I looked at them. Every one of them was going to mind.
+?lunch
++eatakane I’ll start with the one that has my name on it.
++eatyumi I’ll start with Yumi’s. I’m a little scared not to.
++eatrina I’ll start with the hotel’s.
++eatemiko I’ll start with whatever Emiko didn’t eat.
++eathikari I’ll start with the eight and a half.
+052 [eatakane] Dave|I’ll start with the one that has my name on it.
+@beach Akane shy
+053 [eatakane] Akane|It’s burned on the bottom. That part wasn’t an accident. I just can’t cook.
+054 [eatyumi] Dave|I’ll start with Yumi’s. I’m a little scared not to.
+@beach Yumi happy
+055 [eatyumi] Yumi|That’s very sensible of you.
+056 [eatrina] Dave|I’ll start with the hotel’s.
+@beach Rina happy
+057 [eatrina] Rina|I did one of the parsleys myself. It’s the one that’s upside down.
+058 [eatemiko] Dave|I’ll start with whatever Emiko didn’t eat.
+@beach Emiko happy
+059 [eatemiko] Emiko|Okay, so that’s Nagasaki! And that’s about half of Toyama!
+060 [eathikari] Dave|I’ll start with the eight and a half.
+@beach Hikari shy
+061 [eathikari] Hikari|That is the one I was ashamed of.
+062 The other four watched me chew. So I ate that one, and then I ate the other four, and then I couldn’t stand up.
+@beach Will happy
+063 Will|Five lunches! In one SITTING! Dave, that’s the most American thing I’ve ever seen you do!
 ~rivalry
 @beach Akane determined
 018 Then there was the watermelon. You blindfold somebody, spin them around, and hand them a stick, and everybody yells directions. The winner got to sit next to the grill.

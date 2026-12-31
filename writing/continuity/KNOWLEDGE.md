@@ -117,9 +117,17 @@ Read cumulatively up to the indicated line. Unlisted people have unknown knowled
 | 43-023 | - | Dave, Will, Akane | Akane says nobody signs anything with her face on it until she decides. |
 | 44-021 | overrule | Dave, Will, Akane | She warns Dave once. A second time and she withdraws. |
 | 45-008 | - | Dave, Will | A photograph from the fireworks is the second report. The reporter is never identified. |
+| 45-063 | notrina | Dave, Will, Akane, Rina, Yumi, Hikari, Emiko | Akane accuses Rina of the second report. Rina did not send it. |
+| 45-067 | helprina | Dave, Will, Akane, Rina, Yumi, Hikari, Emiko | Rina suspects Akane of the second report. Akane did not send it. |
 | 52-014 | - | Dave, Akane, Rina, Emiko, Yumi, Hikari | Rina has been on the company calendar since she was six. |
 | 55-020 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | The chair wrote the question slip and the first report. |
 | 55-028 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | Rule Eleven ends next year and still applies this year. |
+| 55-034 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | The photograph in the second report came from Emiko’s tour page. Nobody knows who printed it. |
+| 59-066 | akanewin | Dave, Akane, Will | First kiss, while Rule Eleven still applies. It is never reported. |
+| 59-078 | yumiwin | Dave, Yumi | First kiss, while Rule Eleven still applies. It is never reported. |
+| 59-085 | rinawin | Dave, Rina | First kiss, while Rule Eleven still applies. It is never reported. |
+| 59-097 | emikowin | Dave, Emiko | First kiss, while Rule Eleven still applies. It is never reported. |
+| 59-102 | hikariwin | Dave, Hikari | First kiss, while Rule Eleven still applies. It is never reported. |
 | 67-042 | won | Dave, Producer, Will | The confession went out live because Dave was standing on the switch. |
 | 69-009 | won | Dave, Chair | The winner’s margin is one vote after the penalty. |
 | 71-009 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari | The back page carries something from all five. |

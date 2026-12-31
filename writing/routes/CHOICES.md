@@ -288,3 +288,11 @@ Whoever wins, Akane keeps the promise at 10-060 and is at her door with the lett
 | wanther | now | Answered in its own scene. It costs him the points. |
 | wantstay | paid | 71-016. I’d filled in the form. It had room for a reason. I put “see… |
 | wantthis | now | Answered in its own scene. It costs him the points. |
+| eatakane | bond | Answered in its own scene, then counts toward her. |
+| eatyumi | bond | Answered in its own scene, then counts toward her. |
+| eatrina | bond | Answered in its own scene, then counts toward her. |
+| eatemiko | bond | Answered in its own scene, then counts toward her. |
+| eathikari | bond | Answered in its own scene, then counts toward her. |
+| sayso | paid | 56-037. Yumi told me what you said on Sunday. You could have said it while I… |
+| goafter | paid | 56-039. You sat on that step with me until the car came. I told the driver I… |
+| saynothing | now | Answered in its own scene. |

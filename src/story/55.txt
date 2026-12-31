@@ -45,6 +45,33 @@
 026 Chair|I’ve been typing his envelopes ever since.
 @club Akane surprised
 027 Nobody said anything. Then Yumi got up, poured a cup of tea, took it to the back of the room, handed it to the boy, and pointed him at the front.
+@club Akane determined
+030 Akane|Then who sent the second one?
+@club Chair neutral
+031 Chair|I don’t know. It came under the door, in pencil.
+032 Emiko stood up. She’d left the umbrella on her chair.
+@club Emiko shy
+033 Emiko|It was my picture.
+034 Emiko|Somebody on my tour took it at the fireworks and sent it to me. I thought it was pretty, so I put it on the tour page. I called it “Romantic Spot Number Nine.” I cut off the heads. I didn’t think about the elbows.
+035 [helpemiko] Emiko|It was a picture of ME, and I didn’t even notice. I just thought, oh, that’s nice, I wonder who that is.
+@club Emiko neutral
+036 Emiko|I don’t know who printed it out. But it came from me. I knew on Sunday, as soon as I saw it. And then everybody was yelling, and I thought, I’ll say it in a minute. And now it’s Saturday.
+037 [notrina] Akane turned around and looked at Rina. Rina was looking straight ahead.
+038 [helprina] Rina turned around and looked at Akane. Akane was looking straight ahead.
+@club Yumi happy
+039 Yumi|Six days, Emiko.
+@club Emiko shy
+040 Emiko|I know.
+041 Hikari got up. She walked all the way across the room and stood next to Emiko.
+@club Hikari determined
+042 Hikari|She published something without checking it. I have done that to her thirty times. Please put the list away, Yumi.
+@club Yumi shy
+043 Yumi|I was only holding it.
+@club Akane skeptical
+044 Akane|You should’ve told us, Emiko. You tell everybody everything! You told the whole bus what I got on my MIDTERM!
+@club Emiko surprised
+045 Emiko|I know! It’s the only secret I’ve ever kept, and it was the WRONG ONE!
+046 Somebody in the back laughed, and then Emiko did too, and she had to sit down and borrow Hikari’s handkerchief.
 @club Yumi happy
 028 They voted. It wasn’t close. Rule Eleven was struck out for good, starting next year.
 @club Chair neutral

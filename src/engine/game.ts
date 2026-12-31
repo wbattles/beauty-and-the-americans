@@ -346,6 +346,11 @@ export const bonds: Record<string, [Lead | "helped", number]> = {
   shoreakane: ["Akane", 2],
   shorerina: ["Rina", 2],
   shoreemiko: ["Emiko", 2],
+  eatakane: ["Akane", 1],
+  eatyumi: ["Yumi", 1],
+  eatrina: ["Rina", 1],
+  eatemiko: ["Emiko", 1],
+  eathikari: ["Hikari", 1],
   onlypage: ["Akane", 2],
   throwone: ["Akane", 1],
   ownname: ["Rina", 2],
@@ -428,7 +433,7 @@ export const derived = [
   ...Object.keys(endings).filter((id) => id !== "boarding"),
   ...leads.map((name) => name.toLowerCase() + "fell"),
   "notclose",
-  "notakane",
+  ...leads.map((name) => "not" + name.toLowerCase()),
   "notakanewin",
   "notcollapse",
   "won",
@@ -470,7 +475,9 @@ export function conditions(flags: Record<string, string>) {
         .add("fellshort")
         .add(name + "fell")
         .add(helped === "Rina" ? "hikaricrowned" : "rinacrowned");
-    if (helped !== "Akane") held.add("notakane");
+    // Gates such as notrina open once Dave has chosen one of the other four.
+    for (const other of leads)
+      if (other !== helped) held.add("not" + other.toLowerCase());
     if (!held.has("akanewin")) held.add("notakanewin");
   }
   held.add(

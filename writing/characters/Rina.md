@@ -4,6 +4,10 @@
 
 Commerce. Honey-blond waves, pearls and pink jacket. First at the board and coordinating stalls. The source describes wealth. She also measures aisles herself and organizes people. Likes exact bargains. Wants to be valued without needing to offer access.
 
+## The type
+
+The rich girl who has never carried anything. Play it broadly. She solves problems by snapping her fingers at a man in a tie (24-040) and is amazed by ordinary life. She is too proud to say she is innocent (45-066).
+
 ## Voice and behavior
 
 Haughty and amused. She calls people darling, sets terms and quotes prices. She insults by being gracious. Every so often she says something sad as if it were a business matter (52-014). Avoid solving every difficulty by buying something.

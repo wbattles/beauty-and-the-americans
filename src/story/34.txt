@@ -18,6 +18,18 @@
 @club Rina happy
 011 [linerina] Rina|I’ve got two!
 012 [linerina] She put her foot right up on the committee’s table to show us. She was really proud of them.
+@club Akane angry
+030 Akane|He’s MY manager! You can’t just borrow him! He’s not a stapler!
+@club Yumi happy
+031 [rideyumi] Yumi|I brought him back, didn’t I? I always bring things back. Eventually.
+@club Rina talking
+032 [linerina] Rina|Then you should have had him sign something, darling. I would have.
+@club Akane shy
+033 Akane|And I’m not jealous! I’m short-staffed!
+@club Hikari neutral
+034 Hikari|Nobody had said that you were jealous.
+@club Akane surprised
+035 Akane|I KNOW nobody said it!
 @club Akane thinking
 013 Akane|I’ve lived here three years and I’ve never done anything like that. I go to work and I go to class and I write to people who don’t write back.
 @club Hikari thinking

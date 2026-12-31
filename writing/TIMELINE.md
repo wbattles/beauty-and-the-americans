@@ -34,12 +34,12 @@ Times are local to the story. Use relative days until the calendar is establishe
 | A Thursday, early May | Tea room | First evening session, 19:00 to 22:00 |
 | 6 May | Beach | Water at fifteen degrees |
 | Last Saturday of May | Courtyard | Fireworks. Day 53 after the hearing. Two weeks to the final. |
-| Sunday after | Board, room 204 | Angry-chan. Second report. |
+| Sunday after | Board, room 204 | Angry-chan. Second report. The accusation. Akane and Rina stop speaking. |
 | Monday after | Campus | Manager forms close. The day off. |
 | That week | Campus | Disagreement. Will’s night shift. Thursday flight offered. Shirts turned out Thursday evening. |
 | Friday 17:30 | Clubroom | The program cover |
-| Saturday | Room 204 | Hearing on Rule Eleven |
-| Final week | Campus | Repair, Engineering votes, last box sealed at 21:00 |
+| Saturday | Room 204 | Hearing on Rule Eleven. Emiko owns up. Akane and Rina apologize. |
+| Final week | Campus | Repair, first kiss, Engineering votes, last box sealed at 21:00 |
 | Mid June, 20:00 | Main hall | The final |
 | Last Friday in June, 20:00 | Station path | The lamps stay on |
 | July to September | Various | Endings |

@@ -34,6 +34,12 @@ Dave’s notebook, his pen, Will’s paper crown, the bad portrait and the path 
 
 The station path runs over Culvert Eleven and belongs to the Bureau of Waterways. The campus cherry trees are a late variety, which is why they are still in bloom in May. The chair was Contestant Three two years ago and lost by nineteen votes under Rule Eleven. The rule is struck out from next year. The final is in the middle of June. The lamps stay on from the last Friday in June.
 
+## The women
+
+The user wants broad anime types and open conflict (31 December 2026). Each profile opens with her type. The central feud is Akane against Rina. It goes from last fall’s lights to the carpet (Scene 24), the fireworks (42), the accusation (45), a week of silence (52), Emiko’s confession (55), the apology (56), the amended minutes (61) and the crooked eyeliner (65). Every feud is fixed by the end.
+
+When Dave helps Rina the accusation runs the other way, and Rina accuses Akane. The first kiss is in Scene 59, before the final and against Rule Eleven, and appears only when he is on course to win.
+
 ## Scale
 
-Four acts, 24 chapters and 72 scenes, about 41,000 written words. A run is about 20,000.
+Four acts, 24 chapters and 72 scenes, about 46,000 written words. A run is about 22,000.

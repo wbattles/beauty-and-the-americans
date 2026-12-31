@@ -7,6 +7,43 @@
 @festival Emiko happy
 006 A line had formed at the end of the row, in front of nothing at all. I followed it up to see. At the front was the curator from the drain museum, behind a card table, letting children look down a pipe.
 007 Curator|I’ve had two hundred today. Somebody asked for my autograph.
+036 The war started at about half past three. I was standing right there, and I still couldn’t tell you who started it.
+037 Rina’s stall was next to Akane’s. Rina had put down a red carpet. Akane said it was over the line, and there was a line, because Akane had brought chalk.
+@festival Rina skeptical
+038 Rina|It’s four centimeters, darling.
+@festival Akane angry
+039 Akane|Then you won’t miss them!
+040 She rolled the carpet back four centimeters. Rina snapped her fingers, and a man in a tie came and unrolled it. Akane got out the stapler and stapled the carpet to Rina’s tablecloth.
+@festival Rina surprised
+041 Rina|That’s RENTED!
+@festival Akane determined
+042 Akane|Then you’d better give it back!
+@festival Rina determined
+043 Rina|Free photographs with the front-runner! Right this way! Next door it’s all paperwork!
+@festival Akane angry
+044 Akane|Next door we’ve got a REASON!
+@festival Emiko happy
+045 Emiko|And on your left, a blood feud! It goes back to last fall, and I know absolutely everything about it!
+046 Emiko had fourteen people with her. They all took pictures.
+@festival Yumi happy
+047 Yumi|I brought everybody tea. Rina, yours is the cup on the left. Do be careful not to mix them up.
+048 Rina looked at the cup. She gave it to the man in the tie. He looked at it too.
+@festival Hikari neutral
+049 Hikari|The special edition is out. The headline is “Contestants Behave Badly.” I left a space for the names.
+@festival Akane angry
+050 Akane|Put her first!
+@festival Rina happy
+051 Rina|I AM first, darling.
+052 A little kid pulled on my sleeve and asked me which one was the bad guy. I said I was still working on that.
+053 Then the wind got under Akane’s petition. All the signed pages went up in the air at once, and before I’d even moved, Rina had kicked off her shoes and was running after them.
+054 She got nine pages. One of them was in the fountain, and she went in up to her knees. She came back dripping and held them out to Akane, and she looked at the bakery while she did it.
+@festival Rina skeptical
+055 Rina|They were getting on my carpet.
+@festival Akane shy
+056 Akane|...Your feet are wet.
+@festival Rina neutral
+057 Rina|I’m aware of that.
+058 Akane didn’t say thank you. But when Rina went off to find a towel, she got down on her hands and knees, rubbed out the chalk, and drew it again four centimeters over.
 @festival Akane surprised
 008 At four o’clock Akane ran out of lines. I watched her find out.
 009 Akane|That’s four hundred. That’s all four hundred. Don’t stand there! Somebody give me something with a back!

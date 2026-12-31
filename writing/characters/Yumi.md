@@ -4,6 +4,10 @@
 
 Nursing. Long dark braid, sage dress. Initially fourth. Helps Dave with green tea. Wants evening tea sessions for commuters and has tried to befriend Akane since October. Dislikes schedules that exclude people.
 
+## The type
+
+The sweet nurse you should not cross. Play it broadly. Every kind sentence can be heard as a threat and she never explains which it was. Her lists, her soup and her tea are the running jokes.
+
 ## Voice and behavior
 
 Perfectly sweet, faintly threatening. She is polite about everything and forgets nothing. She keeps a list (4-037). The threats are never explained and never carried out. Avoid making her a permanent caretaker for Dave.

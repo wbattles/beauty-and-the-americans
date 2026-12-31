@@ -16,7 +16,15 @@ Start with [CURRENT_PROGRESS](CURRENT_PROGRESS.md). [STORY_BIBLE](STORY_BIBLE.md
 
 ## Drafting a scene with several agents
 
-`.claude/workflows/scene.js` is a Claude Code workflow for one scene. One agent works out what everybody wants and hides. Three write separate versions. Two critics read them, one of them with only the page and no background. Each version is then revised once. It uses nine agents and changes no files. Ask for it by name, with the scene number, the facts that must survive and the user's notes. The user picks a version before anything goes into src/story.
+`.claude/workflows/scene.js` is a Claude Code workflow that rewrites or adds to scenes. It changes no files, and the user approves the result before anything goes into src/story.
+
+- `/scene 45 make the fight funnier` gives three versions of one scene. One agent works out what everybody wants and hides, three write, two criticize and three revise. Nine agents.
+- `/scene chapter 14 more yelling` or `/scene 46-48` gives one version of each scene, written, criticized and revised. Three agents a scene.
+- To add material, say so in the notes, as in `/scene 47 add a trip to the bridge after 47-017, Akane's route only`.
+
+## Keeping the themes
+
+[THEMES.md](THEMES.md) lists every moment the approved [outline](OUTLINE.md) needs, by chapter and woman. After rewriting a chapter, raise its “Rewritten through chapter” number and give the line IDs for that chapter’s rows. `npm run writing:check` then fails if a moment is missing or in the wrong chapter, if one of the women goes too long without a moment, or if a secret is said too early. It cannot tell whether a moment is any good. The user reads each chapter for that.
 
 ## Commands from the project root
 

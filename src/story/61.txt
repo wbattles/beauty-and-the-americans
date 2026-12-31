@@ -24,7 +24,7 @@
 @night Emiko happy
 016 Emiko|That was TERRIBLE! You looked like you’d been stabbed!
 @night Rina neutral
-019 Rina|I had last fall’s minutes amended, by the way. It now says, “Competing item, lamps, A. Ito. Should have won.”
+019 Rina|I had last fall’s minutes amended, by the way. It now says, “Competing item, lamps, A. Ito. Not boring. Should have won.”
 @night Akane surprised
 020 Akane|You can’t amend last year’s minutes.
 @night Rina happy

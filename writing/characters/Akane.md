@@ -4,6 +4,10 @@
 
 Engineering, its first contestant in nine years. Long chestnut hair, red ribbon, cream cardigan and red bow. Library desk worker. Her mother keeps the alumni magazines. She likes the dresses, practices the walk and wants the winner’s page to press for path lighting. Resents being reduced to one bad photograph.
 
+## The type
+
+The tsundere. Play it broadly. She wants help and treats it as an insult. The joke is always how fast she denies a kindness, and how bad the excuse is.
+
 ## Voice and behavior
 
 A tsundere. She insults first, then does the kind thing, then denies it. Short cutting sentences and exact numbers. She calls Dave an idiot and never lets a compliment stand (“That wasn’t a compliment. It was an observation about a cord,” 9-058). When something really matters she stops insulting and says it plainly, as at 14-006, 46-013 and 67-008. Never cruel about somebody’s looks or background, and never meaner than the moment earns.

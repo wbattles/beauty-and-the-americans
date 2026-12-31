@@ -249,6 +249,62 @@ export function checkEvidence(
       throw Error("Overdue or inconsistent thread " + id);
   }
 }
+// The outline's promises, checked against the chapters already rewritten.
+export function checkThemes(lines: Line[], text = read("writing/THEMES.md")) {
+  const through = Number(text.match(/^Rewritten through chapter (\d+)$/m)?.[1]);
+  const [beats, secrets] = [6, 3].map((width) =>
+    text
+      .split("\n")
+      .filter(
+        (row) => row.startsWith("|") && !/^\| (---|Beat|Secret)/.test(row),
+      )
+      // An escaped pipe belongs to a pattern.
+      .map((row) =>
+        row
+          .slice(1, -1)
+          .split(/(?<!\\)\|/)
+          .map((field) => field.trim().replaceAll("\\|", "|")),
+      )
+      .filter((row) => row.length === width),
+  );
+  if (!(through >= 0) || !beats.length || !secrets.length)
+    throw Error("Malformed THEMES");
+  const byId = new Map(lines.map((l) => [l.id, l]));
+  for (const [beat, chapter, who, , status, cited] of beats) {
+    if (![...leads, "All"].includes(who as (typeof leads)[number]))
+      throw Error("Unknown name in THEMES at " + beat);
+    if ((status === "written") !== +chapter <= through)
+      throw Error("Theme " + beat + " is " + status + " in chapter " + chapter);
+    if (status !== "written") continue;
+    for (const id of cited.split(", ")) {
+      const line = byId.get(id);
+      if (!line || episodeOf(line.scene) + 1 !== +chapter)
+        throw Error("Theme " + beat + " has no line " + id + " in its chapter");
+    }
+  }
+  // Nobody is forgotten, now or in the plan.
+  for (const who of leads) {
+    let last = 0;
+    const own = beats.filter((b) => b[2] === who).map((b) => +b[1]);
+    for (const chapter of [...own.sort((a, b) => a - b), episodes.length + 1]) {
+      if (chapter - last > 4)
+        throw Error(who + " has no moment between " + last + " and " + chapter);
+      last = chapter;
+    }
+  }
+  for (const [secret, scene, words] of secrets)
+    for (const line of lines)
+      if (
+        line.scene < +scene &&
+        new RegExp(words.replaceAll("; ", "|"), "i").test(line.text)
+      )
+        throw Error("Too early at " + line.id + ": " + secret);
+  return {
+    through,
+    written: beats.filter((b) => b[4] === "written").length,
+    total: beats.length,
+  };
+}
 // Words and paths per chapter. Every line has one gate, so each decision adds
 // its own words and the shortest and longest runs can be summed decision by
 // decision. Early endings are left out.
@@ -296,7 +352,6 @@ export function measure(lines: Line[], episode: number) {
   // Gates that follow from several answers. Each group is one or the other.
   for (const group of [
     ["won", "fellshort"],
-    ["notakane", ""],
     ["akanewin", "notakanewin"],
     ["rinacrowned", "hikaricrowned", ""],
     ["notclose", ...leads.map((name) => name.toLowerCase() + "close")],
@@ -306,6 +361,14 @@ export function measure(lines: Line[], episode: number) {
     min += Math.min(...sizes);
     max += Math.max(...sizes);
   }
+  // Whoever he chose, the lines for the other four appear.
+  const others = leads.map((helped) =>
+    leads
+      .filter((name) => name !== helped)
+      .reduce((n, name) => n + words("not" + name.toLowerCase()), 0),
+  );
+  min += Math.min(...others);
+  max += Math.max(...others);
   // A line that needs two answers can only make the longest run longer.
   for (const gate of new Set(here.map((l) => l.condition)))
     if (gate?.includes("&")) max += words(gate);

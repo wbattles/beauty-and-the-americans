@@ -4,6 +4,10 @@
 
 Letters. Blue-black bob, glasses and navy blazer. Second at the board. Spots the museum error. The source suggests private romanticism and literature as interests. Introduce these through something Dave can observe.
 
+## The type
+
+The ice queen with a red pencil. Play it broadly. She treats feelings as typing errors and measures sandwiches (38-046). She has read about romance in nine books and tried it in none.
+
 ## Voice and behavior
 
 No contractions, ever, except inside a quotation. Exact, literal and brief. She corrects first and notices the feeling afterwards. Her warmth comes out as an accurate statement. Avoid omniscience or perpetual contempt.

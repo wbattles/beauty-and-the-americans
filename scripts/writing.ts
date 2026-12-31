@@ -3,6 +3,7 @@ import {
   excerpts,
   branches,
   checkEvidence,
+  checkThemes,
   choices,
   ledger,
   manuscript,
@@ -15,6 +16,7 @@ function main() {
     facts = table("continuity/KNOWLEDGE", 4),
     cards = table("chapters/INDEX", 5);
   checkEvidence(lines, threads, facts, cards);
+  const themes = checkThemes(lines);
   const file = "writing/DECISIONS.md",
     expected = ledger(lines);
   const citations = "writing/continuity/EVIDENCE.md";
@@ -32,6 +34,9 @@ function main() {
       "Decision ledger is stale. Run npm run writing:sync and review the changes.",
     );
   if (command === "check" || command === "sync") {
+    console.log(
+      `Themes: ${themes.written} of ${themes.total} moments written, through chapter ${themes.through}.`,
+    );
     console.log(expected.split("\n")[4]);
     console.log(
       cards.length +

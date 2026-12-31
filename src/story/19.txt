@@ -46,6 +46,16 @@
 @club Emiko happy
 043 Emiko|Ha ha! No, that’s great! That’s so great!
 044 I’d known her a week, and I could already tell she was upset. She gets louder.
+@club Yumi happy
+047 Yumi|Are you all right, Rina? You’ve gone a funny color. Maybe it’s the lighting. I hear you paid for it.
+@club Rina skeptical
+048 Rina|I’ve had enemies before, darling. They had better shoes.
+@club Akane angry
+049 Akane|Those are NURSING shoes! She’s on her feet all day! When was the last time you stood up for anything longer than a photograph?
+@club Yumi surprised
+050 Yumi|Akane. Did you just stick up for me?
+@club Akane shy
+051 Akane|I stuck up for the shoes!
 @club Chair skeptical
 045 Chair|Are you all finished?
 046 All five of them said no.

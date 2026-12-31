@@ -20,6 +20,57 @@
 @evening -
 012 !board
 013 Twenty votes would have been a lot on any day. She read the slip once more and folded it. I could see her working out how long it would take to get them back.
+060 By then the other four had come up the stairs to see what was taking so long. The photograph went around. Nobody said a name, but I could see where they were all looking.
+@evening Akane angry
+061 [notrina] Akane|It was you. Who else in this building sits around counting other people’s votes?
+@evening Rina skeptical
+062 [notrina] Rina|I see. And why would I bother, darling?
+@evening Akane angry
+063 [notrina] Akane|Because you can’t stand not being first! You did the same thing to me last fall! You cheated!
+@evening Rina neutral
+064 [notrina] Rina|Nobody cheated you last fall. You were boring.
+065 [notrina] It got really quiet. I think Rina wanted to take that one back. She didn’t, though. She put on her gloves.
+@evening Rina determined
+066 [notrina] Rina|I didn’t send it. I don’t expect that to interest anybody. Good night.
+@evening Rina skeptical
+067 [helprina] Rina|One does wonder who’d like to see me down twenty votes.
+@evening Akane surprised
+068 [helprina] Akane|ME? You think I wrote that?
+@evening Rina neutral
+069 [helprina] Rina|You’ve been angry at me since last fall, darling. It had to go somewhere.
+@evening Akane angry
+070 [helprina] Akane|When I want to hurt you, I’ll do it to your FACE! I’ll make an APPOINTMENT!
+@evening Rina determined
+071 [helprina] Rina|Then say you didn’t send it.
+@evening Akane neutral
+072 [helprina] Akane|You should know that already.
+073 [helprina] She picked up her bag. She didn’t slam the door, and she always slams the door.
+@evening Yumi happy
+074 Yumi|I’ll find out who it was. People tell nurses everything. They usually don’t have a choice.
+@evening Hikari neutral
+075 Hikari|I could compare the handwriting. I have a sample from everybody here.
+@evening Will surprised
+076 Will|Why do you have SAMPLES?
+077 Emiko was still holding the photograph. She hadn’t said anything in about five minutes. I figured she was upset, like everybody else.
+087 [notrina] I hadn’t heard the front door close. Rina was still down there.
+088 [helprina] I hadn’t heard the front door close. Akane was still down there.
+089 Nobody was going after her.
+?accused
++sayso I don’t think she did it.
++goafter Go down after her.
++saynothing Stay out of it.
+078 [sayso] Dave|I don’t think she did it.
+@evening Yumi neutral
+079 [sayso] Yumi|No. Neither do I. But I noticed that you waited until she’d gone.
+080 [goafter] I went down after her. She was sitting on the bottom step.
+@evening Rina shy
+081 [goafter&notrina] Rina|Don’t be nice to me, darling. There’s a car coming, and I’d like to look normal when it gets here.
+@evening Akane shy
+082 [goafter&helprina] Akane|Go away. There’s something in my eye. It’s your face.
+083 [goafter] I sat down anyway. We didn’t talk. It was about twenty minutes.
+084 [saynothing] I stayed out of it. I told myself it wasn’t my fight. It was my jacket in the picture, though.
+085 After a while the others went home too. That left Will, and me, and the one whose name was on the envelope.
+@evening -
 014 Dave|I could stay away until the final. If that’s better for you.
 015 I meant it. I’d have hated it. She took a while to answer, and I kept my mouth shut and let her.
 ?careful

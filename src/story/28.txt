@@ -44,10 +44,19 @@
 020 Nobody had asked me. I raised my hand, and Hikari told me to put it down.
 @evening Rina talking
 021 Rina taught me supply and demand. She used the cake. She let me have one piece, and then she let everybody else look at it.
+040 Rina|I was going to send him a professor. I’ve got one.
+@evening Akane angry
+041 Akane|You can’t OWN a professor!
 @evening Rina happy
+042 Rina|He’s on retainer.
 022 Rina|Now what would you pay for the second one?
 @evening Akane determined
 023 Akane taught me a pie chart of who holds the national debt. She drew it as a ditch. She said if I failed it would reflect on her. Then I noticed that somebody had sharpened all of my pencils.
+@evening Hikari skeptical
+043 Hikari|Rina had nine minutes. You have now had fourteen.
+@evening Akane shy
+044 Akane|Economics is long!
+045 Yumi had already told everybody that the chair next to mine had a loose leg. She sat in it herself, to be safe. There was nothing wrong with that chair.
 @evening Yumi talking
 024 Yumi taught me to breathe out before I read a question. I don’t think it was on the syllabus. It’s the only thing I still remember.
 @evening Emiko happy

@@ -1,7 +1,12 @@
 @evening -
 002 At six the clubroom smelled like warm dust and convenience store croquettes. Somebody had glued the squashed paper crowns back together and lined them up on the sill.
 @evening Will determined
-003 Will came in with the new standings face down against his chest. He’d been practicing a drumroll in the hall. He’d dropped the paper twice.
+003 Will came in with the new standings face down against his chest. He’d been practicing a drumroll in the hall.
+090 There was a new chart by the sink. It showed how long I’d spent helping each of the five. Four of them said zero, and somebody had gone over the zeros twice.
+@evening Akane skeptical
+091 Akane|Don’t look at me. I only checked the math.
+@evening Will happy
+092 Will|They all came in to look at it, Dave. One at a time.
 @evening Akane skeptical
 004 Akane|Put it down, Will, or I’ll staple it to you.
 005 !board

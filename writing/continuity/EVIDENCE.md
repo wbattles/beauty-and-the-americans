@@ -16,7 +16,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **3-056** Akane — Nobody in Engineering had signed up in nine years. So I signed myself up. Half of them don’t know they get a vote. They can build a bridge, and they can’t read a poster.
 
-**3-018** Akane — A sash, a very ugly watch, and the entire back page of the alumni magazine.
+**3-018** Akane — A sash, the entire back page of the alumni magazine, and a very ugly watch. It’s got a little crown where the twelve goes, the strap pinches, and it’s four minutes slow.
 
 **3-027** Akane — Last class lets out at nine. The lights along there go off at eight. I work the desk upstairs and every night I walk somebody down to the station with my phone out.
 
@@ -44,7 +44,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **4-039** Yumi — Tea club. I’m starting an evening session for commuters. Rina Suzuki would like our room for a champagne lounge. I told her she was very welcome to try.
 
-**4-050** Dave (narration) — She clicked my pen shut and tucked it behind her ear. I’d had that pen for three semesters.
+**4-050** Dave (narration) — She clicked my pen shut and tucked it behind her ear.
 
 **4-080** Dave (narration) — Rule Eleven said that until the crown was awarded she couldn’t be romantically involved with him, or with anybody else. It cost twenty votes every time somebody reported it.
 
@@ -306,6 +306,10 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **24-004** [walk] Emiko — And for the last stop, I hand you over to an expert! Dave, tell them the dark part!
 
+**24-038** Rina — It’s four centimeters, darling.
+
+**24-058** Dave (narration) — Akane didn’t say thank you. But when Rina went off to find a towel, she got down on her hands and knees, rubbed out the chalk, and drew it again four centimeters over.
+
 **24-034** Dave (narration) — Later on she went back over the last ruled sheet to check it, and stopped. Right at the bottom, between two rugby players, it said “Rina Suzuki, Commerce.” Nobody had seen her do it.
 
 **25-008** [intro] Dave (narration) — The boy with the good headlight went out in front, really slowly.
@@ -342,19 +346,41 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **45-008** Dave (narration) — Inside was a photograph. It had been taken from behind, in the dark, with the sky lit up. It was two people standing very close together, and one of them had suede elbows.
 
+**45-060** Dave (narration) — By then the other four had come up the stairs to see what was taking so long. The photograph went around. Nobody said a name, but I could see where they were all looking.
+
+**45-063** [notrina] Akane — Because you can’t stand not being first! You did the same thing to me last fall! You cheated!
+
+**45-067** [helprina] Rina — One does wonder who’d like to see me down twenty votes.
+
 **52-002** Dave (narration) — On Thursday afternoon Akane called everybody to room 204, wrote one thing on the whiteboard and underlined it. “No more Angry-chan.”
 
 **52-014** Rina — I’ve been on the company calendar since I was six. I’m usually February. One gets used to it.
 
 **55-020** Dave (narration) — She pulled the paper out of the typewriter, turned it over and wrote on the back with a fountain pen. I’d seen it on a question slip, and I’d seen it on a report.
 
+**55-033** Emiko — It was my picture.
+
+**55-034** Emiko — Somebody on my tour took it at the fireworks and sent it to me. I thought it was pretty, so I put it on the tour page. I called it “Romantic Spot Number Nine.” I cut off the heads. I didn’t think about the elbows.
+
 **55-028** Dave (narration) — They voted. It wasn’t close. Rule Eleven was struck out for good, starting next year.
+
+**56-036** Dave (narration) — She took the other butter knife out of the drawer and started on the bottom half of the door. They argued about the right way to do it until all the cartoons were gone.
+
+**59-066** [akanewin] Dave (narration) — Then she grabbed me by the jacket and kissed me. She did it like she was mad at somebody. About halfway through she forgot to be mad.
+
+**59-078** [yumiwin] Dave (narration) — Then she kissed me, and she wasn’t polite about it at all. I’d left the stove on. She could smell it, and she didn’t go and fix it.
+
+**59-085** [rinawin] Dave (narration) — She kissed me, all scrunched down on that bench where nobody could see us. Her pearls got caught on my button, and we had to stay like that until we got them loose. It took a while. Neither of us was trying very hard.
+
+**59-097** [emikowin] Dave (narration) — She kissed me. The rain was coming down right in our faces, and we just stood in it.
+
+**59-102** [hikariwin] Dave (narration) — She took her glasses off, folded them, and put them in the book to keep our place. Then she leaned over and kissed me on the chin.
 
 **59-056** Will — No idea. I just wanted to see how it felt to ask.
 
 **60-006** Dave (narration) — By four there was a line outside the ballot room, single file, evenly spaced.
 
-**61-019** Rina — I had last fall’s minutes amended, by the way. It now says, “Competing item, lamps, A. Ito. Should have won.”
+**61-019** Rina — I had last fall’s minutes amended, by the way. It now says, “Competing item, lamps, A. Ito. Not boring. Should have won.”
 
 **61-023** Yumi — That’s a quarter of an hour you’ve been sitting next to me, Akane. Nobody made you. I’m throwing out the list.
 

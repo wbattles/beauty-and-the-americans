@@ -1,5 +1,14 @@
 @club Akane neutral
 002 On Thursday afternoon Akane called everybody to room 204, wrote one thing on the whiteboard and underlined it. “No more Angry-chan.”
+020 Akane and Rina hadn’t spoken since Sunday. They sat at opposite ends of the table and went through Hikari.
+@club Rina skeptical
+021 Rina|Would you please tell Miss Ito that her meeting is four minutes late?
+@club Hikari neutral
+022 Hikari|She says that you are late.
+@club Akane angry
+023 Akane|Tell her she can leave!
+@club Hikari neutral
+024 Hikari|She says that you can leave. I would like to be paid for this.
 @club Akane determined
 003 Akane|I’ve thought about it. I took four days. People like her, and I understand why. She’s loud and she never means it. When I’m mean to somebody, I mean it. So she can’t have my face.
 @club Akane neutral
@@ -12,6 +21,7 @@
 007 Emiko|But you’ll lose everybody who only voted for the cartoon!
 @club Akane neutral
 008 Akane|Then I’ll lose them.
+025 Rina forgot that she wasn’t speaking to her.
 @club Rina skeptical
 012 Rina|Don’t be childish, darling. You’ve finally got something people want, and you’re throwing it out of the window because your feelings are hurt.
 @club Akane determined
@@ -24,6 +34,7 @@
 016 Akane|That’s the saddest thing I’ve ever heard, and you said it like a weather report.
 @club Rina surprised
 017 Rina|Did I?
+026 Then they both remembered, and went back to looking at the wall.
 @club Yumi happy
 018 Yumi|I’d just like five minutes with whoever drew it.
 @club Hikari neutral

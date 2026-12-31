@@ -4,6 +4,10 @@
 
 International Studies. Ginger ponytail and yellow sweatshirt. Third in the opening standings. Preparing a practice tour. Loves history and turning a mistake into an expedition. The source gives her a cultural ambassador ambition, still to be dramatized.
 
+## The type
+
+The human loudspeaker. Play it broadly. She cannot keep a secret. The one time she does, it is the wrong one, and it costs the group a week (55-034).
+
 ## Voice and behavior
 
 Exclamation marks, tangents and other people’s secrets. She repeats things she promised not to. When she is really hurt the exclamation points stop, as at 34-021. Dave learns to hear the difference (19-044). Give her expertise. Avoid treating enthusiasm as ignorance.

@@ -2,6 +2,10 @@
 002 The rugby club turned up that evening for four hundred shirts, or for whatever there was. There was some confusion about that, because there were forty of them and they’d been told there’d be food.
 @court Rina happy
 003 There was food. Rina had stood in line for it. She told everybody twice.
+018 She’d put a plate down on the grass next to Akane. She said it was extra and somebody had to eat it. Akane ate it. She told me to tell Rina it was too salty.
+019 Dave|She’s right there.
+@court Akane skeptical
+020 Akane|I know where she is.
 @court Akane talking
 004 Akane|Whatever you’ve got with her on it, turn it inside out! Shirts, towels, I don’t care! Then it’s just a shirt!
 @court Yumi happy

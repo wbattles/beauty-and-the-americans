@@ -2,6 +2,44 @@
 002 Afterward Akane was taking the last of the cartoons off the clubroom door with a butter knife. She’d saved one. She’d drawn a speech bubble on it. “I quit.”
 @evening Akane happy
 003 Akane|That one can stay.
+020 [notrina] Rina had come back for her gloves. Akane kept on scraping the door. She scraped the same spot for a long time.
+@evening Akane shy
+021 [notrina] Akane|I’m going to say something. If you smile, I’ll stop.
+@evening Rina skeptical
+022 [notrina] Rina|I’m not smiling, darling.
+@evening Akane neutral
+023 [notrina] Akane|I said you did it, and you didn’t. I’m sorry. I said it in front of everybody, so on Monday I’m going to say this in front of everybody too. I’m just practicing.
+@evening Rina surprised
+024 [notrina] Rina|You’re practicing on ME?
+@evening Akane angry
+025 [notrina] Akane|You’re who it’s FOR!
+@evening Rina shy
+026 [notrina] Rina|I said you were boring. You weren’t. I went home last fall and told my father all about your lamps. He asked me if they were for sale.
+027 [helprina] Rina came in and stood by the sink. She had a piece of paper with her, and she folded it up and put it back in her purse.
+028 [helprina] Rina|I had somebody write me an apology. It was very good. I don’t think I can use it.
+@evening Akane skeptical
+029 [helprina] Akane|What did it say?
+@evening Rina neutral
+030 [helprina] Rina|I thought it was you, and it wasn’t. I’m sorry. ...Is that all there is to it? It feels awfully short.
+@evening Akane skeptical
+031 [helprina] Akane|You have to say what for.
+@evening Rina determined
+032 [helprina] Rina|For thinking you’d do it in pencil.
+@evening Akane shy
+033 [helprina] Akane|...Okay. That’s pretty good. I’d have used a megaphone.
+@evening Akane skeptical
+034 Akane|We’re not friends.
+@evening Rina happy
+035 Rina|Heavens, no.
+036 She took the other butter knife out of the drawer and started on the bottom half of the door. They argued about the right way to do it until all the cartoons were gone.
+@evening Rina shy
+037 [sayso&notrina] Rina|Yumi told me what you said on Sunday. You could have said it while I was in the room, darling. But thank you.
+@evening Akane shy
+038 [sayso&helprina] Akane|Yumi says you stuck up for me. Against your own candidate. That was really stupid. ...Thanks.
+@evening Rina shy
+039 [goafter&notrina] Rina|You sat on that step with me until the car came. I told the driver I didn’t know you. I’m sorry about that. It was a nice twenty minutes.
+@evening Akane shy
+040 [goafter&helprina] Akane|I told you to go away and you sat there for twenty minutes. You’re terrible at following directions. Don’t get better at it.
 @evening Producer neutral
 004 [tape] The producer came by with her cassette. Somebody had put out a new clip that ran the train backward.
 005 [tape] Producer|I’ve got the whole broadcast here. I’ll play it at the final. All of it. Eleven minutes. I’m not cutting it.

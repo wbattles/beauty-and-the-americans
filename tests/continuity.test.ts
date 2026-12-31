@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
   branches,
   checkEvidence,
+  checkThemes,
   manuscript,
   table,
 } from "../scripts/continuity";
@@ -204,4 +206,33 @@ test("every line can be reached on some path", () => {
     lines.filter((l) => !visited.has(l.id)).map((l) => l.id),
     [],
   );
+});
+
+test("the theme checklist catches missing moments, forgotten women and early secrets", () => {
+  const text = readFileSync("writing/THEMES.md", "utf8");
+  checkThemes(lines, text);
+  const through = Number(text.match(/through chapter (\d+)/)![1]);
+  const fails = (changed: string, message: RegExp, script = lines) => {
+    assert.throws(() => checkThemes(script, changed), message);
+  };
+  fails(
+    text.replace(
+      `through chapter ${through}`,
+      `through chapter ${through + 1}`,
+    ),
+    /is planned in chapter/,
+  );
+  fails(text.replace("3-018, 3-019", "7-002"), /has no line 7-002/);
+  fails(text.replace("3-018, 3-019", "3-999"), /has no line 3-999/);
+  fails(
+    text
+      .split("\n")
+      .filter((row) => !/^\| Y(8|11) /.test(row))
+      .join("\n"),
+    /Yumi has no moment/,
+  );
+  const early = lines.map((line) =>
+    line.id === "3-020" ? { ...line, text: "My mother won." } : line,
+  );
+  fails(text, /Too early at 3-020/, early);
 });

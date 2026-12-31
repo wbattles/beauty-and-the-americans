@@ -1,6 +1,17 @@
 # Making the routes bigger
 
-**Status** — Proposal. Nothing here has happened in the story. Do not cite it as fact until it is written.
+**Status** — Under way since 31 December 2026. Only what the script contains has happened. Do not cite the rest as fact.
+
+**What the user decided** — Conflict between the women and stronger, stereotyped characters matter most. All five routes stay. The first kiss moves up. Every feud gets fixed in the plot.
+
+| Step | State |
+| --- | --- |
+| Conflict through the shared story, broader types | Written, awaiting the user’s read |
+| First kiss in Scene 59 | Written on all five routes |
+| Akane’s route in full | Next |
+| Yumi, Rina, Emiko and Hikari | After the user plays Akane’s |
+
+**Changes to the plan** — New material goes inside existing scene files, so scene numbers and saves survive and no chapters need to be added. Each route also gets a scene in which one of the other four gets in the way or helps. Akane’s campaign (beat 4) should include Rina.
 
 ## The problem
 
@@ -113,7 +124,6 @@ Each route also has **one question** that every beat turns over, **one object** 
 ## Cost and risks
 
 - **Calendar** — The story says two weeks from the fireworks to the final. Two more chapters need three. That is one line in Chapter 13 and the timeline.
-- **Numbering** — Two new chapters make 26 and shift scene numbers after Chapter 15. Do it before the game is public, because old saves past that point would break.
 - **Balance** — Five more scored choices per route. The winning thresholds must be raised and simulated again.
 - **Losing** — A player who has spent an hour on her deserves more than one paragraph when it fails. Give each woman a real goodbye of about 300 words.
 - **Sameness** — Five family visits could blur. They are a lunch, a dawn dinner, a job interview, a town where nobody is left and a shed full of ducks.
@@ -127,8 +137,6 @@ Each route also has **one question** that every beat turns over, **one object** 
 3. Write Yumi, Rina, Emiko and Hikari, one at a time, updating records after each.
 4. Rebalance, trim the opening and read every route from start to finish.
 
-## Decisions for the user
+## Decision still open
 
-1. **Size** — 10,000 words each, or more for Akane as the main route.
-2. **Romance** — Today the first kiss is in the last scene. It could stay there, or move to the repair in Chapter 19 with Rule Eleven still in force. The plan recommends moving it.
-3. **Cutting** — If a route has to go, decide before it is expanded.
+**Size** — 10,000 words each is assumed, including Akane.

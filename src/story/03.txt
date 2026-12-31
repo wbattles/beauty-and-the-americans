@@ -22,12 +22,12 @@
 008 Dave|An hour ago I thought this building was the library.
 009 Akane|It is the library. You can’t even be wrong correctly.
 @board Akane talking
-057 Akane|Listen, because I’m saying this once. It’s ten weeks. One vote a day, from anybody who can be bothered. So you go out and get noticed. A manager does whatever I haven’t got enough hands for.
-058 Akane|Then in June there’s one big night. Gowns, one question on a stage, and they count the entire box out loud. Most paper gets the crown. That’s the whole thing.
+057 Akane|Listen, because I’m saying this once. It’s ten weeks, so you go out and get noticed. A manager does whatever I haven’t got enough hands for.
+058 Akane|Then in June there’s one question on a stage, and they count the entire box out loud. Most paper gets the crown.
 @board Akane neutral
-010 I’d been about to say I didn’t know how it worked, and now I did. She took my map, sighed at it and drew a star just past the fountain.
+010 She took my map, sighed at it and drew a star just past the fountain.
 @board Akane talking
-011 Akane|Student services. They’re at lunch until one. You can carry a box until then. You look like you can.
+011 Akane|Student services. They’re at lunch until one. You can carry a box until then.
 @board -
 012 The box was behind the board. It was an old melon box, and it was so heavy I thought there might still be melons in it.
 013 !board
@@ -39,12 +39,12 @@
 @board Akane talking
 056 Akane|Nobody in Engineering had signed up in nine years. So I signed myself up. Half of them don’t know they get a vote. They can build a bridge, and they can’t read a poster.
 017 Dave|Is there a prize? A scholarship or something?
-018 Akane|A sash, a very ugly watch, and the entire back page of the alumni magazine.
-019 She said the magazine part a lot slower than the rest.
+018 Akane|A sash, the entire back page of the alumni magazine, and a very ugly watch. It’s got a little crown where the twelve goes, the strap pinches, and it’s four minutes slow.
+019 That was a lot to know about a watch. I figured they had it in a case someplace.
 @board Akane neutral
 020 Akane|My mother’s got every issue since she graduated. In December she reads the class notes to me over the phone. I know more about a dentist in Osaka than I do about my cousins. Don’t you dare say that’s sweet.
 @board Akane talking
-022 Akane|Last year’s winner used her page to get instruments for the jazz band. Somebody actually sent them a double bass. By mail.
+022 Akane|Last year’s winner got the jazz band a double bass. It came by mail.
 023 Dave|What would you ask for?
 @board Akane determined
 024 Akane|Lights. Come here. Keep up.
@@ -80,7 +80,7 @@
 @court Akane shy
 062 Akane|And this isn’t me being grateful. The box is heavy. That’s all this is.
 @court Will happy
-043 Will already had the other end of the box. He was calling out football plays.
+043 Will already had the other end of the box.
 044 [quiet] Will|Pleasantly uneventful, huh?
 045 [quiet] Dave|I’m still expecting that sandwich.
 046 [adventure] Will|So. You want me to hang on to that receipt?

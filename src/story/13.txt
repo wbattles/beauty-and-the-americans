@@ -80,5 +80,20 @@
 047 It got quiet. I think they were all working it out at the same time. They looked at each other first, and nobody was smiling. Then all five of them looked at me.
 @club Akane skeptical
 049 Akane|I leave you alone for one hour.
+@club Rina talking
+052 Rina|Perhaps he was bored, darling. You did make him carry melons.
+@club Akane angry
+053 Akane|They were crowns! It was a melon BOX!
+@club Yumi happy
+054 Yumi|He’s been very sweet to me. I’d hate for anybody to spoil it.
+@club Emiko surprised
+055 Emiko|Is Yumi threatening us? I can never tell!
+@club Yumi happy
+056 Yumi|Of course not, Emiko.
+@club Hikari thinking
+057 Hikari|She said that to the last president of the tea club. He goes to a different university now.
+@club Chair skeptical
+058 Chair|You all have campaigns to run. Please go and run them somewhere else.
+059 They all tried to go out the door at the same time. Nobody would let anybody else go first, so it took a while.
 @club -
 048 From the back of the hall, Will gave me a big thumbs up. It didn’t help.
