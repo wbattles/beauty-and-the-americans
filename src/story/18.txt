@@ -1,5 +1,5 @@
 @court Will happy
-002 There really were three benches. Will had scouted it.
+002 There really were three benches in the park across from the museum. Will had scouted it.
 003 [bench] I tried all three while he unwrapped the sandwiches. The first one rocked. The second one had a view, but it was of a wall.
 004 [bench] Will|Third one. Tell me it’s the third one.
 005 [bench] Dave|Seven and a half. It loses points for the pigeon.
@@ -28,19 +28,42 @@
 @evening Akane surprised
 018 By the time we got back she had closed up the desk. The curator told her all about Culvert Eleven. It took a while. I don’t think she gets asked very often.
 019 Akane put her finger on the top of the hill and ran it all the way down the blue line without lifting it.
-020 Akane|I fell into a canal.
+020 Akane|There’s a ditch halfway down. I put my foot in it once and rode the train home with one white sock and one brown one. That was a CANAL! I fell into a canal!
 @evening Akane thinking
 021 Akane|I’ve been writing to the wrong people for a year. And every one of those idiots wrote back to say how much they valued my letter.
 @evening Akane skeptical
-030 Akane|And that meeting last fall. The lights money. I lost it to Rina’s slides, and it wouldn’t even have helped. The path was never theirs to fix. Nobody tells her that. Nobody ever tells her that.
+030 Akane|And that meeting last fall. The lights money. I lost it to Rina’s slides, and the university couldn’t have touched those lamps anyway! The path was never theirs to fix. And don’t anybody tell her that.
 @evening Emiko shy
 031 Emiko was standing right behind her, with a hand over her own mouth. I should have paid more attention to that.
+@evening Emiko surprised
+033 Emiko|Wait, so Rina doesn’t KNOW? So if somebody, like, ran into her, just at the shops or wherever, and it sort of came up that...
+@evening Emiko shy
+034 Akane turned around. Emiko got a rice ball out of her sweatshirt pocket and put the whole thing in her mouth.
+@evening Akane skeptical
+035 Akane|If Rina finds out it wouldn’t have worked anyway, she’ll act like she did me a favor. She’ll want a thank-you card.
+@evening Emiko talking
+036 Emiko|No, totally, and I’m really good at not saying things now! I sat on that bus the whole way there and I didn’t tell Hikari one single thing about the port...
+@evening Emiko surprised
+037 She had a second rice ball in the other pocket. That one went in too.
+@evening Akane skeptical
+038 Akane|What port? You went to look at a drain.
+@evening Emiko surprised
+039 Emiko|The PORT! We saw boats!
+@evening Will happy
+040 Will|We did see boats. Hikari wouldn’t let me stop.
+@evening Akane skeptical
+041 Akane kept looking at Emiko. I went and got Emiko some water.
 @evening Akane determined
 022 Akane|I’ll need a new envelope.
 @evening Emiko happy
 023 Emiko got a round of applause for the tour. She’d brought back all fourteen, plus the woman from the museum, who said she hadn’t had a day off in some time and wondered if we had anything to eat.
+042 The man in the fishing vest hadn’t clapped. On his way out he walked right past Emiko and asked Hikari when the next one was.
+@evening Hikari surprised
+043 Hikari|Next Saturday, at ten.
+@evening Emiko surprised
+044 Emiko|He asked HIKARI?
 @evening Emiko shy
-024 [frontseat] Emiko|Fourteen, Dave. I counted them four times on the way home. You were the only one I didn’t have to count.
+024 [frontseat] Emiko|Fourteen, Dave! I counted them four times on the way home, and twice I got fifteen, and it was YOU!
 @evening Hikari neutral
 025 Hikari|I found eleven errors. It was a wonderful day.
 @evening Emiko happy
@@ -48,4 +71,4 @@
 @evening Will happy
 026 Will tried out both halves of the last sandwich and gave me the better one.
 @evening -
-029 That night I got out the notebook. Under Things I Can Do By Myself I looked for something to put down about the day, and I couldn’t find a single part of it that fit.
+029 That night I got out the notebook. Under Things I Can Do By Myself I looked for something to put down about the day. I put down that I’d gotten my own water.

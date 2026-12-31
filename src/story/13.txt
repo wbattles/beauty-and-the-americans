@@ -36,7 +36,7 @@
 020 [strictly] Dave|I carry things. It’s mostly boxes.
 021 [strictly] Akane|He’s very good on stairs. That’s the whole list.
 @club Chair skeptical
-022 Chair|The next question on the form is, where was the manager at eight o’clock this morning?
+022 Chair|Managers are supposed to sign in at this office at eight o’clock every morning. It’s on the back of the rules. Where were you?
 @club -
 023 I turned around, because somebody had coughed. The other four contestants were standing in the doorway. Behind them I could see the top of Will’s head. He’d gone for help and come back with all of it.
 @club Akane skeptical
@@ -67,7 +67,7 @@
 @club Emiko determined
 040 Emiko|I could do one on everybody in this room by two o’clock! I’ve got material!
 @club Hikari skeptical
-041 Hikari|There is also a comma missing in Rule Eleven. As it is typed, we are only forbidden to be involved with the crown.
+041 Hikari|There are also two commas missing in Rule Eleven. I have brought them with me.
 @club Yumi neutral
 042 Yumi|Would the committee like some tea? I made it myself. You’d have to trust me.
 043 The chair looked at the four of them, and then she looked at how many blank forms she had left.
@@ -103,7 +103,7 @@
 @club Yumi neutral
 064 Yumi had found some cups by then, and she was going around behind everybody with the teapot. She gave the chair one.
 @club Hikari neutral
-065 Hikari took a blank form off the chair’s pile and turned it over. She wrote one sentence without stopping, and then she ruled four lines under it for people to sign on. I looked. It wasn’t the handwriting on the report.
+065 Hikari took a blank form off the chair’s pile and turned it over. She wrote one sentence without stopping, and then she ruled four lines under it for people to sign on.
 066 Hikari|“No contestant will file a report on any other contestant until the crown has been awarded.”
 @club Rina thinking
 067 Rina read it twice. Then she turned it over and read the front, too.
@@ -133,6 +133,7 @@
 @club Yumi happy
 082 Yumi|No, no, it’s fine! I do that to myself, I’m always up getting somebody something. And look, there’s all this room over here on the side.
 083 She took the cap off the pen again, turned the paper sideways and signed in the margin, very small.
+093 I looked at all five names. The handwriting on the report had been beautiful, and so were three of these.
 @club Yumi shy
 084 Yumi|These lines are so straight, Hikari. You must have been concentrating so hard. I’ll remember that. Drink your tea.
 @club Hikari thinking

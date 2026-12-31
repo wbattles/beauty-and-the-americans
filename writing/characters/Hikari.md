@@ -26,7 +26,7 @@ She listens for Dave’s answer at 4-069. On footnotes she warms to him. In Chap
 
 ## Chapters 3 to 24
 
-She stands at the microphone with her card and can’t introduce herself (10-084). She writes the truce (13-065).
+She stands at the microphone with her card and can’t introduce herself (10-084). She writes the truce (13-065). She can’t speak to the tour group and hands Emiko a page instead (17-062).
 
 She reads romances with a horse in them. Her grandmother’s letters were corrected after her death, so she fixes only printed things. She reads her own story aloud and keeps one mistake in it.
 

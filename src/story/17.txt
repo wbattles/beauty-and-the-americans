@@ -12,7 +12,7 @@
 008 [lost] Emiko|I’ve walked past this place eleven times! I’ve never once gone the wrong way!
 009 [lost] She wrote it into the route in ink.
 @court Emiko talking
-010 [invent] A man in a fishing vest folded his arms and said that couldn’t be right about the ferry.
+010 [invent] A man in a fishing vest said that couldn’t be right about the ferry.
 @court Hikari neutral
 047 Hikari|Two hundred and thirty.
 @court Emiko happy
@@ -20,6 +20,43 @@
 @court Emiko determined
 011 [invent] Emiko|Ward survey, 1794, page thirty! I’ve got a photocopy! Would you like to hold it?
 012 [invent] He held it for the rest of the tour. She caught my eye over his shoulder, and I thought about how close I’d come to telling her to make something up.
+@court Emiko neutral
+049 Everybody was having a great time except the guy in the fishing vest, who was looking at a parked truck.
+050 [invent] He’d rolled up the photocopy and stuck it under his elbow.
+@court Emiko happy
+051 Emiko|Sir! Are you enjoying the tour?
+052 Tourist|It’s all right.
+@court Emiko surprised
+053 Emiko|All RIGHT?
+@court Emiko determined
+054 After that she gave the tour to him. She walked the next two blocks backward so she could do it to his face, and the rest of us had to listen in from the sides.
+055 Emiko|There’s a whole CANAL under this road, sir! They wanted a street, so they put a lid on it, and now people drive over it every day and they have NO idea! Did you have any idea?
+056 Tourist|I figured.
+@court Hikari neutral
+057 She had to stop on the corner to get her breath back. Hikari put her pencil up.
+058 Hikari|Excuse me. When they covered the canal, the children who lived on this street...
+059 The whole group turned around and looked at her.
+@court Hikari shy
+060 Hikari|There is a loose stone. Please watch your step.
+061 Everybody looked around for the loose stone. Hikari wrote on her clipboard for a while. Then she tore the page off, folded it and held it out to Emiko.
+062 Hikari|It is not a correction. I thought that they might like it. You could just say it, as if it were part of the tour.
+@court Emiko happy
+063 Emiko|Hikari wrote us something! Okay, everybody be QUIET for HIKARI!
+@court Emiko surprised
+064 Everybody looked at Hikari. Hikari looked at the road. Emiko unfolded the page and got about one line into it.
+065 Emiko|Oh my gosh! HIKARI says there are three hundred CHILDREN under here!
+066 The mother with the stroller picked the whole stroller up off the ground.
+@court Hikari shy
+067 Hikari|Their names. It is only their names.
+068 I was right next to her and I could barely hear it. Emiko was still reading.
+@court Emiko happy
+069 Emiko|Oh, it’s their NAMES! They all got to write their name on the bottom of a stone before it went down! That’s so nice! Hikari, why would you make it so SCARY?
+@court Emiko determined
+070 She held the page up in front of the man in the vest.
+071 Emiko|Sir! Three hundred NAMES! Right under your FEET!
+072 Tourist|I can hear you.
+@court Hikari neutral
+073 Hikari|Thank you, Emiko. That was very thorough.
 @court Emiko talking
 013 The museum was a low brick building with a very large manhole cover over the door. The woman at the desk stood up when she saw us. I don’t think they got a lot of groups.
 014 Curator|You’re all here on purpose?
@@ -27,6 +64,26 @@
 015 Emiko|All of us!
 @court Hikari happy
 016 [midseat] Hikari|One of us has been looking forward to it since Tuesday. I will not say who.
+@court Emiko determined
+074 In the first room the man in the vest put his hand up.
+077 Tourist|When do we get to the fishing?
+078 Dave|I think it’s just the drains today.
+079 Tourist|The flyer said waterways.
+@court Emiko talking
+080 Emiko|There used to be FISH! Sir! Right where we came in! You could drop a bucket in, and you’d pull it up and it’d be FULL!
+081 Tourist|What kind?
+@court Emiko happy
+082 Emiko|TUNA!
+@court Emiko shy
+083 [invent] She’d told me she never made things up. She wouldn’t look at me.
+@court Hikari neutral
+084 Hikari was over by the wall, reading the sign.
+085 Hikari|Carp. They were quite small. It says here that they tasted of mud and nobody would eat them.
+086 Tourist|Huh.
+@court Emiko surprised
+088 Emiko|I HAD him, Hikari! He asked me a QUESTION!
+@court Hikari skeptical
+089 Hikari|Yes. You said tuna. That is two.
 @court Emiko happy
 017 [footnotes] I like to read every sign, so I was the last one out of the first room. I read the one about the brick culvert, and then I read it again.
 018 [footnotes] Dave|Hikari? It says 1872 here, and 1827 on the one by the door.
@@ -38,13 +95,13 @@
 @court Emiko happy
 022 Will had been good for almost an hour. Then he put his hand up.
 @court Will thinking
-023 Will|Serious question. Which of these could you get a cowboy down?
+023 Will|Serious question. If a guy dropped a cowboy hat down one of these, where would it come out?
 @court Emiko skeptical
-024 Emiko|Your Majesty, WHICH cowboy?
+024 Emiko|Your Majesty, WHICH guy?
 @court Will happy
 026 Will wouldn’t say. He didn’t want to embarrass the guy. A little boy in the stroller laughed so hard he got the hiccups. By the end of the hall the whole group was asking about the cowboy, and Emiko was answering as him.
 @court -
-027 There was one long room at the end with nothing in it but a map of the city, floor to ceiling, with all the buried water drawn in blue. For once Emiko didn’t have a story ready. Hikari didn’t have a correction.
+027 There was one long room at the end with nothing in it but a map of the city, floor to ceiling, with all the buried water drawn in blue. Emiko didn’t say anything for almost a minute.
 028 I ended up standing between the two of them, looking at it.
 ?drains
 +whytours Ask Emiko why she gives tours.
@@ -54,7 +111,7 @@
 @court Emiko thinking
 030 [whytours] Emiko|We moved eight times before I was twelve. Every time, I was the new girl who didn’t know where anything was.
 @court Emiko talking
-031 [whytours] Emiko|So I’d learn it. All of it, in a week. And then somebody would ask me the way, and I’d live there.
+031 [whytours] Emiko|So I’d learn it. All of it, in a week. And then somebody would ask ME the way, and I’d KNOW!
 032 [whytours] She said it like it was nothing. But she’d put the umbrella down.
 @court -
 033 [whyfix] Dave|Do you ever just leave a mistake in?

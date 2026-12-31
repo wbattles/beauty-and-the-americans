@@ -42,7 +42,7 @@
 018 Akane|A sash, the entire back page of the alumni magazine, and a very ugly watch. It runs four minutes slow.
 019 She said the magazine part a lot slower than the rest.
 @board Akane neutral
-020 Akane|My mother’s got every issue since she graduated. In December she reads the class notes to me over the phone. I know more about a dentist in Osaka than I do about my cousins. Don’t you dare say that’s sweet.
+020 Akane|My mother’s got every issue. In December she reads me the class notes over the phone. I know more about a dentist in Osaka than I do about my cousins. Don’t you dare say that’s sweet.
 @board Akane talking
 022 Akane|Last year’s winner got the jazz band a double bass. It came by mail.
 023 Dave|What would you ask for?

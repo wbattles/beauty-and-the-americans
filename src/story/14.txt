@@ -5,7 +5,7 @@
 004 Akane|She’s so calm. She doesn’t want anything. I’d probably vote for her myself.
 005 Dave|I wouldn’t know what to put on her flyer.
 @court Akane skeptical
-006 Akane|I’ve had six letters answered by people who hadn’t read them. Now it’s four hundred people who didn’t listen, and they sent flowers.
+006 Akane|I’ve had six letters answered by people who hadn’t read them. Now it’s four hundred people who didn’t listen.
 @court Akane talking
 007 [honest] Akane|You’re the blunt one. You were rude enough at the board. What would you say to them?
 008 [honest] Dave|The same thing you said. You had it right the first time.

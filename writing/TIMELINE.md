@@ -25,7 +25,7 @@ Times are local to the story. Use relative days until the calendar is establishe
 | Day 3 after 13:00 | Fountain | Rice balls. Akane decides to say it again. |
 | Day 3 16:50–17:00 | Information board | New portrait goes up. Akane speaks from the melon box. |
 | Day 3 18:00 | Clubroom | Standings unchanged. Five messages. |
-| Saturday of week 1 | City museum | Drains tour. The map and Culvert Eleven. |
+| Saturday of week 1 | Library, then the city museum | Akane turns a portrait to the wall. Drains tour. The map and Culvert Eleven. |
 | Monday and Tuesday, week 2 | Room 204, campus | Stalls assigned. Dave’s one free evening. |
 | Friday, week 2 | Courtyard | Spring Festival, closing at 21:00 |
 | Late April | Room 204 | Study night a week before midterms |

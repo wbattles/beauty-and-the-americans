@@ -241,7 +241,15 @@ test("the theme checklist catches missing moments, forgotten women and early sec
 });
 
 test("a finished chapter has to be read again after it changes", () => {
-  const themes = checkThemes(lines);
+  const now = checkThemes(lines);
+  // The sample log below quotes only the watch's first moment.
+  const later = ["A4", "A13", "A22"];
+  const themes = {
+    ...now,
+    beats: now.beats.map((b) =>
+      later.includes(b[0]) ? [...b.slice(0, 4), "planned", "-"] : b,
+    ),
+  };
   const problems = (log: string, script = lines) => {
     try {
       checkReads(script, themes, log);

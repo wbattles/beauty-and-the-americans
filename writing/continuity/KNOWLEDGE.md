@@ -108,6 +108,8 @@ Read cumulatively up to the indicated line. Unlisted people have unknown knowled
 | 13-046 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | Dave has been seen with all five. |
 | 14-039 | - | Dave, Akane, Student | Akane says in public that she wants to win, likes the dresses and wants the lights. |
 | 15-014 | - | Dave | All five have messaged him. Will knows how many at 15-015, not what they say. |
+| 16-044 | - | Dave, Emiko | Akane turned one old winner’s portrait to the wall. She does not know Emiko saw. |
+| 16-059 | sawturn | Dave, Akane, Emiko | Akane knows Dave saw her turn it. |
 | 17-039 | - | Dave, Will, Emiko, Hikari | Will’s tube holds an old map of the campus hill. He paid five thousand yen after bargaining up from four. |
 | 17-044 | - | Dave, Will, Emiko, Hikari, Curator | The station path covers Culvert Eleven and belongs to the Bureau of Waterways. Akane learns it that evening. |
 | 18-030 | - | Dave, Akane, Emiko | The lost lights money would not have fixed the path. Emiko overhears. |

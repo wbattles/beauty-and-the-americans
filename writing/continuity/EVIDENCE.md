@@ -278,15 +278,19 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **16-002** Dave (narration) — On Saturday at nine I was at the bus stop with a sandwich and a hat. Nobody else was.
 
+**16-044** Dave (narration) — She said it under her breath, but it’s a stairwell. Then she took hold of the frame, turned the whole picture around to face the wall, patted it straight and went on up to her desk.
+
+**16-059** [sawturn] Dave — I saw you turn that picture around.
+
 **16-017** [saturday] Dave (narration) — She put a paper crown on my head. It was one of the good ones. She’d written “Tourist, second class” on the inside, where only I would know.
 
 **17-039** Dave (narration) — Will unrolled the thing on the floor, because there was finally a floor big enough. It was brown and soft and about a hundred and fifty years old.
 
 **17-044** Curator — Culvert Eleven. It’s still under there. Everything on top of a culvert belongs to the Bureau of Waterways. Has since the Meiji era. People are always forgetting.
 
-**18-002** Dave (narration) — There really were three benches. Will had scouted it.
+**18-002** Dave (narration) — There really were three benches in the park across from the museum. Will had scouted it.
 
-**18-030** Akane — And that meeting last fall. The lights money. I lost it to Rina’s slides, and it wouldn’t even have helped. The path was never theirs to fix. Nobody tells her that. Nobody ever tells her that.
+**18-030** Akane — And that meeting last fall. The lights money. I lost it to Rina’s slides, and the university couldn’t have touched those lamps anyway! The path was never theirs to fix. And don’t anybody tell her that.
 
 **19-030** Rina — It’s a sweet idea, darling. Such a shame about last fall. Although I hear that path was never the university’s to begin with. So I didn’t really cost you anything, did I?
 

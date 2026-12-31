@@ -138,6 +138,9 @@ Whoever wins, Akane keeps the promise at 10-060 and is at her door with the lett
 | torina | paid | 20-018. You said you hadn’t said anything. In front of the committee. You… |
 | toemiko | paid | 16-018. I fixed the drawing! I had to! It was bothering me! |
 | tohikari | paid | 16-020. Until the crown is awarded, no contestant shall love.” No commas at… |
+| sawturn | bond | Answered in its own scene, then counts toward her. |
+| keepquiet | bond | Answered in its own scene, then counts toward her. |
+| rightway | now | Answered in its own scene. |
 | frontseat | bond | Answered in its own scene, then counts toward her. |
 | midseat | bond | Answered in its own scene, then counts toward her. |
 | backseat | paid | 24-017. Dave! I found the OTHER MITTEN! |
