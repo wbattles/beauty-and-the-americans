@@ -19,10 +19,10 @@ Autosaves capture scene entries, responses, the ending and exits via Title. Use 
 The game also runs as a desktop app through Electron. It shows the same build as the browser version.
 
 - `npm run app` builds and opens it from the project folder.
-- `npm run package` makes the files to hand out, in `release/`, for the system you are on. Add `-- --linux --win --x64` for both Linux and Windows. A Mac version has to be built on a Mac.
-- `npm run check:app` starts the packaged Linux game, loads art and music, saves, restarts and looks for the save.
+- `npm run package` makes the files to hand out, in `release/`, for the system you are on. Add `-- --linux --win --x64` for both Linux and Windows. On a Mac it makes one `.dmg` for Apple Silicon and one for Intel. Build those on a Mac. They carry a free ad-hoc signature, which newer Macs need to open the app at all.
+- `npm run check:app` starts the packaged Linux game (on a Mac, add the path to the program inside the `.app`), loads art and music, saves, restarts and looks for the save.
 
-F11 toggles full screen. Saves live in the app’s own data folder, separate from the browser’s. Keep the game://app address and the product name, because changing either loses players’ saves. The packages are unsigned, so Windows and Mac warn on first launch. `release/` is not committed. The files are too large for git, so share them through itch.io or a GitHub release.
+F11 toggles full screen. Saves live in the app’s own data folder, separate from the browser’s. Keep the game://app address and the product name, because changing either loses players’ saves. There is no paid developer certificate, so Windows and Mac warn on first launch. On a Mac, choose Open Anyway under System Settings, Privacy & Security. `release/` is not committed. The files are too large for git, so share them through itch.io or a GitHub release.
 
 ## Story map
 
