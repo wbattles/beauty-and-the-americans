@@ -2,7 +2,7 @@
 
 Every moment the new story needs, from [the outline](OUTLINE.md). `npm run writing:check` reads this table.
 
-Rewritten through chapter 7
+Rewritten through chapter 9
 
 How it works. When a chapter is rewritten, raise the number above, mark its rows written and give the line IDs. The check then fails if a row up to that chapter has no line, if a line is in the wrong chapter, if any of the five women goes three chapters without a moment of her own, or if somebody says a secret too early.
 
@@ -34,10 +34,10 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | W6 | 6 | All | The carpet war. Rina rescues Akane’s petition and signs it without telling anybody | written | 24-040, 24-053, 24-034 |
 | A7 | 7 | Akane | She tells somebody that her mother won | written | 25-028, 25-036, 25-045 |
 | H7 | 7 | Hikari | She practices one sentence all evening and says it too late | written | 26-031, 26-057, 26-060 |
-| E8 | 8 | Emiko | She asks who everybody’s favorite is. Nobody picks her | planned | - |
-| Y8 | 8 | Yumi | She wins something fair and square and enjoys it far too much | planned | - |
-| A9 | 9 | Akane | Being loud gets two hundred people home. It is the first time it was the right thing | planned | - |
-| W9 | 9 | All | All five claim the credit, and Dave has to say who was in charge | planned | - |
+| E8 | 8 | Emiko | She asks who everybody’s favorite is. Nobody picks her | written | 29-041, 29-051, 29-063 |
+| Y8 | 8 | Yumi | She wins something fair and square and enjoys it far too much | written | 28-085, 28-087, 28-096, 28-100 |
+| A9 | 9 | Akane | Being loud gets two hundred people home. It is the first time it was the right thing | written | 30-018, 30-021, 30-027 |
+| W9 | 9 | All | All five claim the credit, and Dave has to say who was in charge | written | 31-049, 31-062, 31-074 |
 | E10 | 10 | Emiko | She tells Hikari that Hikari doesn’t like her | planned | - |
 | R10 | 10 | Rina | She does something badly in public and somebody she knows sees it | planned | - |
 | Y11 | 11 | Yumi | Everybody thanks Rina for Yumi’s evening. Yumi says something really unkind | planned | - |

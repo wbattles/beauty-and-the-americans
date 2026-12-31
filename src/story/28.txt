@@ -3,10 +3,10 @@
 @evening Will shy
 003 [ask] Will|Somebody else asked if you’d study with her. I said I’d have to check. So I’m checking. It’s kind of a long list.
 @evening Will thinking
-004 [parts] Will|I may have promised to be two places at seven. You just gotta be me in one of ’em.
-005 [parts] Dave|What does being you involve?
+004 [parts] Will|I may have promised five people a private study session. You just gotta be at all of ’em.
+005 [parts] Dave|How am I supposed to do that?
 @evening Will happy
-006 [parts] Will|Mostly high fives.
+006 [parts] Will|I gave ’em all the same room.
 @evening Akane neutral
 007 Akane was already there. She said it was her room and we were trespassing.
 @evening Yumi neutral
@@ -50,17 +50,44 @@
 @evening Rina happy
 042 Rina|He’s on retainer.
 022 Rina|Now what would you pay for the second one?
+@evening Hikari neutral
+046 Hikari had ruled up a score sheet. Everybody got to mark everybody else’s lesson out of ten, and nobody could mark her own. Rina asked about that twice.
+@evening Akane angry
+047 Akane|ZERO! He didn’t learn anything! All he did was get hungry!
+@evening Rina neutral
+048 Rina|That was the demand, darling.
+@evening Hikari neutral
+049 Hikari|I have given her a seven.
+@evening Akane angry
+050 Akane|You’re on her SIDE!
+@evening Hikari neutral
+051 Hikari|Yes. Otherwise it would have been a four.
 @evening Akane determined
 023 Akane taught me a pie chart of who holds the national debt. She drew it as a ditch. She said if I failed it would reflect on her. Then I noticed that somebody had sharpened all of my pencils.
 @evening Hikari skeptical
 043 Hikari|Rina had nine minutes. You have now had fourteen.
 @evening Akane shy
 044 Akane|Economics is long!
+@evening Yumi happy
+052 Yumi|I gave you a ten, Akane.
+@evening Akane surprised
+053 Akane|You weren’t even LISTENING! You were pouring tea!
+@evening Yumi neutral
+054 Yumi|We’re allies. I put the ten down before you started.
 045 Yumi had already told everybody that the chair next to mine had a loose leg. She sat in it herself, to be safe. There was nothing wrong with that chair.
 @evening Yumi talking
 024 Yumi taught me to breathe out before I read a question. I don’t think it was on the syllabus. It’s the only thing I still remember.
+@evening Hikari skeptical
+@evening Rina talking
+@evening Yumi happy
 @evening Emiko happy
 025 Emiko taught me the whole history of banking in ten minutes, playing both sides of a bank run. She got so into it that somebody knocked on the wall from next door.
+@evening Hikari neutral
+058 Hikari|Three of those dates were wrong, and one of the banks was a restaurant. Four.
+@evening Emiko happy
+059 Emiko|Ha ha! Four! That’s nearly five! I gave everybody TENS!
+@evening Hikari neutral
+060 Hikari|I know. I had to leave your column out.
 @evening Hikari neutral
 026 Hikari didn’t teach me anything. She turned my notebook around, read two pages, and gave it back.
 027 Hikari|You already know this. You write down the right answer, and then you put a question mark after it.
@@ -68,3 +95,85 @@
 @evening Hikari shy
 029 [corrections] Hikari|You can borrow it. You will have to ignore what is in the margins.
 030 [corrections] I didn’t ignore what was in the margins. There was a new one next to “He waits.” It said, “Still.”
+@evening Hikari determined
+061 Hikari added up the sheet and announced that she’d won. Akane said of course she had, it was her sheet. So they decided on one quiz, for the cake, straight out of my textbook. I wasn’t allowed to play. Akane said I’d only slow it down.
+@evening Akane determined
+062 Akane|I do calculus for FUN! Yumi, sit by me. If you don’t know one, just say pass, and I’ll get it for both of us.
+@evening Rina happy
+063 Rina|I’m in Commerce, darling. I’ll try to leave somebody a crumb.
+@evening Yumi shy
+064 Yumi|I’ll just play along, if nobody minds.
+@evening Hikari neutral
+065 Hikari|First question. What is a tariff?
+@evening Akane determined
+066 Akane|That’s when somebody wants to bring their stuff into YOUR country, and you stand at the door and make them PAY for it!
+@evening Hikari skeptical
+067 Hikari|That is correct. I do not like how you said it. What is a monopoly?
+@evening Rina happy
+068 Rina|Oh, that’s when only one company sells a thing, so everybody has to be terribly nice to it. We’ve got two of them.
+@evening Hikari neutral
+069 Hikari|Correct. One to one. What is an opportunity cost?
+@evening Akane angry
+070 Akane|NOTHING! It’s an opportunity! If somebody’s charging you for it, it’s a SCAM!
+@evening Yumi happy
+071 Yumi|Oh, that’s such a good guess, Akane. It’s what you give up when you pick something else. So if a person kept asking you to be friends, and you said no eleven times, it’d be soup. There was soup every time.
+@evening Hikari surprised
+072 Hikari|Correct. What is a price ceiling?
+@evening Rina neutral
+073 Rina|I’ve never run into one.
+@evening Yumi happy
+074 Yumi|No, you wouldn’t have. It’s the most you’re allowed to charge for a thing, by law. I loved how sure you sounded, though.
+@evening Hikari neutral
+075 Hikari|Correct. What is asymmetric information?
+@evening Yumi happy
+076 Yumi|That’s when one person knows something and the others don’t. Emiko, are you all right? You’ve gone very pink.
+@evening Emiko surprised
+077 Emiko|I’m FINE! I don’t know ANYTHING! Next question!
+@evening Yumi neutral
+078 It went on like that for twenty minutes. Yumi never hurried. Once she stopped to pour herself some tea before she’d tell Rina what was wrong with her answer.
+@evening Will happy
+079 Will|I’ve said “free market” to every single one! One of ’em’s gotta BE that!
+@evening Hikari skeptical
+080 Hikari|That one is incorrect, Yumi. The book has a different answer.
+@evening Yumi happy
+081 Yumi|The book’s got a misprint there. The two lines on the graph are labeled the wrong way around. Take your time, Hikari. I’ll wait.
+@evening Hikari surprised
+082 Hikari worked it out on the back of the score sheet, and then she did it again. Then she got out her red pencil and corrected my textbook.
+@evening Yumi happy
+083 The final score was Yumi eighteen, Akane one, Rina one. Emiko and Will tied for last, and they shook hands on it.
+@evening Akane happy
+084 Akane|We WON! Our side WON!
+@evening Yumi happy
+085 Yumi|I won, Akane. You got one.
+@evening Akane surprised
+086 Akane|You’re in NURSING! How do you even KNOW all that?
+@evening Yumi neutral
+087 Yumi|I’m on the train at five every morning. Somebody’d left an economics book on the seat, so I read it, and then I got the next one out of the library, and that’s two years now.
+@evening Yumi happy
+088 Yumi|You’ve seen me with them, Akane. You asked if I was using that one, and then you put your noodles on it. I’m not upset. Could somebody pass me the knife?
+089 She cut the cake herself, and she thought about every slice. Mine was enormous. I didn’t ask what it was for, but I figured I’d better finish it.
+090 Akane’s was a good size, with one corner cut off. Yumi told her the corner was for October. Emiko got two tiny ones, since she was on both sides.
+091 Yumi|And this one’s yours, Hikari. I made it nice and narrow. It’s about as wide as that margin you had me sign in.
+@evening Hikari thinking
+092 Hikari|It is exactly as wide.
+@evening Yumi happy
+093 Yumi|I measured.
+@evening Rina neutral
+094 Then she put the knife down and folded her hands. Rina was still holding out her plate.
+095 Rina|You’ve missed me, darling. And it’s my cake. I brought it.
+@evening Yumi happy
+096 Yumi|You did, and now I’ve got it and you want some. That’s supply and demand. You explained it so well. So I’d like you to ask me nicely.
+@evening Rina skeptical
+097 Rina looked over at Hikari for some help. Hikari was eating.
+098 Rina|May I have some cake.
+@evening Yumi neutral
+099 Yumi|May I have some cake, who?
+@evening Rina shy
+100 Rina|May I have some cake, please, Yumi.
+@evening Yumi happy
+101 Yumi|There, you do know it! Of course you can.
+102 She gave her a slice you could just about see through, and she watched until Rina had eaten all of it. Then she took the whole side with the strawberries for herself.
+@evening Akane shy
+103 Akane|You’re scaring me.
+@evening Yumi happy
+104 Yumi|Thank you, Akane. Rina, you can cut the rest later on. Around nine, I think. I’ll tell you when.

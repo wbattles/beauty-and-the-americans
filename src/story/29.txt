@@ -34,7 +34,7 @@
 +scared Scared about the exam. Good about this.
 +askback I’d rather know how you all are.
 022 [good] Dave|Good. I’m really good.
-023 [good] I’d said it before I’d checked. Then I checked, and it was true.
+023 [good] I’d said it before I’d checked, but it was true.
 024 [scared] Dave|Scared about the exam. Good about this.
 @evening Hikari happy
 025 [scared] Hikari|He did not put a question mark on it.
@@ -44,6 +44,52 @@
 027 [askback] Akane|That’s not an answer. You just changed the subject. Coward.
 @evening Yumi happy
 028 [askback] Yumi|I do that. I think he got it from me.
+@evening Emiko happy
+041 Emiko|Okay, my turn again! Who’s your favorite? Out of the people in this room! Everybody has to say one! It’s just for fun!
+@evening Akane skeptical
+042 Akane|Not Dave. He’s staff.
+@evening Rina neutral
+043 Rina and Yumi had both been about to say something. They both picked up their tea.
+@evening Will surprised
+044 Will|But he’s my ANSWER!
+@evening Akane determined
+045 Akane|Fine, I’ll go. Yumi. It’s strictly military. She’s got a list of everybody who was ever rude to her, with dates, and I want that thing on my side of the room.
+@evening Yumi happy
+046 Yumi|Then I’ll say Akane. She was at the very bottom of it in October, and she’s come up so nicely.
+@evening Rina happy
+047 Rina|Hikari, darling. She took first place off me by four votes, and she’s looked ill about it ever since. I’ve never seen anybody enjoy anything less.
+@evening Hikari neutral
+048 Hikari|Rina. She numbers her pages.
+@evening Rina surprised
+049 Rina|That’s all? Darling, I have a professor on retainer.
+@evening Hikari neutral
+050 Hikari|I have not seen his pages.
+@evening Emiko talking
+051 Emiko|No, okay, but that’s, like, who’s on your side! I mean your FAVORITE favorite! Say there’s a fire, and you can only save one person! Who are you running back in for?
+@evening Akane skeptical
+052 Akane|Nobody. You don’t run back in. You get everybody out the first time, in a line, and then you don’t have to have a favorite.
+@evening Rina neutral
+053 Rina|I’d send someone.
+@evening Yumi thinking
+054 Yumi|I’d start with whoever was hurt the worst. If it was close, I’d check the list.
+@evening Emiko happy
+055 Emiko laughed so loud at that one that they knocked on the wall from next door again.
+056 Emiko|You guys are terrible at this! Mine’s everybody! I’d go back in for everybody!
+@evening Hikari thinking
+057 Hikari had been looking at her for a while. She wrote something down in her notebook, and when Rina leaned over to see it, she shut it.
+@evening Rina skeptical
+058 Rina|What did you put?
+@evening Hikari shy
+059 Hikari|It is not finished.
+@evening Emiko determined
+060 Emiko|Dave! You didn’t go! Staff can vote, I just decided!
+061 Dave|I’ve been trying. I went Akane, Yumi, Rina, Hikari, and then I went around again, and I really can’t do it.
+@evening Emiko surprised
+062 Emiko|You only get ONE! You can’t just say the whole room!
+063 Dave|It’s not the whole room. You’re the one asking, so I figured you didn’t count.
+@evening Emiko happy
+064 Emiko|Right! I’m the host! Who wants the last piece?
+065 She cut it in half, gave one half to Will and the other one to Akane, and asked them both if it was good.
 @evening Will happy
 029 Then the cake was gone and it was time to pack up, and all five of them turned out to be going my way.
 ?walkdown
@@ -64,7 +110,8 @@
 035 [thrrina] She insisted on taking one side of it. It weighed about two pounds.
 @evening Emiko happy
 036 [thremiko] Emiko|If we go left at the bakery, we’ll be completely lost by ten!
-037 [thremiko] We were. I didn’t mind.
+037 [thremiko] We were. She walked in the middle of the street with the umbrella over her shoulder, looking up at all the signs.
+066 [thremiko] Emiko|I don’t even know what this street’s CALLED! Don’t tell me!
 @evening Hikari shy
 038 [thrhikari] Hikari|They are not heavy. I brought extra.
 039 [thrhikari] It took me half the hill to work out what she’d said.

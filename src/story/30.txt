@@ -36,7 +36,7 @@
 @dark Akane determined
 023 They came down in one long line, saying their names. “Mori.” “Sato.” “Dave.” “Sorry, still Dave.”
 @night Akane neutral
-024 Outside, it was the station path from top to bottom. No lamps, no windows, nothing. For the first time, everybody on that hill could see what she’d been talking about.
+024 Outside, it was the station path from top to bottom. No lamps, no windows, nothing. This time everybody on the hill had to walk down it.
 025 Student|Is it like this every night?
 026 Akane|Usually there’s a little light from the library.
 027 It took us four trips. There were two hundred people, about. She’d told me once it was two hundred.

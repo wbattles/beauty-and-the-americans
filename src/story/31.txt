@@ -2,6 +2,115 @@
 002 By nine they were all on the train. The rain had quit. Emiko was at the bottom counting heads with an umbrella, Yumi had wrapped up one ankle, and Rina had talked a taxi company into something.
 @night Will happy
 003 Will|I was the caboose! I sang the national anthem! People kept walking faster!
+@night Rina happy
+046 The lights at the station were out too, and the only ones left were Rina’s. She’d gotten the taxi company to send twelve cars and park them in a row with their headlights on, so people could find the steps.
+@night Emiko happy
+047 Emiko ran up and told me she’d counted two hundred and four people. I told her great job. She asked if I really meant it, and I said sure, and she went and told Yumi I’d said it.
+@night -
+048 Then a girl with a notebook came and stood in front of the five of them. She was a first-year from Hikari’s paper, and she was tiny. She had a bicycle lamp strapped to her forehead.
+049 Reporter|I’ve got room for one name on the front page. Who was in charge during the blackout?
+@night Hikari determined
+050 Hikari|Give me the notebook. I will write it for you.
+051 Reporter|You can’t. You’re in the story. You told us that’s a conflict of interest.
+@night Hikari happy
+052 Hikari|That is correct, and I am proud of you. It was I.
+@night Akane angry
+053 Akane|YOU? What did YOU do?
+@night Hikari neutral
+054 Hikari|I said that it was the substation. I said it within one minute, and nobody thanked me. I already have the headline. “Substation Fails, as This Newspaper Nearly Reported.”
+@night Akane angry
+055 Akane|NEARLY! You cut it! You told me it was DULL!
+@night Hikari skeptical
+056 Hikari|It was dull on Monday.
+@night Emiko determined
+057 Emiko|No, but I counted everybody! You can’t be in charge of people if you don’t even know how many there are! That’s just, like, walking near them!
+@night Yumi happy
+058 Yumi|I only did the one ankle. But he was lying right across the path, and there were a hundred people coming down behind him who couldn’t see. So I saved him, and then I saved everybody else from him. I’ll wait while you write it.
+@night Rina talking
+059 Rina|They’d all still be feeling around for the steps, darling. I rang the man who owns the taxis, at home, in the middle of his supper, and I kept him on the telephone until it was cold and he’d agreed to all twelve.
+@night Akane angry
+060 Akane|You got LIGHTS? NOW? Where were your lights last FALL?
+@night Rina neutral
+061 Rina|I was using them.
+@night Akane angry
+062 Akane|You know what, I don’t even CARE who was in charge! It’s not a contest! Put down anybody you want! It was OBVIOUSLY me!
+@night Rina skeptical
+063 Rina|You yelled at people on a staircase, darling. You do that on ordinary days.
+@night Akane determined
+064 Akane|And tonight they did what I SAID!
+065 They had, too. She’d yelled to take the rail with your right hand, and I’d watched a whole library do it.
+@night Emiko happy
+066 Emiko|Well, Rina was so scared down here before the taxis came that she had hold of my entire arm! Oh no. I promised I wouldn’t tell anybody that until tomorrow!
+@night Rina skeptical
+067 Rina|I was steadying you.
+@night Emiko surprised
+068 Emiko|I was standing still! I was COUNTING!
+@night Yumi happy
+069 Yumi|Let me see the arm, Emiko. If she left a mark, we could get a picture of it for the paper.
+@night Rina determined
+070 Rina|I have twelve taxis here, Yumi, and not one of them is taking you home.
+@night Akane determined
+071 After that they all talked at once. Hikari got out her red pencil and started correcting the reporter’s notes upside down. Akane held the page still for her, but only so she could look for her own name.
+@night Will determined
+072 Will|I don’t want to be THAT guy, but I was at the BACK, with the anthem! That’s where the general goes!
+@night -
+073 The reporter didn’t write that down. She turned around, and the bicycle lamp got me right in the eyes.
+074 Reporter|You were there the whole time, and you’re not a contestant. Who was it?
+?incharge
++chargeakane It was Akane.
++chargefive It was all five of them.
++chargeheld It was everybody who held on to each other.
+075 [chargeakane] Dave|It was Akane. She told everybody where to put their hands and they did it, and now they’re all on the train.
+@night Akane surprised
+076 [chargeakane] Akane|HE said it! I didn’t say it! Did you get that down? Read it back to me.
+@night Akane angry
+077 [chargeakane] Akane|And take out the part about the hands! It sounds like I was running a KINDERGARTEN! Why would you say it like that, idiot?
+@night Rina happy
+078 [chargeakane] Rina|No, no, I think it’s charming. And if she’s so good in the dark, she won’t be needing these.
+079 [chargeakane] She snapped her fingers, and all twelve taxis turned their headlights off.
+@night Hikari skeptical
+080 [chargeakane] Hikari|He is her manager. You will put that in brackets after his name. Every time.
+@night Emiko determined
+081 [chargeakane] Emiko|It was two hundred and four, by the way! I’m only saying it again in case you didn’t get it down!
+@night Yumi happy
+082 [chargeakane] Yumi|I’m so happy for her, because she’s my ally. And I was kneeling right there in the gravel with that poor man’s foot in my lap, Dave, and you stepped over us twice, so I know you saw me. I’ll remember that you did.
+083 [chargefive] Dave|It was all five of them. I mean it. If you took any one of them out, I think we’d still be up there.
+084 [chargefive] Reporter|Five people can’t be in charge.
+085 [chargefive] She wrote something down. I could read it from where I was. It said “Nobody.”
+@night Akane angry
+086 [chargefive] Akane|NOBODY? I yelled for an HOUR! I can’t feel my THROAT! And you’re giving a fifth of it to a row of parked CARS?
+@night Rina neutral
+087 [chargefive] Rina|In what order, darling?
+088 [chargefive] Dave|There isn’t an order.
+@night Rina skeptical
+089 [chargefive] Rina|There’s always an order. You’ve just looked at me and decided not to tell me where I am in it.
+@night Hikari skeptical
+090 [chargefive] Hikari|One fifth of my headline is a word and a half. I decline it.
+@night Emiko surprised
+091 [chargefive] Emiko|Wait, so when you told me I did a great job, did you say that to EVERYBODY?
+092 [chargefive] I had. I’d gone right down the row.
+@night Yumi happy
+093 [chargefive] Yumi|I think it was very fair. I’ll be sure to say so, Dave, if anybody ever asks me what you were like.
+094 [chargeheld] Dave|I don’t think it was any one person. Everybody just grabbed on to whoever was in front of them and said their name, and then nobody let go until the bottom. I’d put that.
+095 [chargeheld] Reporter|I need names. Who was holding on to who?
+@night Akane angry
+096 [chargeheld] Akane|Not ME! I was giving INSTRUCTIONS! If I had hold of anybody, it was so THEY wouldn’t fall down!
+@night Rina talking
+097 [chargeheld] Rina|I’ll pay for the entire front page, darling, if you leave out the arm.
+@night Yumi happy
+098 [chargeheld] Yumi|So it was strangers. That’s lovely, Dave. I do hope there’s a stranger around the next time you’re bleeding.
+@night Hikari thinking
+099 [chargeheld] Hikari|He has given you a feeling. We do not run those on the front. Also, on the last trip somebody had me by the elbow the whole way down, and I would like to know who all of them were.
+@night Emiko happy
+100 [chargeheld] Emiko|That was ME! I was done counting, so I came back up to get you! I said my name, like, ten times!
+@night Hikari neutral
+101 [chargeheld] Hikari|I thought that you were several people.
+@night Emiko happy
+102 [chargeheld] Emiko|Ha ha! Several people! That’s so funny! I’m going to tell everybody that!
+@night -
+103 The reporter shut her notebook and told us it would be out by noon. Hikari asked to see it first. The reporter said that if there was a mistake in it, she could write in like anybody else.
+@night Yumi happy
+104 Rina, Emiko and Yumi left in three separate taxis. Yumi was already sitting in the first one when Rina got to the part about how she couldn’t have it.
 @night Akane thinking
 004 Akane had to go back up and lock the library. Hikari had left her glasses case and sixty years of the student newspaper in a room with an open window. They’d gone off in two different directions.
 ?dark
@@ -45,7 +154,7 @@
 @night Akane neutral
 024 [fixit] Akane|I will. I know. I just wanted to look at it a second.
 @night Akane thinking
-025 [darkakane] Under the last lamp, the one by the library door, my foot hit something metal. I scraped the leaves off. It was a brass plate the size of a saucer. “Waterways. Culvert 11.”
+025 [darkakane] By the library door my foot hit something metal. I scraped the leaves off and held the phone down to it. It was a brass plate the size of a saucer. “Waterways. Culvert 11.”
 @night Akane surprised
 026 [darkakane] Akane|It’s been here the whole time. I’ve been locking my bike to it.
 @dark Hikari neutral

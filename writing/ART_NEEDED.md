@@ -30,6 +30,8 @@ What each rewritten chapter needs. “Nothing new” is an answer. So is an old 
 | 5 | Nothing new. The fight in room 204 uses the portraits there are, and Rina’s map is described. |
 | 6 | Nothing new. The lunch line, the board and Rina’s call are described. |
 | 7 | Nothing new. Dave only hears Akane and Yumi in the dark, and the portraits there are cover the table. |
+| 8 | Nothing new. The score sheet and the cake are described. |
+| 9 | Nothing new. The taxis and the reporter with the bicycle lamp are described. |
 
 ## Still missing · The photographs on the board
 

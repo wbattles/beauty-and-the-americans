@@ -295,6 +295,7 @@ export const bonds: Record<string, [Lead | "helped", number]> = {
   tohikari: ["Hikari", 1],
   sawturn: ["Akane", 1],
   keepquiet: ["Akane", 1],
+  chargeakane: ["Akane", 1],
   frontseat: ["Emiko", 1],
   midseat: ["Hikari", 1],
   whytours: ["Emiko", 1],

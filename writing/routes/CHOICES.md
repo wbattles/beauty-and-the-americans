@@ -183,6 +183,9 @@ Whoever wins, Akane keeps the promise at 10-060 and is at her door with the lett
 | thrrina | bond | Answered in its own scene, then counts toward her. |
 | thremiko | bond | Answered in its own scene, then counts toward her. |
 | thrhikari | bond | Answered in its own scene, then counts toward her. |
+| chargeakane | bond | Answered in its own scene, then counts toward her. |
+| chargefive | now | Answered in its own scene. |
+| chargeheld | now | Answered in its own scene. |
 | darkakane | bond | Answered in its own scene, then counts toward her. |
 | darkhikari | bond | Answered in its own scene, then counts toward her. |
 | bothtrue | bond | Answered in its own scene, then counts toward her. |
