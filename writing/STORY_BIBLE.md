@@ -2,7 +2,7 @@
 
 ## Authority
 
-The user can revise any decision. For events already experienced, use [the playable script](../src/story/) and [engine](../src/engine/game.ts). [PLAN.md](../PLAN.md) defines the adaptation. The [source outline](../../../../Downloads/beauty_and_the_americans.docx) supplies broad character ideas and four acts. Preserve that document. Its embedded images have unverified rights and are excluded from the build. A new outline or sample beat stays provisional until written and integrated.
+The user can revise any decision. For events already experienced, use [the playable script](../src/story/) and [engine](../src/engine/game.ts). [PLAN.md](../PLAN.md) defines the adaptation. The [source outline](../source/beauty_and_the_americans.docx) supplies broad character ideas and four acts. Preserve that document. Its embedded images have unverified rights and are excluded from the build. A new outline or sample beat stays provisional until written and integrated.
 
 The source calls the protagonist Wiley. Use **Dave**. It calls his best friend Jacob. Use **Will**. Hina and Hikari are one woman, **Hikari Yoshida**. The original Akane victory forms the True Ending, one of eight. Dave is the sole viewpoint. Will is his fun, supportive best friend and has no romance, unlike in the outline. Dave’s surname, exact ages, exchange year, campus name, calendar date and the identities of the two hecklers remain unspecified.
 

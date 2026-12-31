@@ -5,7 +5,7 @@
 
 **First release goal** — A 20–30 minute browser demo of Chapter 1, *The Unlikely Campaign Managers*. A player should finish knowing why Dave agreed to help Akane, how badly she's trailing, and which of his decisions made a difference.
 
-**Source** — [Original story outline and five embedded character references](../../../Downloads/beauty_and_the_americans.docx). This plan adapts the four acts for one player. The source document stays unchanged.
+**Source** — [Original story outline and five embedded character references](source/beauty_and_the_americans.docx). This plan adapts the four acts for one player. The source document stays unchanged.
 
 ## Player experience
 

@@ -482,15 +482,7 @@ export function conditions(flags: Record<string, string>) {
 }
 // Places without a picture yet borrow one. Delete a line here once its file is
 // in public/assets. The brief is writing/ART_NEEDED.md.
-export const standins: Record<string, string> = {
-  night: "board",
-  dark: "evening",
-  festival: "court",
-  fireworks: "court",
-  beach: "court",
-  train: "evening",
-  stage: "club",
-};
+export const standins: Record<string, string> = {};
 // A gate names one answer, or two joined with & when a line needs both.
 const met = (held: Set<string>, condition?: string) =>
   !condition || condition.split("&").every((id) => held.has(id));
