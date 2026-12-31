@@ -32,13 +32,13 @@
 020 Hikari|You still want me there? After the last one?
 @club Emiko happy
 061 Emiko|Of course I do! It was only nineteen corrections! In the newspaper! Under my name!
-095 She was still smiling. She kept it up a little longer than you would if you meant it.
+095 She was still smiling.
 @club Hikari skeptical
 104 Hikari|You are also standing in my section.
 @club Emiko surprised
 105 Emiko|It’s one toe!
 @club Hikari neutral
-021 Hikari|Send me the time. I will see whether I can clear my schedule of other people’s mistakes.
+021 Hikari|Send me the time. I will see whether I am free.
 @club Emiko skeptical
 068 Emiko|And you! What kind of tourist are you?
 069 She was pointing the brochure at me.
@@ -91,7 +91,7 @@
 @court Yumi thinking
 066 [trick] Dave|How did you keep a straight face? I can’t even get through a passport photo.
 @court Yumi talking
-067 [trick] Yumi|I was doing long division. If you look closely, you can see where I lost the remainder.
+067 [trick] Yumi|I was doing long division. I still had a remainder when he took it.
 @court Yumi neutral
 034 We sat on the steps under the clubroom window.
 @court Yumi thinking
@@ -116,7 +116,7 @@
 046 She flattened a map of the campus against my knee and drew a red circle next to the fountain. It took me a second, but she was the one in first place.
 107 The circle came out a little flat on one side, so she took out a second map and did the whole thing over.
 @court Rina neutral
-047 Rina|Rina Suzuki, Commerce. First place, but you knew that. I’m coordinating the stalls tomorrow. Tell little Akane I can get her out from behind the bicycle shed. She’d only have to say please.
+047 Rina|Rina Suzuki, Commerce. First place, but you knew that. I’m coordinating the stalls. Tell little Akane I can get her out from behind the bicycle shed. She’d only have to say please.
 048 Dave|You’re winning. Why would you give her a better spot?
 @court Rina skeptical
 049 Rina|Because beating a girl who’s behind a bicycle shed does nothing for me, darling. When I win, I’d like people to have had a good look at the alternative.

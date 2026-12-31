@@ -89,7 +89,7 @@
 050 [tea] Yumi poured me the last cup, and we sat by the fan for nine minutes. I don’t think she’d sat down all day.
 @tea Yumi thinking
 081 [tea] Yumi|I’ve got one opening on the evening shift. How attached are you to that spot by the door?
-082 [tea] I guess that had been a job interview.
+082 [tea] She was stacking the cups and she didn’t look up.
 ?shift
 +fan I think the fan’s starting to trust me.
 +company I’d come back for the company.
@@ -172,7 +172,7 @@
 105 [walk] So I told them. Eight o’clock, nine o’clock, six letters. I didn’t do it well, and I didn’t have an umbrella, but nobody left.
 106 [walk] A girl in a track jacket asked for a second flyer. She said it was for her roommate, who had the late class.
 @court Emiko shy
-107 [walk] Emiko|I’ve been trying to find an ending for that route since last fall.
+107 [walk] Emiko|I’ve been stuck on that stop since last fall! I just yell “that’s the tour” and run!
 108 [walk] She held the umbrella out to me, handle first.
 ?guide
 +lead You lead. I’ll carry the flyers.
@@ -187,7 +187,7 @@
 @court Emiko surprised
 113 [tired] Dave|Don’t you ever get tired? Being that cheerful at people?
 114 [tired] Emiko|Nobody asks me that.
-115 [tired] She put the umbrella up and stood under it for a minute, even though it was sunny. There was room for two, so I stood under it too.
+115 [tired] She put the umbrella up and stood under it for a minute, even though it was sunny. I got under it too.
 @court -
 116 [walk] By five o’clock I’d given away every flyer I had. A man I’d never seen before asked me what time the next tour was.
 @club Hikari neutral
@@ -199,7 +199,7 @@
 120 [paper] Hikari|A poem. The poet and I disagreed about a comma.
 121 [paper] She lent me a pencil and I wrote fifty words about Akane. Hikari took out “very.” She took out “truly.” She took out “passionate,” which I’d been proud of. When she gave it back there were nineteen left.
 @club Hikari thinking
-122 [paper] Hikari|This is what you think of her. What did you see?
+122 [paper] Hikari|These are all opinions. What did you actually see her do?
 123 [paper] I had to go back and look. I told her about the thumbtack. How Akane had taken the worst picture of her life and pushed the tack back in with the flat of her thumb.
 @club Hikari surprised
 124 [paper] Hikari’s pencil stopped moving.
@@ -215,7 +215,7 @@
 +weather Let the weather have it.
 @club Hikari determined
 129 [lastword] Dave|You choose it.
-130 [lastword] She wrote “still” in front of the last sentence. “Still, she put it back up.” It was a much better sentence.
+130 [lastword] She wrote “still” in front of the last sentence. “Still, she put it back up.”
 @club Hikari shy
 131 [poem] Dave|What was wrong with the comma?
 132 [poem] Hikari|It was a love poem. The comma made him sound unsure.

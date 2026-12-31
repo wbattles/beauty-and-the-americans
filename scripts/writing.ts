@@ -3,6 +3,7 @@ import {
   excerpts,
   branches,
   checkEvidence,
+  checkReads,
   checkThemes,
   choices,
   ledger,
@@ -33,6 +34,7 @@ function main() {
     throw Error(
       "Decision ledger is stale. Run npm run writing:sync and review the changes.",
     );
+  if (command === "check") checkReads(lines, themes);
   if (command === "check" || command === "sync") {
     console.log(
       `Themes: ${themes.written} of ${themes.total} moments written, through chapter ${themes.through}.`,

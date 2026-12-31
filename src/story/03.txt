@@ -39,8 +39,8 @@
 @board Akane talking
 056 Akane|Nobody in Engineering had signed up in nine years. So I signed myself up. Half of them don’t know they get a vote. They can build a bridge, and they can’t read a poster.
 017 Dave|Is there a prize? A scholarship or something?
-018 Akane|A sash, the entire back page of the alumni magazine, and a very ugly watch. It’s got a little crown where the twelve goes, the strap pinches, and it’s four minutes slow.
-019 That was a lot to know about a watch. I figured they had it in a case someplace.
+018 Akane|A sash, the entire back page of the alumni magazine, and a very ugly watch. It runs four minutes slow.
+019 She said the magazine part a lot slower than the rest.
 @board Akane neutral
 020 Akane|My mother’s got every issue since she graduated. In December she reads the class notes to me over the phone. I know more about a dentist in Osaka than I do about my cousins. Don’t you dare say that’s sweet.
 @board Akane talking
@@ -63,7 +63,7 @@
 030 Student|Vote Ito! She’ll scream at your landlord for you!
 @court -
 031 His friend folded another one into a cone and yelled through it.
-032 That was my joke, pretty much. I’d said it an hour ago, twice, right in front of everybody.
+032 I’d made pretty much the same joke that day. I’d made it twice, right to her face.
 @court Akane thinking
 033 Akane kept looking down the hill like she hadn’t heard. She was picking at the packing tape with her thumb.
 034 Dave|How many people take that path?
@@ -78,7 +78,7 @@
 @court Akane neutral
 041 Dave|And take it down again.
 @court Akane shy
-062 Akane|And this isn’t me being grateful. The box is heavy. That’s all this is.
+062 Akane|Good. Then why is that box still on the ground?
 @court Will happy
 043 Will already had the other end of the box.
 044 [quiet] Will|Pleasantly uneventful, huh?

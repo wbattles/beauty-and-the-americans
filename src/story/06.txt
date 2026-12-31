@@ -1,8 +1,8 @@
 @evening -
-002 At six the clubroom smelled like warm dust and convenience store croquettes. Somebody had glued the squashed paper crowns back together and lined them up on the sill.
+002 At six the clubroom smelled like warm dust and convenience store croquettes. Somebody had lined the paper crowns up on the sill.
 @evening Will determined
 003 Will came in with the new standings face down against his chest. He’d been practicing a drumroll in the hall.
-090 There was a new chart by the sink. It showed how long I’d spent helping each of the five. Four of them said zero, and somebody had gone over the zeros twice.
+090 There was a new chart by the sink. It showed which of the five had gotten my free hour. Four of them had a zero, and somebody had gone over the zeros twice.
 @evening Akane skeptical
 091 Akane|Don’t look at me. I only checked the math.
 @evening Will happy
@@ -11,7 +11,7 @@
 004 Akane|Put it down, Will, or I’ll staple it to you.
 005 !board
 @evening Akane thinking
-006 [intro] Akane|Still fifth. But look at that little mark. That’s us gaining on fourth for the first time all day. Don’t look proud. You held a marker.
+006 [intro] Akane|Still fifth. But look at that little mark. That’s us gaining on fourth. Don’t look proud. You held a marker.
 007 [intro] She’d written “I want my twenty minutes back” on the inside of her wrist. I watched her trace it with her finger.
 @evening Akane determined
 008 [intro] Akane|I’m keeping that line for tomorrow. If I freeze up I can always read my hand.
@@ -48,7 +48,7 @@
 @evening Will neutral
 037 [pitch] Will|I got Akane five thousand staples. I just doubled her staff.
 @evening Will shy
-018 Dave|Did you figure out the bus?
+018 Dave|Did you figure out Saturday’s bus?
 019 Will|Hikari’s gonna walk me to it. She said, “Like a dog.”
 @evening -
 020 He took two croquettes and ran.
@@ -62,9 +62,9 @@
 038 [restart] Akane|I timed you after we started over. You went six hours without offending me. I was starting to get bored.
 039 [restart] Dave|Personal best. Do I get a certificate?
 @evening Akane happy
-026 She laughed, and then she looked annoyed about it.
+026 She laughed.
 @evening Akane talking
-027 Akane|Here. Tomorrow’s schedule. I put everything you could possibly ruin in red. I had ink left over. That’s the only reason it’s neat.
+027 Akane|Here. Tomorrow’s schedule. I put everything you could possibly ruin in red.
 @evening -
 028 I unfolded the sheet. Nine, photographs. Nine thirty, sound check. Ten, live campus interview with Akane Ito.
 029 The last one had a red star next to it. There was a name under it in small print, and I held it up to the window to make sure.
@@ -87,4 +87,4 @@
 045 [feedback] Dave|Do you count karaoke? I’ve cleared a room in under a minute.
 046 [feedback] Akane|Perfect. We’ll have you sing if we ever need the building evacuated.
 047 Will had gotten me into this, and he was off somewhere eating both croquettes.
-033 I opened my green notebook to Things I Can Do By Myself. Under “work the shower,” in very small letters, I wrote “find a new best friend.”
+033 I opened my green notebook to Things I Can Do By Myself. Under “work the shower,” in purple marker, I wrote “find a new best friend.”

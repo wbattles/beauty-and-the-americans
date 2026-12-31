@@ -4,6 +4,7 @@ import test from "node:test";
 import {
   branches,
   checkEvidence,
+  checkReads,
   checkThemes,
   manuscript,
   table,
@@ -222,8 +223,8 @@ test("the theme checklist catches missing moments, forgotten women and early sec
     ),
     /is planned in chapter/,
   );
-  fails(text.replace("3-018, 3-019", "7-002"), /has no line 7-002/);
-  fails(text.replace("3-018, 3-019", "3-999"), /has no line 3-999/);
+  fails(text.replace("3-018", "7-002"), /has no line 7-002/);
+  fails(text.replace("3-018", "3-999"), /has no line 3-999/);
   fails(
     text.replace(/^(\| Y[68] \| \d+ \| )Yumi/gm, "$1All"),
     /Yumi has no moment/,
@@ -236,4 +237,35 @@ test("the theme checklist catches missing moments, forgotten women and early sec
     line.id === "3-020" ? { ...line, text: "My mother won." } : line,
   );
   fails(text, /Too early at 3-020/, early);
+});
+
+test("a finished chapter has to be read again after it changes", () => {
+  const themes = checkThemes(lines);
+  const problems = (log: string, script = lines) => {
+    try {
+      checkReads(script, themes, log);
+      return "";
+    } catch (error) {
+      return (error as Error).message;
+    }
+  };
+  const code = (script = lines) =>
+    problems("", script).match(/Chapter 1 .*text (\w+)/)![1];
+  const edited = lines.map((line) =>
+    line.id === "3-018" ? { ...line, text: line.text + " Really." } : line,
+  );
+  assert.notEqual(code(), code(edited));
+  const log = (quote: string, verdict = "clear") =>
+    `| 1 | ${code()} | Fine. |\n| The ugly watch | 24 | 3-018 “${quote}” | Odd. | ${verdict} |`;
+  const good = problems(log("It runs four minutes slow"));
+  assert.doesNotMatch(good, /Chapter 1 has not|The ugly watch/);
+  assert.match(
+    problems(log("It runs four minutes slow"), edited),
+    /Chapter 1 has/,
+  );
+  assert.match(problems(log("It runs five minutes slow")), /misquotes 3-018/);
+  assert.match(
+    problems(log("It runs four minutes slow", "unclear")),
+    /The ugly watch is not clear/,
+  );
 });

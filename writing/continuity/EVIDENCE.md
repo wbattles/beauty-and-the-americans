@@ -16,7 +16,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **3-056** Akane — Nobody in Engineering had signed up in nine years. So I signed myself up. Half of them don’t know they get a vote. They can build a bridge, and they can’t read a poster.
 
-**3-018** Akane — A sash, the entire back page of the alumni magazine, and a very ugly watch. It’s got a little crown where the twelve goes, the strap pinches, and it’s four minutes slow.
+**3-018** Akane — A sash, the entire back page of the alumni magazine, and a very ugly watch. It runs four minutes slow.
 
 **3-027** Akane — Last class lets out at nine. The lights along there go off at eight. I work the desk upstairs and every night I walk somebody down to the station with my phone out.
 
@@ -82,7 +82,7 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **5-105** [walk] Dave (narration) — So I told them. Eight o’clock, nine o’clock, six letters. I didn’t do it well, and I didn’t have an umbrella, but nobody left.
 
-**5-107** [walk] Emiko — I’ve been trying to find an ending for that route since last fall.
+**5-107** [walk] Emiko — I’ve been stuck on that stop since last fall! I just yell “that’s the tour” and run!
 
 **5-112** [drainpipe] Emiko — Okay, so, start with his shoes! He left them at the bottom, side by side! Everybody leans in for the shoes!
 

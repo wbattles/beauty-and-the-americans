@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import {
   bonds,
@@ -321,6 +322,8 @@ export function checkThemes(lines: Line[], text = read("writing/THEMES.md")) {
         throw Error("Too early at " + line.id + ": " + secret);
   return {
     through,
+    beats,
+    threads,
     written: beats.filter((b) => b[4] === "written").length,
     total: beats.length,
     // What the player last saw of each thread, and what comes next.
@@ -351,6 +354,66 @@ export function checkThemes(lines: Line[], text = read("writing/THEMES.md")) {
         ];
       }),
   };
+}
+// Nothing counts as finished until somebody has read it as it now stands.
+export function checkReads(
+  lines: Line[],
+  { through, beats, threads }: ReturnType<typeof checkThemes>,
+  text = read("writing/READ_LOG.md"),
+) {
+  const rows = text
+    .split("\n")
+    .filter((row) => /^\| (?!---|Chapter|Thread)/.test(row))
+    .map((row) =>
+      row
+        .slice(1, -1)
+        .split("|")
+        .map((field) => field.trim()),
+    );
+  const problems: string[] = [];
+  for (let chapter = 1; chapter <= through; chapter++) {
+    const code = createHash("sha256")
+      .update(
+        JSON.stringify(
+          lines
+            .filter((l) => episodeOf(l.scene) + 1 === chapter)
+            .map((l) => [l.id, l.condition, l.speaker, l.text, l.options]),
+        ),
+      )
+      .digest("hex")
+      .slice(0, 8);
+    const row = rows.find((r) => r.length === 3 && r[0] === String(chapter));
+    if (row?.[1] !== code || !row[2])
+      problems.push(
+        `Chapter ${chapter} has not been read since it last changed (text ${code})`,
+      );
+  }
+  const byId = new Map(lines.map((l) => [l.id, l.text]));
+  for (const [thread, order] of threads) {
+    const seen = beats.filter(
+      (b) => order.split(", ").includes(b[0]) && b[4] === "written",
+    );
+    if (!seen.length) continue;
+    const row = rows.find((r) => r.length === 5 && r[0] === thread);
+    if (!row) {
+      problems.push("Nobody has followed the thread " + thread);
+      continue;
+    }
+    const [, reached, quoted, thinks, verdict] = row;
+    if (+reached < Math.max(...seen.map((b) => +b[1])))
+      problems.push(thread + " has moved on since it was read");
+    if (verdict !== "clear" || !thinks)
+      problems.push(thread + " is not clear to the reader");
+    const quotes = [...quoted.matchAll(/(\d+-\d+) “(.+?)”(?=;|$)/g)];
+    for (const [, id, words] of quotes)
+      if (words.split(" ").length < 4 || !byId.get(id)?.includes(words))
+        problems.push(thread + " misquotes " + id);
+    for (const b of seen)
+      if (!b[5].split(", ").some((id) => quotes.some((q) => q[1] === id)))
+        problems.push(thread + " has no quote for " + b[0]);
+  }
+  if (problems.length)
+    throw Error("Read the story first.\n  " + problems.join("\n  "));
 }
 // Words and paths per chapter. Every line has one gate, so each decision adds
 // its own words and the shortest and longest runs can be summed decision by

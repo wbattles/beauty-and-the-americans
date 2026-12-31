@@ -28,7 +28,7 @@ Say “do the overhaul” in a new Claude Code session, or type `/overhaul`. It 
 
 ## Keeping the themes
 
-[THEMES.md](THEMES.md) lists every moment the approved [outline](OUTLINE.md) needs, by chapter and woman. After rewriting a chapter, raise its “Rewritten through chapter” number and give the line IDs for that chapter’s rows. `npm run writing:check` then fails if a moment is missing or in the wrong chapter, if one of the women goes too long without a moment, or if a secret is said too early. It also follows each thread in the Threads table from its first moment to its payoff. It cannot tell whether a moment is any good. The user reads each chapter for that.
+[THEMES.md](THEMES.md) lists every moment the approved [outline](OUTLINE.md) needs, by chapter and woman. After rewriting a chapter, raise its “Rewritten through chapter” number and give the line IDs for that chapter’s rows. `npm run writing:check` then fails if a moment is missing or in the wrong chapter, if one of the women goes too long without a moment, or if a secret is said too early. It also follows each thread in the Threads table from its first moment to its payoff. [READ_LOG.md](READ_LOG.md) records that each finished chapter was read after its last change. The check fails until it has been, and until a reader has quoted every thread and found it clear. It cannot tell whether a moment is any good. The user reads each chapter for that.
 
 ## Commands from the project root
 

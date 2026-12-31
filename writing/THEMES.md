@@ -12,7 +12,7 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 
 | Beat | Chapter | Who | What the player has to see | Status | Lines |
 | --- | --- | --- | --- | --- | --- |
-| A1 | 1 | Akane | She knows far too much about how ugly the winner’s watch is | written | 3-018, 3-019 |
+| A1 | 1 | Akane | She knows one thing too many about the winner’s watch. It has to pass as a joke | written | 3-018 |
 | E1 | 1 | Emiko | She wants to be told that a new person likes her | written | 4-102 |
 | H1 | 1 | Hikari | She has to remind herself to say hello, and doesn’t | written | 4-103 |
 | R1 | 1 | Rina | She redoes something tiny because it was not perfect | written | 4-107 |

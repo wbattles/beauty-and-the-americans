@@ -1,6 +1,6 @@
 @airport -
 002 I came to Japan with three goals.
-003 One, learn enough Japanese to stop getting a packet of mustard with my coffee. It had happened four times at the place near my house, and I still don’t know what I was saying.
+003 One, learn enough Japanese to stop getting a packet of mustard with my coffee. It had happened four times at the Japanese bakery near my house, and I still don’t know what I was saying.
 004 Two, get a B in all my classes. I wasn’t trying to impress anybody.
 005 Three, spend six quiet months someplace where nobody knew me well enough to ask me for a favor.
 @airport Will neutral
