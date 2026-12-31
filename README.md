@@ -58,7 +58,7 @@ A complete run is about 20,000 words, or a little over two hours at 150 words pe
 
 ## Portraits and audio
 
-Gallery previews all eight expressions for each of six characters. The five afternoon memories still unlock separately. Story cues use neutral, talking, happy, thinking, skeptical, surprised, determined or shy. Portraits are transparent 860 × 941 WebP images. The six location plates are 1672 × 941. Seven later locations borrow one of these until their art arrives. See [writing/ART_NEEDED.md](writing/ART_NEEDED.md). The player preloads upcoming art in small batches.
+Gallery previews all eight everyday expressions and three outfits for each of six characters, plus the pageant chair, Ken and the producer. Endings the player has reached show their picture. The five afternoon memories still unlock separately. Story cues use neutral, talking, happy, thinking, skeptical, surprised, determined or shy. Portraits are transparent 860 × 941 WebP images. The six location plates are 1672 × 941. Seven later locations borrow one of these until their art arrives. See [writing/ART_NEEDED.md](writing/ART_NEEDED.md). The player preloads upcoming art in small batches.
 
 The campus theme repeats every 48 seconds. The encoded audio includes 480 ms of extra music on either side to keep encoder boundaries out of the loop. Keep these margins and the Web Audio loop points in src/ui/audio.ts in sync when replacing the track. The airport ambience blends its last second with the first.
 

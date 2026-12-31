@@ -15,7 +15,7 @@
 009 [ocean] Will|Dave! Ocean!
 010 [ocean] It came up all at once between two apartment buildings, blue from end to end. I’d asked him to wake me for it a long time ago. He hadn’t forgotten.
 @beach Will happy
-011 We were the only people there. The wind was blowing the sand sideways. Everybody had on a coat but Will, who was wearing a shirt with parrots on it.
+011 We were the only people there. The wind was blowing the sand sideways. Everybody had on a coat but Will, who was wearing a shirt with flowers on it.
 012 [strictly] I had the cooler, the tarp, the umbrella, five bags and a folding chair.
 @beach Akane happy
 013 [strictly] Akane|He carries things. He’s very good on sand, too.

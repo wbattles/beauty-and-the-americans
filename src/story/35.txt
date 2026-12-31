@@ -7,7 +7,9 @@
 006 [trick] Yumi|Thirty-nine cushions.
 @tea Akane neutral
 007 At ten after, Akane came in with nine people who’d just gotten off the late desk. Then Ken came, on his bicycle. Then a bus must have let out somewhere.
+@tea Ken happy
 008 [schedule] Ken|I’m on the ten forty! There’s a ten forty on Thursdays!
+@tea Akane neutral
 009 [schedule] Dave|It’s in the footnote’s footnote. It only runs when there’s a market in Chiba.
 @tea Yumi surprised
 010 [schedule] Yumi|You read the whole timetable?

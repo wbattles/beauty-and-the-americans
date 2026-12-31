@@ -7,7 +7,7 @@ import {
   episodes,
   leads,
   routes,
-  standins,
+  portrait,
   tasks,
   type Line,
 } from "../src/engine/game";
@@ -180,12 +180,12 @@ export function checkEvidence(
       )
     )
       throw Error("Check name at " + l.id);
-    if (l.actor !== "-" && !cast.includes(l.actor))
+    if (
+      l.actor !== "-" &&
+      ![...cast, "Chair", "Ken", "Producer"].includes(l.actor)
+    )
       throw Error("Unknown portrait at " + l.id);
-    for (const file of [
-      standins[l.bg] ?? l.bg,
-      ...(l.actor === "-" ? [] : [l.actor + "-" + l.mood]),
-    ]) {
+    for (const file of [l.bg, ...(l.actor === "-" ? [] : [portrait(l)])]) {
       if (!existsSync("public/assets/" + file + ".webp"))
         throw Error("Missing art " + file + " at " + l.id);
     }

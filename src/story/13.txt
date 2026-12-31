@@ -1,18 +1,23 @@
-@club -
+@club Chair neutral
 002 The committee was three people and a typewriter. The chair sat behind the typewriter.
 003 Chair|Somebody has filed a report.
+@club -
 004 She turned the form around so we could read it. “Contestant Five and her manager are close.” Paper-clipped to it, as evidence, was a picture of my hand.
 005 It was beautiful handwriting. I had the feeling I’d seen it already that morning, and I couldn’t think where.
 @club Akane skeptical
 006 Akane|“Close.” That’s the entire charge?
+@club Chair neutral
 007 Chair|There’s only the one line on the form.
+@club Chair skeptical
 008 Chair|The first report is a warning. After that it’s twenty votes apiece. We don’t investigate. We’re volunteers.
 @club Akane determined
 009 Akane|So anybody can take twenty votes away from me with a pencil.
+@club Chair skeptical
 010 Chair|That does get pointed out every year.
+@club Chair neutral
 011 She rolled in a clean sheet of paper and rested her fingers on the keys.
-@club Akane neutral
 012 Chair|For the file. What is the relationship?
+@club Akane neutral
 013 She was asking me.
 ?hearing
 +twodays We met yesterday.
@@ -20,6 +25,7 @@
 +strictly I carry things.
 @club Akane thinking
 014 [twodays] Dave|We met yesterday.
+@club Chair neutral
 015 [twodays] Chair|The form doesn’t ask how long.
 016 [twodays] She typed “yesterday” anyway. It looked terrible.
 @club Akane determined
@@ -29,13 +35,15 @@
 @club Akane happy
 020 [strictly] Dave|I carry things. It’s mostly boxes.
 021 [strictly] Akane|He’s very good on stairs.
-@club Akane neutral
+@club Chair skeptical
 022 Chair|And where was the manager at eight o’clock this morning?
 @club -
 023 I turned around, because somebody had coughed. The other four contestants were standing in the doorway. Behind them I could see the top of Will’s head. He’d gone for help and come back with all of it.
 @club Akane skeptical
 024 [intro] Dave|I was by myself. I was with the information board.
+@club Chair skeptical
 025 [intro] Chair|Can the information board confirm that?
+@club Akane skeptical
 026 [intro] Dave|It had a lot of handwriting on it.
 @club Yumi shy
 027 [tea] Yumi|He was with me, actually.
@@ -63,6 +71,7 @@
 @club Yumi neutral
 042 Yumi|Would the committee like some tea?
 043 The chair looked at the four of them, and at the clock, and at a stack of blank forms that suddenly didn’t seem very tall.
+@club Chair neutral
 044 Chair|One warning, Contestant Five. And a note that the rule will be discussed.
 @club Akane surprised
 045 Akane|You didn’t have to do that. Any of you.

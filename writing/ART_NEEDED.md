@@ -1,6 +1,6 @@
 # Art needed
 
-All 95 WebP files are in `public/assets/`. The seven priority 1 backgrounds are live. The other 88 files are ready for integration. See the [generation record](ART_PROMPTS.md) for prompts and project references.
+All 95 WebP files are in `public/assets/` and in the game. Only the app icon is still missing. See the [generation record](ART_PROMPTS.md) for prompts and project references.
 
 The whole script is written, so every item here is used in the story.
 
@@ -56,7 +56,7 @@ These seven backgrounds replaced the stand-ins listed below.
 | `Ken-neutral`, `Ken-happy` | A lanky commuter student with a bicycle helmet. Earnest and polite |
 | `Producer-neutral`, `Producer-skeptical` | The student radio producer. A woman, headphones around her neck, a stopwatch in each hand |
 
-These characters speak without a portrait today. Same rules and bust framing as the main cast.
+They appear when they speak. Same rules and bust framing as the main cast.
 
 ## Priority 3 · Special outfits
 
@@ -95,8 +95,8 @@ Akane’s red ribbon and purple marker. Dave’s small green notebook. Yumi’s 
 
 ## Installing a file
 
-1. **Backgrounds in priority 1** — Save the file in `public/assets/`, then delete its line from `standins` in `src/engine/game.ts`. Nothing else changes.
-2. **Everything else** — Save the file and note it below. The game does not read the priority 2 to 4 files yet. A story or code session will connect them once they exist.
+1. **A new background or story picture** — Save it in `public/assets/`, give it a label in `locations` in `src/ui/App.tsx` and name it in a scene, as in `@library Akane shy` or `@cg-hats -`.
+2. **Outfits** — `outfits` in `src/engine/game.ts` says which scenes use which clothes. The fireworks night is in yukata. The spring festival in Chapters 7 and 8 is in everyday clothes, because the text mentions Akane’s cardigan and Yumi’s apron. Outfits have four expressions, so the other four moods show the neutral one.
 3. Run `npm run build && npm test`, then look at it on a phone-sized and a desktop-sized window.
 
 | File | Made by | License or source | Installed |
@@ -108,91 +108,91 @@ Akane’s red ribbon and purple marker. Dave’s small green notebook. Yumi’s 
 | `beach.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
 | `train.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
 | `stage.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
-| `library.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Chair-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Ken-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Producer-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Chair-skeptical.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Chair-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Ken-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Producer-skeptical.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Akane-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Yumi-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Rina-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Emiko-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Hikari-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `Will-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `cg-akane.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `cg-yumi.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `cg-rina.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `cg-emiko.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `cg-hikari.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `cg-will.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `cg-hats.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
-| `cg-angrychan.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | File only |
+| `library.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Chair-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Ken-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Producer-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Chair-skeptical.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Chair-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Ken-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Producer-skeptical.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-final-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-final-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-final-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-final-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-festival-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-festival-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-festival-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-festival-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Akane-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Yumi-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Rina-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Emiko-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Hikari-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-beach-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-beach-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-beach-surprised.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Will-beach-shy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `cg-akane.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `cg-yumi.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `cg-rina.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `cg-emiko.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `cg-hikari.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `cg-will.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `cg-hats.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `cg-angrychan.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |

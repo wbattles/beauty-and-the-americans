@@ -480,9 +480,36 @@ export function conditions(flags: Record<string, string>) {
   );
   return held;
 }
-// Places without a picture yet borrow one. Delete a line here once its file is
-// in public/assets. The brief is writing/ART_NEEDED.md.
-export const standins: Record<string, string> = {};
+// What everybody wears, by scene. The spring festival in Chapters 7 and 8 is in
+// everyday clothes, because the text mentions a cardigan and an apron.
+const outfits: [number, number, string][] = [
+  [38, 39, "beach"],
+  [40, 42, "festival"],
+  [65, 70, "final"],
+];
+export const cast = ["Akane", "Will", "Emiko", "Hikari", "Yumi", "Rina"];
+// Special outfits have four expressions. The others use the neutral one.
+export const dressed = ["neutral", "happy", "surprised", "shy"];
+export function portrait(line: { scene: number; actor: string; mood: string }) {
+  const outfit = outfits.find(
+    ([first, last]) => line.scene >= first && line.scene <= last,
+  )?.[2];
+  if (!outfit || !cast.includes(line.actor))
+    return line.actor + "-" + line.mood;
+  const mood = dressed.includes(line.mood) ? line.mood : "neutral";
+  return [line.actor, outfit, mood].join("-");
+}
+// The picture behind each ending screen and in the gallery.
+export const pictures: Record<string, string> = {
+  akanewin: "cg-akane",
+  yumiwin: "cg-yumi",
+  rinawin: "cg-rina",
+  emikowin: "cg-emiko",
+  hikariwin: "cg-hikari",
+  fellshort: "cg-will",
+  collapse: "cg-angrychan",
+  boarding: "airport",
+};
 // A gate names one answer, or two joined with & when a line needs both.
 const met = (held: Set<string>, condition?: string) =>
   !condition || condition.split("&").every((id) => held.has(id));

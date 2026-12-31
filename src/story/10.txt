@@ -30,6 +30,7 @@
 023 [count] Akane|One of them is mine. It’s the neat one.
 @board -
 024 The producer pointed at the microphone on the stand out front. Audience.
+@board Ken neutral
 025 [tea] Ken stepped up to it with his bicycle helmet on. He’d folded his question so many times it opened like a road map.
 026 [tea] Ken|You found my wallet once. That’s not the question. The question is, why does the library desk stay open later than the lights?
 @board Akane happy
@@ -76,7 +77,6 @@
 +exact Read it exactly as written.
 +pass Hand it to Akane.
 +soften Find a kinder way to ask.
-@board Akane neutral
 042 [exact] Dave|“If this is about lights, why do you need a beauty pageant?”
 043 [exact] Akane|I was wondering when somebody would ask.
 @board Akane thinking

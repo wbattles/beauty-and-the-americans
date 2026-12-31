@@ -1,9 +1,12 @@
 @club -
 002 On Monday the committee called all five candidates back to room 204 to talk about the festival. The chair had the typewriter with her. She’d carried it up the stairs herself.
+@club Chair neutral
 003 Chair|The Spring Festival opens Friday. Each contestant gets one stall, one table and no fire.
 @club Rina skeptical
 004 Rina|Define fire.
+@club Chair skeptical
 005 Chair|I did. It’s on page four. I wrote it after last year.
+@club Chair neutral
 006 Chair|There’s also the matter of the station path. Contestant Five has asked to use her stall to collect signatures for the Bureau of Waterways.
 @club Akane determined
 007 Akane|I’ve got the new address and I’d like four hundred names to go with it.
@@ -13,13 +16,15 @@
 010 [count] The chair read down the column. When she got to “My sister comes to get me” she stopped typing.
 011 [pitch] Akane|I made a list of what we need, too. I showed it to my manager first, since he’s the one who asked.
 012 [pitch] It was a page long. The first thing on it was “a second stapler.” The last was “not to do this by myself.” She’d put them in the same size letters.
-@club Akane determined
+@club Chair neutral
 013 Chair|Approved.
 014 [exact] The chair stopped beside me on her way to the door.
 015 [exact] Chair|You read a question out on the air last week. Exactly as it was written.
 016 [exact] Dave|It was a good question.
+@club Chair shy
 017 [exact] Chair|Most people tidy them up.
 018 [exact] She looked pleased about it. Then she looked annoyed at having looked pleased.
+@club Chair neutral
 019 As she packed up I noticed her hands. There was ink all over her first two fingers. It seemed like a lot of ink for somebody who typed.
 @club Akane happy
 020 Akane|Four hundred names. I’m going to need more pens.

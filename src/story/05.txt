@@ -64,10 +64,13 @@
 034 [tea] She drew a line straight down the middle of her carefully inked schedule and wrote “come when you can” across both halves.
 @tea Yumi surprised
 035 [tea] When the talk turned to the pageant I leaned in a little too far. Three cups slid together with a noise like a very small car accident.
+@tea Ken neutral
 036 [tea] Ken|Are you taking a poll back there?
+@tea Yumi surprised
 037 [tea] Dave|Apparently I’m conducting it with percussion. I’m helping Akane Ito. Do you know her?
-@tea -
+@tea Ken happy
 038 [tea] Ken|Library desk? She found my wallet. I didn’t realize she was running.
+@tea Ken neutral
 039 [tea] I showed him the flyer. He turned it over and checked the back, which was already more attention than I’d given it.
 040 [tea] Ken|Where do I vote if I get here after five?
 @tea Yumi thinking
@@ -81,7 +84,9 @@
 045 [tea] Akane|Put one beside everybody’s. I don’t want to spend tomorrow explaining why I own the evening vote.
 @tea Yumi happy
 047 [tea] Back in the tea room Ken was writing his name on a question slip for tomorrow’s campus broadcast. He folded it carefully in half.
+@tea Ken neutral
 048 [tea] Ken|You think she’d answer something about the library?
+@tea Yumi happy
 049 [tea] Dave|I think you’d have a hard time stopping her.
 @tea Yumi neutral
 050 [tea] Yumi poured me the last cup. We got nine whole minutes to sit by the fan before I had to leave. I could see why she wanted twenty.

@@ -62,5 +62,7 @@
 038 [won] I’d rehearsed a lot of things in my life. The train counter. The panic attack. I hadn’t rehearsed this. I opened my mouth, and what came out was the truth, in two languages, with a mistake in it.
 039 [won] Then I noticed how quiet it was. There’d been twelve hundred people out there, making a noise like the ocean. It had stopped.
 040 [won] I looked down. I was standing on the orange cord. I wasn’t unplugging it. I was standing on the switch.
+@stage Producer skeptical
 041 [won] Producer|You’ve been live for a minute and ten.
+@stage -
 042 [won] On the far side of the curtain somebody let out a whoop. I’d have known it anywhere.

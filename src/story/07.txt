@@ -31,7 +31,6 @@
 +morning What would you do with a free morning?
 +bread Then let’s just eat.
 +cord I was about to ask you for something.
-@court Rina thinking
 021 [morning] Dave|What would you do with a whole free morning?
 022 [morning] Rina|Sleep through half of it. Then find a line outside someplace and stand in it like everybody else.
 @court Rina shy
@@ -82,7 +81,9 @@
 050 [schedule] Dave|I’m still reading the first one. There’s a footnote on the Chiba page that has its own footnote.
 @tea Yumi neutral
 051 [tea] Ken sat cross-legged in front of the fan, reading his question into the blades. It came out the other side sounding like a very polite robot.
+@tea Ken neutral
 052 [tea] Ken|Is it natural?
+@tea Yumi neutral
 053 [tea] Dave|I’d answer it. I’d be scared not to.
 @tea Yumi thinking
 054 [tea] Yumi screwed the lid down on a thermos and held it out to me. When I took it she didn’t quite let go.

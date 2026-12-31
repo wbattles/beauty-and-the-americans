@@ -2,6 +2,7 @@
 002 Afterward Akane was taking the last of the cartoons off the clubroom door with a butter knife. She’d saved one. She’d drawn a speech bubble on it. “I quit.”
 @evening Akane happy
 003 Akane|That one can stay.
+@evening Producer neutral
 004 [tape] The producer came by with her cassette. Somebody had put out a new clip that ran the train backward.
 005 [tape] Producer|I’ve got the whole broadcast here. I’ll play it at the final. All of it. Eleven minutes. I’m not cutting it.
 @evening Akane thinking

@@ -20,7 +20,9 @@
 +printed Put it up on paper.
 @court Akane surprised
 012 [tape] Dave|Let’s find the recording.
+@court Producer neutral
 013 [tape] The producer had the entire broadcast on a cassette tape. I said I didn’t know they still made those. She said they didn’t.
+@court Producer skeptical
 014 [tape] Producer|You can play it. You can’t cut it.
 @court Akane happy
 015 [tape] Akane|That’s all I want.

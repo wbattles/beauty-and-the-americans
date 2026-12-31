@@ -35,7 +35,8 @@ import {
   routes,
   score,
   standings,
-  standins,
+  pictures,
+  portrait,
   start,
   tasks,
   type Run,
@@ -66,6 +67,15 @@ const locations: Record<string, string> = {
   beach: "Beach",
   train: "Last local",
   stage: "Main hall",
+  library: "Library",
+  "cg-hats": "Festival",
+  "cg-angrychan": "Campus board",
+  "cg-akane": "The ninth lamp",
+  "cg-yumi": "Front steps",
+  "cg-rina": "Somewhere in line",
+  "cg-emiko": "Station steps",
+  "cg-hikari": "Out of the rain",
+  "cg-will": "Front steps",
 };
 const slots = ["Autosave", "Slot 1", "Slot 2", "Slot 3"];
 const key = "beauty.v1.";
@@ -98,10 +108,7 @@ function slot(k: string) {
 const requested = new Set<string>();
 function preload(index: number) {
   for (const line of lines.slice(index, index + 8)) {
-    for (const asset of [
-      standins[line.bg] ?? line.bg,
-      line.actor === "-" ? "" : line.actor + "-" + line.mood,
-    ]) {
+    for (const asset of [line.bg, line.actor === "-" ? "" : portrait(line)]) {
       if (!asset || requested.has(asset)) continue;
       requested.add(asset);
       const image = new Image();
@@ -282,7 +289,19 @@ export function App() {
   return (
     <main className={prefs.reduced ? "reduced" : ""}>
       {!playing ? (
-        <section className="title">
+        <section
+          className={
+            "title" +
+            (run && line.ending ? " finale " + pictures[line.ending] : "")
+          }
+          style={
+            run && line.ending
+              ? {
+                  backgroundImage: `url(/assets/${pictures[line.ending]}.webp)`,
+                }
+              : undefined
+          }
+        >
           <button
             className="mute"
             aria-label={prefs.mute ? "Enable sound" : "Mute sound"}
@@ -359,10 +378,13 @@ export function App() {
         </section>
       ) : (
         <section
-          className={"stage" + (line.board ? " ranking" : "")}
+          className={
+            "stage" +
+            (line.board ? " ranking" : "") +
+            (line.bg.startsWith("cg-") ? " " + line.bg : "")
+          }
           style={{
-            backgroundImage:
-              "url(/assets/" + (standins[line.bg] ?? line.bg) + ".webp)",
+            backgroundImage: "url(/assets/" + line.bg + ".webp)",
           }}
           onClick={() => go()}
         >
@@ -381,7 +403,7 @@ export function App() {
               key={line.actor}
               className="actor"
               alt={line.actor + " • " + line.mood}
-              src={"/assets/" + line.actor + "-" + line.mood + ".webp"}
+              src={"/assets/" + portrait(line) + ".webp"}
             />
           )}
           {line.board && <Board run={run} />}
@@ -492,7 +514,18 @@ export function App() {
             <h3>Endings</h3>
             {Object.entries(endings).map(([id, title]) => (
               <div className="memory" key={id}>
-                {read<string[]>("endings", []).includes(id) ? title : "Locked"}
+                {read<string[]>("endings", []).includes(id) ? (
+                  <>
+                    <img
+                      className="wide"
+                      alt={title}
+                      src={"/assets/" + pictures[id] + ".webp"}
+                    />
+                    {title}
+                  </>
+                ) : (
+                  "Locked"
+                )}
               </div>
             ))}
             <h3>Afternoon memories</h3>

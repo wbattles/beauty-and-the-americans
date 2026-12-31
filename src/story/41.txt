@@ -8,8 +8,8 @@
 @festival Emiko surprised
 006 Emiko|Two years I’ve known you!
 007 Everybody got a hat. They were terrible hats. We stood there under the lanterns, all seven of us, looking like the lost-and-found at a zoo.
-@festival Will happy
-008 A woman with a big camera asked if she could take one of all of us together. She said to bunch up.
+@cg-hats -
+008 A woman with a big camera asked if she could take one of all of us together. She said to bunch up. She’d put the fireworks in later.
 009 There was some shuffling about who’d stand next to whom. I’ve still got the picture. I’m in the middle of it, in a hat shaped like a radish, and I’m not looking at the camera.
 ?hat
 +atakane I was looking at Akane.

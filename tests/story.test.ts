@@ -1,13 +1,17 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 import {
   advance,
+  cast,
+  dressed,
+  endings,
   proceed,
   rank,
   restart,
   score,
-  standins,
+  pictures,
+  portrait,
   start,
   tasks,
   type Task,
@@ -137,13 +141,9 @@ for (const arrival of ["quiet", "adventure", "together"])
 test("Act I lines reachable and art present", () => {
   assert.equal(visited.size, lines.filter((l) => l.scene < 16).length);
   for (const l of lines) {
-    assert.ok(
-      existsSync("public/assets/" + (standins[l.bg] ?? l.bg) + ".webp"),
-    );
+    assert.ok(existsSync("public/assets/" + l.bg + ".webp"));
     if (l.actor !== "-")
-      assert.ok(
-        existsSync("public/assets/" + l.actor + "-" + l.mood + ".webp"),
-      );
+      assert.ok(existsSync("public/assets/" + portrait(l) + ".webp"));
   }
 });
 
@@ -208,4 +208,26 @@ test("a run finished before Chapter 2 existed continues with its answers", () =>
   assert.equal(again.support, 1);
   assert.deepEqual(again.affection, old.affection);
   assert.equal(restart(lines, old).id, lines[0].id);
+});
+
+test("every delivered picture is used", () => {
+  const used = new Set([
+    "title",
+    ...Object.values(pictures),
+    ...lines.map((l) => l.bg),
+    ...lines.filter((l) => l.actor !== "-").map(portrait),
+    // The gallery shows every outfit, including expressions no scene needs.
+    ...cast.flatMap((name) =>
+      ["festival", "beach", "final"].flatMap((outfit) =>
+        dressed.map((mood) => [name, outfit, mood].join("-")),
+      ),
+    ),
+  ]);
+  for (const id of Object.keys(endings))
+    assert.ok(existsSync("public/assets/" + pictures[id] + ".webp"), id);
+  const unused = readdirSync("public/assets")
+    .filter((f) => f.endsWith(".webp"))
+    .map((f) => f.slice(0, -5))
+    .filter((f) => !used.has(f));
+  assert.deepEqual(unused, []);
 });

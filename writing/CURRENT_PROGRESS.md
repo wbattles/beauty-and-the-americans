@@ -24,7 +24,7 @@
 
 **Integration boundary** — Scenes are grouped by episodes in src/engine/game.ts. A finished chapter rests on its last line, so do not add lines after the last line of a chapter once anybody has saves there. A gate can join two answers with &. Gates that follow from several answers, such as yumiwin or notakane, are listed in derived in the same file. A line reading !end followed by an ending name closes the game.
 
-**Distribution** — The user wants the game to be downloadable. The Electron app is in desktop/ and described in [README](../README.md). The app still needs an icon.
+**Distribution** — The user wants the game to be downloadable. The Electron app is in desktop/ and described in [README](../README.md). The app still needs an icon. All delivered art is in the game. Will’s beach shirt has flowers on it (38-011) and the photographer adds the fireworks later (41-008), both to match the pictures.
 
 **Outstanding before public distribution** — Timed blind read, physical-device checks and an asset permissions review.
 

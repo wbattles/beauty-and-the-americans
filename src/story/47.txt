@@ -1,29 +1,29 @@
-@evening Akane neutral
+@library Akane neutral
 002 [helpakane] Akane wanted to rehearse. She put a chair in the middle of the empty library and told me to sit on it.
-@evening Akane determined
+@library Akane determined
 003 [helpakane] Akane|You’re not allowed to help. No notes. If I’m terrible, you just sit there and I’m terrible.
 004 [helpakane] She walked in from Periodicals. She’d practiced it in a hallway, and you could tell how wide the hallway was. She got to the lamp, turned around, and forgot everything she’d ever known.
-@evening Akane surprised
+@library Akane surprised
 005 [helpakane] Akane|Don’t.
 006 [helpakane] I didn’t. It was one of the longest minutes of my life. She looked at the floor, then at the lamp. Then she laughed and just told me about the first book she’d ever checked out.
-@evening Akane shy
+@library Akane shy
 007 [helpakane] Akane|It was about bridges. I kept it for nine weeks. I’ve owed the library four hundred yen since I was eighteen.
 ?rehearsal
 +wantedto I wanted to help so much I sat on my hands.
 +bridges Tell me about the bridges.
 +onenote Can I give you just one note?
 008 [wantedto] Dave|I wanted to help so much I sat on my hands.
-@evening Akane surprised
+@library Akane surprised
 009 [wantedto] Akane|That’s what I do. When they’re cold.
 010 [wantedto] She pulled a chair over next to mine, and for a while we both sat on our hands and looked at the lamp.
-@evening Akane shy
+@library Akane shy
 011 [bridges] Dave|Tell me about the bridges.
-@evening Akane happy
+@library Akane happy
 012 [bridges] Akane|Do you want the short answer?
 013 [bridges] I didn’t. It was dark out when she got to suspension.
-@evening Akane shy
+@library Akane shy
 014 [onenote] Dave|Can I give you just one note?
-@evening Akane neutral
+@library Akane neutral
 015 [onenote] Akane|No. That was the one thing.
 016 [onenote] She did it again, perfectly, for nobody in particular.
 @night Akane shy

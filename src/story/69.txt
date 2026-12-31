@@ -1,12 +1,15 @@
 @stage -
 002 They counted it on paper, out loud, one at a time. It took fifty minutes. The chair wouldn’t let anybody help.
+@stage Chair neutral
 003 Chair|Third place is by four votes. I counted it three times.
 004 [akanewin] Chair|Second place, Rina Suzuki.
 005 [yumiwin] Chair|Second place, Rina Suzuki.
 006 [emikowin] Chair|Second place, Rina Suzuki.
 007 [hikariwin] Chair|Second place, Rina Suzuki.
 008 [rinawin] Chair|Second place, Hikari Yoshida.
+@stage Chair shy
 009 [won] Chair|First place won by twenty-one votes. I’ve taken off twenty. That leaves one.
+@stage Chair neutral
 010 [akanewin] Chair|Akane Ito. Engineering.
 @stage Akane surprised
 011 [akanewin] In the ninth row four hundred engineers stood up at precisely the same time.
@@ -15,7 +18,7 @@
 @stage Akane happy
 014 [akanewin] Akane|Would somebody please get off the power cord?
 015 [akanewin] They were still laughing when she came and got me by the sleeve. She said there was only one vote in it. She said she’d have paid the other nineteen.
-@stage -
+@stage Chair neutral
 016 [yumiwin] Chair|Yumi Takahashi. Nursing.
 @stage Yumi surprised
 017 [yumiwin] Yumi looked around to see who was going to help this person. Then she saw it was her. All along the back, people were standing up with bicycle helmets on.
@@ -23,34 +26,36 @@
 018 [yumiwin] Yumi|I’ve got a placement at seven tomorrow. I’ll have to wear it on the bus.
 019 [yumiwin] They put the crown on her braid, and she let them. She let them get her a chair, too, and a glass of water. She sat there and was waited on, with her hands folded, laughing, for almost a minute.
 020 [yumiwin] Then she found me and patted the other half of the chair.
-@stage -
+@stage Chair neutral
 021 [rinawin] Chair|Rina Suzuki. Commerce.
 @stage Rina surprised
 022 [rinawin] She’d been in first place when I met her. I’d have thought she’d know what to do. She put both hands over her mouth, and out came the laugh. The real one, with the snort. It went through the loudspeakers.
 @stage Rina happy
 023 [rinawin] Rina|I didn’t know! I really didn’t know! I had no idea how it was going to come out!
 024 [rinawin] Somebody brought her flowers and asked if she had a minute. She said no. She said she was going to go and stand by somebody.
-@stage -
+@stage Chair neutral
 025 [emikowin] Chair|Emiko Tanaka. International Studies.
 @stage Emiko surprised
 026 [emikowin] For once in her life Emiko didn’t have anything ready. She stood under the light, opened her mouth and closed it, and it went on so long that people started to lean in.
 @stage Emiko shy
 027 [emikowin] Emiko|I live here.
 028 [emikowin] That was the speech. Then she burst into tears, put the umbrella up indoors, and held it out to one side, with room under it.
-@stage -
+@stage Chair neutral
 029 [hikariwin] Chair|Hikari Yoshida. Letters.
 @stage Hikari surprised
 030 [hikariwin] Hikari|That can’t be right. Would you check it?
+@stage Chair neutral
 031 [hikariwin] Chair|I’ve checked it three times.
+@stage Hikari surprised
 032 [hikariwin] Hikari|Then I’d like to say something. I haven’t written it down. It will have mistakes in it.
 033 [hikariwin] It had four. She left them all in. When she got to the end she looked over at the wings, took off her glasses, and said it was all right, she knew where I was.
-@stage -
+@stage Chair neutral
 034 [fellshort] Chair|Second place, by thirty-one votes.
 035 [fellshort] It was her name. She’d come up all that way, and it was second. She smiled, and it was a good smile. She’d practiced it on the grass. She clapped before anybody.
 036 [rinacrowned] Chair|First place, Rina Suzuki. Commerce.
 @stage Rina surprised
 037 [rinacrowned] Rina cried off all her mascara and thanked the rugby club by name.
-@stage -
+@stage Chair neutral
 038 [hikaricrowned] Chair|First place, Hikari Yoshida. Letters.
 @stage Hikari surprised
 039 [hikaricrowned] Hikari asked them to check it. Then she sat down on the stage in a ball gown and had to be helped up.

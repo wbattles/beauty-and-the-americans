@@ -1,8 +1,14 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { cast, dressed } from "../engine/game";
 
-const cast = ["Akane", "Will", "Emiko", "Hikari", "Yumi", "Rina"];
-const poses = [
+// Supporting cast, with only the expressions they have.
+const others: Record<string, string[]> = {
+  Chair: ["neutral", "skeptical", "shy"],
+  Ken: ["neutral", "happy"],
+  Producer: ["neutral", "skeptical"],
+};
+const everyday = [
   "neutral",
   "talking",
   "happy",
@@ -12,20 +18,27 @@ const poses = [
   "determined",
   "shy",
 ];
+const outfits = ["festival", "beach", "final"].flatMap((outfit) =>
+  dressed.map((mood) => outfit + "-" + mood),
+);
 
 export function Portraits() {
   const [actor, select] = useState(cast[0]);
   const [pose, setPose] = useState(0);
+  const poses = others[actor] ?? [...everyday, ...outfits];
   const move = (delta: number) =>
     setPose((pose + delta + poses.length) % poses.length);
   return (
     <div className="portraits">
       <div className="cast">
-        {cast.map((name) => (
+        {[...cast, ...Object.keys(others)].map((name) => (
           <button
             key={name}
             aria-pressed={actor === name}
-            onClick={() => select(name)}
+            onClick={() => {
+              select(name);
+              setPose(0);
+            }}
           >
             {name}
           </button>
@@ -44,7 +57,7 @@ export function Portraits() {
         </button>
       </div>
       <div className="caption" aria-live="polite">
-        {poses[pose]} · {pose + 1} / {poses.length}
+        {poses[pose].replace("-", " · ")} · {pose + 1} / {poses.length}
       </div>
     </div>
   );

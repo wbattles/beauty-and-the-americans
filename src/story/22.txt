@@ -61,8 +61,9 @@
 036 [paper] Yumi|I read what you wrote about Akane’s thumbtack. I cut it out. She caught me pinning it up over the sink.
 @festival Akane shy
 037 [paper] Akane|She used one of my tacks. I couldn’t really object.
-@festival -
+@festival Ken happy
 038 [tea] Ken|Is this a bad time?
+@festival Ken neutral
 039 [tea] Ken had his helmet on. He was holding a cup in each hand and there was nowhere left to sit.
 @festival Yumi talking
 040 [tea] Yumi|Dave, there’s a place by the door. I’ve been keeping it for you, but I think Ken needs it.

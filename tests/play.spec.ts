@@ -187,7 +187,7 @@ test("browse all cast portraits", async ({ page }) => {
   for (const name of ["Akane", "Emiko", "Hikari", "Will", "Rina", "Yumi"]) {
     await page.getByRole("button", { name, exact: true }).click();
     const poses = new Set();
-    for (let i = 0; i < 8; i++) {
+    for (let i = 0; i < 20; i++) {
       const image = page.locator(".preview img");
       const dimensions = await image.evaluate(async (el: HTMLImageElement) => {
         await el.decode();
@@ -197,7 +197,7 @@ test("browse all cast portraits", async ({ page }) => {
       poses.add(await image.getAttribute("src"));
       await page.getByLabel("Next portrait").click();
     }
-    expect(poses.size).toBe(8);
+    expect(poses.size).toBe(20);
   }
 });
 

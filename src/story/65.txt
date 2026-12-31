@@ -1,6 +1,8 @@
 @stage -
 002 The main hall held twelve hundred people. All of them had come. You could hear them through the curtain, like the ocean when you’re nearly at it.
+@stage Producer skeptical
 003 Producer|Two rules. When the red light’s on, so are you. And whoever’s standing near that orange cord, don’t.
+@stage -
 004 I looked down. I was fine. I moved anyway.
 @stage Rina happy
 005 They’d all dressed. I’d seen them every day for two months, and I walked right by three of them.

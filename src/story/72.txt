@@ -10,9 +10,9 @@
 007 [akanewin] Akane|You know there’s a rule about being this close to a contestant.
 008 [akanewin] Dave|You’re not a contestant.
 009 [akanewin] Akane|No. I’m not, am I?
+@cg-akane -
 010 [akanewin] She kissed me, under the ninth lamp, with everybody on the eight fifty-two looking out the window. She had the crown in her bag. It dug into my ribs. I wouldn’t have moved for anything.
 011 [akanewin] Then she leaned back and looked at my face for a while, the way she’d looked at that picture.
-@night Akane happy
 012 [akanewin] Akane|Don’t move. That’s the one I want.
 013 [akanewin] I got out the notebook. There was one line left on the page called Things I Can Do By Myself. I wrote “walk home,” and then I crossed it out. It takes two, if you want to do it right.
 014 [akanewin] !end akanewin
@@ -23,11 +23,10 @@
 017 [yumiwin] Dave|How was that?
 @evening Yumi shy
 018 [yumiwin] Yumi|I stood in the hall and cried. Then I went home.
+@cg-yumi -
 019 [yumiwin] She’d said home. She meant our front steps. She had her feet in my lap and a piece of fish on her chopsticks, and she’d forgotten about it.
-@evening Yumi thinking
 020 [yumiwin] Yumi|What have you got today?
 021 [yumiwin] I showed her. It was a week, in four colors. It was mostly white. She’d put her name in a lot of it.
-@evening Yumi happy
 022 [yumiwin] Yumi|Come here. Closer. I’m too tired to be polite.
 023 [yumiwin] She kissed me, and she tasted like tea and salt. Upstairs somebody’s alarm clock went off. It was the start of the day, for other people.
 024 [yumiwin] I’d had a list, once, of Things I Can Do By Myself. She asked to see it. She read it through, and next to “work the shower” she wrote, “Rims need practice.”
@@ -41,11 +40,10 @@
 030 [rinawin] The desk with her name on it was still there. She’d been to see her father. She’d told him she’d like to try something smaller first, and that it might not work.
 @court Rina thinking
 031 [rinawin] Rina|He asked what I needed. I said nothing. We just sat there. I think it was the best meeting he’s ever had.
+@cg-rina -
 032 [rinawin] She had a gray rabbit in her handbag. It was asleep on a contract. Nobody in the line had recognized her, except for one little girl, who wanted to know if the rabbit was anybody famous.
-@court Rina shy
 033 [rinawin] Rina|You haven’t asked me for a single thing in three weeks.
 034 [rinawin] Dave|I’d like one.
-@court Rina skeptical
 035 [rinawin] Rina|What’s it going to cost me?
 036 [rinawin] Dave|About a second.
 037 [rinawin] It was more than a second. The grandmother behind us told us to move up.
@@ -60,6 +58,7 @@
 044 [emikowin] Emiko|And that’s the end. I used to turn around up there. I didn’t have anything for this part.
 045 [emikowin] The eleven of them went off to find their trains. She let the smile down, a little at a time, and there was the other one under it. I’d gotten to like that one best.
 046 [emikowin] Emiko|My feet hurt.
+@cg-emiko -
 047 [emikowin] Dave|I know. I brought the other shoes.
 048 [emikowin] I’d put them on the bottom step. Side by side. She looked at them, and then she got hold of my jacket by both elbows and kissed me, in front of the whole ten-fifteen to Chiba.
 049 [emikowin] That night I looked for my list. She’d found it first. At the top she’d crossed out “By Myself” and written the opening hours.
@@ -76,7 +75,7 @@
 057 [hikariwin] I’d written on it. It had taken me nine drafts. She put on her glasses, and got out the red pencil, and read it all the way down.
 058 [hikariwin] Hikari|There’s nothing to correct.
 059 [hikariwin] Dave|I left out a comma.
-@tea Hikari surprised
+@cg-hikari -
 060 [hikariwin] Hikari|Where?
 061 [hikariwin] She leaned in to look. That was all I’d had in mind. It was a good plan, and she kissed me before I could finish it.
 062 [hikariwin] On the way home she asked if she could see my notebook. She read the whole list, Things I Can Do By Myself. She didn’t cross out a word. She just put a small question mark after each one, very lightly, in pencil.
@@ -88,21 +87,16 @@
 067 [rinafell] She’d said, “I’d have liked not to know how it came out.” Then she shook my hand, with both of hers, for a long time.
 068 [emikofell] She’d said, “I think I gave you the tour. I meant to let you in the building.” Then she hugged me so hard my hat came off.
 069 [hikarifell] She’d said, “It’s a good draft.” I knew what that meant by then. It meant it was a draft.
-@night Will neutral
+@cg-will -
 070 [fellshort] Will was on the front steps with a bag of croquettes. He moved over.
-@night Will shy
 071 [fellshort] Will|You want to talk about it?
 072 [fellshort] Dave|No.
-@night Will neutral
 073 [fellshort] Will|Okay.
 074 [fellshort] He gave me the last one. He didn’t say how close it was. We watched the lamps for a while. It was ten thirty at night, and you could see all the way to the station.
 075 [fellshort] Dave|I should have said it when I had the minute.
-@night Will thinking
 076 [fellshort] Will|Yeah. You’ll get another minute. They’re all over the place.
-@night Will shy
 077 [fellshort] Will|You carried that whole thing up a hill, you know. Boxes and everything. Six months ago you wouldn’t have gotten out of the car.
 078 [fellshort] Dave|We’ve only been here three.
-@night Will happy
 079 [fellshort] Will|In the grand scheme of things.
 080 [fellshort] Then he told me about an idea he’d had. It involved a van and a man with a box. He asked me if I wanted to hear it. He waited until I’d answered.
 081 [fellshort] I opened the notebook to Things I Can Do By Myself. Down at the bottom, in very small letters, was “find a new best friend,” with a question mark. I crossed it out, and I used a pen.

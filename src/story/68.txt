@@ -1,7 +1,9 @@
 @stage -
 002 There was one question for the final, and they all got the same one. “What would you put on the back page?” It had been written out in very nice handwriting.
+@stage Chair neutral
 003 [won] The chair walked out to the microphone first. She had a pencil. She looked at the pencil.
 004 [won] Chair|One report. Filed by the contestant, in person, over the loudspeaker. Twenty votes. I’m obliged to write it down.
+@stage Chair shy
 005 [won] She wrote it down. Then she put her hand on the microphone and said, not very quietly, “Congratulations.”
 @stage Akane neutral
 006 [rehearse] Halfway through, Akane stopped. Her hand was flat on the podium. It tapped twice.
