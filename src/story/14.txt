@@ -1,0 +1,71 @@
+@court -
+002 Will bought us all rice balls and then went and sat on the far side of the fountain, where he could see us. He said that if anybody asked, he was our chaperone. He waved about every two minutes.
+@court Akane thinking
+003 Akane|They like her. The girl in the video.
+004 Akane|She’s so calm. She doesn’t want anything. I’d probably vote for her myself.
+005 Dave|I wouldn’t know what to put on her flyer.
+@court Akane skeptical
+006 Akane|I’ve had six letters answered by people who were very nice to me and hadn’t read them. Now it’s four hundred people.
+@court Akane talking
+007 [honest] Akane|You’re the blunt one. Go ahead. What would you say to them?
+008 [honest] Dave|The same thing you said. You had it right the first time.
+@court Akane neutral
+009 She rolled her rice ball wrapper into a tube, looked down the tube at the clock tower, and unrolled it again.
+@court Akane determined
+010 Akane|I’m not going to explain it. I’m going to say it again. All of it, today, before the board closes.
+011 She looked at me. Management was being consulted.
+?answer
++tape Let’s find the recording.
++aloud Say it out loud, right where you said it.
++printed Put it up on paper.
+@court Akane surprised
+012 [tape] Dave|Let’s find the recording.
+013 [tape] The producer had the entire broadcast on a cassette tape. I said I didn’t know they still made those. She said they didn’t.
+014 [tape] Producer|You can play it. You can’t cut it.
+@court Akane happy
+015 [tape] Akane|That’s all I want.
+@court Akane skeptical
+016 [aloud] Dave|Say it out loud, right where you said it.
+017 [aloud] Akane|With no microphone?
+018 [aloud] Dave|You close a library for a living.
+@court Akane happy
+019 [aloud] Akane|You’ve never heard me close a library.
+@court Akane skeptical
+020 [printed] Dave|Put it up on paper. Nobody can trim the front off a piece of paper.
+021 [printed] Akane|They can if they’ve got scissors.
+022 [printed] Dave|Then at least we’ll see them coming.
+@board -
+023 At ten to five the photographer came across the grass holding her new picture flat between two pieces of cardboard, like a pizza.
+@board Akane shy
+024 Same eyebrows. Same mouth. From six feet away you could tell that somebody was in trouble, and that she already liked them anyway.
+025 I felt my ears get warm. I decided that it was the sun.
+@board Akane neutral
+026 She pushed the thumbtack through the corner with the flat of her thumb. The fire extinguisher went into her bag, between two library books.
+027 Dave|You’re keeping that?
+@board Akane talking
+028 Akane|It’s a very good picture of a cord.
+@board -
+029 About thirty people had turned up. A lot of them had their phones out already. I recognized the tennis racket.
+030 [tape] We plugged in the loudspeaker and played the tape. It got as far as “I’m supposed to say I don’t care about winning.” Then Akane reached over and switched it off, and climbed up on the melon box.
+031 [aloud] There wasn’t a microphone. There was the melon box. Akane tested it with one foot, and then she climbed up on it.
+032 [printed] She’d copied it out by hand and pinned it up under the picture. She took a step back, saw how small it looked, and climbed up on the melon box.
+@board Akane determined
+033 Akane|This morning I said I’m supposed to say I don’t care about winning.
+034 And way down at the bottom of the hill, I heard it.
+035 My hand started to come up. I put it in my pocket. I put the other one in a pocket too, just to be safe.
+@board Akane thinking
+036 Akane looked down the hill. Then she looked at me, standing there with no hands. Then she took a very deep breath.
+@board Akane determined
+037 Akane|I do care!
+038 She said it straight over the top of the train, in the voice that closes the library. A bird left the roof of the board.
+039 Akane|I care about winning! I like the dresses! I want the lights on! I’d like all of it, please!
+@board Akane surprised
+040 The train was gone by the time she got to “please.” Everybody heard that one just fine.
+@board Akane shy
+041 Somebody started to laugh, and then a lot of people did, and it wasn’t the kind I’d heard the day before. I counted nine phones in the air. I wished them luck with the scissors.
+@board Akane neutral
+042 Student|So you do care.
+043 Akane|A lot.
+044 The girl with the tennis racket thought it over.
+045 Student|Okay.
+046 She didn’t say what kind of okay it was. She went off across the grass, hitting an imaginary ball every few steps.

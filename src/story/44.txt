@@ -1,0 +1,33 @@
+@club -
+002 At a quarter past three a man from the print shop came up to room 204 with a box, a bill and a pen.
+003 Printer|Four hundred shirts for the final. Student council’s paying. If the manager signs by half past, they’re on every chair in the hall. If not, I’ve got a bowling league that wants the ink.
+@club Will thinking
+004 Will|That’s four hundred people wearing her, Dave. That’s kind of the whole thing, isn’t it? That’s how you win.
+@club Will shy
+005 Will|She did say nobody sign anything, though. She said it right at us.
+@club -
+006 The exam let out at four. The clock over the sink said three nineteen. She’d be angry if she lost the shirts, and she’d be angry if she didn’t.
+?mascot
++waitforher No signature. She said not until she’s thought about it.
++runtoher Go and stand outside her exam.
++overrule Sign it. She told us not to, but we’re out of time.
+007 [orders] The printer said the student council had already approved it, so really I’d just be following orders. I’d used that one before. I left it where it was.
+008 [waitforher] Dave|No signature. She said not until she’s thought about it.
+009 [waitforher] Printer|It’s your funeral.
+010 [waitforher] Dave|It’s her face.
+011 [waitforher] He took his box back down the stairs. I sat and looked at the clock for forty-one minutes, feeling every one of the four hundred.
+012 [runtoher] I sat on the floor outside the engineering lab with a shirt in my lap. She came out at two minutes to four and nearly stepped on me.
+@club Akane surprised
+013 [runtoher] Akane|You could have signed it. It’s my name on the shirt, but it’s yours on the form.
+014 [runtoher] Dave|I know. That’s why I came.
+@club Akane determined
+015 [runtoher] Akane|Then no. Tell the bowlers congratulations.
+@club -
+016 [overrule] I signed it. It took about a second. My pen worked beautifully.
+017 [overrule] Will didn’t say anything. He straightened the pile of paper next to him, and then he straightened it again.
+@club Akane neutral
+018 [overrule] Akane came in at five past four, happy, with ink on her chin. She’d done well. Then she saw the box.
+019 [overrule] Akane|I said that right to you.
+020 [overrule] Dave|There wasn’t time.
+@club Akane determined
+021 [overrule] Akane|There was time. It was no. You didn’t like it. I’m only going to tell you this once, Dave. If you do that again, I’m done, and I’ll take my name off the board myself.

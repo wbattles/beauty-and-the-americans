@@ -1,0 +1,54 @@
+@court -
+002 On Saturday at nine I was at the bus stop with a sandwich, a hat and an open mind. Nobody else was there but the schedule.
+@court Will happy
+003 Will|You made it! I told everybody you would. I told them I’d ask you, and then I told them you would.
+004 [clock] Dave|You’re an hour late.
+005 [clock] Will|In the grand scheme of things.
+006 [clock] I’d walked right into it. He’d been holding on to that since the immigration line.
+007 He still had the cardboard tube with him. He’d had it with him since Wednesday, and he’d started setting it down gently.
+008 Dave|Are you going to tell me what’s in there?
+@court Will shy
+009 Will|A map. The man wanted four thousand yen. I bargained with him.
+010 Dave|What did you get it for?
+011 Will|Five.
+@court Will thinking
+012 Will|I don’t know what happened, Dave. He was so nice. Hikari said she’d never seen anybody lose to a man who was giving in.
+@court Emiko happy
+013 Emiko came around the corner under the umbrella. Behind her were six strangers, a family with a stroller, and Hikari, who was carrying a clipboard like a shield.
+014 Emiko|Good morning, everybody! Today we’ll be visiting the drains.
+015 Nobody left. I put that down to the umbrella.
+@court Emiko talking
+016 [saturday] Emiko|Your Majesty. And your other Majesty.
+017 [saturday] She put a paper crown on my head. It was one of the good ones. She’d written “Tourist, second class” on the inside, where only I would know.
+@court Emiko shy
+018 [toemiko] Emiko|I fixed the drawing. I had to. It was bothering me.
+019 [toemiko] She showed me her phone. The man had hands now. One of them was holding an umbrella that I didn’t remember holding.
+@court Hikari neutral
+020 [tohikari] Hikari|“Until the crown is awarded, no contestant shall love.” No commas at all.
+021 [tohikari] Dave|It’s better.
+@court Hikari shy
+022 [tohikari] Hikari|Yes. I was hoping it wouldn’t be.
+@court Emiko happy
+023 My phone buzzed. Akane was on the library desk until six and wanted to know if the drains were registered to vote. Rina wanted to know who was paying for the bus.
+024 Yumi hadn’t written at all. She’d sent a thermos, by way of the stroller family. I still don’t know how she did it.
+025 The bus was mostly full. There was a seat up front by Emiko, one in the middle by Hikari, and one in the back where Will was already bouncing.
+?seat
++frontseat Sit up front with Emiko.
++midseat Sit in the middle with Hikari.
++backseat Sit in the back with Will.
+@court Emiko thinking
+026 [frontseat] Emiko|Can I tell you something in confidence? I’ve never led more than eight people. There are fourteen.
+027 [frontseat] Dave|You’ve got the umbrella.
+@court Emiko happy
+028 [frontseat] Emiko|I do have the umbrella.
+029 [frontseat] She held it in both hands all the way across the bridge. She only let go to point at things.
+@court Hikari neutral
+030 [midseat] Hikari|You may sit. I don’t talk on buses.
+031 [midseat] I didn’t talk either. She read, and I looked out the window. Four stops later she turned the page and said, without looking up,
+@court Hikari shy
+032 [midseat] Hikari|This is going very well.
+@court Will happy
+033 [backseat] Will|You sat with me! There were two really good seats, Dave!
+034 [backseat] Dave|I like this one.
+@court Will shy
+035 [backseat] Will|Okay. But for the record, I’d have understood.

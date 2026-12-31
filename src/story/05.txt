@@ -1,0 +1,226 @@
+@club Akane neutral
+002 [intro] Dave|Can I borrow something to write with?
+003 [intro] Akane opened a pencil case containing two rubber bands, a train pass and a small screwdriver. We ended up using the purple marker tied to the whiteboard.
+004 [intro] Her introduction was six lines long. I read it twice, just in case I’d missed a verb the first time through.
+@club Akane skeptical
+005 [intro] Dave|“In pursuit of the realization of a more welcoming campus environment.” Do you actually talk like this?
+@club Akane happy
+006 [intro] Akane|Sometimes. If I’m trying to get an extension on a paper.
+007 [intro] She pulled her chair up beside mine. The marker squeaked as I crossed out “realization.” We sat there for a minute admiring the improvement.
+@club Akane thinking
+008 [intro] Dave|Tell me about the first person you walked home.
+@club Akane neutral
+009 [intro] Akane|It was me.
+010 [intro] I put the cap back on the marker.
+@club Akane talking
+011 [intro] Akane|I had a late shift my first week. I could see the station from the top of the hill. All those lit windows. I thought, if I can see it, how dark can it get?
+@club Akane shy
+012 [intro] Akane|About halfway down I put my foot in a ditch. I had to ride the train with one white sock and one brown one.
+013 [intro] Dave|I’m guessing the ditch didn’t make it into the letters.
+@club Akane determined
+014 [intro] Akane|The ditch got an entire diagram.
+015 [intro] She took the marker out of my hand and drew it for me. There was a little stick figure at the bottom with an impressively foul mouth.
+@club Akane thinking
+016 [intro] Akane|You know the worst part? For a month after that I took the long way around. Twenty extra minutes. I’d sit on the train adding them up.
+@club Akane determined
+017 [intro] Akane|I want my twenty minutes back.
+018 [intro] I tapped the blank space above her introduction. She looked at me, then at the page.
+@club Akane surprised
+019 [intro] Akane|You think I can just say that?
+?wording
++said I think you just did.
++voice That’s the first line that sounds like you.
++edit It’s your page. Want the marker?
+020 [said] Dave|I think you just did.
+@club Akane skeptical
+076 [said] Akane|Very helpful. You can put “expert witness” on your résumé.
+@club Akane shy
+077 [voice] Dave|That’s the first line that sounds like you. I’d stop my bike to read the next one.
+078 [voice] Akane|Then I’d better give you a reason to get off it.
+@club Akane determined
+079 [edit] Dave|It’s your page. Want the marker?
+080 [edit] Akane|Yes. And if I put “realization” back in, take it away from me.
+@club Akane happy
+022 [intro] She wrote it in big purple letters. Below it she put the times, the path, and exactly who she planned to call the morning after the pageant.
+@club Akane thinking
+023 [intro] I suggested we include the stick figure. She considered it seriously, then drew a little crown on its head and tore it off for me to keep.
+@club Akane skeptical
+024 [intro] Akane|Private edition. Please observe the artist’s wishes regarding distribution.
+@club Akane neutral
+025 [intro] We made the board with four minutes to spare. On the walk back she kept looking over her shoulder. The second time I looked too.
+@club -
+026 [intro] A student had stopped, one foot on the pedal of his bike, to read all the way to the bottom.
+@tea Yumi neutral
+028 [tea] Yumi gave me a tray and a very important position by the door. My duties included taking empty cups and keeping the door from sliding shut on a small electric fan.
+@tea Yumi talking
+029 [tea] Yumi|The latch is broken. If the fan goes over, pull the plug first. We’ve learned a lot this week.
+@tea -
+030 [tea] Six people sat around a low table going over train schedules. I’d expected quiet music and a lecture on how to hold a bowl. Instead I got a heated discussion of the last local to Chiba.
+031 [tea] A student with a bicycle helmet in his lap put up his hand.
+@tea Yumi thinking
+032 [tea] Student|If we start at seven, I can stay for twenty minutes. Is that rude?
+@tea Yumi neutral
+033 [tea] Yumi|It’s twenty minutes more than I get to see you now, Ken. I’ll take it.
+034 [tea] She drew a line straight down the middle of her carefully inked schedule and wrote “come when you can” across both halves.
+@tea Yumi surprised
+035 [tea] When the talk turned to the pageant I leaned in a little too far. Three cups slid together with a noise like a very small car accident.
+036 [tea] Ken|Are you taking a poll back there?
+037 [tea] Dave|Apparently I’m conducting it with percussion. I’m helping Akane Ito. Do you know her?
+@tea -
+038 [tea] Ken|Library desk? She found my wallet. I didn’t realize she was running.
+039 [tea] I showed him the flyer. He turned it over and checked the back, which was already more attention than I’d given it.
+040 [tea] Ken|Where do I vote if I get here after five?
+@tea Yumi thinking
+041 [tea] I looked at Yumi. She reached under the table and brought out a blue envelope with a slot cut in the front.
+@tea Yumi skeptical
+042 [tea] Yumi|Evening ballot box. The committee gave one to every club. Did they forget to put it on the posters again?
+@tea Yumi determined
+043 [tea] We checked three posters on the way down the hall. By the third, Yumi had her sleeves rolled up and I was carrying a stack of blue paper.
+044 [tea] We made little arrows pointing to the rooms with boxes. I called Akane to ask if we could put one beside her picture.
+@tea -
+045 [tea] Akane|Put one beside everybody’s. I don’t want to spend tomorrow explaining why I own the evening vote.
+@tea Yumi happy
+047 [tea] Back in the tea room Ken was writing his name on a question slip for tomorrow’s campus broadcast. He folded it carefully in half.
+048 [tea] Ken|You think she’d answer something about the library?
+049 [tea] Dave|I think you’d have a hard time stopping her.
+@tea Yumi neutral
+050 [tea] Yumi poured me the last cup. We got nine whole minutes to sit by the fan before I had to leave. I could see why she wanted twenty.
+@tea Yumi thinking
+081 [tea] Yumi|I’ve got one opening on the evening shift. How attached are you to that spot by the door?
+082 [tea] The fan rattled against my ankle. Apparently I’d passed the interview.
+?shift
++fan I think the fan’s starting to trust me.
++company I’d come back for the company.
++schedule Can I bring a train timetable?
+@tea Yumi happy
+083 [fan] Dave|I think the fan’s starting to trust me.
+084 [fan] Yumi|Good. It took me three weeks.
+@tea Yumi shy
+085 [company] Dave|I’d come back for the company. Particularly if you’re on that shift.
+086 [company] Yumi|I make the schedule. I think I can arrange that. There’s no rule against work.
+@tea Yumi determined
+087 [schedule] Dave|Can I bring a train timetable? I think we can get Ken another ten minutes.
+088 [schedule] Yumi|Bring two. I want to see if we can get him all the way through dessert.
+@court Rina neutral
+052 [booth] Rina was standing on the rim of the fountain holding one end of a very long tape measure. She tossed me the reel.
+@court Rina talking
+053 [booth] Rina|Walk toward the bakery. Stop when somebody yells at you.
+054 [booth] I made it about nine yards before a man in a floury apron leaned out of a service door and offered a vigorous opinion on where I could stand.
+@court Rina happy
+055 [booth] Rina|Excellent. That’s the delivery lane. Now we know.
+056 [booth] Dave|Does the university know you’re doing this?
+@court Rina skeptical
+057 [booth] Rina|The university gave me a map from 1998. According to them we’re both in a pond.
+@court Rina thinking
+058 [booth] She hopped down and showed me the problem. The space by the fountain belonged to the photography society. They needed shade for a screen. We needed foot traffic.
+059 [booth] Behind the bicycle shed was a long, blank wall in perfect shade. There was also the small matter of getting eighty folding chairs over there.
+060 [booth] Dave|When you said a pair of hands, were you picturing a forklift?
+@court Rina determined
+061 [booth] Rina|I’ve already got the rugby club. I need somebody to hold the other end of this while I mark the aisles.
+@court -
+062 [booth] We spent half an hour crawling around on the paving stones with a piece of chalk. Every few minutes a pair of enormous calves went by under a tower of chairs.
+@court Rina surprised
+063 [booth] At the end of the last row I found my pen clipped to the collar of her jacket. She followed my eyes down.
+@court Rina shy
+064 [booth] Rina|Oh, dear. Have I been stealing again?
+065 [booth] Dave|I was hoping to negotiate a prisoner exchange.
+@court Rina neutral
+066 [booth] She handed it back with a printed transfer form. Both societies had signed. I took a picture and sent it to Akane with a view of the spot from the bakery.
+@court -
+067 [booth] Akane|Yes. Take it. Make sure I can see the clock from there.
+@court Rina neutral
+068 [booth] I turned around. From this angle the clock tower looked like it was growing out of the top of Rina’s head.
+069 [booth] Dave|Perfect view. What do I owe you?
+@court Rina talking
+071 [booth] Rina|One favor. Tomorrow morning. I get fifteen minutes of your time and you have to leave your phone in your bag.
+089 [booth] Fifteen minutes was unusually precise. I’d had dental appointments with fewer conditions.
+?favor
++shoes Should I wear shoes I can get chalk on?
++date Are you asking me on a date?
++limits Fifteen minutes. No more furniture.
+072 [shoes] Dave|Should I wear shoes I can get chalk on?
+@court Rina happy
+073 [shoes] Rina|Wear something you like. I’m interested to see what that is.
+@court Rina shy
+090 [date] Dave|Are you asking me on a date? Because I’d have given you half an hour.
+091 [date] Rina|Rule Eleven says I can’t be. I’ll keep the extra fifteen in reserve, in case I like the first fifteen.
+@court Rina skeptical
+092 [limits] Dave|Fifteen minutes. No more furniture.
+093 [limits] Rina|There goes my grand piano. Fine. Just you and me.
+074 [booth] I signed. By the time the bell rang we had a table by the fountain and two curious customers asking when Akane would be there.
+@court Rina shy
+075 [booth] Rina dusted a white handprint off my shoulder. I decided to wait until tomorrow to ask about the favor. It was nice having a mystery I could time to the minute.
+@court Emiko happy
+094 [walk] Emiko was waiting by the fountain with a closed umbrella held straight up over her head. There wasn’t a cloud in the sky.
+@court Emiko talking
+095 [walk] Emiko|Follow the umbrella. If you get separated, the umbrella will not come looking for you.
+096 [walk] Dave|There are two of us.
+@court Emiko determined
+097 [walk] Emiko|So far.
+098 [walk] She stopped at a drainpipe and told me about a professor who’d climbed it to get out of giving his own exam. She was telling me, but she was telling me very loudly. By the time he reached the roof we had six people.
+099 [walk] Dave|Is that true?
+@court Emiko thinking
+100 [walk] Emiko|There are three versions. I picked the true one with the best drainpipe.
+101 [walk] It took me until the third stop to understand the system. She’d get them to stand still, and I’d be right there with a flyer.
+@court Emiko surprised
+102 [walk] At the top of the station path she lowered the umbrella.
+103 [walk] Emiko|I don’t have anything for this part. I always turn around here.
+104 [walk] Dave|Akane does.
+@court Emiko neutral
+105 [walk] So I told them. Eight o’clock, nine o’clock, six letters. I didn’t do it well, and I didn’t have an umbrella, but nobody left.
+106 [walk] A girl in a track jacket asked for a second flyer. She said it was for her roommate, who had the late class.
+@court Emiko shy
+107 [walk] Emiko|I’ve been trying to find an ending for that route since last fall.
+108 [walk] She held the umbrella out to me, handle first.
+?guide
++lead You lead. I’ll carry the flyers.
++drainpipe Teach me the drainpipe.
++tired Don’t you ever get tired?
+@court Emiko happy
+109 [lead] Dave|You lead. I’ll carry the flyers.
+110 [lead] Emiko|I’ve always wanted a department.
+@court Emiko determined
+111 [drainpipe] Dave|Teach me the drainpipe.
+112 [drainpipe] Emiko|Start with his shoes. He left them at the bottom, side by side. Everybody leans in for the shoes.
+@court Emiko surprised
+113 [tired] Dave|Don’t you ever get tired? Being that cheerful at people?
+114 [tired] Emiko|Nobody asks me that.
+115 [tired] She put the umbrella up and stood under it for a minute in the perfect sunshine. There was room for two, so I stood under it too.
+@court -
+116 [walk] By five o’clock I’d given away every flyer I had. A man I’d never seen before asked me what time the next tour was.
+@club Hikari neutral
+117 [paper] Akane went down to stand guard over the board. Hikari laid a page proof on the table and squared it against the edge. Between the lost bicycles and the weather there was a small white rectangle.
+@club Hikari talking
+118 [paper] Hikari|Two inches. Fifty words.
+119 [paper] Dave|What was in it before?
+@club Hikari skeptical
+120 [paper] Hikari|A poem. The poet and I disagreed about a comma.
+121 [paper] She lent me a pencil and I wrote fifty words about Akane. Hikari took out “very.” She took out “truly.” She took out “passionate,” which I’d been proud of. When she gave it back there were nineteen left.
+@club Hikari thinking
+122 [paper] Hikari|This is what you think of her. What did you see?
+123 [paper] I had to go back and look. I told her about the thumbtack. How Akane had taken the worst picture of her life and pushed the tack back in with the flat of her thumb.
+@club Hikari surprised
+124 [paper] Hikari’s pencil stopped moving.
+125 [paper] Hikari|Write that one.
+@club -
+126 [paper] It came to forty-nine words. I called Akane and read them to her over the phone. There was a pause long enough to have its own page number.
+127 [paper] Akane|You noticed that? Fine. Print it. Leave in the thumb.
+@club Hikari neutral
+128 [paper] That left us one word. Hikari gave it more thought than I’d given the other forty-nine.
+?fiftieth
++lastword You choose it.
++poem What was wrong with the comma?
++weather Let the weather have it.
+@club Hikari determined
+129 [lastword] Dave|You choose it.
+130 [lastword] She wrote “still” in front of the last sentence. “Still, she put it back up.” It was a much better sentence. I felt like somebody had straightened my collar.
+@club Hikari shy
+131 [poem] Dave|What was wrong with the comma?
+132 [poem] Hikari|It was a love poem. The comma made him sound unsure.
+133 [poem] Dave|Maybe he was.
+134 [poem] Hikari|Then he should have said so. I’d have left it in.
+@club Hikari happy
+135 [weather] Dave|Let the weather have it. All it’s got is “cloudy.”
+136 [weather] Hikari|“Cloudy, still.” I’ll allow it.
+@club -
+137 [paper] At two minutes to five she took the page down the hall at a dead run. She ran the way she did everything else, as though somebody had made an error.

@@ -1,0 +1,36 @@
+@evening -
+002 There was an envelope taped to the clubroom door when we came back from supper. It had been done on a typewriter.
+@evening Akane neutral
+003 [helpakane] Akane|It’s for me. It says “Report Two.”
+@evening Yumi neutral
+004 [helpyumi] Yumi|It’s for me. “Contestant Four and Mr. Dave.” I didn’t know I was up to a Mister.
+@evening Rina neutral
+005 [helprina] Rina|It’s for me. How exciting. I’ve never been in trouble before.
+@evening Emiko neutral
+006 [helpemiko] Emiko|It’s got my name on it. They’ve spelled it right and everything.
+@evening Hikari neutral
+007 [helphikari] Hikari|It’s addressed to me. There are no errors in it. I’ve looked.
+@evening -
+008 Inside was a photograph. It had been taken from behind, in the dark, with the sky lit up. It was two people standing very close together, and one of them had suede elbows.
+009 There was no name on the report. It was written in pencil, in block letters, by nobody.
+@evening Akane determined
+010 [helpakane] Akane|I had a warning already. So it’s twenty votes.
+@evening Will shy
+011 [notakane] Will|It should’ve been a warning. But they checked the tape from the hearing. The rule says “the manager.” You’re the manager, Dave. The warning was already yours.
+@evening -
+012 !board
+013 Twenty votes would have been a lot on any day. She read the slip once more, and folded it, and I could see her thinking about how many cups or tours or pages or phone calls twenty votes was.
+014 Dave|I could stay away until the final. If that’s better for you.
+015 I meant it. I’d have hated it. She took a while to answer, and I kept my mouth shut and let her.
+?careful
++herdecide It’s your crown. You decide.
++hidebetter We could just be harder to photograph.
++stayaway I think I should stay away.
+016 [herdecide] Dave|It’s your crown. You decide.
+017 [herdecide] “Then I’d like to go on having lunch,” she said. “If it costs twenty votes, I want it to be a good lunch.”
+018 [hidebetter] Dave|We could just be harder to photograph.
+019 [hidebetter] She laughed, and wiped her eyes. “You’d have to leave the jacket at home,” she said. I told her I’d think about it.
+020 [stayaway] Dave|I think I should stay away.
+021 [stayaway] “I see,” she said. She put the slip into the envelope. “You decided that by yourself.” I hadn’t thought of it that way until it was out of my mouth.
+@evening Will determined
+022 Will|I’m going to be such a good chaperone. I’m going to be everywhere. Nobody’s ever going to get a clean shot.

@@ -1,0 +1,28 @@
+@court Akane determined
+002 The rugby club turned up that evening for four hundred shirts, or for whatever there was. There was some confusion about that, because there were forty of them and they’d been told there’d be food.
+@court Rina happy
+003 There was food. Rina had stood in line for it. She told everybody twice.
+@court Akane talking
+004 Akane|Whatever you’ve got with her on it, turn it inside out. Shirts, towels, I don’t care. Then it’s just a shirt.
+@court Yumi happy
+005 It’s an odd thing to sit on the grass with forty enormous men turning their clothes inside out. They were very delicate about it. One of them was humming.
+@court Akane thinking
+006 The one next to me had an Angry-chan sticker on his water bottle. He was working at it with his thumbnail. Akane watched him do it.
+007 Akane|You can leave it, if you like it.
+008 Student|I did like it. My sister’s scared of everybody, and she thought it was funny. A girl who yells.
+@court Akane neutral
+009 Akane|What’s she scared of?
+010 Student|The walk home from practice, mostly.
+@court Akane shy
+011 Akane didn’t say anything for a second. Then she took the water bottle out of his hands, turned it over and wrote on the bottom of it in purple marker. It was the time the desk closed.
+012 Akane|Tell her to come and get me. I’ll yell at anybody she wants.
+@court Hikari neutral
+013 Hikari|That’s a better story than the cartoon.
+@court Akane determined
+014 Akane|It’s not a story. It’s a Thursday.
+@court Emiko shy
+015 Emiko|I bought a mug. I’m sorry. I thought it was cute, and then I read your face.
+@court Akane happy
+016 Akane|Is it a good mug?
+@court Emiko happy
+017 Emiko|It’s a terrible mug! It leaks!

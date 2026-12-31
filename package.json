@@ -1,0 +1,41 @@
+{
+  "name": "beutyamericans",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts && playwright test",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "writing:sync": "tsx scripts/writing.ts sync",
+    "writing:check": "tsx scripts/writing.ts check",
+    "writing:brief": "tsx scripts/writing.ts brief",
+    "pretest": "npm run writing:check"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/nunito-sans": "^6.0.2",
+    "@fontsource/caveat": "^6.0.2",
+    "@fontsource/playfair-display": "^6.0.2",
+    "lucide-react": "^1.97.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

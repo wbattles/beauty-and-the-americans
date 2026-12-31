@@ -1,0 +1,83 @@
+@fireworks -
+002 Then the first one went up. The whole hill turned pink, and everybody I knew had her face tipped back with her mouth a little open.
+003 Nobody arranged it. That’s what they all told me later. But in the next twenty minutes, every time one went off, there was somebody else standing next to me.
+@fireworks Yumi shy
+004 [yumiclose] Yumi|I’ve got a perfectly good campaign. I’ve got cushions, I’ve got Ken. I’d like to win it, and I’ve noticed I keep turning around to tell you things.
+@fireworks Yumi determined
+005 [yumiclose] Yumi|Help me win. I’m asking. I’m not hinting. I practiced on the fan.
+@fireworks Rina neutral
+006 [rinaclose] Rina|I’ve got a staff of eleven. I don’t need a manager, so I want you to understand that this isn’t a business proposal.
+@fireworks Rina shy
+007 [rinaclose] Rina|I’d like to do one thing in my life where I don’t already know how it comes out. Would you do it with me?
+@fireworks Emiko thinking
+008 [emikoclose] Emiko|I had a speech. It had three parts and a walking portion.
+@fireworks Emiko shy
+009 [emikoclose] Emiko|I always know what comes next, Dave. That’s my whole job. I’d like you to be there when I don’t. Help me win?
+@fireworks -
+010 [hikariclose] She didn’t say anything. She handed me an index card. It had been folded and unfolded a lot.
+@fireworks Hikari shy
+011 [hikariclose] Hikari|“I would like to win this. I would like it to be with you. Please circle yes or no.” I took out the comma.
+@fireworks Will shy
+012 [notclose] Will|Nobody’s coming, huh? Everybody’s sort of waving at you from over there.
+013 [notclose] Dave|I think I’ve been a little careful with people.
+@fireworks Will happy
+014 [notclose] Will|Not with everybody.
+@fireworks Akane neutral
+015 Akane was the last. She’d been standing there for some time, I think, letting other people go ahead.
+@fireworks Akane thinking
+016 Akane|You’re already my manager. So I don’t have to ask you.
+@fireworks Akane shy
+017 Akane|I’d like to, though. You got volunteered for this. I want to know what you’d say if nobody was holding your sleeve.
+018 [together] Behind her Will had both hands over his own mouth.
+019 Up on the hill the drum started for the last set. I had a list of things I could do by myself. This wasn’t on it.
+?route
++helpakane Akane. I’d have said yes the first day.
++helpyumi Yumi. I want to be on that shift.
++helprina Rina. I don’t know how it comes out either.
++helpemiko Emiko. I’ll be there for the part you don’t know.
++helphikari Hikari. I circled yes.
+@fireworks Akane neutral
+020 [notakane] Akane watched me look past her shoulder. She’s quick. She was nodding before I’d found the first word.
+@fireworks Akane shy
+021 [notakane] Akane|It’s all right. I asked, and I got to ask. Go and say it to her. You can say it to me on Monday, with a form.
+022 [helpakane] Dave|I’d have said yes the first day. I just didn’t get to, because I was holding a box.
+@fireworks Akane surprised
+023 [helpakane] Akane|That isn’t a very romantic...
+@fireworks Akane shy
+024 [helpakane] Akane|Oh.
+025 [helpakane] The biggest one went up right over the clock tower. She didn’t look at it. She’d gotten hold of my sleeve, about where the elbow patch was, and she was holding on to it as if we had a lot of stairs ahead of us.
+@fireworks Yumi neutral
+026 [helpyumi] I found her by the tea stall, folding a cloth that was already folded.
+027 [helpyumi] Dave|You asked me how attached I was to that spot by the door.
+@fireworks Yumi shy
+028 [helpyumi] Yumi|That was someone else you were helping.
+029 [helpyumi] Dave|I want to be on that shift, Yumi. All of it. The dishes and everything.
+030 [helpyumi] The biggest one went up. Yumi sat down on the grass quite suddenly. She said it was only her knees. She said they’d been expecting a no.
+@fireworks Rina neutral
+031 [helprina] She was alone by the fountain. She’d sent all eleven of them home.
+032 [helprina] Dave|I don’t know how it comes out either. I’d like to stand in it with you.
+@fireworks Rina surprised
+033 [helprina] Rina|You didn’t ask what you’d get.
+034 [helprina] Dave|No.
+@fireworks Rina shy
+035 [helprina] Rina|I had an answer ready. It was a very generous answer.
+036 [helprina] The biggest one went up, and she jumped a foot in the air and grabbed me. She never let me see that she’d been scared of them the whole night.
+@fireworks Emiko neutral
+037 [helpemiko] I followed the umbrella. She’d put it up, in case of sparks.
+038 [helpemiko] Dave|I’ll be there for the part you don’t know. I don’t know most of it, so I’d be a lot of help.
+@fireworks Emiko surprised
+039 [helpemiko] Emiko|I didn’t get as far as thinking what I’d say if you said yes.
+040 [helpemiko] Dave|That’s all right.
+@fireworks Emiko shy
+041 [helpemiko] Emiko|This is it. This is the part.
+042 [helpemiko] The biggest one went up. It was very bright. I got a good look at somebody who had no idea what came next, and was so glad about it that she forgot to hold up the umbrella.
+@fireworks Hikari neutral
+043 [helphikari] I’d borrowed a pencil. I gave her back the card.
+044 [helphikari] She read it. She turned it over, in case there was something on the back, and then she read the front again.
+@fireworks Hikari shy
+045 [helphikari] Hikari|You’ve circled it twice.
+046 [helphikari] Dave|I wanted it to be legible.
+047 [helphikari] The biggest one went up. She’d taken her glasses off, and she was looking at me instead. I found out later that without them she couldn’t have seen a thing. She said she’d known where I was.
+@fireworks Will shy
+048 Will didn’t say anything. He just stood there on the grass with a bag in each hand, crying a little, and eating.
+049 Then the smoke blew off over the trains. I noticed that the sheet on the nearest tree had come loose. Rule Eleven was flapping.

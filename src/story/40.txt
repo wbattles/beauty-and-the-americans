@@ -1,0 +1,31 @@
+@festival Will happy
+002 The town set off its fireworks on the last Saturday of May. You could see them from our hill. The committee called it Contestants’ Night, and the rule sheet had been taped to every tree.
+003 [adventure] Will bought two bags of caramel corn and came back with a slip of paper.
+004 [adventure] Will|I got you something. It’s a receipt. You said to keep one, in case we ever needed to take it back.
+005 [adventure] It said “one adventure.” He’d had the man at the stall write it in.
+006 [adventure] Dave|I don’t think I’ll be needing this.
+@festival Will shy
+007 [adventure] Will|I know. I just wanted you to have it.
+@festival Emiko happy
+008 [feedback] Emiko|Karaoke! Dave, they’ve got a machine!
+009 [feedback] I did the song from my cousin’s wedding. The crowd moved back about thirty feet. It gave us an excellent view.
+010 [drainpipe] Emiko|Dave, tell them the drainpipe! I’ve lost my voice!
+011 [drainpipe] There were about forty people. I hadn’t planned on it.
+012 [drainpipe] Dave|He left his shoes at the bottom. Side by side.
+013 [drainpipe] Forty people leaned in. I told it the way she’d taught me, and got him all the way to the roof. When I looked up she was standing in the back, mouthing the words along with me.
+@festival Yumi shy
+014 [pretty] Yumi|I’ve got it now. The joke. You said mine was the first face you remembered. I was supposed to say, “Yes, I get that from pollen.”
+015 [pretty] Dave|That’s very good.
+@festival Yumi happy
+016 [pretty] Yumi|It would’ve been better in April.
+@festival Hikari shy
+017 [poem] Hikari|I have something to tell you and there are no commas in it. I’m glad you came to Japan.
+018 [poem] She walked away before I could find anything wrong with it.
+@festival Akane shy
+019 [twodays] Akane|Fifty-three days. You told the committee we’d met yesterday. I’ve been keeping track since then. I don’t know why.
+@festival Rina shy
+020 [date] Rina|I’ve decided about the fifteen minutes. I’d like them now, please.
+021 [date] We sat on the rim of the fountain. At sixteen minutes neither of us said anything about it.
+@festival Akane talking
+022 Akane|There are two weeks left. The committee closes manager changes on Monday. Whoever’s name is on the form, that’s who stands next to you at the final.
+023 I’d been a manager for almost two months, and I’d never once thought of it as something I could be asked to do on purpose.

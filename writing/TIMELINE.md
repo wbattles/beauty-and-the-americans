@@ -1,0 +1,46 @@
+# Time and place
+
+Times are local to the story. Use relative days until the calendar is established. Scene numbers refer to files in src/story.
+
+| When | Where | What Dave can establish |
+| --- | --- | --- |
+| Before arrival | Chicago and flight | Will and Dave have known each other since eleven. Dave has practiced the ticket exchange since January. |
+| Day 1 | Narita, train | Goals, Will’s optimism, two tickets and the green notebook. No firm arrival hour. |
+| Day 2 around lunch | Board by library | Registration map, five portraits, Akane encounter. Student services reopens at one. |
+| Day 2 before registration | Library and path overlook | Will offers their help. Dave hears about six letters and sees mockery. The desk shift and station walks are reported past events. |
+| Day 2 after registration | Room 204 and courtyard | Museum argument, Yumi’s can of tea, Rina’s map and borrowed pen. |
+| Day 2 16:00–17:00 | Clubroom, tea room or courtyard | One hour, one of five tasks. Board and stall assignments close at five. Evening ballot boxes can still receive votes. |
+| Day 2 18:00 | Clubroom | Updated standings, messages by task. Will leaves with two croquettes. Dave receives the marked schedule. End of Chapter 1. |
+| Day 3 about 07:55 | Crossing campus | Every path. Dave slept about four hours. |
+| Day 3 08:00–08:15 | Fountain bench | Booth only. Melon rolls with Rina, phone in bag. The favor is complete. |
+| Day 3 around 08:00 | Information board, tea room or fountain | Intro finds the handwritten times. Tea finds Ken and Yumi. Walk meets Emiko at the fountain. Paper meets Hikari at the board. All finish before 08:30. |
+| Day 3 08:30 | Room 204 | Private practice, rehearse only. |
+| Day 3 09:00 | Information board | Photographs on every path. |
+| Day 3 09:30 | Table by the board | Sound check. The cord picture is taken. On invite Yumi arrives at 09:34. |
+| Day 3 10:00 | Same table | Live interview before about forty people. Will arrives late and hears the full pageant answer. |
+| Day 3 10:50 | Same place | The clip has about four hundred views. Akane sees it minutes later. End of Chapter 2. |
+| Day 3 around 11:00 | Table by the board | Akane decides nobody replies yet. The committee’s envelope arrives. |
+| Day 3 12:00 | Room 204 | First Rule Eleven report. One warning. |
+| Day 3 after 13:00 | Fountain | Rice balls. Akane decides to say it again. |
+| Day 3 16:50–17:00 | Information board | New portrait goes up. Akane speaks from the melon box. |
+| Day 3 18:00 | Clubroom | Standings unchanged. Five messages. |
+| Saturday of week 1 | City museum | Drains tour. The map and Culvert Eleven. |
+| Monday and Tuesday, week 2 | Room 204, campus | Stalls assigned. Dave’s one free evening. |
+| Friday, week 2 | Courtyard | Spring Festival, closing at 21:00 |
+| Late April | Room 204 | Study night a week before midterms |
+| A Wednesday, late April | Campus | Blackout at 19:51. Power back at 22:50. |
+| After midterms | Last local or a line | Boring evening. Dave gets a B. |
+| A Thursday, early May | Tea room | First evening session, 19:00 to 22:00 |
+| 6 May | Beach | Water at fifteen degrees |
+| Last Saturday of May | Courtyard | Fireworks. Day 53 after the hearing. Two weeks to the final. |
+| Sunday after | Board, room 204 | Angry-chan. Second report. |
+| Monday after | Campus | Manager forms close. The day off. |
+| That week | Campus | Disagreement. Will’s night shift. Thursday flight offered. Shirts turned out Thursday evening. |
+| Friday 17:30 | Clubroom | The program cover |
+| Saturday | Room 204 | Hearing on Rule Eleven |
+| Final week | Campus | Repair, Engineering votes, last box sealed at 21:00 |
+| Mid June, 20:00 | Main hall | The final |
+| Last Friday in June, 20:00 | Station path | The lamps stay on |
+| July to September | Various | Endings |
+
+The station path lights turn off at 20:00. Last class ends at 21:00. Those are recurring times, not the interview schedule. The Chapter 9 blackout is a separate event. The lamps stop turning off at the end of June.

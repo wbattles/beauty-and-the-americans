@@ -1,0 +1,89 @@
+@beach Yumi talking
+002 Yumi got him wrapped up in three coats and a tarp and made him name the days of the week. Hikari read to him. He asked if there was anything with boats in it.
+003 The others had wandered off down the beach. I had a thermos cap of soup in each hand. I’d poured two without deciding who the other one was for.
+?shore
++shoreakane Akane, throwing rocks at the sea.
++shorerina Rina, barefoot in the cold sand.
++shoreemiko Emiko, sitting by herself.
+@beach Akane determined
+004 [shoreakane] She had a very good arm. She was throwing them one at a time and announcing each one.
+005 [shoreakane] Akane|That’s for “we value your input.” That’s for “at this time.” That’s for “a nicer photograph.”
+006 [shoreakane] She took the soup and kept one rock in her hand, turning it over.
+@beach Akane thinking
+007 [shoreakane] Akane|I keep thinking about the back page. What if I win, and I write it, and it’s only a page?
+?rocks
++onlypage Then it’s a page that wasn’t there before.
++throwone Pass me a rock.
++youllwin You’re going to win. Don’t worry.
+008 [onlypage] Dave|Then it’s a page that wasn’t there before.
+@beach Akane shy
+009 [onlypage] Akane|You should write my speeches.
+010 [onlypage] Dave|No, I shouldn’t.
+@beach Akane happy
+011 [onlypage] Akane|No. You shouldn’t. But I like that you had one ready.
+@beach Akane thinking
+012 [throwone] Dave|Pass me a rock.
+013 [throwone] I threw it for my economics professor. Akane said my form was a disgrace, and stood behind me and moved my elbow. She left her hand there a second longer than the elbow needed.
+014 [youllwin] Dave|You’re going to win. Don’t worry.
+@beach Akane neutral
+015 [youllwin] Akane|That isn’t what I asked.
+016 [youllwin] She threw the last one without telling me who it was for.
+@beach Rina happy
+017 [shorerina] Rina|It’s horrible! Take your shoes off!
+018 [shorerina] It was horrible. We stood there with our feet going blue.
+@beach Rina shy
+019 [shorerina&bread] Rina|I brought rolls. You’re the only person I know who can just eat one.
+@beach Rina thinking
+020 [shorerina&date] Rina|I’ve still got fifteen minutes of yours in reserve. I keep taking them out and looking at them.
+@beach Rina shy
+021 [shorerina] Rina|Everybody thinks I came here with a plan. I haven’t got one. After graduation there’s a desk waiting for me with my name already on it. I’ve seen it. It’s a very nice desk.
+?desk
++ownname What would you put on the desk?
++colder Bet you can’t stand here for another minute.
++gooddesk A sure thing’s not so bad.
+022 [ownname] Dave|What would you put on the desk?
+@beach Rina thinking
+023 [ownname] Rina|Nothing. I’d take the drawers out. I’d keep a rabbit in it.
+024 [ownname] Then she heard herself, and she looked at me with her mouth a little open. I don’t think she’d known.
+@beach Rina shy
+025 [colder] Dave|Bet you can’t stand here for another minute.
+@beach Rina determined
+026 [colder] Rina|I never lose a bet.
+027 [colder] We both lost. We ran up the beach yelling. She had hold of my hand, and it took us as far as the seawall to notice.
+@beach Rina shy
+028 [gooddesk] Dave|A sure thing’s not so bad.
+@beach Rina neutral
+029 [gooddesk] Rina|No. That’s just what my father says.
+@beach Emiko neutral
+030 [shoreemiko] She’d sat down where the sand got hard, with the umbrella stuck in the ground next to her like a flag on the moon.
+@beach Emiko thinking
+031 [shoreemiko] Emiko|I don’t know anything about this beach. I didn’t look it up. It’s making me itch.
+@beach Emiko shy
+032 [shoreemiko&tired] Emiko|I didn’t sleep. I’m telling you because you asked me that time, under the umbrella. If I get tired of being cheerful.
+@beach Emiko thinking
+033 [shoreemiko] Dave|You could make something up.
+@beach Emiko skeptical
+034 [shoreemiko] Emiko|You know I couldn’t.
+?sand
++firsttour Then we’re both new here.
++digdrain Let’s dig a canal.
++askphone Want me to look it up?
+035 [firsttour] Dave|Then we’re both new here.
+@beach Emiko shy
+036 [firsttour] Emiko|Nobody’s ever been new with me before. I’m always the one who got there first.
+037 [firsttour] We didn’t learn one thing about it. We stayed until the tide came up and moved us.
+@beach Emiko skeptical
+038 [digdrain] Dave|Let’s dig a canal.
+@beach Emiko happy
+039 [digdrain] Emiko|With a culvert!
+040 [digdrain] We dug for an hour. It was municipal in scope. When the water came down it and turned the corner, she grabbed me around the neck and then remembered the rule, and shook my hand.
+@beach Emiko skeptical
+041 [askphone] Dave|Want me to look it up?
+@beach Emiko neutral
+042 [askphone] Emiko|No. That’s all right. I can do that at home.
+@train Will shy
+043 On the train back they all fell asleep, one after another, like lights going off in a building. Will still had two coats on. There was sand in his eyebrows.
+044 Will|Hey, Dave? Which one were you listening to? When you had the blindfold on?
+045 Dave|I don’t know.
+@train Will happy
+046 Will|Yeah, you do. It’s okay. You don’t have to tell me. I just think it’s nice that you do.

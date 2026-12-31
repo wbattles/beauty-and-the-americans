@@ -1,0 +1,26 @@
+@court -
+002 Midterms came and went. I got a B. It was comfortable and unremarkable and I’d worked very hard for it, and I carried it around all day looking for somebody to show.
+@court Will happy
+003 Will|I got a B too! We match! Let’s do something incredible!
+004 [quiet] Dave|I was thinking of an evening where nothing happens.
+@court Will shy
+005 [quiet] Will|Oh, right. Sure. You asked for that at the airport. You’ve been really patient about it.
+006 [quiet] He took his hoodie and went out, and he closed the door quietly, which must have cost him something.
+007 [quiet] I had it for about an hour. A sandwich, a book, nothing. It was exactly what I’d come here for. I kept looking up to say something to somebody.
+@court Will happy
+008 [adventure] Dave|I think we’re on our adventure, Will. I think it’s been going for a month.
+@court Will shy
+009 [together] Will|I’d have flunked if you hadn’t been here. I’m just saying it once.
+@court Yumi neutral
+010 Yumi was at the bottom of the steps with her bag over her shoulder. She had a night off. She said it the way you’d say you’d found a wallet.
+@court Yumi shy
+011 Yumi|I’m riding the last local out to Chiba and back. I want to see how long Ken’s trip really is. It’ll be extremely boring.
+@court Rina neutral
+012 Rina’s car had pulled up by the gate, and she’d gotten out of it and sent it away.
+@court Rina shy
+013 Rina|There’s a line on the far side of the station. I saw it from the window. It goes around the corner. I don’t know what it’s for, and I’ve got nobody to stand in it with.
+?evening
++rideyumi Ride the last local with Yumi.
++linerina Stand in line with Rina.
+014 [rideyumi] Dave|I’ve been trying to get a boring evening since I landed.
+015 [linerina] Dave|Don’t tell me what it’s for. Even if you find out.

@@ -1,0 +1,80 @@
+@tea -
+002 It wound down at ten. Three people asked me if I had a minute, from three different doorways. It was the kind of problem I’d have paid to have in high school.
+?afterwards
++afteryumi Help Yumi with the cushions.
++afteremiko Find Emiko in the garden.
++afterhikari See what Hikari’s still reading.
+@tea Yumi neutral
+003 [afteryumi] We’d gotten the cushions into two piles when she sat down on hers and didn’t get up. It put her about eye level with me.
+@tea Yumi shy
+004 [afteryumi] Yumi|I’ve been thinking up reasons to need help with things. I ran out on Tuesday. I had to invent a shelf.
+?shelf
++comeanyway You don’t need a reason. I’d come.
++buildshelf I’d still like to see this shelf.
++anytime Anytime. I like helping.
+005 [comeanyway] Dave|You don’t need a reason. I’d come.
+006 [comeanyway] Yumi|Come when you can?
+007 [comeanyway] Dave|I was thinking more like Tuesdays.
+008 [comeanyway] She put a cushion over her face. She said something into it. I’m fairly sure it was “yes.”
+009 [buildshelf] Dave|I’d still like to see this shelf.
+@tea Yumi happy
+010 [buildshelf] Yumi|It’s a beautiful shelf. It’s right there. You’re blocking the light.
+@tea Yumi shy
+011 [anytime] Dave|Anytime. I like helping.
+@tea Yumi neutral
+012 [anytime] Yumi|I know you do.
+013 [anytime] She handed me a cushion. It wasn’t what I’d meant to say.
+@night Emiko neutral
+014 [afteremiko] She was in the garden by the stone lantern, doing the drainpipe story for nobody. She kept stopping and starting over. Every time, it was shorter.
+@night Emiko thinking
+015 [afteremiko] Emiko|There’s an audition for the city guides. They give you twelve minutes. My tour’s three hours.
+@night Emiko shy
+016 [afteremiko] Emiko|I don’t know what to cut. If I leave something out, it’s like leaving somebody behind.
+?cutting
++keepshoes Keep the shoes. Cut everything I’d forget.
++whofor Who’s the tour for?
++allgreat I like all of it.
+017 [keepshoes] Dave|Keep the shoes. Cut everything I’d forget.
+@night Emiko surprised
+018 [keepshoes] Emiko|How would I know what you’d forget?
+019 [keepshoes] So I told it back to her, all three hours, everything I had. It took eleven minutes. She stood there with her hand over her mouth.
+@night Emiko shy
+020 [keepshoes] Emiko|You kept me in it. In your version. You kept saying “and then you said.”
+021 [whofor] Dave|Who’s the tour for?
+@night Emiko thinking
+022 [whofor] Emiko|The new girl. Who doesn’t know where anything is.
+023 [whofor] Then she got out a pencil and took out forty minutes of emperors without blinking.
+@night Emiko shy
+024 [allgreat] Dave|I like all of it.
+@night Emiko happy
+025 [allgreat] Emiko|That’s so nice of you!
+026 [allgreat] It was the big one, the one she used on tourists. She still had three hours.
+@tea Hikari neutral
+027 [afterhikari] She was on the back step with the visitors’ book closed on her lap, reading a different book that was hidden inside it.
+@tea Hikari shy
+028 [afterhikari] Hikari|There’s a reading on Sunday. Original work. I’ve put my name down three times this year, and I’ve taken it off three times.
+029 [afterhikari] Dave|What’s it about?
+@tea Hikari neutral
+030 [afterhikari] Hikari|It isn’t finished. It isn’t good. It’s four pages.
+?reading
++readmargins Let me read it. I’ll write in the margins.
++gowith I’d sit in the front row.
++surefine I’m sure it’s great.
+031 [readmargins] Dave|Let me read it. I’ll write in the margins.
+032 [readmargins] She gave it to me. She faced the wall the whole time. I didn’t fix anything. I just wrote down where I’d stopped to breathe.
+@tea Hikari shy
+033 [readmargins] Hikari|“Here.” “Here.” “Oh, here.” Dave. This is all you wrote?
+034 [readmargins] Dave|That’s all there was.
+@tea Hikari neutral
+035 [gowith] Dave|I’d sit in the front row.
+@tea Hikari surprised
+036 [gowith] Hikari|Then I’d be able to see you.
+037 [gowith] Dave|I could wear a hat.
+@tea Hikari happy
+038 [gowith] Hikari|No. I think I’d want to be able to see you.
+@tea Hikari neutral
+039 [surefine] Dave|I’m sure it’s great.
+040 [surefine] Hikari|You haven’t read it.
+041 [surefine] There wasn’t much I could say to that. She was, as usual, correct.
+@evening Will happy
+042 Will was asleep on the couch in his shoes. He’d left a note on the last croquette. “I didn’t eat this. I want you to know how close it was.”

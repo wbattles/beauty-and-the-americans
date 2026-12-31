@@ -1,0 +1,56 @@
+@board -
+002 By lunchtime the next day I’d added “work the shower” and penciled in “find the registrar.” Our orientation map had been drawn by somebody with a very generous idea of north.
+003 We’d gone around the same brick building twice when Will spotted a crowd under the cherry trees.
+@board Will talking
+004 Will|Information board. Bet there’s a map.
+@board -
+005 There was a map. Somebody had pinned five glossy portraits over it, in a row under a gold paper crown.
+006 I could just make out YOU ARE HERE between a pearl earring and a very expensive-looking curl.
+@board Will thinking
+007 Will|Spring Queen. Annual university beauty pageant. Voting open to all students. Hey, you can vote once a day.
+008 Dave|How much of that did you read and how much did your phone read?
+@board Will shy
+009 Will|It was a collaboration.
+@board Akane neutral
+011 A volunteer with a red ribbon in her hair was kneeling by the board, fishing a thumbtack out of a crack in the pavement. I held out my hand for the stack of flyers she was balancing.
+@board Akane talking
+012 Akane|Thanks. Don’t bend those. I just got them flat.
+@board -
+013 I tucked them against my chest and studied the little brass numbers beside the photos. First place had a tiny paper bouquet. Fifth had a wet corner curling up in the sun.
+014 Everybody else had picked a pretty spot for a portrait. Flowers, a flight of stone steps, that kind of thing.
+015 Number five was in front of a fire extinguisher. Her eyebrows were pulled tight and her mouth was halfway open. I leaned in to read the name.
+@board Akane neutral
+016 Dave|Hey, can I ask you something about Akane Ito?
+@board Akane talking
+017 Akane|Oh. Sure. What do you want to know?
+@board Akane skeptical
+018 Dave|Why does the girl in last place look so furious? Did somebody tell her the results before they took the picture?
+@board Will surprised
+020 Will stopped trying to translate a parking permit. I remember that very clearly because he’d been making a little humming noise, and suddenly I could hear birds.
+@board Akane surprised
+022 Akane|Somebody was standing on the power cord.
+023 She stood up beside me. I looked from the red ribbon in the picture to the red ribbon about eight inches from my nose.
+@board Akane skeptical
+024 Akane|I was saying, “Please get off the power cord.”
+025 I’d learned three different ways to apologize for stepping on a foot. My textbook had been criminally silent on the subject of insulting a woman to her own face while holding two hundred copies of it.
+?reply
++apology I’m sorry. That was a lousy thing to say.
++honest Honestly? You deserve a better photo.
++restart Can we start over? I’m Dave.
+030 [apology] Dave|I’m sorry. That was a lousy thing to say. Even if you’d been somebody else.
+@board Akane determined
+031 [apology] Akane|Especially if I’d been somebody else. At least this way I get to hear it.
+032 [apology] She took the flyers back. For a second I thought she was going to make me apologize to each of them individually.
+@board Akane thinking
+033 [honest] Dave|Honestly? You deserve a better photo. I’ve known you for about a minute and I’d already have trouble picking you out of that lineup.
+@board Akane surprised
+034 [honest] Akane|Funny. That’s almost word for word what I told the photographer. He said it captured my spirit.
+035 [honest] Dave|I’d be happy to give him a second opinion.
+@board Akane shy
+038 [restart] Dave|Can we start over? I’m Dave. I’m usually good for a whole minute before I offend somebody.
+@board Akane talking
+039 [restart] Akane|Akane. I’d shake your hand, but you’re holding my entire campaign.
+040 [restart] Dave|Nice to meet you. I like you better in person.
+@board Akane neutral
+036 She pushed the tack through the corner of her picture with the flat of her thumb.
+037 Akane|Well. If a total stranger can see it from six feet away, at least I know I’m right.

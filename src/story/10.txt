@@ -1,0 +1,113 @@
+@board Akane neutral
+002 At ten the tower clock struck, the red light came on, and every word I’d ever learned in either language got up and quietly left the room.
+003 I’d said I wanted to tell two hundred people. There were about forty. Forty was plenty.
+004 [rehearse] I looked at the microphone and thought as hard as I could about a stapler.
+@board Akane talking
+005 [dry] Dave|Good morning. This is Akane Ito. She works the desk at the library, and she’s trying to win.
+006 [hers] Dave|Good morning. I’m Dave, and this is somebody who can tell you who she is.
+007 [hers] I pointed with my whole hand.
+008 [hers] Akane|Akane Ito. I’m the voice that tells you the library’s closing. I’m running for Spring Queen, and I’d like to win it.
+009 [story] Dave|Good morning. Yesterday I stood right here and insulted a photograph of Akane Ito. I was holding all her flyers at the time.
+010 [story] Somebody laughed. I hadn’t told them to.
+011 [story] Akane|He’s been carrying things for me ever since.
+@board Akane neutral
+012 [first] Dave|Akane, how long does it take you to get home?
+013 [rehearse] Dave|Akane, what changes around here at eight o’clock?
+014 [feedback] Dave|Akane, how does a person get from this library to the train at night?
+@board Akane talking
+015 Akane|From the desk upstairs to the platform is eleven minutes. In daylight. After eight it’s however long it takes to find somebody to walk with.
+@board Akane determined
+016 Akane|The lights on the station path go off at eight. The last class gets out at nine. I’ve written six letters about that hour.
+017 She didn’t raise her voice. In the back, people had stopped shuffling their feet so they could hear the numbers.
+018 I had a follow-up question. I looked at it, and I looked at her, and I turned the page over.
+@board Akane thinking
+019 [intro] She turned her wrist up on the table. She didn’t need to read it. I think she just wanted to know it was there.
+@board Akane determined
+020 [intro] Akane|For a while I took the long way around instead. I used to sit on the train and add it up. I want my twenty minutes back.
+021 [intro] She left out the ditch. I kept a perfectly straight face on its behalf.
+@board Akane shy
+022 [count] Dave|There are twelve people’s numbers written on the board behind us. I’d recommend reading them.
+023 [count] Akane|One of them is mine. It’s the neat one.
+@board -
+024 The producer pointed at the microphone on the stand out front. Audience.
+025 [tea] Ken stepped up to it with his bicycle helmet on. He’d folded his question so many times it opened like a road map.
+026 [tea] Ken|You found my wallet once. That’s not the question. The question is, why does the library desk stay open later than the lights?
+@board Akane happy
+027 [tea] Akane|The green one. With the ferry ticket.
+@board Akane determined
+028 [tea] Akane|The desk is open because somebody has to sign for it every night. I’ve been trying to find out who signs for the lights. So far I’ve got six very polite letters and no name.
+@board -
+029 [tea] Ken said thank you to the microphone, bowed to it, and walked off still holding it. The producer went after him.
+030 [booth] A man in a floury apron had wandered over from our table at the fountain. I moved my feet before I even recognized him.
+031 [booth] Baker|I open up at four in the morning. It’s dark then too. Is this just for students?
+@board Akane surprised
+032 [booth] Akane opened her mouth and then closed it again.
+@board Akane thinking
+033 [booth] Akane|No. I hadn’t thought about four in the morning. I should have.
+@board Akane determined
+034 [booth] Akane|Would you come back to the table after this? I want to get it down the way you’d say it.
+@board -
+035 [intro] A student rolled up to it walking his bike. I knew him. Last night he’d read that whole introduction with one foot on the pedal.
+036 [intro] Student|I’ve got a good headlight. I could go slow. If anybody wanted to walk down with me.
+@board Akane surprised
+037 [intro] Akane|You’d do that?
+038 [intro] Student|It’s on my way.
+@board Akane determined
+039 [intro] Akane|Then yes. Thank you. And I’m still going to ask them for the lights.
+@board -
+066 [walk] It was the girl in the track jacket. She had another girl by the sleeve.
+067 [walk] Student|I brought my roommate. She’s the one with the late class. What can we do besides vote?
+@board Akane surprised
+068 [walk] Akane|What time do you walk down?
+069 [walk] Student|Ten after nine.
+@board Akane determined
+070 [walk] Akane|Then come by the desk at nine. I’ll walk down with you. Bring anybody who’s going our way.
+@board -
+071 [paper] The boy from the board came up with his newspaper still folded open to page three.
+072 [paper] Student|It says you put your own picture back up. Why?
+@board Akane thinking
+073 [paper] Akane|It was falling down, and I was standing there.
+@board Akane determined
+074 [paper] Akane|It’s a terrible picture. It’s still my spot.
+@board Akane neutral
+040 The producer slid me a folded slip from the question box and held up two fingers. Two minutes.
+041 “If this is about lights, why do you need a beauty pageant?” No name. Very nice handwriting.
+?slip
++exact Read it exactly as written.
++pass Hand it to Akane.
++soften Find a kinder way to ask.
+@board Akane neutral
+042 [exact] Dave|“If this is about lights, why do you need a beauty pageant?”
+043 [exact] Akane|I was wondering when somebody would ask.
+@board Akane thinking
+044 [pass] I slid it across to her. She read it once to herself. Then she leaned in and read it out loud, and she didn’t fix a word.
+045 [pass] Akane|“If this is about lights, why do you need a beauty pageant?”
+@board Akane skeptical
+046 [soften] Dave|Somebody would like to know what the pageant means to you.
+047 [soften] Akane|Is that what it says?
+048 [soften] I turned the paper around. She read it to all forty of them, just the way it was written. I felt about nine years old.
+@board Akane thinking
+049 Akane|I know what I’m supposed to say.
+@board Akane neutral
+050 Akane|I’m supposed to say I don’t care about winning.
+051 The producer’s hand went up. A second later I heard it, way down at the bottom of the hill.
+052 I put my hand up. Akane saw it and stopped.
+053 It wasn’t a long train. She sat there with her chin lifted, looking down toward the sound of it, and the wind got hold of the end of her ribbon. Nobody so much as coughed.
+054 [rehearse] Her hand was lying flat on the table, right beside mine. It didn’t tap.
+055 I remember thinking it was the best eight seconds of the whole broadcast.
+056 I put my hand down.
+@board Akane determined
+057 Akane|That would be a lie. I care a lot. I like the dresses. I’ve practiced the walk in my hallway.
+@board Akane happy
+058 Akane|A person’s allowed to want a crown and a light bulb.
+059 Somebody way in the back let out a whoop. I’d have known it anywhere. Will had come in late with a cardboard tube under his arm, and he was trying to clap around it.
+@board Akane determined
+060 Akane|And if somebody else wins, I’ll be at her door the next morning with my letters. I’ll make copies.
+@board Akane neutral
+061 Dave|That was Akane Ito. Vote for anybody you like. She’d like it to be her.
+062 The red light went off. I looked down at my hands. They were just lying there, like anybody’s hands.
+@board Akane happy
+063 Akane|You were good.
+064 Dave|I hardly said anything.
+@board Akane shy
+065 Akane|I noticed that.

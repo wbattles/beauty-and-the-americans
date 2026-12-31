@@ -1,0 +1,128 @@
+@evening Akane neutral
+002 [helpakane] Akane wanted to rehearse. She put a chair in the middle of the empty library and told me to sit on it.
+@evening Akane determined
+003 [helpakane] Akane|You’re not allowed to help. No notes. If I’m terrible, you just sit there and I’m terrible.
+004 [helpakane] She walked in from Periodicals. She’d practiced it in a hallway, and you could tell how wide the hallway was. She got to the lamp, turned around, and forgot everything she’d ever known.
+@evening Akane surprised
+005 [helpakane] Akane|Don’t.
+006 [helpakane] I didn’t. It was one of the longest minutes of my life. She looked at the floor, then at the lamp. Then she laughed and just told me about the first book she’d ever checked out.
+@evening Akane shy
+007 [helpakane] Akane|It was about bridges. I kept it for nine weeks. I’ve owed the library four hundred yen since I was eighteen.
+?rehearsal
++wantedto I wanted to help so much I sat on my hands.
++bridges Tell me about the bridges.
++onenote Can I give you just one note?
+008 [wantedto] Dave|I wanted to help so much I sat on my hands.
+@evening Akane surprised
+009 [wantedto] Akane|That’s what I do. When they’re cold.
+010 [wantedto] She pulled a chair over next to mine, and for a while we both sat on our hands and looked at the lamp.
+@evening Akane shy
+011 [bridges] Dave|Tell me about the bridges.
+@evening Akane happy
+012 [bridges] Akane|Do you want the short answer?
+013 [bridges] I didn’t. It was dark out when she got to suspension.
+@evening Akane shy
+014 [onenote] Dave|Can I give you just one note?
+@evening Akane neutral
+015 [onenote] Akane|No. That was the one thing.
+016 [onenote] She did it again, perfectly, for nobody in particular.
+@night Akane shy
+017 [helpakane] On the way down she counted the lamps that weren’t on. There were nine. At the ninth one she stopped and fixed my collar, which didn’t need it, and said goodnight very fast.
+@evening Yumi neutral
+018 [helpyumi] It was six in the morning, and Yumi was at my door in her uniform with a grilled fish.
+@evening Yumi shy
+019 [helpyumi&dinner] Yumi|You said you would. You said you liked fish.
+@evening Yumi happy
+020 [helpyumi] Yumi|Good evening. It’s dinnertime.
+021 [helpyumi] Will came out in his pajamas, looked at us, said “Good evening” and went back to bed. We ate on the front steps while everybody else went to work.
+@evening Yumi thinking
+022 [helpyumi] Yumi|A man held my hand all night. He was eighty-eight. He thought I was somebody named Fumi. Around four I stopped telling him I wasn’t.
+?sixam
++fumi What did Fumi say to him?
++eatfirst Eat your fish. Then tell me.
++toohard That sounds too hard.
+023 [fumi] Dave|What did Fumi say to him?
+@evening Yumi shy
+024 [fumi] Yumi|She said she wasn’t mad about the bicycle.
+025 [fumi] Then she cried a little, not very much, and I took the bones out of her fish.
+@evening Yumi thinking
+026 [eatfirst] Dave|Eat your fish. Then tell me.
+027 [eatfirst] She ate the whole thing. I don’t think she’d had anything since noon. When she got to the end she told me all of it, and it took until the mail came.
+028 [toohard] Dave|That sounds too hard.
+@evening Yumi neutral
+029 [toohard] Yumi|It’s not too hard. It’s just hard.
+@evening Yumi shy
+030 [helpyumi] She fell asleep sitting on the step with the chopsticks still in her hand. I got them away from her. I was late to class. I’d have been late to a coronation.
+@court Rina neutral
+031 [helprina] Rina wanted to go to a supermarket. An ordinary one. She’d put on what she thought of as a disguise, which was the same outfit without the pearls.
+@court Rina happy
+032 [helprina] Rina|There’s a whole aisle of just noodles, Dave!
+033 [helprina] We had two thousand yen and a list. She read every price out loud. She put back the good tofu because it was over budget, and I’ve never seen anybody so thrilled to be told no by a tofu.
+@court Rina thinking
+034 [helprina] Rina|My mother used to do this. Before. She’d let me push the cart. She used to hum.
+?market
++pushcart Then you push. I’ll hum.
++cheaptofu What did she make?
++buyboth Get the good tofu. My treat.
+035 [pushcart] Dave|Then you push. I’ll hum.
+036 [pushcart] I hummed. I’ve cleared rooms with that hum. She put both hands on the bar, closed her eyes and walked straight into the canned corn.
+@court Rina happy
+037 [pushcart] Rina|That’s exactly right. That’s how it went.
+@court Rina thinking
+038 [cheaptofu] Dave|What did she make?
+@court Rina shy
+039 [cheaptofu] Rina|A soup. I don’t have the recipe. I’ve got a feeling there was corn.
+040 [cheaptofu] We bought one of everything that went with corn.
+@court Rina thinking
+041 [buyboth] Dave|Get the good tofu. My treat.
+@court Rina neutral
+042 [buyboth] Rina|You don’t have to do that.
+043 [buyboth] She got very polite for about an aisle and a half.
+@evening Rina shy
+044 [helprina] We cooked it on the hot plate in the clubroom. It was terrible. She had three bowls, and washed the pot herself, and asked me not to tell anybody how to do it faster.
+@court Emiko surprised
+045 [helpemiko] Emiko|You’re giving me a tour? Of what?
+046 [helpemiko] Dave|Things I can do by myself.
+047 [helpemiko] I’d borrowed the umbrella. I took her to the ticket machine, and to the shower I’d learned to work. I showed her the registrar’s window, and the spot where I’d gone around the library twice.
+@court Emiko happy
+048 [helpemiko] Emiko|And what year was this?
+049 [helpemiko] Dave|About two months ago. The original map has been lost.
+050 [helpemiko] She asked questions at every stop. By the vending machine she’d gotten quiet.
+@court Emiko shy
+051 [helpemiko] Emiko|Nobody’s ever given me one. I always say I’ll go on somebody’s, and then I start correcting it.
+?lasttour
++laststop This is the last stop. It’s where I met you.
++mustard And over here is where I got the mustard.
++howdidido So how did I do?
+052 [laststop] Dave|This is the last stop. It’s where I met you.
+053 [laststop] We were at the door to room 204. She looked at the sign. “And assorted refugees.”
+054 [laststop] Emiko|You were standing right here. You checked the number twice.
+055 [laststop] Dave|I wanted to be sure I had the right room.
+056 [mustard] Dave|And over here is where I got the mustard.
+057 [mustard] I showed her. I ordered a coffee, and I got the mustard. She laughed until she had to hold on to the counter, and then she went up and ordered one for herself, just the way I’d said it.
+058 [howdidido] Dave|So how did I do?
+@court Emiko happy
+059 [howdidido] Emiko|Wonderful! Ten out of ten!
+060 [howdidido] I’d been hoping for something a little lower.
+@evening Emiko shy
+061 [helpemiko] She carried the umbrella home. She put it up at the corner, waited until I noticed, and moved over. It was the third nice day in a row.
+@evening Hikari neutral
+062 [helphikari] The reading was in the back of a used bookstore. There were eleven chairs. Hikari had put her name down, and this time she’d done it in ink.
+@evening Hikari thinking
+063 [helphikari] Hikari|If I leave, I’d like you to let me.
+064 [helphikari] Dave|All right.
+@evening Hikari shy
+065 [helphikari] Hikari|If I only look as if I’m leaving, I’d like you not to.
+066 [helphikari] She got up there. She took her glasses off so she couldn’t see us, and then she couldn’t see the page. She stood there holding four sheets of paper out at the end of her arm.
+?eleven
++fromseat Tell her the first line from my seat.
++holdglasses Go up and hand her the glasses.
++applaud Start the applause.
+067 [fromseat] I knew it by heart. I hadn’t meant to learn it. I said it the way I’d say it to nobody, “He was late, and she was glad of it,” and she put the paper down.
+068 [fromseat] She did the rest from memory, to the third row, a little to the left. That was me.
+069 [holdglasses] I walked them up to her. It was four steps. She put them on, looked at eleven people, and turned bright red to the collar. She read all four pages that way.
+070 [applaud] I clapped. A couple of people joined in to be nice. She waited for us to stop, and read it quickly, and sat down.
+071 [helphikari] It was a story about a woman on a platform. Nothing happened in it. When it was over, an old man in the front blew his nose for quite some time.
+@night Hikari shy
+072 [helphikari] Hikari|There was an error on page three. I left it in.
+073 [helphikari] She’d taken my arm to get across the street. We’d been across it for three blocks.

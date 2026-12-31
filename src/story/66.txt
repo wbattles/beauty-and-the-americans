@@ -1,0 +1,55 @@
+@stage -
+002 Half an hour before the curtain somebody put her head around a door and said she needed a manager. It didn’t sound like an emergency. It sounded like somebody trying to make it not sound like one.
+@stage Akane shy
+003 [helpakane] Her dress was dark red. It went all the way to the floor, and she was standing in the middle of it as though it were a parade float and somebody had told her not to wave.
+004 [helpakane] Akane|Well? You’re the one who’s good at pictures.
+005 [helpakane] I’d learned a number of words for this. None of them reported for duty.
+006 [helpakane] Dave|I’d stop my bike.
+@stage Akane happy
+007 [helpakane] Akane|You haven’t got a bike.
+008 [helpakane] Dave|I’d get one.
+009 [helpakane] She had the ribbon in her hand. The same one. She couldn’t get it to go in with her fingers so cold, so I held her hands for a minute first, for the ribbon, and then I tied it. It came out crooked.
+@stage Akane shy
+010 [helpakane] Akane|Leave it. That’s how they’ll know it’s me.
+@stage Yumi shy
+011 [helpyumi] Her dress was pale green, and there were safety pins in her mouth. She’d fixed everybody else’s hem. Her own was coming down on one side.
+012 [helpyumi] Yumi|It’s fine. Nobody’ll see it.
+013 [helpyumi] Dave|Give me a pin.
+014 [helpyumi] I’d never pinned anything in my life. I got down on the floor and did it one inch at a time. She stood absolutely still, with her hands held out from her sides like somebody being measured for wings.
+@stage Yumi thinking
+015 [helpyumi] Yumi|Nobody’s done my hem since I was seven.
+016 [helpyumi] Dave|How is it?
+@stage Yumi shy
+017 [helpyumi] Yumi|It’s terrible. It’s all over the place. Don’t you dare touch it.
+@stage Rina shy
+018 [helprina] Her dress was the color of the inside of a shell. It must have cost more than our building. She had two people doing her hair and she’d just asked them to go get some air.
+019 [helprina] Rina|I had a joke about what it cost. I’ve put it back.
+020 [helprina] Dave|You look like you. With less room to sit down.
+@stage Rina surprised
+021 [helprina] Rina|That’s all?
+022 [helprina] Dave|I like the shoes.
+023 [helprina] She looked down. She had on the ones from the supermarket. Canvas, nine hundred yen, with a squid stain on the toe.
+@stage Rina happy
+024 [helprina] Rina|I wondered if you’d notice! They’re the only things I’m wearing that I picked out by myself!
+@stage Emiko shy
+025 [helpemiko] Her dress was yellow. Of course it was. She was in front of a mirror with her hair half up, and she wasn’t smiling at it. She was just looking.
+@stage Emiko thinking
+026 [helpemiko] Emiko|I was trying to see what I look like when I’m not saying hello.
+027 [helpemiko] Dave|And?
+@stage Emiko shy
+028 [helpemiko] Emiko|A bit scared. A bit like my mother. I don’t mind it.
+029 [helpemiko] She turned around so I could do up the last hook. It was very small, and I’ve got a mechanic’s hands, and it took three tries.
+030 [helpemiko] Emiko|I’m not going to tell you what happens next. I want you to know that I’m not telling you because I haven’t the faintest idea.
+@stage Hikari shy
+031 [helphikari] Her dress was midnight blue. It had no back to speak of. She was standing with that side against the wall, and she’d been there, I gathered, for some time.
+032 [helphikari] Hikari|There’s been an error. This isn’t what I ordered. Or it is, and I was somebody else that day.
+033 [helphikari] Dave|I don’t see anything wrong with it.
+@stage Hikari skeptical
+034 [helphikari] Hikari|You haven’t seen all of it.
+035 [helphikari] She came away from the wall one step, turned around, and turned back, very fast. She’d gone pink right down to her elbows.
+036 [helphikari] Dave|No corrections.
+@stage Hikari shy
+037 [helphikari] Hikari|None?
+038 [helphikari] Dave|I’d put it on the front page.
+@stage -
+039 Then somebody yelled ten minutes, and the whole hallway started moving at once.

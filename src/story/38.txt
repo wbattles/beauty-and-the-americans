@@ -1,0 +1,62 @@
+@train Will happy
+002 Will had organized a day at the beach. He’d done the tickets, the lunch and the watermelon. The one thing he hadn’t looked into was the month.
+@train Emiko happy
+003 Emiko|It’s the sixth of May!
+@train Will happy
+004 Will|Right! Beach weather!
+@train Hikari neutral
+005 Hikari|The water is fifteen degrees.
+@train Will surprised
+006 Will|That’s freezing!
+@train Hikari happy
+007 Hikari|I’m not sure how to tell him that it isn’t, and that it’s also not good.
+008 [ocean] I was asleep against the window when somebody took hold of my shoulder.
+@train Will happy
+009 [ocean] Will|Dave! Ocean!
+010 [ocean] It came up all at once between two apartment buildings, blue from end to end. I’d asked him to wake me for it a long time ago. He hadn’t forgotten.
+@beach Will happy
+011 We were the only people there. The wind was blowing the sand sideways. Everybody had on a coat but Will, who was wearing a shirt with parrots on it.
+012 [strictly] I had the cooler, the tarp, the umbrella, five bags and a folding chair.
+@beach Akane happy
+013 [strictly] Akane|He carries things. He’s very good on sand, too.
+@beach Will happy
+014 [bench] I walked the whole seawall and tried four benches. The last one was tucked behind a boathouse, out of the wind. It had the sun on it and a view of the entire bay.
+@beach Will surprised
+015 [bench] Will|Is that a nine?
+016 [bench] Dave|It’s a nine.
+017 [bench] He took off his hat.
+@beach Akane determined
+018 Then there was the watermelon. You blindfold somebody, spin them around, and hand them a stick, and everybody yells directions. It seemed to me like a pretty fair picture of the whole semester.
+019 Akane|Left! Left! Your other left!
+@beach Rina happy
+020 Rina|Straight ahead! I’ve got two hundred yen on straight ahead!
+@beach Yumi talking
+021 Yumi|You’re doing very well, Dave! Please don’t hit Will!
+022 I stood there in the dark with five women shouting at me. They were all telling me different things.
+?melon
++swing Swing.
++listen Stand still and listen.
++handstick Hand Will the stick.
+023 [swing] I swung. I hit the umbrella pole, the tarp came down, and when I got the blindfold off, everybody I knew was underneath it, screaming with laughter.
+024 [listen] I stood still until they’d all run out of breath. And then somebody said quietly, “Two steps, Dave,” and I took two steps, and it split right down the middle. I never found out who it was. Nobody would say.
+025 [handstick] I held the stick out into the darkness. “Will? This one’s yours.”
+@beach Will shy
+026 [handstick] Will|Really? You’ve got the good angle.
+027 [handstick] He missed by a yard and a half. He said it was the best swing of his life.
+@beach Rina happy
+028 [morning] Rina|There’s a line down by the pier! Four people! I’m going to go and stand in it!
+029 [morning] It was for the restroom. She said it still counted.
+@beach Rina talking
+030 [limits] Rina|Would you hold my bag, my shoes and my phone? No. Wait. I’m telling you no about something. You can’t fix my umbrella. I like it inside out.
+031 [limits] Dave|Okay.
+@beach Rina happy
+032 [limits] Rina|That’s what I like about you. You just say “okay.”
+@beach Rina skeptical
+033 [cord] Rina|Do you want something? You’re standing there like somebody who wants something.
+034 [cord] Dave|No. I’m just standing here.
+@beach Rina shy
+035 [cord] Rina|You’d have told me if you did. You told me about the extension cord.
+@beach Will determined
+036 Will|Well, I came to swim!
+@beach -
+037 He went in up to his knees. He made a sound I’d only ever heard from a teakettle. He went in the rest of the way because we were all watching.

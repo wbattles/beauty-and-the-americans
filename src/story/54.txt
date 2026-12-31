@@ -1,0 +1,51 @@
+@evening -
+002 At half past five on Friday the phone rang in the clubroom. I was the only one there. It was the print shop.
+003 Printer|Two thousand programs for the final. The council wants the cartoon on the cover. It’s a beautiful cover. I’ve got a manager’s name on my old form, and it’s yours.
+004 [notakane] Dave|I’m not her manager anymore. It’s been changed.
+005 [notakane] Printer|Not on my copy, it hasn’t. I just need a yes from this name.
+006 Dave|What happens if it’s no?
+007 Printer|Then it’s a blank cover. It’d look like nobody showed up. The plates go on at six. She’s not picking up.
+008 I tried her three times. She was on the train. There’s a tunnel.
+009 On the whiteboard, underlined, it said, “No more Angry-chan.” It was in her handwriting, and she’d pressed hard. If I said yes I’d be doing it with my eyes open.
+?cover
++blankcover Print it blank.
++owncover Print her words instead. The ones already on the board.
++overruleagain Say yes to the cartoon. She’ll thank us later.
+010 [blankcover] Dave|Blank.
+011 [blankcover] Printer|You want two thousand of nothing?
+012 [blankcover] Dave|Yes, please. Good paper.
+@evening Akane surprised
+013 [blankcover] She called me back at ten after six, out of breath. I told her. There was a long pause with a train in it.
+@evening Akane shy
+014 [blankcover] Akane|Blank’s good. People can draw on it.
+@evening -
+015 [owncover] Dave|Have you got a pencil? “I do care.” No picture. Put it small.
+016 [owncover] It was already up on the board in her own hand. She’d said it over a train to thirty people. I wasn’t giving away anything she hadn’t.
+@evening Akane surprised
+017 [owncover] Akane|You used something I’d already said.
+018 [owncover] Dave|You can still take it down. He’s holding the plates until I call him back.
+@evening Akane shy
+019 [owncover] Akane|...No. Leave it. It’s the right size.
+@evening -
+020 [overruleagain] I said yes. I told myself it was for her. It’s surprising how good a thing like that sounds when there’s nobody else in the room.
+@evening Akane neutral
+021 [overruleagain] Akane got off the train at six twenty and saw it in the print shop window, two thousand times.
+022 [overruleagain&overrule] She’d told me once what would happen. She doesn’t say things she doesn’t mean. That had always been the best thing about her.
+@evening Akane determined
+023 [notcollapse&overruleagain] Akane|You read the board. You were standing in front of it.
+024 [notcollapse&overruleagain] Dave|Yes.
+@evening Akane neutral
+025 [notcollapse&overruleagain] Akane|Then you’re going to stand in that shop until midnight and put a blank sheet over every single one. I’ll be holding the glue.
+@board Akane neutral
+026 [collapse] She didn’t yell. I’d have given anything for a siren. She went to the board, and put her thumb under the tack, and took down the picture with the cord.
+027 [collapse] Akane|I told you once. I wasn’t being dramatic. I was telling you what I’d do.
+@board Will neutral
+028 [collapse] The council had already sent the cover to the newspapers. By Sunday it was on a breakfast show. “American Manager Overrules Beauty Queen.” There was a panel. One of them had a pointer.
+029 [collapse] The committee canceled my form, and the ambassador’s office asked for a copy of it. Four contestants read a short statement on the library steps. The one I’d promised to help read it with them. She didn’t look over at me.
+@board Will shy
+030 [collapse] Will|I told the lady on the phone you’re a good person. She said that wasn’t the question.
+031 [collapse] At night I went down and scraped stickers off the lampposts. It took until June. Under the last one, by the library door, was a brass plate, and a lamp that didn’t work.
+032 [collapse] In the notebook I wrote “ask,” and I underlined it. I pressed hard.
+033 [collapse] !end collapse
+@night -
+034 [notcollapse] I walked home past the board. The terrible picture was still up there, holding its corner. It didn’t look angry to me at all anymore. It looked like somebody who’d been interrupted.

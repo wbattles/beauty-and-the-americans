@@ -1,0 +1,66 @@
+@stage -
+002 At eight minutes to eight the producer sent everybody to their marks. She came and found me behind the curtain ropes. I’d been counting the ropes.
+@stage Akane determined
+003 [akanewin] Akane|I’ve got a minute. Don’t help.
+004 [akanewin] Dave|All right.
+@stage Akane thinking
+005 [akanewin] Akane|You insulted my picture. Then you carried my box. You asked how many people take the path. Nobody ever asked me for the number, Dave. They always asked me how I felt.
+@stage Akane shy
+006 [akanewin] Akane|I’ve got this whole speech about lights. I wrote a different one on the back. It says, “I like him. He gets off the cord when you ask him to.”
+007 [akanewin] She’d turned her wrist over. There it was. She’d written it on her hand, in purple.
+@stage Akane determined
+008 [akanewin] Akane|I like you. I’m saying it now, before I know, so nobody can ever cut the front off it.
+@stage Yumi shy
+009 [yumiwin] Yumi|I tried to think of a good time to say this. I looked at my week. There wasn’t one.
+@stage Yumi neutral
+010 [yumiwin] Yumi|I’ve been looking after people since I was nine. I’m good at it. And then you took a cup out of my hand and told me to sit, and I went home and I couldn’t sleep.
+@stage Yumi shy
+011 [yumiwin] Yumi|I don’t want you to come when you can. I’d like you to come home. Every day. That’s not very generous of me, is it?
+012 [yumiwin] Dave|No.
+@stage Yumi happy
+013 [yumiwin] Yumi|I know. It’s wonderful. I love you. I’m not being nice.
+@stage Rina neutral
+014 [rinawin] Rina|I’m going to ask you for something. I’ve checked it over, and there’s nothing in it for you.
+@stage Rina shy
+015 [rinawin] Rina|I’ve had people want me at things my whole life. I’d like somebody to want me when there isn’t any thing. On a Sunday. In a line.
+@stage Rina determined
+016 [rinawin] Rina|I love you. You don’t owe me anything for it. If you say thank you I’ll scream.
+017 [rinawin] Dave|I like Sundays.
+@stage Rina shy
+018 [rinawin] Rina|Oh. Oh, that’s much better than I’d planned for.
+@stage Emiko thinking
+019 [emikowin] Emiko|I’d like to tell you a true story. There are three versions, and I picked the short one.
+@stage Emiko shy
+020 [emikowin] Emiko|There was a girl who moved eight times. She got very good at places. She could make anybody feel like they lived there. And one day there was a man standing in a doorway, checking the number.
+021 [emikowin] Emiko|I don’t know how it ends. I looked. I love you, and I’ve got nothing after that. That’s the whole tour.
+022 [emikowin] Dave|He left his shoes at the bottom.
+@stage Emiko surprised
+023 [emikowin] Emiko|What?
+024 [emikowin] Dave|Side by side. He’s staying.
+@stage Hikari neutral
+025 [hikariwin] She had the book with her. In a ball gown. She opened it to the first page and turned it toward me, and then she shut her eyes.
+026 [hikariwin] “He waits.” “Still.” “He read the fire marshal as a Texan.” “I left in a mistake today.” They went on for a hundred and eighty pages, up one side and down the other. I was in all of them.
+@stage Hikari shy
+027 [hikariwin] Hikari|There isn’t room on the last page. So I’ll have to say it. I love you, comma.
+028 [hikariwin] Dave|Comma?
+029 [hikariwin] Hikari|I’m not finished.
+@stage -
+030 [fellshort] She’d come over there to say something. I could tell, because she’d stopped fixing her sleeve. I had something to say too.
+@stage Akane thinking
+031 [akanefell] Akane|After. Let’s do it after. I can only be scared of one thing at a time.
+@stage Yumi shy
+032 [yumifell] Yumi|It’ll keep. I’m good at keeping things warm.
+@stage Rina shy
+033 [rinafell] Rina|It isn’t urgent. I can put it in my book for tomorrow.
+@stage Emiko happy
+034 [emikofell] Emiko|I’ll tell you afterward! It’s a great story! It just needs an ending!
+@stage Hikari neutral
+035 [hikarifell] Hikari|It isn’t ready. I’d want another draft.
+@stage -
+036 [fellshort] I said, “Sure. After.” It was a perfectly sensible thing to say. I’ve thought about it a good deal since.
+037 [fellshort] Then the red light came on.
+038 [won] I’d rehearsed a lot of things in my life. The train counter. The panic attack. I hadn’t rehearsed this. I opened my mouth, and what came out was the truth, in two languages, with a mistake in it.
+039 [won] Then I noticed how quiet it was. There’d been twelve hundred people out there, making a noise like the ocean. It had stopped.
+040 [won] I looked down. I was standing on the orange cord. I wasn’t unplugging it. I was standing on the switch.
+041 [won] Producer|You’ve been live for a minute and ten.
+042 [won] On the far side of the curtain somebody let out a whoop. I’d have known it anywhere.

@@ -1,0 +1,34 @@
+@tea Yumi neutral
+002 Yumi’s first real evening session was on a Thursday. She’d put out forty cushions. At seven o’clock there was one person on them, and it was me.
+003 Yumi|It says come when you can. I can’t very well be upset about when they can.
+004 [trick] Her lips were moving. I listened. It was long division.
+005 [trick] Dave|What’s the remainder?
+@tea Yumi shy
+006 [trick] Yumi|Thirty-nine cushions.
+@tea Akane neutral
+007 At ten after, Akane came in with nine people who’d just gotten off the late desk. Then Ken came, on his bicycle. Then a bus must have let out somewhere.
+008 [schedule] Ken|I’m on the ten forty! There’s a ten forty on Thursdays!
+009 [schedule] Dave|It’s in the footnote’s footnote. It only runs when there’s a market in Chiba.
+@tea Yumi surprised
+010 [schedule] Yumi|You read the whole timetable?
+011 [schedule] Dave|I skimmed Kyoto.
+@tea Akane neutral
+012 [fan] The fan started to smoke at half past seven. Three people jumped up. I went for the plug first, without even thinking, and Yumi looked at me across the room as if I’d recited a poem.
+@tea Yumi shy
+013 [company] Yumi|I’ve put you on the schedule. I had to call it something. It says “company, 7 to 10.”
+@tea Rina talking
+014 By eight there were sixty-two people in a room for forty. Rina was in the hall stacking shoes by size. She said nobody had asked her to and I wasn’t to tell anyone.
+@tea Emiko talking
+015 Emiko|If you walk with me to the garden I’ll show you the quietest spot on campus. It lasts ninety seconds!
+016 [hush] They went out a dozen at a time and came back whispering. She’d kept it in. It was the most popular stop she had.
+@tea Emiko happy
+017 [lead] Emiko|This is Dave. He’s my department. He’s my whole department! He’s wonderful, he has suede elbows, and he...
+@tea Emiko shy
+018 [lead] Emiko|...he carries the flyers.
+@tea Hikari neutral
+019 Hikari had the visitors’ book. People had been writing the time they came in and the time they had to leave. She read down the second column for a long while.
+@tea Hikari thinking
+020 Hikari|Everyone has crossed theirs out.
+@tea Yumi shy
+021 Yumi looked into the room. Nobody had left. There were people asleep in there. There was a man doing his taxes.
+022 Yumi|I’d planned a talk. About community. I think I’ll skip it.

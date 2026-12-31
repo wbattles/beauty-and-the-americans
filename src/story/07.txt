@@ -1,0 +1,195 @@
+@court -
+002 I slept about four hours that night. The other four I spent hosting a flawless live interview on my ceiling.
+003 By five to eight I was crossing campus with the schedule in my pocket, folded so the red star faced in.
+@court Rina neutral
+004 [booth] Rina was on the bench facing the fountain with a paper bag in her lap. She checked the clock tower, then me.
+@court Rina talking
+005 [booth] Rina|Phone.
+006 [booth] Dave|I thought it went in my bag.
+@court Rina happy
+007 [booth] Rina|It does. I’d just like to watch.
+008 [booth] She waited until I’d buckled the strap before she let the fifteen minutes start.
+@court Rina thinking
+009 [shoes] She took in my green corduroy jacket, the one with the suede elbows. I’d paid nine dollars for it and it had never once let me down.
+010 [shoes] Rina|So that’s what you like. It looks like it knows how to play the banjo.
+@court Rina skeptical
+011 [date] Dave|Just so I know. Is this the date, or the interview for the date?
+012 [date] Rina|It’s breakfast. There’s no rule against breakfast. I’ll tell you if it changes.
+@court Rina determined
+013 [limits] Rina|Please note that the bench was already here.
+014 [limits] Dave|I saw the bolts. Thank you.
+@court Rina neutral
+015 [booth] There were two melon rolls in the bag, still warm. After yesterday’s box I checked mine for paper crowns.
+016 [booth] Dave|So what am I doing?
+@court Rina happy
+017 [booth] Rina|That.
+018 [booth] I stopped with the roll halfway to my mouth.
+@court Rina thinking
+019 [booth] Rina|Four people stopped me between the gate and this bench. One of them needed a van. But you’ve already got your table. I thought, there’s somebody with nothing left to ask me for.
+020 [booth] It was a nice theory. I’d been about four seconds from asking her for an extension cord.
+?breakfast
++morning What would you do with a free morning?
++bread Then let’s just eat.
++cord I was about to ask you for something.
+@court Rina thinking
+021 [morning] Dave|What would you do with a whole free morning?
+022 [morning] Rina|Sleep through half of it. Then find a line outside someplace and stand in it like everybody else.
+@court Rina shy
+023 [morning] Dave|What’s the line for?
+024 [morning] Rina|You don’t know until you get to the front. That’s the part I’d like.
+@court Rina neutral
+025 [bread] Dave|Then let’s just eat.
+026 [bread] We ate. A man came by hosing down the paving stones, and she lifted both feet to let the water go under without breaking off her inspection of the roll.
+@court Rina shy
+027 [bread] Rina|You’re very good at this.
+@court Rina surprised
+028 [cord] Dave|I have to be honest. I was about to ask you for an extension cord.
+@court Rina happy
+029 [cord] Rina|Thank you for telling me. No.
+030 [cord] It was the friendliest no I’d ever been given. We both seemed to enjoy it.
+@court Rina neutral
+031 [booth] At a quarter past she folded the bag into a neat square and stood up. I’d have sworn we had five minutes left.
+@court Rina talking
+032 [booth] Rina|Fifteen. We’re even.
+@court Rina shy
+033 [date] Rina|I’m still holding the other fifteen, by the way. I haven’t decided.
+@court Rina neutral
+034 [booth] She got about ten steps before a man with a clipboard caught up to her. I saw her put her shoulders back before she turned around.
+@board -
+035 [intro] I went by way of the information board. The purple letters looked even bigger with nobody standing in front of them. “I want my twenty minutes back.”
+036 [intro] Somebody had tied a pencil to the frame with string. All along the bare wood underneath, in different hands, people had been writing numbers.
+037 [intro] “15.” “10 if I run.” “35, I go around by the post office.” Then one with no number at all. “My sister comes to get me.”
+038 [intro] I read that one twice.
+?pencil
++photo Send Akane a picture.
++find Leave it for her to find.
++count Count them.
+039 [photo] I sent Akane a picture. Three little dots came up, went away, and came up again.
+040 [photo] Akane|Don’t let anybody clean that.
+041 [find] I got as far as taking out my phone. Then I put it back. It was her line. She ought to get to walk up on this herself.
+042 [count] Eleven. I went down the frame twice to be sure, and copied every one of them onto the back of my schedule.
+043 [count] It seemed like the least a person could do for a number.
+@tea -
+044 [tea] The tea room door slid open at a touch. Somebody had fixed the broken latch by taking it off.
+@tea Yumi happy
+045 [fan] Yumi|The fan was asking about you.
+046 [fan] Dave|Tell it I need a little space. It’ll understand.
+@tea Yumi shy
+047 [company] Yumi|You’re about nine hours early for the evening shift.
+048 [company] Dave|I wanted to see what the company was like in the morning.
+@tea Yumi skeptical
+049 [schedule] Yumi|One timetable. I distinctly asked for two.
+050 [schedule] Dave|I’m still reading the first one. There’s a footnote on the Chiba page that has its own footnote.
+@tea Yumi neutral
+051 [tea] Ken sat cross-legged in front of the fan, reading his question into the blades. It came out the other side sounding like a very polite robot.
+052 [tea] Ken|Is it natural?
+053 [tea] Dave|I’d answer it. I’d be scared not to.
+@tea Yumi thinking
+054 [tea] Yumi screwed the lid down on a thermos and held it out to me. When I took it she didn’t quite let go.
+@tea Yumi talking
+055 [tea] Yumi|For Akane. Her voice goes when she’s nervous. Wait until just before the broadcast. If you’re early she’ll tell you she’s fine.
+056 [tea] Dave|You know she’s running against you.
+@tea Yumi determined
+057 [tea] Yumi|I do. I’d like to beat her while she’s feeling well.
+?thermos
++credit I’ll tell her it’s from you.
++invite Bring it to her yourself.
++label Want to put a note on it?
+@tea Yumi shy
+058 [credit] Dave|I’ll tell her it’s from you.
+059 [credit] Yumi|Good. You can leave out the part about her voice.
+@tea Yumi surprised
+060 [invite] Dave|Bring it to her yourself. You’ve been working on this since October.
+061 [invite] Yumi|I was hoping you’d forgotten what month I said. All right. Nine thirty.
+062 [invite] She took the thermos back and held it against her chest with both arms.
+@tea Yumi thinking
+063 [label] Dave|Want to put a note on it?
+064 [label] She wrote for quite a while. Then she crossed most of it out, folded the paper and tucked it under the lid before I could see what was left.
+@court Emiko thinking
+077 [walk] Emiko was pacing off the paving stones by the fountain with the umbrella clamped under one arm.
+@court Emiko talking
+078 [walk] Emiko|From here to the library there’s nothing for ninety seconds. That’s where I lose people. Last week I lost an entire badminton team.
+079 [walk] Dave|Couldn’t you just walk it?
+@court Emiko skeptical
+080 [walk] Emiko|Quietly?
+081 [walk] She said it the way I’d have said “skydiving.”
+@court Emiko happy
+082 [lead] Emiko|You’re my department. What does the department think?
+083 [drainpipe] Dave|He left his shoes at the bottom. Side by side.
+084 [drainpipe] Emiko|See? I leaned in. I know how it ends and I leaned in.
+@court Emiko shy
+085 [tired] She’d started to put the big smile on for me. Then she looked at me and left it off. It was a nice face without it.
+@court Emiko neutral
+086 [walk] We stood at the near end of the ninety seconds and looked across.
+?gap
++hush Let’s try it quietly.
++invent Make something up.
++asking Ask them something.
+@court Emiko surprised
+087 [hush] Dave|Let’s try it quietly.
+088 [hush] We walked. You could hear the fountain, and then you couldn’t, and then very faintly there was something else. She made it to second sixty-one before she grabbed my sleeve.
+@court Emiko shy
+089 [hush] Emiko|There’s a train in it. Has that always been there?
+@court Emiko determined
+090 [invent] Dave|Make something up.
+091 [invent] Emiko|No. I’ll pick the best true version. I won’t make one up. Not even for a badminton team.
+092 [invent] I’d meant it as a joke. I was glad it hadn’t worked.
+@court Emiko thinking
+093 [asking] Dave|Ask them something. How they get home, maybe.
+094 [asking] Emiko|Then they’d be the tour.
+095 [asking] She wrote it on the back of her hand and underlined it twice.
+@court Emiko happy
+096 [walk] Emiko|Same time next emergency.
+@board Hikari neutral
+097 [paper] Hikari was at the information board with a stack of newspapers, still warm. She’d already folded mine open to page three.
+@board Hikari shy
+098 [lastword] “Still, she put it back up.” It looked different in print. It looked like somebody else had been careful with it.
+@board Hikari skeptical
+099 [poem] Hikari|I called the poet. He can have his comma. He cried, which I thought was excessive.
+@board Hikari happy
+100 [weather] Two inches down, the forecast said “Cloudy, still.” There wasn’t a cloud anywhere. She seemed very pleased with it.
+@board -
+101 [paper] A boy on his way to class stopped with the paper in his hand. He read to the bottom. He looked up at Akane’s picture, and then he reached out and pressed the thumbtack in a little further.
+@board Hikari surprised
+102 [paper] Neither of us said anything until he’d gone around the corner.
+@board Hikari shy
+103 [paper] Hikari|I’ve been doing this for two years. I’ve never seen anybody read one before.
+?edition
++signed Would you sign mine?
++sequel What are we writing next?
++byline Your name isn’t on it.
+@board Hikari surprised
+104 [signed] Dave|Would you sign mine?
+@board Hikari shy
+105 [signed] Hikari|You wrote it.
+106 [signed] Dave|Nineteen words of it.
+107 [signed] She put her initials in the margin, very small, next to the weather. Then she blew on the ink.
+@board Hikari talking
+108 [sequel] Dave|What are we writing next?
+109 [sequel] Hikari|There are usually two inches. I’ll see whether anybody else can count.
+@board Hikari skeptical
+110 [byline] Dave|Your name isn’t on it.
+111 [byline] Hikari|Editors don’t sign things.
+112 [byline] Dave|Somebody ought to know.
+@board Hikari shy
+113 [byline] Hikari|Somebody does.
+@board Hikari neutral
+114 [paper] She gave me the top copy off the stack, the one without a crease.
+@club Akane neutral
+065 [rehearse] At eight thirty Akane had two chairs facing each other in room 204. On the table between them, standing on end, was a stapler.
+@club Akane talking
+066 [rehearse] Akane|That’s the microphone.
+067 [rehearse] I leaned in. I said good morning, and I said my name, and then for a remarkably long time I didn’t say anything.
+068 [rehearse] Dave|There it is. That’s the panic attack.
+@club Akane thinking
+069 [rehearse] Akane|How long do they last?
+070 [rehearse] Dave|I’ve never stuck around to find out.
+071 [rehearse] She didn’t tell me I’d be fine. She picked up her chair and set it down next to mine, so we were both looking out the window.
+072 [rehearse] After a while it got a little boring, being terrified. I noticed that one of the crowns on the sill had dried in the shape of a taco.
+@club Akane shy
+073 [rehearse] Akane|My hands go cold. Usually I sit on them.
+@club Akane determined
+074 [rehearse] Akane|If I get stuck I’ll tap the table twice. Then you ask me the next one. Don’t rescue me. Just ask.
+075 [rehearse] Dave|What if I get stuck?
+@club Akane happy
+076 [rehearse] Akane|I’ll keep talking. I’ve got six letters’ worth.

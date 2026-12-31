@@ -1,0 +1,29 @@
+@board Akane determined
+002 With three days to go Akane found out that four hundred engineers had never voted. Not one had known he was allowed to.
+003 Akane|They read signs. They only read one kind of sign.
+004 At lunch there was a notice on the door of every lab, in a yellow box, with a triangle. “WARNING. You have a vote. Failure to use it may result in somebody else.”
+005 [aloud] She went into the wind tunnel and told them the rest of it herself. They turned the wind off. I’m told that’s never happened.
+006 By four there was a line outside the ballot room, single file, evenly spaced.
+@board Will surprised
+007 Will|There’s a guy in there checking the box for structural integrity.
+@board Yumi neutral
+008 It wasn’t only Akane. Yumi’s commuters came in with blue envelopes from eleven different stations.
+@board Emiko happy
+009 Emiko had started a tour called “Where to Vote.” It went to one place. It was sold out.
+@board Hikari neutral
+010 Hikari printed a special edition with nothing in it but the names of all five of them, in the same size type.
+@board Rina neutral
+011 Rina had been seen in line. She’d been told she could go to the front, and she’d said no, thank you.
+@board Akane shy
+012 [withakane] Akane|Do you remember line ninety? I never fixed it. The Bureau has it now. It’ll be crooked forever.
+@board Yumi shy
+013 [dinner] Yumi|There’s fish in the clubroom. There’s a sign on it. It says “Dinner, 6 a.m.” Don’t ask me how many people came.
+@board Rina shy
+014 [rabbit] Rina|I’ve got something to show you. She’s gray. She’s extremely unprofitable.
+015 [rabbit] It was a picture of a rabbit asleep in a desk drawer. The name on the collar was Invoice.
+@board Emiko happy
+016 [keepshoes] Emiko|Twelve minutes, Dave! I got the whole hill down to twelve minutes! I kept the shoes!
+@board Hikari shy
+017 [whyfix] Hikari|I asked my mother about the letters. She’d kept the real ones after all. They’re full of mistakes. We read them over the phone.
+@board Akane shy
+018 [onlypage] Akane|It’s one page. I wrote it at five in the morning. It’s only a page, and it wasn’t there before.

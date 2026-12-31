@@ -1,0 +1,34 @@
+@evening Will neutral
+002 When I got home Will was sitting in the dark with his shoes on.
+003 Will|The security desk called. They want to know why I’m not at the hall. Apparently I’m guarding the stage tonight. Eight to two.
+004 I’d forgotten. They’d needed a name on Friday, and I’d given them his.
+@evening Will thinking
+005 Will|You signed me up for something. You didn’t ask.
+006 Dave|You do it to me every day of the week!
+@evening Will shy
+007 Will|I know. I didn’t know it felt like this.
+008 [thanks] Will|You thanked me for the middle seat. On the first day. I’ve thought about that a lot. Nobody ever thanks me for that kind of thing. They just figure I like it.
+009 [thanks] Dave|Do you?
+@evening Will neutral
+010 [thanks] Will|I like the thanks. I hate the middle seat, Dave.
+011 [together] Will|You said you were glad we came together. Is it still true when I’m mad at you?
+012 [clock] Will|You counted it out loud. The hour in the line. I’ve been late my whole life, and I always make a joke, and you always laugh. I don’t actually think it’s funny.
+013 [ocean] Will|You offered to wake me up for the ocean. It was the nicest thing anybody’d said to me in weeks. And then you signed me up to guard a stage.
+014 Will|You told me before we left that you wanted six months where nobody needed you. And I came anyway. I thought you were being funny. I’ve been wondering all night if I wrecked it.
+?will
++gladcame I’d have hated it without you.
++askedme You should have asked me. I should have asked you.
++quietafter I don’t know. Maybe I do need some quiet.
+015 [gladcame] Dave|I’d have hated it without you.
+@evening Will shy
+016 [gladcame] Will|You’d have had a great shower.
+017 [gladcame] Dave|I’d have had a great shower.
+@evening Will neutral
+018 [askedme] Dave|You should have asked me. I should have asked you.
+@evening Will thinking
+019 [askedme] Will|Okay. That’s a rule, then. Rule Twelve.
+@evening Will neutral
+020 [quietafter] Dave|I don’t know. Maybe I do need some quiet.
+021 [quietafter] Will|Okay. That’s a real answer. Thanks for not making it a joke.
+@evening -
+022 I told him to go to bed. I put my jacket on, went down to the hall and guarded the stage myself. Eight to two. Nobody tried to take it.

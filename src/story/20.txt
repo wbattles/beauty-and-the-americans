@@ -1,0 +1,35 @@
+@court Rina neutral
+002 Rina was waiting for me at the bottom of the stairs with her sunglasses pushed up in her hair.
+@court Rina shy
+003 [intro] Rina|I believe this belongs to you.
+004 [intro] It was my pen. I’d written it off a week ago. She’d had the clip straightened.
+@court Rina talking
+005 [intro] Rina|I meant to give it back the first day. Then I got used to people asking me where I’d found it.
+@court Rina shy
+006 [tea] Rina|I believe this belongs to you.
+007 [tea] It was my pen. The last I’d seen of it, it was going down the steps behind her ear. She’d had the clip straightened.
+@court Rina talking
+008 [tea] Rina|It leaks. I’ve ruined two blouses. I kept thinking, he must really like this pen.
+@court Rina shy
+009 [walk] Rina|I believe this belongs to you.
+010 [walk] It was my pen. It had been gone so long I’d started to speak of it in the past tense.
+@court Rina talking
+011 [walk] Rina|I signed three contracts with it. It’s had a much better week than either of us.
+@court Rina shy
+012 [paper] Rina|I believe this belongs to you.
+013 [paper] It was my pen. I’d gotten so used to Hikari’s pencil that I looked at it for a second before I knew what it was.
+@court Rina talking
+014 [paper] Rina|I heard you were seeing a pencil. I thought I’d better act.
+015 [booth] Rina|I’m not here to borrow your pen. I’d like that noted.
+016 [booth] Dave|It misses you.
+@court Rina happy
+017 [booth] Rina|I’m sure it does.
+@court Rina shy
+018 [torina] Rina|You said you hadn’t said anything. In front of the committee. You were right, and I’ve been thinking about it since Thursday. It’s very restful, being around somebody who isn’t selling.
+@court Rina thinking
+019 Rina|What are you doing tomorrow night? You can say “nothing.” It’s a real answer.
+020 Dave|Nothing.
+@court Rina happy
+021 Rina|Not anymore, I’d think. I’m third in line.
+@court -
+022 I turned around. There was, in fact, a line.

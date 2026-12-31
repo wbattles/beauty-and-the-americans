@@ -1,0 +1,82 @@
+@night -
+002 By nine they were all on the train. The rain had quit. Emiko was at the bottom counting heads with an umbrella, Yumi had wrapped up one ankle, and Rina had talked a taxi company into something.
+@night Will happy
+003 Will|I was the caboose! I sang. People kept walking faster.
+@night Akane thinking
+004 Akane had to go back up and lock the library. Hikari had left her glasses case and sixty years of the student newspaper in a room with an open window. They’d gone off in two different directions.
+?dark
++darkakane Go up with Akane.
++darkhikari Go back with Hikari.
+@night Akane neutral
+005 [darkakane] We walked in the middle of the path, where the gravel was. It took us eighteen minutes. I’d never thought about how long that was.
+006 [darkakane&first] Dave|It takes you eleven in daylight. You told forty people that.
+@night Akane shy
+007 [darkakane&first] Akane|It takes me twenty-six in the dark. I left that out. It sounded like I was scared.
+@night Akane thinking
+008 [darkakane&intro] Akane|This is the ditch. Right here. I never told you the rest. I sat in it for a while. I wasn’t hurt. I was just so mad that nobody was going to know about it.
+009 [darkakane&intro] Dave|I know about it.
+@night Akane shy
+010 [darkakane&intro] Akane|Yes. I noticed that.
+@night Akane talking
+011 [darkakane&find] Akane|Give me that flashlight.
+012 [darkakane&find] She walked me over to the board and lit up the bottom of the frame. She read me all of them out loud, one after another, like names. There were fifty-one now.
+@night Akane shy
+013 [darkakane&find] Akane|You left it for me to find. I never said thank you.
+@night Akane neutral
+014 [darkakane] At the top she stopped to get her breath and turned around. Without any lights on the hill you could see an unreasonable number of stars.
+@night Akane thinking
+015 [darkakane] Akane|I hate that it’s pretty.
+?hill
++bothtrue It can be both.
++hand Hold out my hand for the last part.
++fixit We’ll get it fixed.
+016 [bothtrue] Dave|It can be both.
+@night Akane happy
+017 [bothtrue] Akane|A crown and a light bulb.
+018 [bothtrue] She didn’t move for a while. When she started walking again she’d come over to my side of the path.
+@night Akane thinking
+019 [hand] I held out my hand. I told her what it was first.
+@night Akane shy
+020 [hand] Akane|There’s a rule about that.
+021 [hand] Dave|It’s for the gravel.
+022 [hand] Akane|Oh. Well. If it’s for the gravel.
+@night Akane thinking
+023 [fixit] Dave|We’ll get it fixed.
+@night Akane neutral
+024 [fixit] Akane|I will. I know. I just wanted to look at it a second.
+@night Akane thinking
+025 [darkakane] Under the last lamp, the one by the library door, my foot hit something metal. I scraped the leaves off. It was a brass plate the size of a saucer. “Waterways. Culvert 11.”
+@night Akane surprised
+026 [darkakane] Akane|It’s been here the whole time. I’ve been locking my bike to it.
+@dark Hikari neutral
+027 [darkhikari] The window had been open the whole time. We found the papers by feel and carried them over to the couch, and she went through them with her fingertips, looking for wet ones.
+@dark Hikari thinking
+028 [darkhikari] Hikari|This is 1974. You can tell from the glue.
+029 [darkhikari] There was nothing to do but wait for them to dry. I put my phone on the table with the flashlight up. Six percent.
+@dark Hikari shy
+030 [darkhikari] Hikari|I read stories in the dark when I was small. Under the blanket. Romances. With terrible covers.
+031 [darkhikari] Dave|How terrible?
+032 [darkhikari] Hikari|There was a horse.
+?candle
++tellstory Tell me the one with the horse.
++nojudge My cousin and I read the ones with the dragons.
++teasehorse Wait. You read romances?
+033 [tellstory] Dave|Tell me the one with the horse.
+034 [tellstory] She told me the entire thing. She did not leave out the horse. The phone died around chapter nine, and she kept going, and her voice got lower and less careful the whole way.
+035 [tellstory] Hikari|And then he waits for her. That’s all he does. For eleven pages. I must have read it a hundred times.
+036 [nojudge] Dave|My cousin and I read the ones with the dragons.
+@dark Hikari happy
+037 [nojudge] Hikari|Were the dragons well edited?
+038 [nojudge] Dave|They were not.
+@dark Hikari shy
+039 [teasehorse] Dave|Wait. You read romances?
+@dark Hikari neutral
+040 [teasehorse] Hikari|I also read train schedules. You may forget both.
+@dark Hikari shy
+041 [darkhikari] The lights came back at ten to eleven, all at once, and we were sitting a good deal closer together than I’d remembered. She found something to correct in 1974.
+042 [darkhikari] Out in the hall there was a photograph I’d never noticed. A lot of men in hats around a brass plate at the top of the station path. Hikari read me the caption. “Culvert Eleven, opened for the public good.”
+@dark Hikari surprised
+043 [darkhikari] Hikari|There’s a plate. Akane’s been locking her bicycle to it.
+@evening Will thinking
+044 When I got home Will had every light in the apartment on.
+045 Will|I just like them. I never noticed how much I like them.

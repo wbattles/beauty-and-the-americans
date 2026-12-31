@@ -1,0 +1,30 @@
+@club Rina neutral
+002 The next morning there was coffee in room 204 and four people who weren’t asking me anything.
+@club Emiko thinking
+003 Emiko|You look different. Doesn’t he look different?
+@club Hikari neutral
+004 Hikari|He’s got the same shirt on as yesterday. I say that as an observation.
+@club Yumi shy
+005 [rideyumi] Yumi|We went to Chiba. It was research.
+@club Akane skeptical
+006 [rideyumi] Akane|What did you find out?
+@club Yumi happy
+007 [rideyumi] Yumi|There are frogs.
+008 [rideyumi] She poured me a cup without looking up. It was exactly how I take it. I’d never told her how I take it.
+@club Rina shy
+009 [linerina] Rina|We stood in a line. I’m not going to say what for. It’s a private matter between me and some scissors.
+@club Yumi happy
+010 [linerina] Yumi|You’ve got a blister.
+@club Rina happy
+011 [linerina] Rina|I’ve got two!
+012 [linerina] She put her foot right up on the committee’s table to show us. It was the proudest I’d seen her.
+@club Akane thinking
+013 Akane|I’ve lived here three years and I’ve never done anything like that. I go to work and I go to class and I write to people.
+@club Hikari thinking
+014 Hikari|I once stayed on a train to finish a chapter. I ended up in Nagano.
+015 They all turned and looked at her.
+@club Hikari shy
+016 Hikari|It was a long chapter.
+@club Will happy
+017 Will|I’m putting up a sheet! “Things Nobody’s Done.” Everybody write one down!
+018 He taped it by the sink, next to the rules. By lunch there were nineteen things on it, and three of them were in handwriting I knew. One of those just said “be late on purpose.”

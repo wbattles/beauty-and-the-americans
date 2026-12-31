@@ -1,0 +1,51 @@
+@evening Will determined
+002 Midterms were a week off. Will announced that he’d organized a quiet study session for the two of us in room 204.
+@evening Will shy
+003 [ask] Will|Somebody else asked if you’d study with her. I told her I’d have to check. So I’m checking. It’s kind of a long list.
+@evening Will thinking
+004 [parts] Will|I may have promised to be in two places at seven. You’d just have to be me in one of them.
+005 [parts] Dave|What does being you involve?
+@evening Will happy
+006 [parts] Will|Mostly nodding!
+@evening Akane neutral
+007 Akane was already there. She said it was her room.
+@evening Yumi neutral
+008 Yumi came in at five after with a thermos. She said she’d just been passing by. We were on the second floor.
+@evening Rina neutral
+009 Rina had brought a cake. It had seven forks.
+@evening Emiko happy
+010 Emiko|Is this the study group? I heard it was very small and private!
+@evening Hikari neutral
+011 Hikari sat down at the end, opened a book, and looked at the clock.
+012 Hikari|I assumed everybody would be here by now. You’re all late.
+@evening Will happy
+013 I looked at Will. He was counting chairs with tremendous satisfaction.
+014 Will|In the grand scheme of things, Dave, two is a very small number.
+@evening Akane talking
+015 Akane|What’s he studying?
+@evening Yumi talking
+016 Yumi|Economics. He’s worried about the second half.
+@evening Rina skeptical
+017 Rina|He told you he was worried?
+@evening Yumi shy
+018 Yumi|He sighed.
+@evening Emiko determined
+019 Emiko|Then we’ll each teach him something. Ten minutes apiece!
+020 Nobody had asked me. I raised my hand, and Hikari told me to put it down.
+@evening Rina talking
+021 Rina taught me supply and demand. She used the cake. She let me have one piece, and then she let everybody else look at it.
+@evening Rina happy
+022 Rina|Now what would you pay for the second one?
+@evening Akane determined
+023 Akane taught me a pie chart of who holds the national debt. She drew it as a ditch.
+@evening Yumi talking
+024 Yumi taught me to breathe out before I read a question. I don’t think it was on the syllabus. It’s the only thing I still remember.
+@evening Emiko happy
+025 Emiko taught me the whole history of banking in ten minutes, playing both sides of a bank run. She got so into it that somebody knocked on the wall from next door.
+@evening Hikari neutral
+026 Hikari didn’t teach me anything. She turned my notebook around, read two pages, and gave it back.
+027 Hikari|You already know this. You write down the right answer, and then you put a question mark after it.
+028 [corrections] She slid a book across the table to me. It was the one from the broadcast.
+@evening Hikari shy
+029 [corrections] Hikari|You can borrow it. You’ll have to ignore what’s in the margins.
+030 [corrections] I didn’t ignore what was in the margins. There was a new one next to “He waits.” It said, “Still.”

@@ -1,0 +1,41 @@
+@club -
+002 The committee had promised to discuss Rule Eleven, and on Saturday they did. The chair had the typewriter. Every folding chair in the building was full, and people were standing on the radiators.
+003 Chair|The floor is open. Please don’t all...
+@club Rina determined
+004 Rina|There have been forty-one reports since this rule was written. I’ve read them. Six are about people holding a door.
+@club Emiko talking
+005 Emiko|There was one on the professor with the drainpipe! In 1961! For waving!
+@club Hikari neutral
+006 Hikari|There are two grammatical errors in the rule. I’ve stopped wanting to fix them. I’d like it taken out.
+@club Yumi neutral
+007 Yumi|I’ve got thirty people in a tea club who are afraid to sit next to each other.
+@club Akane determined
+008 Akane|Nobody should have to choose between a crown and lunch.
+@club -
+009 The chair had stopped typing. Somebody asked if the managers had anything to say. All five of the women turned around.
+?hearing2
++herwords I’d rather hear from the people it’s about.
++costher It cost her twenty votes to have a friend.
++askchair Ask the chair who wrote the first report.
+010 [herwords] Dave|I’d rather hear from the people it’s about.
+011 [herwords] “He does that,” somebody said at the back. I think it was Ken. “He’s very good at it.”
+012 [costher] Dave|It cost her twenty votes to have a friend.
+013 [costher] I’d said it louder than I’d planned. She was sitting two rows up. I saw the back of her neck turn pink.
+014 [askchair] Dave|Ask the chair who wrote the first report.
+015 [askchair] I hadn’t been sure until I said it. The room went quiet, and I was sure.
+016 The chair rested her hands on the keys. There was ink on her first two fingers. It had been there every time I’d seen her.
+017 [exact] Chair|You read my question on the air. The way I wrote it.
+018 Dave|You type everything because people would know your handwriting.
+019 Chair|It’s very nice handwriting. It’s a problem.
+020 She pulled the paper out of the typewriter, turned it over and wrote on the back with a fountain pen. I’d seen it on a question slip, and I’d seen it on a report.
+021 Chair|I filed the first one. It had to be a real report, or the rule could never come up for discussion. It’s in the bylaws. There hadn’t been one in two years. I picked the pair I thought could stand it.
+@club Akane surprised
+022 Akane|You wrote “close.”
+023 Chair|You were.
+024 Chair|Two years ago I was Contestant Three. I lost by nineteen votes. There was somebody I used to eat lunch with.
+025 By the door the boy with the red armband had taken his hat off. He was turning it around by the brim.
+026 Chair|I’ve been typing his envelopes ever since.
+027 Nobody said anything. Then Yumi got up, poured a cup of tea, took it to the back of the room, handed it to the boy, and pointed him at the front.
+@club Yumi happy
+028 They voted. It wasn’t close. Rule Eleven was struck out for good, starting next year.
+029 Chair|For this year it stands. The ballots are printed and I don’t change rules in the middle. I’m sorry. I’m good at this job, and I hate it.

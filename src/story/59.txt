@@ -1,0 +1,85 @@
+@court -
+002 We didn’t do anything special after that. I want to put it down anyway, because I’d have missed it if I’d been looking for something special.
+@night Akane neutral
+003 [helpakane] I walked down with the nine o’clock group. There were forty of them now. The boy with the headlight went ahead. Akane was at the back, and I was at the back with her.
+@night Akane thinking
+004 [helpakane] Akane|If I lose, will you be sorry you picked me?
+005 [helpakane] Dave|No.
+@night Akane skeptical
+006 [helpakane] Akane|You said that awfully fast.
+007 [helpakane] Dave|I’ve had it ready since the fire extinguisher.
+008 [helpakane] She walked along for a while, counting under her breath. She does that. I don’t think she knows.
+@night Akane shy
+009 [helpakane] Akane|I was thinking about after. Not the crown. I mean a Tuesday. There’s this bridge I want to look at. It isn’t famous. It’s just very well made.
+010 [helpakane] Dave|What would I do?
+@night Akane happy
+011 [helpakane] Akane|Hold the other end of the tape.
+012 [helpakane] Down at the bottom the train came in, lit up from end to end. Neither of us got on it. She said there’d be another one. She’s the only person I know who could make that sound like an invitation.
+@tea Yumi neutral
+013 [helpyumi] On Sunday she came over with nothing in her hands. She stood in our kitchen, looking for something to wipe.
+014 [helpyumi] Dave|Sit down. I’m making eggs.
+@tea Yumi skeptical
+015 [helpyumi] Yumi|You’re doing it on high.
+016 [helpyumi] Dave|I’m doing it the wrong way. It’s my kitchen.
+017 [helpyumi] She sat on her hands. I could see her watching the pan. One of the eggs went. She made a small noise, like somebody seeing a car go off a bridge.
+@tea Yumi happy
+018 [helpyumi] Yumi|I didn’t say anything!
+019 [helpyumi] Dave|You were wonderful.
+020 [helpyumi] They were terrible eggs. She ate hers, and half of mine. Then she put her head down on the table, next to the plate, and looked at me sideways.
+@tea Yumi shy
+021 [helpyumi] Yumi|I’ve been thinking about what I’d do if nobody needed me. I got as far as lunchtime. I thought I might like to learn the trumpet.
+022 [helpyumi] Dave|Why the trumpet?
+@tea Yumi happy
+023 [helpyumi] Yumi|Nobody can sleep through it.
+@court Rina neutral
+024 [helprina] She had an hour between two meetings and she gave it to a bench. It was the one by the fountain, the one with the bolts.
+@court Rina thinking
+025 [helprina] Rina|My father wants to meet you. I said you weren’t for sale. He said he’d only meant lunch.
+026 [helprina] Dave|What do I talk to him about?
+@court Rina shy
+027 [helprina] Rina|Don’t ask him for anything, and don’t tell him anything’s impressive. Ask him about his feet. He’s got terrible feet. Nobody ever asks.
+028 [helprina] A man with a clipboard was coming across the grass. I saw her see him. I saw her shoulders start to go back.
+029 [helprina] Then she slid down until her head was behind mine and stayed there. He walked right by us.
+@court Rina happy
+030 [helprina] Rina|I hid! Did you see that? I’ve never hidden from anybody in my life!
+031 [helprina] Dave|He needed a van.
+032 [helprina] Rina|I know he did!
+033 [helprina] She stayed down there a good deal longer than she had to. You could smell the bakery. I’d have sat on that bench until they came and took it out.
+@court Emiko neutral
+034 [helpemiko] On Wednesday she took the boots to be mended. The yellow ones. She said they weren’t for anybody. She just thought they ought to be ready.
+@court Emiko thinking
+035 [helpemiko] Emiko|I opened the second box by myself. It was forks. We’d been looking for those forks since I was nine.
+036 [helpemiko] She’d put her name on the mailbox downstairs, too. She made me come and look at it. It was only a strip of tape. She’d done it in ink.
+@court Emiko shy
+037 [helpemiko] Emiko|The mailman said “Good morning, Miss Tanaka.” I didn’t even say anything interesting. I said good morning back.
+038 [helpemiko] Dave|How was it?
+039 [helpemiko] Emiko|I went upstairs and had a little cry with the forks.
+040 [helpemiko] It was starting to cloud up. She looked at the umbrella, and she looked at the sky, and she left it where it was.
+@court Emiko happy
+041 [helpemiko] Emiko|Let’s just get wet. I’ve never tried it.
+042 [helpemiko] We got very wet. I can’t recommend it enough.
+@tea Hikari neutral
+043 [helphikari] We’ve got a system now. She reads at one end of the couch, and I read at the other, and the book goes back and forth on Fridays.
+044 [helphikari] I’d written “Who’s he kidding?” on page sixty. When I got it back there was an arrow. “Himself. See page 9. See also you.”
+@tea Hikari shy
+045 [helphikari] Hikari|That was before. I could take it out.
+046 [helphikari] Dave|Stet.
+@tea Hikari surprised
+047 [helphikari] Hikari|You looked it up.
+048 [helphikari] She went back to her page. She didn’t turn it for a long time. I could see the top of her ears, and they’d gone red.
+@tea Hikari thinking
+049 [helphikari] Hikari|I’m not good at saying things when they happen. I get there about two days later, with footnotes. I’d like you to know I was very happy on Wednesday.
+050 [helphikari] Dave|What happened on Wednesday?
+@tea Hikari shy
+051 [helphikari] Hikari|Nothing. You brought me a sandwich. I’m only getting to it now.
+@evening Will happy
+052 [gladcame] Will|I signed us up for something! I mean, I signed me up. There’s a space next to it. It’s in pencil.
+@evening Will determined
+053 [askedme] Will|Rule Twelve. I’d like to volunteer you for something. Would you like to hear what it is before you say yes?
+@evening Will shy
+054 [quietafter] Will|I’m going to the arcade so you can have the place to yourself. I’ll be back at ten. Is ten good? I’m asking.
+@evening Will happy
+055 Dave|What is it?
+056 Will|I don’t know yet. I just wanted to see how it felt to ask.
+057 !board
+058 Second. I looked at the board for some time. It was the first list I’d ever cared about that didn’t have me on it.

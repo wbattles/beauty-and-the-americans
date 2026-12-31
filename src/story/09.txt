@@ -1,0 +1,90 @@
+@board -
+002 The studio turned out to be a folding table, two chairs, a loudspeaker, and an orange extension cord that ran across the paving stones and in through a library window.
+003 The producer had headphones around her neck and a stopwatch in each hand. She introduced herself by telling me I had twenty-nine minutes.
+004 Producer|Two rules. When the red light’s on, so are you. And when a train goes by at the bottom of the hill, everybody stops talking. It eats the sound.
+005 Dave|How will I know?
+006 Producer|I put my hand up. You put yours up, where she can see it. She holds still, the train goes, you put it down.
+007 I put my hand up. I put it down. It was the first part of the job I’d felt qualified for.
+008 [booth] I wrote TRAIN across the top of my schedule. It was good to have my own pen back.
+009 [intro] I felt in my pocket for something to write with. Rina still had my pen. The producer lent me a pencil with somebody’s teeth marks in it, and I wrote TRAIN across the top of my schedule.
+010 [tea] I’d have written that down, but as far as I knew my pen was still behind Rina’s ear. I borrowed a pencil off the table and put TRAIN across the top of my schedule.
+060 [walk] I went through all my pockets. Rina still had my pen. The producer lent me a fat green marker, and I wrote TRAIN across the top of my schedule. It took up most of nine o’clock.
+061 [paper] Rina still had my pen, but I’d held on to Hikari’s pencil. I wrote TRAIN across the top of my schedule, and then for some reason I checked the spelling.
+@board Akane neutral
+011 [feedback] Producer|Give me some level. Say anything you like.
+012 [feedback] I gave her the first two lines of the song from my cousin’s wedding. A window closed on the second floor of the library.
+@board Akane happy
+013 [feedback] Akane|Eleven seconds. You told me a minute.
+@board Akane determined
+014 [first] Producer|What’s your first question?
+015 [first] Dave|She picked it. I’m just delivering it.
+@board Akane skeptical
+016 [credit] Dave|This is from Yumi.
+017 [credit] Akane|Yumi’s in fourth. She does know whose spot I’m after?
+018 [credit] Dave|She’d like to beat you while you’re feeling well.
+@board Akane thinking
+019 [credit] Akane poured herself a capful and drank it looking straight ahead. Then she poured another one.
+020 [credit] Akane|That’s very good. How annoying.
+@board Akane skeptical
+021 [label] I gave Akane the thermos. She found the note under the lid. All that was left on it was “Drink this.”
+022 [label] Akane|Is that a threat?
+023 [label] Dave|There used to be more. She crossed it out.
+@board Akane thinking
+024 [label] Akane held the paper up against the sun and read what was underneath. It took her a while. She put it away in her cardigan pocket and drank the tea.
+@board Yumi shy
+025 [invite] Yumi came across the paving stones at nine thirty-four, carrying the thermos in front of her like a lit candle.
+026 [invite] Yumi|It’s tea. I’m not up to anything.
+@board Akane surprised
+027 [invite] Akane|Don’t you have your own table to run?
+@board Yumi talking
+028 [invite] Yumi|I left a sign on it. “Come when you can.”
+@board Akane shy
+029 [invite] Akane looked at the thermos, and then she moved her bag off the other chair. It was my chair. I went and took a great interest in the loudspeaker.
+@board Akane surprised
+030 [tea] Producer|The first audience question goes to a Ken.
+031 [tea] Akane|Wallet Ken?
+032 [tea] Dave|He’s been practicing.
+@board Akane thinking
+033 Producer|So how are you opening? You’ve got fifteen seconds before your first question.
+034 Akane turned to hear this. So did the photographer, and possibly the pigeon.
+?opening
++dry Her name, her desk, one question.
++hers Akane should introduce herself.
++story Can I tell them how we met?
+@board Akane talking
+035 [dry] Dave|Her name, the library desk, one question. I’d like to be out of the way by a minute past.
+036 [dry] Akane|Put in that I’m trying to win. People tend to leave that out.
+@board Akane surprised
+037 [hers] Dave|Akane should introduce herself. I’ll say good morning and point.
+038 [hers] Akane|Use your whole hand. One finger looks like you’re picking me out of a lineup.
+@board Akane skeptical
+039 [story] Dave|Can I tell them how we met?
+040 [story] Akane|You can tell them you insulted me. You can’t tell them it was funny.
+041 [story] Dave|What if they laugh?
+042 [story] Akane|Then they got there on their own.
+@board -
+043 Producer|Fine. Last check. Akane, your name, please.
+044 I stepped back to give her some room.
+@board Akane talking
+045 Akane|Good morning. My name is Akane I—
+046 The loudspeaker went dead. The producer smacked it with the flat of her hand. Nothing.
+@board Akane skeptical
+047 Akane had turned all the way around in her chair. Her eyebrows were pulled tight and her mouth was halfway open.
+048 I knew that face. Until then I’d only ever seen it in front of a fire extinguisher.
+@board Akane determined
+049 Akane|Dave. Please get off the power cord.
+050 I looked down. I was standing on it with both feet.
+051 Something clicked. It wasn’t the plug. The photographer lowered his camera.
+@board Akane surprised
+052 Nobody said anything for a second. Then Akane made a noise like a kettle, and put her forehead down on the table, and her shoulders started to shake.
+@board Akane happy
+053 Akane|Let me see it. Let me see it!
+054 It was the same picture. Same eyebrows, same mouth. Only this time one corner of it had already started to give.
+055 Photographer|I did say. Her spirit.
+@board Akane determined
+056 Akane|That one. That’s the one I want.
+057 Dave|You’re sure? It’s the same face.
+@board Akane shy
+058 Akane|Last time nobody got off the cord.
+@board -
+059 He promised her a print by the end of the day. I plugged us back in and stood on the grass, where I couldn’t hurt anybody.

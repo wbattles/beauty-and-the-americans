@@ -1,0 +1,73 @@
+@club -
+002 The committee was three people and a typewriter. The chair sat behind the typewriter.
+003 Chair|Somebody has filed a report.
+004 She turned the form around so we could read it. “Contestant Five and her manager are close.” Paper-clipped to it, as evidence, was a picture of my hand.
+005 It was beautiful handwriting. I had the feeling I’d seen it already that morning, and I couldn’t think where.
+@club Akane skeptical
+006 Akane|“Close.” That’s the entire charge?
+007 Chair|There’s only the one line on the form.
+008 Chair|The first report is a warning. After that it’s twenty votes apiece. We don’t investigate. We’re volunteers.
+@club Akane determined
+009 Akane|So anybody can take twenty votes away from me with a pencil.
+010 Chair|That does get pointed out every year.
+011 She rolled in a clean sheet of paper and rested her fingers on the keys.
+@club Akane neutral
+012 Chair|For the file. What is the relationship?
+013 She was asking me.
+?hearing
++twodays We met yesterday.
++askher That’s a question for Akane.
++strictly I carry things.
+@club Akane thinking
+014 [twodays] Dave|We met yesterday.
+015 [twodays] Chair|The form doesn’t ask how long.
+016 [twodays] She typed “yesterday” anyway. It looked terrible.
+@club Akane determined
+017 [askher] Dave|That’s a question for Akane.
+018 [askher] Akane|He’s my manager. If that ever changes, I’ll fill out the form myself.
+019 [askher] The chair typed that. I sat there and listened to every letter.
+@club Akane happy
+020 [strictly] Dave|I carry things. It’s mostly boxes.
+021 [strictly] Akane|He’s very good on stairs.
+@club Akane neutral
+022 Chair|And where was the manager at eight o’clock this morning?
+@club -
+023 I turned around, because somebody had coughed. The other four contestants were standing in the doorway. Behind them I could see the top of Will’s head. He’d gone for help and come back with all of it.
+@club Akane skeptical
+024 [intro] Dave|I was by myself. I was with the information board.
+025 [intro] Chair|Can the information board confirm that?
+026 [intro] Dave|It had a lot of handwriting on it.
+@club Yumi shy
+027 [tea] Yumi|He was with me, actually.
+028 [tea] The typewriter stopped.
+029 [tea] Yumi|And Ken. And an electric fan.
+@club Rina talking
+030 [booth] Rina|He was with me.
+031 [booth] The typewriter stopped.
+@club Rina happy
+032 [booth] Rina|It was breakfast. I still have the bag.
+@club Emiko happy
+033 [walk] Emiko|He was with me!
+034 [walk] The typewriter stopped.
+035 [walk] Emiko|We went for a walk. It took ninety seconds.
+@club Hikari neutral
+036 [paper] Hikari|He was with me.
+037 [paper] The typewriter stopped.
+038 [paper] Hikari|From eight until eight twenty. I can give you the minutes.
+@club Rina determined
+039 Rina|If a report’s worth twenty votes, I’d like to know how many I’m allowed to file.
+@club Emiko determined
+040 Emiko|I could do one on everybody in this room by two o’clock.
+@club Hikari skeptical
+041 Hikari|There’s also a comma missing in Rule Eleven. As it’s typed, we’re only forbidden to be involved with the crown.
+@club Yumi neutral
+042 Yumi|Would the committee like some tea?
+043 The chair looked at the four of them, and at the clock, and at a stack of blank forms that suddenly didn’t seem very tall.
+044 Chair|One warning, Contestant Five. And a note that the rule will be discussed.
+@club Akane surprised
+045 Akane|You didn’t have to do that. Any of you.
+@club Rina skeptical
+046 Rina|Of course we did. He’s been seen with every one of us.
+047 It got quiet. I could hear them all doing the same arithmetic. Then, one at a time, five contestants turned and looked at me.
+@club Will happy
+048 From the back of the hall, Will gave me a big thumbs up. I took a great interest in the typewriter.

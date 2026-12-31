@@ -1,0 +1,33 @@
+@evening -
+002 Around three in the morning I opened my mail. The exchange office had written. A seat had come open on Thursday’s flight, and since I’d finished my credits early, I could have it.
+003 Six quiet months. I could be home for the last four of them. I wouldn’t owe anybody anything, and nobody would have to see me get anything else wrong.
+?flight
++staying Close the laptop.
++packs Take the seat on Thursday’s flight.
+004 [staying] I closed it. It was dark in there for a second, and then I could hear Will snoring, right on the beat.
+005 [staying] I got up and moved his alarm clock to where he’d be able to reach it.
+@airport -
+006 [packs] On Thursday I was at the airport by nine with one bag. I’d left a note on the counter. It was a good note. I’d rewritten it until it didn’t say anything.
+@airport Will neutral
+007 [packs] Will was sitting under the departures board with two sandwiches.
+@airport Will shy
+008 [packs] Will|I’m not here to stop you. I’ve got your passport. You left it with me the day we got here, and I figured you’d need it.
+009 [packs] He held it out. He’d put a little plastic cover on it.
+@airport Will thinking
+010 [packs] Will|If you want to go, I’ll carry the bag. I just didn’t want you to go because you thought we’d all be better at it without you.
+011 [packs] They were calling the flight. This was the last chance I’d have to change my mind. If I got on, that would be the end of it.
+?gate
++turnback Go back with Will.
++boarding Get on the plane. It ends here.
+012 [turnback] I took the passport, and I took the sandwich. Somebody had cut the crusts off.
+013 [turnback] Dave|Is there a train at nine forty?
+@airport Will happy
+014 [turnback] Will|There’s a nine forty-two! It’s in the footnote!
+@airport Will shy
+015 [boarding] Will|Okay. Okay, Dave. Text me when you land. Not in the grand scheme of things. When you land.
+016 [boarding] I got the window. I slept against the wall. Nobody woke me up for the ocean.
+017 [boarding] It was quiet at home. It was exactly as quiet as I’d planned. In December somebody mailed me the back page of an alumni magazine with no note in it, and I read it standing up in the kitchen with my coat on.
+018 [boarding] On my list of Things I Can Do By Myself I wrote “this.” Then I sat there for a while, trying to think who to show it to.
+019 [boarding] !end boarding
+@evening Will shy
+020 [turnback] Will|You weren’t going to leave without the notebook, were you? You left it on the counter. I didn’t read it. I read the cover.

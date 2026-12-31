@@ -1,0 +1,42 @@
+@evening Akane neutral
+002 It was a Wednesday, and it was raining hard. I was upstairs in room 204 with Akane and Hikari and a box of envelopes, and I’d just asked where the stamps were.
+003 Then everything went off.
+@dark -
+004 It wasn’t only our lights. It was the hall, and the library, and the clock tower, and every window on the hill. You could hear a couple of hundred people all say the same word.
+@dark Akane surprised
+005 Akane|Dave?
+006 [myhand] Dave|I’m on your left. I’m going to stand up now, and I’m going to walk behind you to the shelf. That’s my hand on your chair.
+@dark Akane shy
+007 [myhand] Akane|You’re telling me first.
+008 [myhand] Dave|I said I would.
+@dark Akane surprised
+009 [whatnow] Dave|What do you want me to do?
+@dark Akane shy
+010 [whatnow] Akane|Stand there.
+011 [whatnow] I’d been told that once before, by the information board. This time she’d reached back in the dark and got hold of my sleeve while she said it.
+@dark Akane surprised
+012 [orders] Dave|I’ve got a flashlight on my phone. It’s on six percent.
+@dark Akane determined
+013 [orders] Akane|Turn it off. We’ll want it later.
+@dark Hikari thinking
+014 Hikari|It’s the substation. The paper ran a piece on it. It was very dull. I’m sorry now that I cut it.
+@dark Hikari shy
+015 [weather] Hikari|“Cloudy, clearing by evening. Winds light from the south.” It’s the only thing I know by heart.
+016 [weather] Dave|“Cloudy, still.”
+017 [weather] Hikari|That was a good edition.
+@dark Akane determined
+018 Akane|The library. There are ninety people up there. The last class is still in, and nobody’s going to be able to see the stairs.
+019 She was already up. I heard her find the door on the first try. She’d practiced, I think, every night for a year.
+@dark -
+020 The library was full of people being very calm in loud voices. Then somebody at the top of the stairs said, “This is the library. We’re closing,” and the whole building relaxed.
+@dark Akane determined
+021 Akane|Take the rail with your right hand. Put your left hand on whoever’s in front of you. If you don’t know them, say your name.
+@dark Akane talking
+022 [printed] Akane|If you’ve got paper, leave it. If you’ve got a phone, hold it low. Light the feet, not the faces.
+@dark Akane determined
+023 They came down in one long line, saying their names. “Mori.” “Sato.” “Dave.” “Sorry, still Dave.”
+@night Akane neutral
+024 Outside, it was the station path from top to bottom. No lamps, no windows, nothing. For the first time, everybody on that hill could see what she’d been talking about.
+025 Student|Is it like this every night?
+026 Akane|Usually there’s a little light from the library.
+027 It took us four trips. There were two hundred people, about. She’d told me once it was two hundred.

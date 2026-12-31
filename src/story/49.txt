@@ -1,0 +1,54 @@
+@board Akane neutral
+002 [helpakane] The campus station wanted three minutes with me about the final. It was the producer’s day off. A cheerful guy with a mustache asked me what it was like working for Angry-chan.
+003 [helpakane] I was doing well. They were laughing. I said, “You just want to stay off the cord before nine in the morning.”
+004 [helpakane] It got a very big laugh. An hour later there was a new sticker. It had my line on it.
+005 [helpakane] Akane|You were funny.
+006 [helpakane] Dave|It was only a...
+@board Akane determined
+007 [helpakane] Akane|I know what it was. I told you that one was private. It’s the first thing I ever said to you. You handed it to them and got a laugh, and now I’m her again.
+@tea Yumi neutral
+008 [helpyumi] I’d booked a table for Tuesday. There was a view. I’d told the man that my friend was always free on Tuesdays.
+009 [helpyumi] Yumi|I’ve got a session on Tuesday. The second one. It’s on the poster. You hung the poster.
+010 [helpyumi] Dave|I thought you could get somebody to cover it.
+@tea Yumi shy
+011 [helpyumi] Yumi|Who?
+012 [helpyumi] I didn’t have anybody in mind. She was drying a cup, and she went on drying it.
+@tea Yumi neutral
+013 [helpyumi] Yumi|Everybody thinks I’ve got time, Dave. I’m so nice about it. I thought you’d noticed I haven’t got any. I thought that’s why it counted when I gave you some.
+@court Rina neutral
+014 [helprina] Ken’s scholarship office had lost his form. He was going to miss the deadline. I knew somebody who knew everybody, so I mentioned it to her, over noodles.
+015 [helprina] Dave|Couldn’t your father’s office just make a call?
+016 [helprina] It was a good cause. She put down her chopsticks and lined them up.
+017 [helprina] Rina|Of course. I’ll do it this afternoon.
+@court Rina shy
+018 [helprina] Rina|That makes forty-two.
+019 [helprina] Dave|Forty-two what?
+@court Rina neutral
+020 [helprina] Rina|You were the one person I hadn’t counted. I’ll take care of it, Dave. It’s no trouble. It never is.
+@court Emiko neutral
+021 [helpemiko] There were thirty people at the fountain for the four o’clock, and Emiko was sitting behind the hedge with her shoes off.
+022 [helpemiko] Emiko|The city guides said no. They said I was “a great deal of fun.”
+023 [helpemiko] Dave|You’ll feel better once you get going. Come on. They’re all waiting. You’re never down.
+024 [helpemiko] I’d meant it to be nice. She looked at me as if I’d asked her for a ticket.
+@court Emiko shy
+025 [helpemiko] Emiko|No. I’m never down. You’re right.
+026 [helpemiko] She put the smile on, picked up the umbrella, and gave thirty people a wonderful hour. She never looked over at me once.
+@evening Hikari neutral
+027 [helphikari] There were eight of us having supper, and Will asked what everybody read on trains. I was in a good mood. I said, “Hikari likes the ones with a horse.”
+028 [helphikari] Everybody laughed. It was a nice laugh. Emiko said, “Hikari! Really?”
+029 [helphikari] Hikari|He’s joking.
+030 [helphikari] She finished her soup. She folded her napkin. She went out, and when I caught up to her in the hall she had the red pencil behind her ear.
+031 [helphikari] Hikari|I made an error. I’d thought you were somebody who left things in the margin.
+@night -
+032 I had a number of things ready to say. Most of them started with “I only.”
+?wrong
++ownit I did that. I’m sorry.
++explain I didn’t think. That’s the problem, isn’t it?
++defend I was only trying to help.
+033 [ownit] Dave|I did that. I’m sorry.
+034 [ownit] “Yes,” she said. “You did.” She waited to see if there was a second part, where it turned out to be somebody else’s fault. There wasn’t one. She nodded.
+035 [explain] Dave|I didn’t think. That’s the problem, isn’t it?
+036 [explain] “It’s part of the problem,” she said. She didn’t tell me the rest. I had the feeling I was supposed to go and look for it.
+037 [defend] Dave|I was only trying to help.
+038 [defend] “I know,” she said. “That’s what everybody’s always doing.”
+039 She said she’d like a few days. She said it politely, and that was the part that bothered me.

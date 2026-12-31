@@ -1,0 +1,18 @@
+@club Akane neutral
+002 On Thursday afternoon Akane called everybody to room 204, wrote one thing on the whiteboard and underlined it. “No more Angry-chan.”
+@club Akane determined
+003 Akane|I’ve thought about it. I took four days. People like her, and I understand why. She’s loud and she never means it. I mean it. So she can’t have my face.
+@club Akane neutral
+004 [overrule] Akane|The shirts are in the bicycle shed. I’m going to turn them inside out and give them to the rugby club.
+@club Akane shy
+005 [waitforher] Akane|The bowlers sent me a thank-you card. I’ve got it on the refrigerator.
+006 [runtoher] Akane|I found that shirt you had in your lap. I’m using it to clean my bicycle.
+@club Emiko talking
+007 Emiko|You’ll lose the people who only voted for the cartoon.
+@club Akane neutral
+008 Akane|Then I’ll lose them.
+@club Rina neutral
+009 Nobody argued. Rina got up and closed the window, as if somebody might hear us being sensible.
+@club Will determined
+010 [notakane] Will|You heard her. As her manager, I’m on it. I’ve already taken down three. I’ve got glue in my hair.
+011 [helpakane] Will|I’ll do the gym. I’ve already got glue in my hair.

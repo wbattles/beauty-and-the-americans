@@ -1,0 +1,98 @@
+@train Yumi neutral
+002 [rideyumi] There were six other people in the car. By the fourth stop there were two. Yumi had a notebook on her knee and was writing down how long the doors stayed open.
+@train Yumi talking
+003 [rideyumi] Yumi|Forty-one minutes to his stop. Then the bicycle. If he stays for dessert, he’s home at midnight.
+004 [rideyumi&profound] There was a poster of all five candidates over the door. Somebody had drawn a tissue in Yumi’s hand.
+@train Yumi happy
+005 [rideyumi&profound] Yumi|There. “Contemplating something profound.” You like that picture better than me, I think.
+@train Yumi shy
+006 [rideyumi&company] Yumi|You said you’d come back for the company. I never knew if you meant the club or me.
+007 [rideyumi&company] Dave|I couldn’t pick the club out of a lineup.
+@train Yumi happy
+008 [rideyumi&company] Yumi|Ken will be crushed.
+@train Yumi talking
+009 [rideyumi] At the end of the line the train sat with its doors open for nine minutes and nothing happened at all. There were frogs. She closed the notebook.
+@train Yumi thinking
+010 [rideyumi] Yumi|My mother’s a night nurse. When I was little we’d have dinner at six in the morning. I thought everybody did.
+@train Yumi shy
+011 [rideyumi] Yumi|I like people best when they’re a bit tired. They stop being polite. I suppose that’s an awful thing for a nurse to say.
+?local
++dinner I’d eat dinner at six in the morning.
++tiredtoo What are you like when you’re tired?
++shouldsleep You should get more rest.
+012 [dinner] Dave|I’d eat dinner at six in the morning.
+@train Yumi surprised
+013 [dinner] Yumi|You’d have to mean it. I’d really turn up. With fish.
+014 [dinner] Dave|I like fish.
+015 [dinner] She wrote it in the notebook. She underlined the time.
+@train Yumi shy
+016 [tiredtoo] Dave|What are you like when you’re tired?
+017 [tiredtoo] Yumi|Oh, I’m terrible. I tell people what I think.
+018 [tiredtoo] She yawned. She told me what she thought about my haircut. It was fair.
+019 [shouldsleep] Dave|You should get more rest.
+@train Yumi neutral
+020 [shouldsleep] Yumi|So I’m told.
+@train Yumi shy
+021 [rideyumi] A man got on with a cello and got off at the very next stop. We talked about that for longer than he’d been there.
+@train Yumi happy
+022 [rideyumi] Yumi|Maybe it’s not his. Maybe he’s returning it.
+023 [rideyumi] Dave|At eleven at night?
+@train Yumi thinking
+024 [rideyumi] Yumi|He looked sorry. I think he borrowed it to impress somebody and it turned out she plays the cello.
+025 [rideyumi] She was good at that. She’d look at a person’s shoes and tell you what kind of day they’d had. She did the whole car, and then there was only me left.
+@train Yumi shy
+026 [rideyumi] Yumi|You’re harder. You look like somebody who got off at the wrong stop and decided not to mention it.
+027 [rideyumi] Dave|What gave it away?
+028 [rideyumi] Yumi|You haven’t asked me once what time we get back.
+029 [rideyumi] She fell asleep somewhere around the eighth stop, straight up, with her hands folded, like the portrait. Two stops later her head came down on my shoulder. I sat still. I’ve never done anything so carefully in my life.
+@train -
+030 [rideyumi] I missed our station by two stops. It wasn’t an accident.
+@night Rina neutral
+031 [linerina] It was a long line. There were grandmothers in it, and a man with a parrot. Rina didn’t have her clipboard. She kept reaching for it.
+@night Rina thinking
+032 [linerina] Rina|I could call somebody. I could find out in thirty seconds.
+033 [linerina] Dave|You could.
+@night Rina happy
+034 [linerina] Rina|I’m not going to!
+@night Rina shy
+035 [linerina&morning] Rina|You asked me what I’d do with a free morning. This is it. It’s even at night. I didn’t think anybody had been listening.
+@night Rina happy
+036 [linerina] We moved up about four feet every ten minutes. She told me about her father, who gave her a pocket calculator for her sixth birthday and never found out she’d wanted a rabbit.
+@night Rina shy
+037 [linerina] Rina|I used to divide things and pretend it was hopping.
+?inline
++rabbit What would you have named it?
++holdspot I’ll hold our place. Go pet the parrot.
++buyone You could buy a rabbit now.
+038 [rabbit] Dave|What would you have named it?
+@night Rina surprised
+039 [rabbit] Rina|Nobody’s ever...
+@night Rina shy
+040 [rabbit] Rina|Invoice. I was six. I thought it was the most beautiful word in the house.
+041 [holdspot] Dave|I’ll hold our place. Go pet the parrot.
+042 [holdspot] She went. I watched her introduce herself to a parrot. She didn’t try to get it to do anything.
+043 [buyone] Dave|You could buy a rabbit now.
+@night Rina neutral
+044 [buyone] Rina|Yes. I could buy a rabbit.
+045 [buyone] She said it as if I’d read it to her off a price tag.
+@night Rina shy
+046 [linerina] The grandmother in front of us turned around and offered us each a candy. Rina reached for her purse, and I saw her stop.
+047 [linerina] Rina|Thank you.
+048 [linerina] She unwrapped it. She held the wrapper as if there might be a form on the back.
+049 [linerina] Dave|You’re doing fine.
+@night Rina thinking
+050 [linerina] Rina|I had a birthday party when I was ten. Forty children. I found out later my father’s office had sent the invitations. To the clients.
+@night Rina shy
+051 [linerina] Rina|There was a pony. I remember thinking the pony was the only one who hadn’t gotten a letter.
+052 [linerina] I didn’t try to say anything about it. I gave her my candy. She put it in her pocket, for later, and kept her hand on it.
+053 [linerina] At a quarter to eleven we got to the front. It was a window with a very old man in it. He was sharpening kitchen scissors. That was the entire thing.
+@night Rina happy
+054 [linerina] Rina|Dave. I don’t have any scissors!
+055 [linerina] I’ve never seen anybody so happy. She bought a pair from the woman behind us, just so she’d have something to hand him.
+@night -
+056 [linerina] I walked her all the way back around the corner. When we got to the end of where the line had been, we stopped, out of habit.
+@evening Will happy
+057 Will|You’re late. You’re never late! Was it terrible?
+058 Dave|Nothing happened. All night.
+@evening Will shy
+059 Will|Buddy. That’s wonderful.

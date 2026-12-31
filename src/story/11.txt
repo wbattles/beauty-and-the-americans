@@ -1,0 +1,104 @@
+@board Will happy
+002 Will|That was incredible! She was incredible! You were so quiet!
+003 Dave|Thanks. I worked on it. How was the map shop?
+@board Will thinking
+004 Will looked at the cardboard tube as if it might want to answer for him.
+005 Will|I’ll tell you when I’ve figured out what happened.
+@board Will shy
+006 [quiet] He dug around in his hoodie and came up with a sandwich in plastic wrap. White bread. Somebody had cut the crusts off.
+007 [quiet] Will|I owed you one of these. I got here late because I was looking for a knife.
+@board Will happy
+008 [adventure] Will|So? Do you want the receipt?
+009 [adventure] Dave|You know what? No. I think we’ll keep this one.
+@board Will shy
+010 [together] Will|You told me to ask you again when we got to the stairs. I forgot. Still glad we came together?
+011 [together] Dave|Yeah. I am. Don’t make a thing of it.
+@board Emiko talking
+046 Emiko|There he is. The man who doesn’t interrupt.
+@board Emiko determined
+047 Emiko|I talk right over the trains. You put one hand up and forty people stood there listening to nothing. I’m stealing that.
+@board Hikari neutral
+048 Hikari had come up beside her with a book closed over one finger.
+@board Hikari skeptical
+049 Hikari|You said good morning to the loudspeaker. The microphone was on your left.
+@board Hikari talking
+050 Hikari|After that it was good. I made a note.
+051 They both seemed to be waiting for me to say something. That didn’t usually happen with Will standing right there.
+?visitors
++saturday Room for a second tourist on Saturday?
++corrections Can I see the note?
++stay I should get back to Akane.
+@board Emiko surprised
+052 [saturday] Dave|Have you got room for a second tourist on Saturday?
+@board Emiko happy
+053 [saturday] Emiko|I’ll get you your own crown. If anybody asks, it’s educational.
+@board Will happy
+054 [saturday] Will|Yes! Dave, you’re going to love the drains.
+055 [saturday] He was already grinning at me like I’d won something.
+@board Hikari surprised
+056 [corrections] Dave|Can I see the note?
+@board Hikari shy
+057 [corrections] She opened the book and tilted it toward me. In the margin, in very small pencil, it said “He waits.”
+058 [corrections] Hikari|It’s about the interview.
+@board Will happy
+059 [corrections] Behind her Will gave me two thumbs up. He held them there until I looked, and then he pretended to be stretching.
+@board Emiko skeptical
+060 [stay] Dave|I should get back to Akane.
+061 [stay] Emiko|Loyal, too. Hikari, write that down.
+@board -
+012 I gave myself a minute to enjoy it. Over by the hedge Akane had seven people around her, all talking at once. She was taking notes on the back of a flyer.
+013 It was ten to eleven and I was coiling up the orange cord when Will’s phone buzzed. Then it buzzed again. Then it just kept going.
+@board Will surprised
+014 Will|Hey. She’s on the campus feed. Four hundred people have watched it already.
+015 Dave|The whole interview?
+@board Will thinking
+016 Will|Some of it.
+017 He held the phone where we could both see. It was eight seconds long.
+018 “I don’t care about winning,” said Akane, very small and very clear. Then she lifted her chin and looked off down the hill, and the wind took her ribbon. Then it started over.
+@board Will skeptical
+019 Will|That’s not how it went. I was standing right there.
+020 It was a beautiful shot. That was the awful part. Whoever took it had only trimmed off the front.
+021 Down in the corner there was a hand. It went up, palm out, and she went quiet. I watched it go up three times before I recognized the sleeve.
+@board Will neutral
+022 Will|They like her, mostly. “Finally, somebody with some class.” That’s nice, right?
+@board Will shy
+023 He kept scrolling. Then he stopped, and I read the next ones over his arm. “Must be nice to be too good for it.” “So give the spot to somebody who wants it.”
+062 The next one had a lot of little hearts on it. “Who’s the guy? They look close.” I thought about the sheet of paper by the clubroom sink.
+@board Will neutral
+024 [ask] Will|Somebody wants to know if her managers have a comment. I didn’t answer. I figured I’d ask you first.
+025 [parts] Will|Somebody’s asking for a comment from her managers. I didn’t say anything. I know. I’m surprised too.
+026 [pitch] Will|Somebody’s asking for a comment from her managers. I think we’d better find out what Akane needs.
+@board Will thinking
+027 The clip started over. The hand went up.
+?clip
++show Akane needs to see this now.
++source Who put it up?
++correct Start writing a correction.
+@board Will determined
+028 [show] Dave|Akane needs to see this now. Before somebody congratulates her.
+029 [show] Will|Take my phone. I’ll finish the cord.
+@board Will skeptical
+030 [source] Dave|Who put it up?
+031 [source] Will|It doesn’t say. The picture’s just a cherry blossom. They put a little heart on it, Dave. I think they thought they were helping.
+@board Will neutral
+032 [correct] I got my own phone out and wrote four sentences without stopping. They were good. I was starting on the fifth when I remembered who gets to read everything before it goes up.
+033 [correct] I put my thumb on the delete key and held it there until they were gone.
+@board -
+034 I carried Will’s phone across the paving stones in both hands, like something that might spill.
+@board Akane happy
+035 She was laughing at something one of them had said. I’d have paid a lot of money to let her finish.
+036 Dave|Akane. There’s something you should see. It isn’t what you said.
+@board Akane neutral
+037 She watched it. She watched it again. The third time through, her thumb found the corner of the phone case and started working at it.
+@board Akane thinking
+038 Akane|I said the rest of it. Didn’t I? Out loud?
+039 Dave|You said all of it.
+@board Akane surprised
+040 Akane|That’s your hand.
+041 Dave|Yes. It is.
+042 There was a train coming. We both waited for it. I don’t think either of us meant to.
+@board Akane determined
+043 Akane|Nobody answers this until I know what I want to say.
+044 Dave|Okay.
+@board -
+045 I took out the schedule to see what we were supposed to do next. Nine. Nine thirty. Ten, with a red star beside it. Below that it was just paper.

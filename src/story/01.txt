@@ -1,0 +1,60 @@
+@airport -
+002 I came to Japan with three goals.
+003 One, learn enough Japanese to stop getting the little packet of mustard with my coffee. I’d been told this was a very specific problem with my pronunciation.
+004 Two, pass everything on my exchange timetable with a comfortable, unremarkable B.
+005 Three, spend six quiet months someplace where nobody knew me well enough to ask me for a favor.
+@airport Will neutral
+006 I brought Will.
+@airport Will talking
+007 Will|Dave. Look up.
+008 I looked up. Through the glass at Narita, a white jet was peeling off the runway into a sky the color of a swimming pool. Will had his nose practically pressed to the window.
+009 Will|That was us ten minutes ago.
+030 My watch still had Chicago time on it. By either country’s standards, Will was way off.
+?window
++clock We spent an hour in immigration.
++thanks Thanks for taking the middle seat.
++ocean Want me to wake you up for the ocean?
+@airport Will thinking
+010 [clock] Dave|We’ve been in the immigration line for an hour.
+@airport Will happy
+011 [clock] Will|In the grand scheme of things.
+@airport Will shy
+031 [thanks] Dave|Thanks for taking the middle seat. I know how much you wanted that view.
+032 [thanks] Will|I got the view. I just had to lean across a guy who snores.
+@airport Will skeptical
+033 [ocean] Dave|Want me to wake you up for the ocean on the way home?
+034 [ocean] Will|Absolutely. I still can’t believe you missed the whale.
+@airport Will neutral
+012 I’d known him since we were eleven. Once, because Will couldn’t say no to a man with a box, we’d been responsible for the care and feeding of thirty-six ducklings.
+013 He’d taken the middle seat all the way from Chicago so I could sleep against the wall. He’d also woken me up five times to see the ocean.
+@airport Will determined
+014 Will|You get this feeling? Like the minute we go through those doors, something incredible’s going to happen to us?
+015 The doors slid apart for a man with a floor polisher. I had about four seconds to set the tone for our entire semester.
+?arrival
++quiet Let’s try for pleasantly uneventful.
++adventure Okay. One adventure.
++together I’m glad we came together.
+@airport Will shy
+019 [quiet] Dave|Let’s try for pleasantly uneventful. You know, a nice train ride. Maybe a sandwich with the crusts cut off.
+@airport Will happy
+020 [quiet] Will|I can get behind that. You have to admit, though, it’s a pretty great place to have a sandwich.
+@airport Will thinking
+021 [adventure] Dave|Okay. One adventure. Keep the receipt in case we need to return it.
+@airport Will talking
+022 [adventure] Will|You heard him, Japan. One really good one. Take your time deciding.
+@airport Will shy
+035 [together] Dave|I’m glad we came together. I’d probably still be at the gate checking my pockets.
+036 [together] Will|You did check your pockets, right? Because I’ve got two passports.
+037 [together] He handed me mine. I decided to let the sentiment stand.
+@airport Will neutral
+023 He got the cart moving. A wheel rattled once per revolution, like a playing card in the spokes of a bike.
+@airport -
+024 At the train counter I asked for two tickets, caught the question about reserved seats, and answered without checking my phone.
+025 The clerk passed me the tickets. I stood there grinning at them until Will steered me away by the shoulders.
+@airport Will skeptical
+026 Will|You know, for a guy who spent the whole flight telling me how little he wants to do here, you’ve got a pretty serious smile going.
+@airport Will happy
+027 Dave|I’ve been practicing that exchange since January. She did her part exactly right.
+@airport -
+028 On the train I took out my little green notebook. Under the heading Things I Can Do By Myself, I wrote “get to campus.”
+029 It was a good list. Short, easy to maintain. I stuck the ticket between the pages and went to sleep.

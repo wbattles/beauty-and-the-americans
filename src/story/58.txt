@@ -1,0 +1,126 @@
+@board Akane neutral
+002 [helpakane] She was at the board, retying the pencil. I had a cassette recorder under my arm. The producer had made me sign for it.
+003 [helpakane] Dave|I went on the station this morning. I told them that line was yours, and you’d said it to me and not to them, and I shouldn’t have passed it on. I didn’t make it funny. It’s on the tape. You get to hear it before it airs.
+@board Akane surprised
+004 [helpakane] Akane|It hasn’t aired?
+005 [helpakane] Dave|You get to read everything first.
+006 [helpakane] She played it standing up, with her head down. It was forty seconds long. I’d never heard anything go on for so long.
+?mendakane
++hercall If you don’t want it out there, I’ll give you the tape.
++airit I’d like them to hear it.
++evenfunny I left out the good part.
+007 [hercall] Dave|If you don’t want it out there, I’ll give you the tape.
+@board Akane shy
+008 [hercall] Akane|You’d just look like the guy who made the joke.
+009 [hercall] Dave|I am the guy who made the joke.
+010 [hercall] She put the tape in her cardigan pocket, with a note I recognized and a marker I’d brought back. “Then it’s mine,” she said. She didn’t sound angry about it at all.
+@board Akane surprised
+011 [airit] Dave|I’d like them to hear it.
+@board Akane thinking
+012 [airit] Akane|It’s a bit stiff.
+013 [airit] Dave|I was scared.
+@board Akane shy
+014 [airit] Akane|Leave that in.
+@board Akane surprised
+015 [evenfunny] Dave|I left out the good part.
+@board Akane skeptical
+016 [evenfunny] Akane|Dave.
+017 [evenfunny] She aired it. She just didn’t look as if she’d enjoyed it.
+@board Akane shy
+018 [helpakane] Akane|You can say the cord thing to me. When it’s just us. I like it when it’s just us.
+@tea Yumi neutral
+019 [helpyumi] I didn’t ask if she was free. I brought her a sheet of paper with a week on it. I’d filled in the placement, and the sessions, and the desk shifts, and the time it takes to sleep. I’d used four colors.
+@tea Yumi thinking
+020 [helpyumi] Yumi|You put in the bus.
+021 [helpyumi] Dave|It’s thirty-five minutes. You were giving it away for nothing.
+022 [helpyumi] There were two white squares left in the whole week. They were very small.
+?mendyumi
++whitesquare Those are yours. I’m not asking for them.
++coversession I’ll run the door on Tuesday. You sleep.
++onesquare Could I have this one?
+023 [whitesquare] Dave|Those are yours. I’m not asking for them.
+024 [whitesquare] She looked at them for a long time. Then she got out her good pen and wrote my name in one of them, neatly, and blew on it.
+@tea Yumi shy
+025 [whitesquare] Yumi|I’d like to spend it. I’ve never had one to spend.
+@tea Yumi thinking
+026 [coversession] Dave|I’ll run the door on Tuesday. You sleep.
+@tea Yumi surprised
+027 [coversession] Yumi|You’d have to do the rims.
+028 [coversession] I did the rims. I did sixty-two of them. She slept nine hours and came in at the end, with a pillow mark on her face, and inspected.
+@tea Yumi thinking
+029 [onesquare] Dave|Could I have this one?
+@tea Yumi neutral
+030 [onesquare] Yumi|Yes. All right.
+031 [onesquare] She gave it to me. I’d just watched her decide to be nice.
+@tea Yumi thinking
+032 [helpyumi] We canceled the table with the view. We looked at the garden instead. It was closer to the kettle.
+@court Rina neutral
+033 [helprina] I’d gone to the scholarship office with Ken myself. We’d stood in line for three hours on Wednesday and three more on Friday. We got a stamp.
+034 [helprina] Dave|Your father’s office doesn’t need to call. I should have done that in the first place. I’m not here for anything.
+@court Rina skeptical
+035 [helprina] Rina|What did they say?
+036 [helprina] Dave|That I’d filled in the wrong form. Then that I’d filled in the right one. It’s a very nice line. There’s a man with a parrot.
+037 [helprina] She was trying not to smile. She was losing.
+?mendrina
++uncount Could I go back to not being counted?
++dinnerout I’ve got eleven hundred yen. Want to see how far it goes?
++repay I’ll make it up to you.
+038 [uncount] Dave|Could I go back to not being counted?
+@court Rina shy
+039 [uncount] Rina|I took you off the list on Thursday. I was only waiting for you to come and not ask.
+@court Rina skeptical
+040 [dinnerout] Dave|I’ve got eleven hundred yen. Want to see how far it goes?
+@court Rina happy
+041 [dinnerout] Rina|I know a place with noodles. It’s an aisle.
+@court Rina skeptical
+042 [repay] Dave|I’ll make it up to you.
+@court Rina neutral
+043 [repay] Rina|That’s just what everybody says, Dave.
+044 [repay] She let me walk with her anyway. She held on to her clipboard.
+@court Rina shy
+045 [helprina] Rina|I called my father, you know. I didn’t ask him for anything. I told him about the rabbit. There was a very long silence, and then he asked what color.
+@court Emiko neutral
+046 [helpemiko] Her four o’clock was canceled. There was a card on the fountain in very small letters. I found her behind the hedge, in the same place.
+047 [helpemiko] She didn’t put anything on for me. I sat down. I had two rice balls and no plans.
+048 [helpemiko] Emiko|I’m not very good company.
+049 [helpemiko] Dave|Okay.
+050 [helpemiko] We sat there. A bee came by. It was about twenty minutes.
+?mendemiko
++nothingto You don’t have to say anything. I wasn’t waiting.
++wrongme I got you wrong. You’re down sometimes.
++backon Tomorrow you’ll be back at it.
+051 [nothingto] Dave|You don’t have to say anything. I wasn’t waiting.
+052 [nothingto] She put her head on my shoulder like somebody setting down a bag. “It was one letter,” she said after a while. “It was only one letter, and I’d bought a jacket.”
+053 [wrongme] Dave|I got you wrong. You’re down sometimes.
+@court Emiko shy
+054 [wrongme] Emiko|I made sure you did. I’m very thorough.
+@court Emiko neutral
+055 [backon] Dave|Tomorrow you’ll be back at it.
+056 [backon] Emiko|I expect so.
+@court Emiko thinking
+057 [helpemiko] Emiko|I’ve been thinking. They want a guide who knows the city. I know a hill. I know every drain on it.
+@court Emiko shy
+058 [helpemiko] Emiko|I could do one tour, really well, for people who’ve just gotten here. And if I’m sad that day, I’ll just walk a little slower.
+@evening Hikari neutral
+059 [helphikari] I’d written it down. It was a page long, and I’d left wide margins. I gave it to her with a red pencil.
+060 [helphikari] Dave|It’s an apology. I thought you’d want to mark it up.
+061 [helphikari] She sat down with it under the lamp. She took out “only.” She took out “very.” She circled “in front of everyone” and wrote beside it, “Yes. This.”
+?mendhikari
++rewrite I’ll do another draft. As many as it takes.
++whathorse I shouldn’t have told them. It was yours.
++grade So what did I get?
+062 [rewrite] Dave|I’ll do another draft. As many as it takes.
+@evening Hikari shy
+063 [rewrite] Hikari|How many had you planned on?
+064 [rewrite] Dave|I bought a ream.
+065 [rewrite] She wrote “stet” at the bottom. I had to look it up. It means let it stand.
+@evening Hikari neutral
+066 [whathorse] Dave|I shouldn’t have told them. It was yours.
+@evening Hikari thinking
+067 [whathorse] Hikari|I would have told them myself in a year or two. I’d been working up to it.
+068 [whathorse] She folded the page in half and put it in the book, about where the horse would be.
+@evening Hikari neutral
+069 [grade] Dave|So what did I get?
+070 [grade] Hikari|It’s an apology. You don’t get anything.
+@evening Hikari shy
+071 [helphikari] Hikari|I told Emiko about the horse. She’d read it. She’d read all nine of them. She cried on my blazer.

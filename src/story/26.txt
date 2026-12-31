@@ -1,0 +1,25 @@
+@festival -
+002 There was one table left that nobody could fold. It had a bent leg. It took all five of them.
+@festival Akane determined
+003 Akane|It’s the pin. Somebody lift. No, up.
+@festival Rina talking
+004 Rina|I know a man who does tables.
+@festival Akane skeptical
+005 Akane|I’m a woman who does tables. Hold this.
+@festival Yumi happy
+006 She got it with the little screwdriver out of her pencil case. The leg went in with a bang, and they all sat down on the ground at once, as if it had been holding them up.
+@festival Emiko happy
+007 Emiko|I’m so tired I can’t feel my face. Is it still doing it?
+@festival Hikari neutral
+008 Hikari|It’s stopped. It looks very nice.
+009 Somebody had half a bag of roasted chestnuts. It went around. Nobody was in first place or fifth. There were just ten sore feet in a row.
+@festival Yumi thinking
+010 Yumi|You know we were supposed to hate each other. My aunt asked me which one was the mean one.
+@festival Rina skeptical
+011 Rina|What did you say?
+@festival Yumi happy
+012 Yumi|I said it was me.
+@festival Akane happy
+013 They laughed much too hard at that. I was standing over by the chairs with Will. He’d stopped stacking.
+@festival Will shy
+014 Will|That’s the best thing I’ve seen all day. And I saw a dog in a raincoat.

@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "types": ["vite/client", "node"],
+    "skipLibCheck": true
+  },
+  "include": [
+    "scripts",
+    "writing/routes",
+    "src",
+    "tests",
+    "playwright.config.ts"
+  ]
+}

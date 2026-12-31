@@ -1,0 +1,26 @@
+@festival Will determined
+002 There was half an hour before the first rocket. There was a shooting gallery with corks, and Will had found out you could win a hat.
+@festival Hikari determined
+003 Hikari|Move over, please.
+004 She took off her glasses, and polished them, and put them on again, and knocked down eleven tin ducks in a row. The man at the stall took a step back.
+@festival Hikari shy
+005 Hikari|My grandfather had a stall. I don’t bring it up.
+@festival Emiko surprised
+006 Emiko|Two years I’ve known you!
+007 Everybody got a hat. They were terrible hats. We stood there under the lanterns, all seven of us, looking like the lost-and-found at a zoo.
+@festival Will happy
+008 A woman with a big camera asked if she could take one of all of us together. She said to bunch up.
+009 There was some shuffling about who’d stand next to whom. I’ve still got the picture. I’m in the middle of it, in a hat shaped like a radish, and I’m not looking at the camera.
+?hat
++atakane I was looking at Akane.
++atyumi I was looking at Yumi.
++atrina I was looking at Rina.
++atemiko I was looking at Emiko.
++athikari I was looking at Hikari.
+010 [atakane] Akane was telling the photographer where to stand. She was wearing a carp. She’d already moved the woman twice, and the light was better both times.
+011 [atyumi] Yumi had given her hat to a crying baby and was wearing the baby’s. It was about the size of a teacup. She’d forgotten it was there.
+012 [atrina] Rina’s was an octopus. She’d put it on very straight. She was holding her chin up under it as if it had come from Paris, and trying hard not to breathe.
+013 [atemiko] Emiko had on three. She was counting us out loud, to make sure we’d all be in it, and she’d left herself out. I put up a finger. “Seven,” she said. “Oh! Seven!”
+014 [athikari] Hikari had chosen a rabbit. She stood at the end with the cork gun over her shoulder and one paper ear hanging down in front of her glasses. She was blowing it out of the way.
+@festival Will shy
+015 Will|I’m getting that one framed. I don’t care what it costs. I’ll bargain.
