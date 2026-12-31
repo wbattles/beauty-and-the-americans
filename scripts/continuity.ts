@@ -252,11 +252,12 @@ export function checkEvidence(
 // The outline's promises, checked against the chapters already rewritten.
 export function checkThemes(lines: Line[], text = read("writing/THEMES.md")) {
   const through = Number(text.match(/^Rewritten through chapter (\d+)$/m)?.[1]);
-  const [beats, secrets] = [6, 3].map((width) =>
+  const [beats, threads, secrets] = [6, 4, 3].map((width) =>
     text
       .split("\n")
       .filter(
-        (row) => row.startsWith("|") && !/^\| (---|Beat|Secret)/.test(row),
+        (row) =>
+          row.startsWith("|") && !/^\| (---|Beat|Thread|Secret)/.test(row),
       )
       // An escaped pipe belongs to a pattern.
       .map((row) =>
@@ -267,7 +268,7 @@ export function checkThemes(lines: Line[], text = read("writing/THEMES.md")) {
       )
       .filter((row) => row.length === width),
   );
-  if (!(through >= 0) || !beats.length || !secrets.length)
+  if (!(through >= 0) || !beats.length || !threads.length || !secrets.length)
     throw Error("Malformed THEMES");
   const byId = new Map(lines.map((l) => [l.id, l]));
   for (const [beat, chapter, who, , status, cited] of beats) {
@@ -282,6 +283,25 @@ export function checkThemes(lines: Line[], text = read("writing/THEMES.md")) {
         throw Error("Theme " + beat + " has no line " + id + " in its chapter");
     }
   }
+  // A thread moves forward, stays in the player's memory and pays off.
+  const chapterOf = new Map(beats.map((b) => [b[0], +b[1]]));
+  if (chapterOf.size !== beats.length) throw Error("Duplicate beat in THEMES");
+  const used = new Set<string>();
+  for (const [thread, order] of threads) {
+    let last = 0;
+    for (const beat of order.split(", ")) {
+      const chapter = chapterOf.get(beat);
+      if (!chapter) throw Error(thread + " needs missing beat " + beat);
+      if (chapter < last) throw Error(thread + " runs backward at " + beat);
+      if (last && chapter - last > 9)
+        throw Error(thread + " goes quiet before " + beat);
+      used.add(beat);
+      last = chapter;
+    }
+    if (last < 19) throw Error(thread + " never pays off");
+  }
+  for (const [beat] of beats)
+    if (!used.has(beat)) throw Error(beat + " belongs to no thread");
   // Nobody is forgotten, now or in the plan.
   for (const who of leads) {
     let last = 0;
@@ -303,6 +323,33 @@ export function checkThemes(lines: Line[], text = read("writing/THEMES.md")) {
     through,
     written: beats.filter((b) => b[4] === "written").length,
     total: beats.length,
+    // What the player last saw of each thread, and what comes next.
+    touching: (chapter: number) =>
+      threads.flatMap(([thread, order, question, ending]) => {
+        const own = order
+          .split(", ")
+          .map((id) => beats.find((b) => b[0] === id)!);
+        if (!own.some((b) => +b[1] === chapter)) return [];
+        const show = (b?: string[]) =>
+          b
+            ? `ch ${b[1]} ${b[0]} ${b[3]}` +
+              (b[4] === "written"
+                ? b[5]
+                    .split(", ")
+                    .map((id) => `\n      ${id} “${byId.get(id)!.text}”`)
+                    .join("")
+                : " (not written yet)")
+            : "nothing";
+        return [
+          `${thread} — ${question}`,
+          `   Before: ${show(own.filter((b) => +b[1] < chapter).at(-1))}`,
+          ...own
+            .filter((b) => +b[1] === chapter)
+            .map((b) => `   Now: ${show(b)}`),
+          `   Next: ${show(own.find((b) => +b[1] > chapter))}`,
+          `   Ends: ${ending}`,
+        ];
+      }),
   };
 }
 // Words and paths per chapter. Every line has one gate, so each decision adds

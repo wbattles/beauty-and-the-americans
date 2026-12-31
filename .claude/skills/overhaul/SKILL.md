@@ -19,17 +19,23 @@ Rewrite the script to match the approved outline, one chapter at a time. The use
 1. Run `git status` and `git branch --show-current`. Be on `overhaul`. If there are changes you did not make, another agent may be working. Look at them, keep them, and ask before committing them.
 2. Read `writing/CURRENT_PROGRESS.md`, `writing/OUTLINE.md`, `writing/THEMES.md` and `writing/WRITING_RULES.md`. The next chapter is the one after "Rewritten through chapter" in THEMES.
 3. Run `npm run writing:check`. Fix a failure before writing anything.
+4. **Plan the whole act before writing any of it.** If `writing/SCENE_PLAN.md` has no section for this act, write one: a few lines for each scene saying what happens, who fights, which moment goes there, what it sets up and which later scene uses it. Follow every thread in THEMES from start to finish through the plan, on each route, and check it against the acts before and after. Where two chapters don't fit together, fix the plan, not the prose. Plan from the outline, not from old scenes that are about to change.
 
 ## For each chapter
 
-1. **Plan.** Run `npm run writing:brief -- N`. Read the chapter's scenes, the outline row and the THEMES rows. Decide which scene each moment goes in, which fight happens, and what it changes later. Search `src/story` for later lines that depend on what you will change, and list the facts, line IDs and wording that must survive, including phrases the tests look for.
+1. **Plan.** Run `npm run writing:brief -- N`. It prints each thread's last moment, this one and the next. Read the chapter's scenes, its section of the scene plan, the outline row and the THEMES rows. Decide which scene each moment goes in, which fight happens, and what it changes later. Search `src/story` for later lines that depend on what you will change, and list the facts, line IDs and wording that must survive, including phrases the tests look for.
 2. **Draft.** Run the `scene` workflow with `{scene: [7, 8, 9], fixed: "...", notes: "..."}`. Use at most three scenes a run, which is nine agents, and give a later run the finished text of the earlier one. Put the scene for each moment in the notes, so two scenes don't both use it. Say which events the outline changes. For the one scene that carries the chapter, a single-scene run gives three versions. Pick the best yourself and take good lines from the others.
 3. **Edit it yourself.** Agents' drafts are raw material. Keep an old line when it is better. Read the result aloud in your head and cut anything that sounds like AI, is choppy, explains a joke or a feeling, or could be said by any of the women.
 4. **Put it in** `src/story/NN.txt`, using the format below.
 5. **Check.** Mark the THEMES rows written with their line IDs and raise the chapter number. Run `npm run writing:sync`, read the decision changes, then `npm run writing:check` and `npm run build && npm run test:fast`, which runs every test side by side. Don't loosen a test or a word limit to get a pass. Cut words instead.
 6. **Read it fresh.** Give one new agent only the finished chapter, as a player on two different paths would see it, with no outline. Ask what each woman seems to want, where it got confusing or dull, and which lines sound written by AI. If it can't tell the women apart, or states a secret as fact, fix that and check again. Do this once or twice, not until it is perfect.
 7. **Update the records** AGENTS.md lists: recap, characters, timeline, knowledge, threads and handoff, citing line IDs. Name the next chapter in the handoff.
-8. **Commit** the chapter to `overhaul`. Then go on to the next one.
+8. **Look both ways.** If this chapter changed a fact, a promise or an object, reread the finished chapters that mention it and fix them now. List any later, not yet rewritten scene it contradicts in the handoff under "To fix when we get there", and clear the entries this chapter dealt with. Update the scene plan if the chapter came out differently.
+9. **Commit** the chapter to `overhaul`. Then go on to the next one.
+
+## Before stopping for the user
+
+Read every finished chapter in order, not only the new ones, on at least two routes. Take each thread and quote what the player sees at every step. Fix any step that is missing, repeated, contradicted or too vague to remember, then run the checks and commit. For a long read, give each agent a few threads across all the chapters, not a few chapters each, so somebody follows every thread from end to end.
 
 ## Script format
 
@@ -49,4 +55,4 @@ Rewrite the script to match the approved outline, one chapter at a time. The use
 
 ## When you stop
 
-Tell the user in plain words what changed in each chapter, which three scenes to read first, anything you were unsure about, and the test results. Keep it short.
+Tell the user in plain words what changed in each chapter, which three scenes to read first, where each plot thread stands, anything you were unsure about, and the test results. Keep it short.

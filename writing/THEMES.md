@@ -23,18 +23,21 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | A3 | 3 | Akane | For a minute she wants to leave the ladylike clip alone | planned | - |
 | Y3 | 3 | Yumi | She is left out of something by accident and is very nice about it | planned | - |
 | W3 | 3 | All | All five shake on a truce about reports | planned | - |
-| A4 | 4 | Akane | Dave sees her turn an old winner’s portrait to the wall | planned | - |
+| A4 | 4 | Akane | Dave sees her turn an old winner’s portrait to the wall. The winner in it is wearing the ugly watch | planned | - |
 | E4 | 4 | Emiko | One person on the tour looks bored and she performs only for him | planned | - |
 | H4 | 4 | Hikari | She has something to say to the group and hands it to Emiko to say | planned | - |
 | W5 | 5 | All | The stall fight. Akane and Yumi team up against Rina | planned | - |
 | R5 | 5 | Rina | She hides a mistake that nobody would have minded | planned | - |
+| E5 | 5 | Emiko | She has told Rina about the path. She keeps quiet about the portrait and it is killing her | planned | - |
 | R6 | 6 | Rina | She drops a place, takes a call from home and comes back smiling too hard | planned | - |
 | Y6 | 6 | Yumi | Everybody thanks somebody else for work she did | planned | - |
+| W6 | 6 | All | The carpet war. Rina rescues Akane’s petition and signs it without telling anybody | planned | - |
 | A7 | 7 | Akane | She tells somebody that her mother won | planned | - |
 | H7 | 7 | Hikari | She practices one sentence all evening and says it too late | planned | - |
 | E8 | 8 | Emiko | She asks who everybody’s favorite is. Nobody picks her | planned | - |
 | Y8 | 8 | Yumi | She wins something fair and square and enjoys it far too much | planned | - |
 | A9 | 9 | Akane | Being loud gets two hundred people home. It is the first time it was the right thing | planned | - |
+| W9 | 9 | All | All five claim the credit, and Dave has to say who was in charge | planned | - |
 | E10 | 10 | Emiko | She tells Hikari that Hikari doesn’t like her | planned | - |
 | R10 | 10 | Rina | She does something badly in public and somebody she knows sees it | planned | - |
 | Y11 | 11 | Yumi | Everybody thanks Rina for Yumi’s evening. Yumi says something really unkind | planned | - |
@@ -58,6 +61,7 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | Y18 | 18 | Yumi | She is offered the chair at the front and takes it | planned | - |
 | W18 | 18 | All | Akane and Rina apologize | planned | - |
 | W19 | 19 | All | The woman he chose and her rival have it out alone, on every route | planned | - |
+| Y19 | 19 | Yumi | Rina works the door of the tea room, badly, and Yumi tells her so | planned | - |
 | Y20 | 20 | Yumi | Akane asks to be her friend and is made to wait a day | planned | - |
 | R20 | 20 | Rina | Akane teaches her to yell | planned | - |
 | A21 | 21 | Akane | She tells her mother not to come, loudly, in a library | planned | - |
@@ -68,6 +72,28 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | R23 | 23 | Rina | She makes a mistake in front of twelve hundred people and laughs | planned | - |
 | Y23 | 23 | Yumi | Somebody says her name first | planned | - |
 | A24 | 24 | Akane | She and her mother share it, won or lost | planned | - |
+
+## Threads
+
+Each thread follows one question through the story, using the moments above. `npm run writing:brief -- N` prints the ones that touch a chapter, with the last thing the player saw and what comes next. The check fails if a thread runs backward, goes quiet for more than nine chapters, never reaches Act IV or names a moment that does not exist, or if a moment belongs to no thread.
+
+| Thread | Moments in order | What the player wonders | How it ends |
+| --- | --- | --- | --- |
+| Akane and her mother | A1, A2, A3, A4, A7, A9, A13, A14, A17, A21, A22, A24 | Why does she want this so much? | Her mother was never ladylike either, and they share it |
+| The ugly watch | A1, A4, A13, A22 | How does she know so much about it? | Her mother walks in wearing it |
+| Akane and Rina | W1, R2, W5, W6, W14, W18, R20, W23 | Can these two stand each other? | They apologize, teach each other, and the last ballot is a rival’s |
+| Akane and Yumi | Y1, W5, Y13, Y20 | Will Akane ever say yes? | Akane asks, and Yumi makes her wait a day |
+| Yumi’s list | Y1, Y6, Y13, Y20 | What is she writing down? | She crosses Akane off it |
+| Yumi and Rina | Y6, Y11, Y19, Y23 | Will Rina notice whose room it is? | Rina works the door and is told she did it wrong |
+| Emiko and Hikari | W1, H4, E10, H11, H18, W23 | Does Hikari hate her? | Hikari stands up beside her |
+| Emiko’s secrets | W3, E5, E14, E18, E21 | Who broke the truce? | She did, by accident, and says so |
+| Emiko wants to be liked | E1, E4, E8, E10, E14, E18, E21 | What happens when somebody doesn’t like her? | She lets them |
+| Hikari is shy | H1, H4, H7, H11, H14, H17, H18, H22 | Will she ever say it out loud? | She speaks to a full room, then says hello first |
+| Hikari’s card | H1, H7, H14, H22 | Will she use it? | She says hello without it |
+| Rina has to be perfect | R1, R2, R5, R6, R10, R14, R17, R20, R23 | What happens if she gets something wrong? | She does, in front of everybody, and laughs |
+| Yumi is never picked first | Y1, Y3, Y6, Y8, Y11, Y13, Y16, Y18, Y20, Y23 | When will somebody notice? | Somebody says her name first |
+| Dave makes it worse | W1, W9, W12, W15, W16, W19, W23 | Can he pick one without hurting the rest? | No, and he owns up to it |
+| The tape on the floor | W1, W5, W14, W18, W23 | Will they ever share the room? | Nobody remembers whose side is whose |
 
 ## Secrets
 

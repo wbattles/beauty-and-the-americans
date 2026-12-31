@@ -225,12 +225,13 @@ test("the theme checklist catches missing moments, forgotten women and early sec
   fails(text.replace("3-018, 3-019", "7-002"), /has no line 7-002/);
   fails(text.replace("3-018, 3-019", "3-999"), /has no line 3-999/);
   fails(
-    text
-      .split("\n")
-      .filter((row) => !/^\| Y(8|11) /.test(row))
-      .join("\n"),
+    text.replace(/^(\| Y[68] \| \d+ \| )Yumi/gm, "$1All"),
     /Yumi has no moment/,
   );
+  fails(text.replace("| A1, A4, A13, A22 |", "| A1, A22 |"), /goes quiet/);
+  fails(text.replace("| A1, A4, A13, A22 |", "| A4, A1, A22 |"), /backward/);
+  fails(text.replace("| A1, A4, A13, A22 |", "| A1, A4 |"), /never pays off/);
+  fails(text.replace(", R20, R23 |", ", R20 |"), /R23 belongs to no thread/);
   const early = lines.map((line) =>
     line.id === "3-020" ? { ...line, text: "My mother won." } : line,
   );

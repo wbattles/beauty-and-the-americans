@@ -78,6 +78,8 @@ function main() {
   console.log(
     "\nConditions in brackets are alternatives. A dash applies to every path.",
   );
+  console.log("\nStory threads in this chapter");
+  for (const row of themes.touching(+chapter)) console.log(row);
   console.log("\nCommitments due through this chapter");
   for (const [id, source, gate, due, status, , text] of threads) {
     if (status !== "resolved" && +due <= +chapter && matches(gate))
