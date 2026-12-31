@@ -11,6 +11,7 @@
     "preview": "vite preview",
     "writing:sync": "tsx scripts/writing.ts sync",
     "writing:check": "tsx scripts/writing.ts check",
+    "writing:play": "tsx scripts/playthrough.ts",
     "writing:brief": "tsx scripts/writing.ts brief",
     "pretest": "npm run writing:check",
     "app": "npm run build && electron .",

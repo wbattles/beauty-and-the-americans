@@ -16,7 +16,7 @@ Start with [CURRENT_PROGRESS](CURRENT_PROGRESS.md). [STORY_BIBLE](STORY_BIBLE.md
 
 ## Doing the overhaul
 
-Say “do the overhaul” in a new Claude Code session, or type `/overhaul`. It carries on from the last finished chapter, commits each one and stops at the end of the act for the user to read. `/overhaul chapter 3` does one chapter. The steps are in [the skill](../.claude/skills/overhaul/SKILL.md).
+Say “do the overhaul” in a new Claude Code session, or type `/overhaul`. It carries on from the last finished chapter, commits each one and keeps going to the end of the story, reading everything again after each act. Decisions the user may want to change go in `OVERHAUL_REPORT.md`. `/overhaul chapter 3` does one chapter. The steps are in [the skill](../.claude/skills/overhaul/SKILL.md).
 
 ## Drafting a scene with several agents
 
@@ -31,6 +31,8 @@ Say “do the overhaul” in a new Claude Code session, or type `/overhaul`. It 
 [THEMES.md](THEMES.md) lists every moment the approved [outline](OUTLINE.md) needs, by chapter and woman. After rewriting a chapter, raise its “Rewritten through chapter” number and give the line IDs for that chapter’s rows. `npm run writing:check` then fails if a moment is missing or in the wrong chapter, if one of the women goes too long without a moment, or if a secret is said too early. It also follows each thread in the Threads table from its first moment to its payoff. [READ_LOG.md](READ_LOG.md) records that each finished chapter was read after its last change. The check fails until it has been, and until a reader has quoted every thread and found it clear. It cannot tell whether a moment is any good. The user reads each chapter for that.
 
 ## Commands from the project root
+
+`npm run writing:play -- Yumi 1 24` prints one player’s whole route as they would see it. Add `lose` for a Dave who stops trying, or answer names such as `packs boarding` to pick those.
 
 - `npm run writing:brief -- 2` prints the chapter card, matching witnesses, open commitments due by that chapter and source references. Add `task=booth favor=limits mic=rehearse` to narrow it. The tool infers prerequisites. Unspecified outcomes remain alternatives.
 - `npm run writing:sync` rebuilds DECISIONS.md and [the evidence excerpts](continuity/EVIDENCE.md) from the playable script. Review changes before accepting a deleted option or callback. Keep editorial intent in the chapter recap and thread register.

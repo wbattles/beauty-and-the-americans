@@ -164,7 +164,7 @@ The board joke and the cord. The interview. The drains. The carpet, the lunches,
 
 ## Order of work
 
-1. Chapters 1 to 5, one at a time. The user reads them before Act II.
+1. Chapters 1 to 5, one at a time.
 2. Chapters 6 to 13.
 3. Act III, with Akane’s version first as the test for the other four.
 4. Act IV last, because it pays everything off.

@@ -9,10 +9,17 @@ Rewrite the script to match the approved outline, one chapter at a time. The use
 
 ## How far to go
 
-- **"do the overhaul"**: start at the next chapter and stop at the end of the act, so the user can read it. Acts end at chapters 5, 13, 19 and 24.
+- **"do the overhaul"**: write everything that is left, through Chapter 24 and the final read. The user has said they only want to come in at the very end. Don't stop to show them a plan, a chapter or an act, and don't end your turn between chapters. The next chapter starts as soon as the last one is committed.
 - **A chapter or a range**: do only that.
-- In Act III, write Akane's version of each chapter's route material first, and stop after Chapter 15 so the user can read it before the other four routes are written.
+- **It will take more than one session's memory.** Everything needed to carry on is in the files and the commits, so keep the handoff exact after every chapter. "do the overhaul" in a new session picks up at the next chapter.
 - If the user gave notes on finished chapters, fix those first. Put a note that applies everywhere in `writing/WRITING_RULES.md` so later sessions follow it.
+
+## Deciding without the user
+
+- Make story decisions yourself, from the outline, the user's recorded preferences and what the readers say. Write each one the user might have made differently in `writing/OVERHAUL_REPORT.md`, in a line or two, with the scene and how to change it.
+- The five reasons for winning, Akane as the main girl, all five routes, all eight endings and every feud being fixed are settled. Don't change them.
+- If a chapter still fails its checks or its reader after three honest tries, go back to the simplest version that passes, say so in the report and carry on. Never fake a log row, loosen a check or skip a test to keep moving.
+- Stop early only if you can't go on without the user: work in the tree that isn't yours and clashes with this, damage you can't undo, or a tool that is refused. Save what is finished first.
 
 ## Start
 
@@ -29,7 +36,7 @@ Rewrite the script to match the approved outline, one chapter at a time. The use
 4. **Put it in** `src/story/NN.txt`, using the format below.
 5. **Check.** Mark the THEMES rows written with their line IDs and raise the chapter number. Run `npm run writing:sync`, read the decision changes, then `npm run build && npm run test:fast`, which runs every test side by side. Don't loosen a test or a word limit to get a pass. Cut words instead.
 6. **Have it read.** This is required. `npm run writing:check` fails until it is done, and any later edit to the chapter means reading it again.
-   - Start one new agent as a first-time player. It reads every finished chapter from Chapter 1 through this one, in order, and nothing else: no outline, notes or later scenes. Past Chapter 5, give it a recap of the earlier acts written only from what the player saw, and have it read the current act in full.
+   - Start one new agent as a first-time player. Have it run `npm run writing:play -- Akane 1 N`, which prints exactly what one player sees, and read all of it in order and nothing else: no scene files, outline, notes or later chapters. Change the woman from chapter to chapter so every route gets read. Once Dave has chosen in Chapter 13, each chapter needs a reader on every route, and those can run at the same time.
    - It says what each woman seems to want and hide, what it expects to come back, what contradicts what, where it was bored and which lines sound written by AI, quoting each one.
    - Read the chapter yourself too, beside the previous one. Compare what the reader understood with the THEMES threads. If the reader missed a moment, forgot it or guessed a secret, the page is wrong, not the reader. Fix it and have the changed part read again.
    - Fill in `writing/READ_LOG.md`: what the reader found, and for each thread the exact words the player sees and what the player now thinks. Mark a thread `unclear` if it is. Never write a row without reading, and never copy a chapter's code just to make the check pass.
@@ -37,9 +44,23 @@ Rewrite the script to match the approved outline, one chapter at a time. The use
 8. **Look both ways.** If this chapter changed a fact, a promise or an object, reread the finished chapters that mention it and fix them now. List any later, not yet rewritten scene it contradicts in the handoff under "To fix when we get there", and clear the entries this chapter dealt with. Update the scene plan if the chapter came out differently. An edited chapter has to be read again.
 9. **Commit**, only once `npm run writing:check` passes. Commit the chapter to `overhaul`. Then go on to the next one.
 
-## Before stopping for the user
+## At the end of each act
 
-Read every finished chapter in order, not only the new ones, on at least two routes. Take each thread and quote what the player sees at every step. Fix any step that is missing, repeated, contradicted or too vague to remember, then run the checks and commit. For a long read, give each agent a few threads across all the chapters, not a few chapters each, so somebody follows every thread from end to end.
+After Chapters 5, 13, 19 and 24, before starting the next act, read every finished chapter in order, not only the new ones, on at least two routes with `npm run writing:play`. Take each thread and quote what the player sees at every step. Fix any step that is missing, repeated, contradicted or too vague to remember, then run the checks, commit and put a tag on it, such as `overhaul-act-1`, so any act can be gone back to. For a long read, give each agent a few threads across all the chapters, not a few chapters each, so somebody follows every thread from end to end.
+
+Also look for what builds up slowly: a joke used too often, women who have started to sound alike, a chapter much shorter than its neighbors, conflict that has gone polite. Compare the newest chapters with Chapter 1 and rewrite what has slipped.
+
+In Act III, write Akane's version of each route chapter first. Have Chapters 14 to 16 read on her route, fix what the reader finds, and then write the other four to that standard. No route may be a copy of hers with the names changed.
+
+## The final read
+
+When Chapter 24 is done:
+
+1. Five new readers each play one woman's route from Chapter 1 to her ending. A sixth reads the endings where Dave loses, by adding `lose`, `overrule overruleagain` or `packs boarding` to the command. They read only what `npm run writing:play -- Yumi 1 24` prints.
+2. Fix everything serious. Read the changed chapters again.
+3. Clear "To fix when we get there" in the handoff. Every row in THEMES is written and every thread is clear.
+4. Run `npm run writing:check`, `npm run build` and `npm run test:fast`, and commit.
+5. Finish `writing/OVERHAUL_REPORT.md`: what changed in each chapter, decisions for the user to check, what the readers still didn't like, and art that is needed.
 
 ## Script format
 
@@ -57,6 +78,6 @@ Read every finished chapter in order, not only the new ones, on at least two rou
 - Leave a feud unresolved at the end of the story.
 - Report a chapter as done when a check failed or was skipped.
 
-## When you stop
+## When you finish
 
-Tell the user in plain words what changed in each chapter, which three scenes to read first, where each plot thread stands, anything you were unsure about, and the test results. Keep it short.
+Tell the user in plain words that it is ready to play, how to start it, the decisions they may want to change, what the readers still didn't like, the test results and what art is missing. If you had to stop early, say which chapter is next and why. Keep it short.
