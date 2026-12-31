@@ -2,6 +2,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import {
   excerpts,
   branches,
+  checkArt,
   checkEvidence,
   checkReads,
   checkThemes,
@@ -35,10 +36,12 @@ function main() {
       "Decision ledger is stale. Run npm run writing:sync and review the changes.",
     );
   if (command === "check") checkReads(lines, themes);
+  const art = command === "check" ? checkArt(themes.through) : 0;
   if (command === "check" || command === "sync") {
     console.log(
       `Themes: ${themes.written} of ${themes.total} moments written, through chapter ${themes.through}.`,
     );
+    if (art) console.log(`New art waiting to be made: ${art} pictures.`);
     console.log(expected.split("\n")[4]);
     console.log(
       cards.length +

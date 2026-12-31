@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
   branches,
+  checkArt,
   checkEvidence,
   checkReads,
   checkThemes,
@@ -268,4 +269,24 @@ test("a finished chapter has to be read again after it changes", () => {
     problems(log("It runs four minutes slow", "unclear")),
     /The ugly watch is not clear/,
   );
+});
+
+test("every finished chapter has its art written down with a prompt", () => {
+  const none = () => false;
+  const text = (request: string) =>
+    `## New art\n${request}\n| 1 | Nothing new. |\n## Later\n| 2 | No. |`;
+  const prompt = "A woman of about fifty in a navy dress. ".repeat(3);
+  const good = `| \`Mother-happy.webp\` | 67 | She shouts | No portrait | ${prompt} |`;
+  assert.equal(checkArt(1, text(good), none), 1);
+  assert.throws(() => checkArt(2, text(good), none), /art chapter 2 needs/);
+  assert.throws(() => checkArt(1, text(good), () => true), /has arrived/);
+  for (const [from, to] of [
+    [prompt, "A woman."],
+    ["67", "99"],
+    ["No portrait", ""],
+  ])
+    assert.throws(
+      () => checkArt(1, text(good.replace(from, to)), none),
+      /Incomplete art request/,
+    );
 });

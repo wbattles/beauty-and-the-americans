@@ -355,6 +355,43 @@ export function checkThemes(lines: Line[], text = read("writing/THEMES.md")) {
       }),
   };
 }
+// Every rewritten chapter says what art it needs, with a prompt for each picture.
+export function checkArt(
+  through: number,
+  text = read("writing/ART_NEEDED.md"),
+  exists = (file: string) => existsSync("public/assets/" + file),
+) {
+  const section = text.split(/^## /m).find((s) => s.startsWith("New art"));
+  if (!section) throw Error("ART_NEEDED has no section for new art");
+  const rows = section
+    .split("\n")
+    .filter((row) => /^\| (?!---|File|Chapter)/.test(row))
+    .map((row) =>
+      row
+        .slice(1, -1)
+        .split("|")
+        .map((field) => field.trim()),
+    );
+  for (let chapter = 1; chapter <= through; chapter++)
+    if (!rows.some((r) => r.length === 2 && r[0] === String(chapter) && r[1]))
+      throw Error("Nobody has checked what art chapter " + chapter + " needs");
+  const wanted = rows.filter((r) => r.length !== 2);
+  for (const row of wanted) {
+    const [name, scene, purpose, standIn, prompt] = row;
+    const file = name.replaceAll("`", "");
+    if (
+      row.length !== 5 ||
+      !/^[\w-]+\.webp$/.test(file) ||
+      !(+scene >= 1 && +scene <= 72) ||
+      !purpose ||
+      !standIn ||
+      prompt.length < 80
+    )
+      throw Error("Incomplete art request for " + name);
+    if (exists(file)) throw Error(file + " has arrived. Move its row");
+  }
+  return wanted.length;
+}
 // Nothing counts as finished until somebody has read it as it now stands.
 export function checkReads(
   lines: Line[],

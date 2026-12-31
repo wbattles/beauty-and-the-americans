@@ -2,9 +2,30 @@
 
 The 151 WebP files delivered so far are in `public/assets/` and in the game. Six photographs, described first below, and the app icon are still missing. See the [generation record](ART_PROMPTS.md) for prompts and project references.
 
-The whole script is written, so every item here is used in the story.
+The story is being rewritten, so new pictures are listed first, ready to paste into an image generator.
 
-## Needed now · The photographs on the board
+## New art for the rewrite
+
+`npm run writing:check` reads the two tables in this section. A finished chapter fails if its art has not been looked at, or if a request has no scene, stand-in or prompt. When a picture is delivered and in the game, move its row to the last table in this file.
+
+Give the generator the reference pictures under “Match what is already there” along with the prompt. Sizes and rules are under “Technical rules”.
+
+| File | First used in scene | What it is for | Until it arrives | Prompt |
+| --- | --- | --- | --- | --- |
+| `Mother-neutral.webp` | 65 | Akane’s mother arrives backstage | She speaks without a portrait | Polished modern anime, clean dark line, soft cel shading with painted light, saturated color. Bust portrait facing the viewer, transparent background, same framing, scale and light as Akane-neutral.webp. Akane’s mother, a Japanese woman of about fifty. She has Akane’s eyebrows, jaw and dark hair, cut to the shoulder with a little gray. Good navy dress and cardigan for a formal evening, and a clunky, dated, ugly gold wristwatch in plain sight on a raised wrist. Composed and polite, as if she is holding something in. |
+| `Mother-determined.webp` | 65 | She yells at a stagehand about a cord. This is the face in Akane’s photo on the board | She speaks without a portrait | Polished modern anime, clean dark line, soft cel shading with painted light, saturated color. Bust portrait facing the viewer, transparent background, same framing, scale and light as Akane-neutral.webp. Akane’s mother, a Japanese woman of about fifty. She has Akane’s eyebrows, jaw and dark hair, cut to the shoulder with a little gray. Good navy dress and cardigan for a formal evening, and a clunky, dated, ugly gold wristwatch in plain sight on a raised wrist. Yelling in the middle of a word, eyebrows pulled tight together, mouth halfway open. Akane makes the same face in her pageant photo. Funny, not frightening. |
+| `Mother-happy.webp` | 67 | She shouts for Akane, won or lost | She speaks without a portrait | Polished modern anime, clean dark line, soft cel shading with painted light, saturated color. Bust portrait facing the viewer, transparent background, same framing, scale and light as Akane-neutral.webp. Akane’s mother, a Japanese woman of about fifty. She has Akane’s eyebrows, jaw and dark hair, cut to the shoulder with a little gray. Good navy dress and cardigan for a formal evening, and a clunky, dated, ugly gold wristwatch in plain sight on a raised wrist. Laughing out loud with her eyes nearly shut, proud and a bit too loud. |
+| `cg-portrait.webp` | 16 | The old Spring Queen on the wall, which Akane turns around. It must not be plain yet that this is her mother | Described in the narration | Polished modern anime, clean dark line, soft cel shading with painted light, saturated color. 1672 × 941. A framed studio photograph from about thirty years ago on a wall of older framed photographs, a little faded. A young woman of about twenty in a pale formal dress and small gold crown, hands folded, a tiny forced smile, an ugly gold wristwatch on her wrist. She looks slightly like Akane if you know to look. The other frames are out of focus. No readable text. Bottom third quiet. |
+
+### Chapters looked at
+
+What each rewritten chapter needs. “Nothing new” is an answer. So is an old picture that no longer matches the story and has to be redrawn.
+
+| Chapter | What it needs |
+| --- | --- |
+| 1 | Nothing new. The tape on the floor, Hikari’s card and the chart by the sink are described and not shown. The five board photographs below are still missing. |
+
+## Still missing · The photographs on the board
 
 Dave sees the board for the first time in Chapter 1 and studies each photograph in turn (2-005 to 2-015). They are photographs, so each one has its own background and light. Until they arrive the game puts an ordinary portrait in front of a borrowed place.
 

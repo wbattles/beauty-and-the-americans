@@ -40,9 +40,10 @@ Rewrite the script to match the approved outline, one chapter at a time. The use
    - It says what each woman seems to want and hide, what it expects to come back, what contradicts what, where it was bored and which lines sound written by AI, quoting each one.
    - Read the chapter yourself too, beside the previous one. Compare what the reader understood with the THEMES threads. If the reader missed a moment, forgot it or guessed a secret, the page is wrong, not the reader. Fix it and have the changed part read again.
    - Fill in `writing/READ_LOG.md`: what the reader found, and for each thread the exact words the player sees and what the player now thinks. Mark a thread `unclear` if it is. Never write a row without reading, and never copy a chapter's code just to make the check pass.
-7. **Update the records** AGENTS.md lists: recap, characters, timeline, knowledge, threads and handoff, citing line IDs. Name the next chapter in the handoff.
-8. **Look both ways.** If this chapter changed a fact, a promise or an object, reread the finished chapters that mention it and fix them now. List any later, not yet rewritten scene it contradicts in the handoff under "To fix when we get there", and clear the entries this chapter dealt with. Update the scene plan if the chapter came out differently. An edited chapter has to be read again.
-9. **Commit**, only once `npm run writing:check` passes. Commit the chapter to `overhaul`. Then go on to the next one.
+7. **Write down the art.** The user makes the pictures later, from `writing/ART_NEEDED.md` alone. Go through the finished chapter for anything the player should see and can't: a new person, place, outfit, expression or object, and one story picture for a moment big enough to earn it. Add a row for each under "New art for the rewrite", with a prompt that works pasted into an image generator by somebody who hasn't read the story: who, age, clothes, expression, setting, light, framing and size. Reuse the same description of a person every time. Also look at the pictures the chapter already uses, and ask for a redraw, under a new file name, of any that no longer match. Then add the chapter to "Chapters looked at", even if it needs nothing. The scene must play properly without the picture: use an existing background and `-` for a person with no portrait. Don't ask for art a line of narration covers.
+8. **Update the records** AGENTS.md lists: recap, characters, timeline, knowledge, threads and handoff, citing line IDs. Name the next chapter in the handoff.
+9. **Look both ways.** If this chapter changed a fact, a promise or an object, reread the finished chapters that mention it and fix them now. List any later, not yet rewritten scene it contradicts in the handoff under "To fix when we get there", and clear the entries this chapter dealt with. Update the scene plan if the chapter came out differently. An edited chapter has to be read again.
+10. **Commit**, only once `npm run writing:check` passes. Commit the chapter to `overhaul`. Then go on to the next one.
 
 ## At the end of each act
 
@@ -60,7 +61,7 @@ When Chapter 24 is done:
 2. Fix everything serious. Read the changed chapters again.
 3. Clear "To fix when we get there" in the handoff. Every row in THEMES is written and every thread is clear.
 4. Run `npm run writing:check`, `npm run build` and `npm run test:fast`, and commit.
-5. Finish `writing/OVERHAUL_REPORT.md`: what changed in each chapter, decisions for the user to check, what the readers still didn't like, and art that is needed.
+5. Finish `writing/OVERHAUL_REPORT.md`: what changed in each chapter, decisions for the user to check, what the readers still didn't like, and the art list. Before that, read the art list from top to bottom: merge doubles, drop requests for scenes that changed, put it in order of importance and check that descriptions of the same person match.
 
 ## Script format
 
