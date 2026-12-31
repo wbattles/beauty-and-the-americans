@@ -7,7 +7,7 @@
 005 Will|You signed me up for something. You didn’t ask.
 006 Dave|You do it to me every day of the week!
 @evening Will shy
-007 Will|I know. I didn’t know it felt like this.
+007 Will|I know. It’s lousy, isn’t it? I had no idea.
 008 [thanks] Will|You thanked me for the middle seat. First day. I’ve thought about that a lot. Nobody ever thanks me for that kind of thing. They figure I like it.
 009 [thanks] Dave|Do you?
 @evening Will neutral
@@ -15,7 +15,7 @@
 011 [together] Will|You said you were glad we came together. Is it still true when I’m mad at you?
 012 [clock] Will|You counted it out loud. The hour in the line. I’ve been late my whole life, and I make a joke, and you laugh. I don’t actually think it’s funny.
 013 [ocean] Will|You offered to wake me up for the ocean. Nicest thing anybody’d said to me in weeks. And then you signed me up to guard a stage.
-014 Will|You told me before we left that you wanted six months where nobody needed you. And I came anyway. Bought a flag for the wall and everything. I thought you were being funny. I’ve been sitting here wondering if I wrecked it.
+014 Will|You told me before we left that you wanted six months where nobody needed you. And I went and packed. Bought a flag for the wall and everything. I thought you were being funny. I’ve been sitting here wondering if I wrecked it.
 ?will
 +gladcame I’d have hated it without you.
 +askedme You should have asked me. I should have asked you.
@@ -32,4 +32,22 @@
 020 [quietafter] Dave|I don’t know. Maybe I do need some quiet.
 021 [quietafter] Will|Okay. That’s a real answer. Thanks for not making it a joke.
 @evening -
-022 I told him to go to bed. I put my jacket on, went down to the hall and guarded the stage myself. Eight to two. Nobody tried to take it.
+022 I told him to go to bed. I put my jacket on, went down to the hall and guarded the stage myself until two. Nobody tried to take it.
+@tea Akane angry
+023 I’d gone by the tea room on my way down there. The door was open, and they were all in it, in four different corners with their backs to each other.
+024 Akane|I’m not speaking to ANY of them! And I’m not speaking to you either, I’m just THIRSTY!
+@tea Yumi happy
+025 Yumi|Of course you are. Drink it while it’s hot.
+@tea Rina neutral
+026 Rina|Could you do me another, darling? I’ve had such a tiring week. Everybody’s been so difficult.
+@tea Emiko thinking
+027 Emiko|Yumi, if you knew a thing, and you didn’t say it right away, how long before it’s too late to say it? It’s not for me! It’s for a person on my tour!
+@tea Hikari shy
+028 Hikari|I would like to know that as well.
+@tea Yumi happy
+029 Yumi|I’ll just get the pot.
+030 She went around to all four corners, and then around the rest of the room. Somebody told her about his landlord. Somebody showed her a toe. Ken asked if there were any of the good cookies left.
+031 [notyumi] I thought about asking her how she was. I was late for the stage, though.
+032 [helpyumi] I should have asked her how she was. I knew whose fault some of it was, though, so I stayed out on the path where she wouldn’t see me.
+@tea Yumi neutral
+033 When she’d done everybody she sat down on the step with her own cup and turned the pot over it. It was empty. She shook it, to be sure, and got up to fill it again.

@@ -1,6 +1,6 @@
 @board Akane neutral
 002 [helpakane] She was at the board, retying the pencil. I had a cassette recorder under my arm. The producer had made me sign for it.
-003 [helpakane] Dave|I went on the station this morning. I told them that line was yours, and you’d said it to me and not to them, and I shouldn’t have passed it on. I didn’t make it funny. It’s on the tape. You get to hear it before it airs.
+003 [helpakane] Dave|I went on the station this morning. I told them you’d told me about that cord and not them, and I shouldn’t have passed it on, and I shouldn’t have done the voice. I didn’t make it funny. It’s on the tape. You get to hear it before it airs.
 @board Akane surprised
 004 [helpakane] Akane|It hasn’t aired?
 005 [helpakane] Dave|You get to read everything first.
@@ -27,9 +27,9 @@
 016 [evenfunny] Akane|Dave.
 017 [evenfunny] She aired it. I don’t think she liked it much.
 @board Akane shy
-018 [helpakane] Akane|You can say the cord thing to me. When it’s just us. I like it when it’s just us. Repeat that and I’ll have you deported.
+018 [helpakane] Akane|You can do the voice for me. When it’s just us. The siren was pretty good. Repeat that and I’ll have you deported.
 @tea Yumi neutral
-019 [helpyumi] I didn’t ask if she was free. I brought her a sheet of paper with a week on it. I’d filled in the placement, and the sessions, and the desk shifts, and the time it takes to sleep. I’d used four colors.
+019 [helpyumi] I didn’t ask if she was free. I brought her a sheet of paper with a week on it. I’d filled in the placement, and the sessions, and the laundry, and the time it takes to sleep. I’d used four colors.
 @tea Yumi thinking
 020 [helpyumi] Yumi|You put in the bus.
 021 [helpyumi] Dave|It’s thirty-five minutes. You were giving it away for nothing.
@@ -123,4 +123,131 @@
 069 [grade] Dave|So what did I get?
 070 [grade] Hikari|It is an apology. You do not get anything.
 @evening Hikari shy
-071 [helphikari] Hikari|I told Emiko about the horse. She had read it. She had read all nine of them. She cried on my blazer.
+071 [helphikari] Hikari|I told Emiko about the horse. She had read it. She had read all nine of them. We did not discuss the forty people.
+@evening Akane skeptical
+072 [helpakane] The next night Rina sent the man in the tie to ask Akane for ten minutes, alone, on the library stairs. I was told to wait outside. There was a window open.
+073 [helpakane] Akane|If I’m not out by nine, go get Yumi. No. Get Will.
+@library Rina talking
+074 [helpakane] Rina|I’ve known since the chairs, darling. I heard something about a mother at the fireworks, but it was mostly bangs. Then I turned her around. You’ve got the same chin.
+@library Akane angry
+075 [helpakane] Akane|You KNEW? And you didn’t put it on a POSTER?
+@library Rina neutral
+076 [helpakane] Rina|I had one done. “Like Mother, Unlike Daughter.” It’s very good. Here, you’d better have it.
+077 [helpakane] I heard paper. Then I didn’t hear anything for a while.
+@library Akane shy
+078 [helpakane] Akane|You’d have won with this.
+@library Rina happy
+079 [helpakane] Rina|By two hundred, I should think. But then I’d have beaten your mother, and I don’t know your mother. I want to beat you, darling. With your mouth open.
+@library Akane thinking
+080 [helpakane] Akane|She didn’t call me. After the radio.
+@library Rina talking
+081 [helpakane] Rina|My father calls whenever I drop something. We could trade.
+@library Akane surprised
+082 [helpakane] Akane|Okay! ...No. Wait. No!
+@evening Akane happy
+083 [helpakane] She came out with a rolled-up poster under her arm and hit me with it.
+084 [helpakane] Akane|You were listening! You can’t have heard anything! It was private! She’s going to try and flatten me, Dave! She PROMISED!
+@tea Akane shy
+085 [helpyumi] The next night Akane was outside the tea room with a wheelbarrow full of posters. She thought she’d gotten all hundred and seven of them, and there was glue in her hair. Yumi asked me to wait in the hall and mind the shoes. It’s a paper door.
+086 [helpyumi] Akane|There. That’s all of them. You can quit writing.
+@tea Yumi neutral
+087 [helpyumi] Yumi|It’s only a hundred and six. I’ve kept the one off Dave’s wall. I had it laminated.
+@tea Akane surprised
+088 [helpyumi] Akane|You HATED them!
+@tea Yumi shy
+089 [helpyumi] Yumi|Nobody’s ever put up a poster of me before. It’s usually the cushions.
+@tea Akane angry
+090 [helpyumi] Akane|It was the nicest thing I could THINK of! I don’t know how to do nice! Everybody goes around saying you’re so SWEET, and you’re the only person on this whole hill I’m SCARED of!
+091 [helpyumi] It was quiet in there for so long that I picked up a shoe, in case I had to go in.
+@tea Yumi shy
+092 [helpyumi] Yumi|Would you say that again, please? A bit slower. I’d like to get it down.
+@tea Akane skeptical
+093 [helpyumi] Akane|Does it take one off the list?
+@tea Yumi happy
+094 [helpyumi] Yumi|Oh, no. It goes on a different page.
+095 [helpyumi] She came out into the hall with her good pen behind her ear. She was pink all the way down her neck.
+096 [helpyumi] Yumi|She was horrible to me, Dave. I had a wonderful time.
+@evening Akane neutral
+097 [helprina] The next night Akane was waiting by the vending machine with her fist shut. Rina told me to go and stand where I couldn’t hear. I don’t think she knew how far that was.
+098 [helprina] Akane|Here. Four hundred yen. You bought the tofu.
+@evening Rina surprised
+099 [helprina] Rina|It’s warm.
+@evening Akane angry
+100 [helprina] Akane|I’ve been HOLDING it! It’s four hundred YEN! That’s two LUNCHES!
+@evening Rina happy
+101 [helprina] Rina|I’m going to have it framed, darling.
+@evening Akane angry
+102 [helprina] Akane|You don’t FRAME it! You SPEND it!
+@evening Rina thinking
+103 [helprina] Rina|May I ask you something? How do you do it, when you lose? You lose so often. You’re marvelous at it.
+104 [helprina] I thought that was going to be the end of the conversation.
+@evening Akane thinking
+105 [helprina] Akane|You go home and yell in a pillow, and you eat a whole box of crackers in bed. And in the morning you’ve got crumbs all over you and you’re still mad, so you get up. That’s it. Nobody comes.
+@evening Rina shy
+106 [helprina] Rina|And who tells your father?
+@evening Akane surprised
+107 [helprina] Akane|Why would anybody tell my FATHER?
+108 [helprina] Rina put the coins in her purse, one at a time, and shut it.
+@evening Rina neutral
+109 [helprina] Rina|What kind of crackers?
+@evening Hikari shy
+110 [helpemiko] The next night Hikari was at the bottom of the hill with the survey in a box. She asked if I would mind standing behind the bus shelter. It’s glass.
+111 [helpemiko] Hikari|I have to correct my survey. I filled one in myself. I am one of the fifty-four.
+@evening Emiko surprised
+112 [helpemiko] Emiko|YOU? You said I was the best thing on this CAMPUS! You PRINTED it!
+@evening Hikari neutral
+113 [helpemiko] Hikari|Yes. The question was “Do you like Emiko Tanaka?” and there were two boxes. It was a badly written question. “Like” was not the word. So I crossed it out and put in the right one, and then it did not count as a yes.
+@evening Emiko shy
+114 [helpemiko] Emiko|What’d you put?
+115 [helpemiko] Hikari went through the box. It took her about a second to find it. Emiko read it under the light, and then she read it again, and she didn’t say one thing.
+@evening Hikari shy
+116 [helpemiko] Hikari|I had two years to say it. I am sorry that it was on a form.
+@evening Emiko happy
+117 [helpemiko] Emiko hugged the box. Then she hugged Hikari, with the box in between. When she came around the bus shelter she had the slip in her fist.
+118 [helpemiko] Dave|What did it say?
+119 [helpemiko] Emiko|I’m not telling you! I’m not telling ANYBODY! ...So it’s only fifty-THREE!
+@evening Emiko shy
+120 [helphikari] The next night Emiko was sitting on the steps with no umbrella and her hands under her knees. She asked if she could talk to Hikari by herself. I went around the corner. You can always hear Emiko from around the corner.
+121 [helphikari] Emiko|I brought forty people to your story, and I never asked you! I thought I was helping! And then I got home, and I thought, who’d they all thank? They thanked ME!
+@evening Hikari neutral
+122 [helphikari] Hikari|One of them did ask me to sign a sandwich.
+@evening Emiko thinking
+123 [helphikari] Emiko|So I’m asking now. Is it okay if I tell people you’re good?
+@evening Hikari thinking
+124 [helphikari] Hikari|How many people?
+@evening Emiko talking
+125 [helphikari] Emiko|All of them?
+@evening Hikari determined
+126 [helphikari] Hikari|You may tell four.
+@evening Emiko surprised
+127 [helphikari] Emiko|FOUR! Okay. No, okay! Four’s good! Do I get to pick them?
+@evening Hikari neutral
+128 [helphikari] Hikari|I would like to see the names first.
+@evening Hikari shy
+129 [helphikari] Hikari|And I would like you to come to the next one yourself. In a chair. I looked for you, and you were outside with the umbrella.
+130 [helphikari] Emiko didn’t say anything. I came back around the corner to see if she was all right. She was writing down her own name.
+@tea Rina happy
+131 Yumi had an evening session that week. When I got there, Rina was standing at the door in her pearls.
+132 Rina|Yumi told me once that if the money stopped there wouldn’t be anybody at my door by the Tuesday, darling. So I thought I’d come and do hers.
+@tea Yumi surprised
+133 Yumi had stopped in the hall with a tray.
+134 Yumi|Do you know how to do a door?
+@tea Rina talking
+135 Rina|One opens it.
+136 She opened it. She opened it for people who were only going by. She announced everybody who came in, and if she didn’t know the name she gave them one.
+137 Rina|Mr. and Mrs. Umbrella!
+138 She told the bus driver he was underdressed. She took all the hats, and at the end she gave them back by size.
+@tea Yumi neutral
+139 At ten Yumi came out with her pen.
+140 Yumi|You let the moths in for three hours. You sent a nurse home because her shoes were brown. The lady from the supermarket has gone off in a policeman’s hat. That’s the worst door I’ve ever seen in my life, Rina.
+@tea Rina surprised
+141 Rina|The worst? Really?
+@tea Rina shy
+142 Rina|Nobody’s ever told me that. Which part was the worst?
+@tea Yumi talking
+143 Yumi told her. It took twenty minutes, and Rina took notes. She asked her to go back over the hats.
+@tea Rina happy
+144 Rina|Same time next week, then?
+@tea Yumi happy
+145 Yumi|Be early. You were late.
+146 She got her list out and looked at the second page, the one that was all Rina. She folded it in half and stuck it under the short leg of the tea table.

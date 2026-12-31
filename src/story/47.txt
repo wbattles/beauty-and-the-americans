@@ -12,6 +12,82 @@
 +wantedto I wanted to help so much I sat on my hands.
 +bridges Tell me about the bridges.
 +onenote Can I give you just one note?
+074 [helpakane] About twenty first-year girls were coming in two by two. They all had on white gloves, and they were all carrying folding chairs. Rina’s man in the tie put up a sign by the stairs. It said “How a Lady Sits Down. Free.”
+@library Akane angry
+075 [helpakane] Akane|This floor’s TAKEN!
+@library Rina talking
+076 [helpakane] Rina|I’ve booked the front hall, Miss Ito. It’s been stamped. I believe that’s your stamp.
+@library Akane angry
+077 [helpakane] Akane|The form said FURNITURE!
+@library Rina talking
+078 [helpakane] Rina|They’re chairs, darling.
+079 [helpakane] She came up as far as the landing, where everybody could see her.
+080 [helpakane] Rina|Ladies, you may have heard that a certain person thinks I write nasty letters in pencil. I decided to be a lady about it. And I’ve been so good at it, since nine o’clock this morning, that I’m going to run as one.
+@library Akane angry
+081 [helpakane] Akane|You can’t run on SITTING DOWN!
+@library Rina talking
+082 [helpakane] Rina|Sooner or later the queen has to sit, darling, with everybody looking. And do go up this wall sometime. That’s every girl who ever won, and not one of them has her mouth open.
+083 [helpakane] Akane didn’t have anything for that one.
+084 [helpakane] One of the pictures on the landing was still facing the wall. Rina tutted and turned it around. It was the one who’d turned her wrist so you could see the watch.
+085 [helpakane] Rina|There. That’s what we’re after. Look at the hands, everyone. Right over left.
+086 [helpakane] Twenty girls put their right hands over their left. Akane was reading the fire instructions. Rina went to point at the picture again, and then she pointed at the one next to it.
+087 [helpakane] Rina|Now, the wrong way. You’ll have seen it in the cafeteria. One throws one’s bag at the table, and then one throws oneself at the chair. We call it the Ito. Would somebody show us? I haven’t got the knees.
+088 [helpakane] They all put their hands up. A very small one in the front got picked. She threw her bag, dropped onto her chair with her feet apart, and slid about a yard. She got a big hand.
+@library Akane angry
+089 [helpakane] Akane|I do NOT sit like that!
+090 [helpakane] She’d sat like that at lunch, and the salt had fallen off the other end of the table.
+@library Akane neutral
+091 [helpakane] Akane|Hold my notes. I’m going down there, and I’m going to sit on that woman.
+?sitting
++stopakane Don’t go. That’s what she came for.
++goakane I’ll go with you. I’ll bring the chair.
+092 [stopakane] Dave|Don’t go. That’s what she came for.
+@library Akane angry
+093 [stopakane] Akane|I KNOW that’s what she came for! Fine! I’m not going! Look at me, I’m not going!
+094 [stopakane] She held on to the desk with both hands and didn’t go for a whole minute. Then the very small girl came up the stairs with half a folding chair.
+095 [stopakane] Student|Excuse me. Mine broke when I was being you. Could we borrow one? ...Did I do it right?
+096 [stopakane] Akane|Your bag was too LOW! You’ve got to throw it from the SHOULDER!
+097 [stopakane] She pulled my chair out from under me and carried it down there herself. You could hear her the whole way.
+098 [stopakane] Akane|I’m bringing a CHAIR! He asked me not to fight, so I’m not FIGHTING! This is a DELIVERY!
+099 [goakane] Dave|I’ll go with you. I’ll bring the chair.
+100 [goakane] Akane|What do I need a CHAIR for? I’m going down there to YELL at her!
+101 [goakane] Dave|It’s a sitting lesson. If you yell at her standing up, she’ll say you didn’t know how.
+102 [goakane] She thought that over for about four steps.
+103 [goakane] Akane|That is EXACTLY what she’d say. Don’t bang it on the railing. And if I start losing, you’re not allowed to look nice about it!
+104 [helpakane] Rina was waiting at the bottom with two dictionaries.
+@library Rina talking
+105 [helpakane] Rina|Miss Ito! How brave. It goes on your head, and then you sit, and nobody ought to hear a thing. You needn’t try it, of course. I know that last part’s hard for you.
+@library Akane angry
+106 [helpakane] Akane|I can be QUIET! I work in a LIBRARY! Give me the big one!
+107 [stopakane] Akane|This isn’t fighting, Dave! It’s a DICTIONARY!
+108 [helpakane] Rina went first. I was looking right at her, and I couldn’t tell you when she got to the chair.
+109 [helpakane] Then it was Akane’s turn, on my chair, and she really tried. She went down about an inch at a time with her back straight, whispering numbers. She put her right hand over her left. She got all the way there, and the chair squeaked.
+110 [helpakane] Akane|SHUT UP!
+111 [helpakane] She meant the chair. The dictionary landed on the man in the tie.
+@library Rina talking
+112 [helpakane] Rina|Hands up for me, please? ...Twenty. And for Miss Ito?
+113 [helpakane] I put mine up. Rina said managers didn’t count.
+114 [helpakane] Rina|Any questions, ladies?
+115 [helpakane] Student|What do you do on the train? When the man next to you has his knees way out, and there’s only, like, this much seat?
+116 [helpakane] Rina|One smiles, darling, and one stands. It’s only six stops.
+@library Akane angry
+117 [helpakane] Akane|You do NOT stand! You PAID for that seat! Give me your bag! You put it down HERE, so he has to move his leg, and then you sit like you’re putting out a FIRE! And if he says it’s taken, what do you tell him?
+118 [helpakane] Student|...Sorry?
+119 [helpakane] Akane|“It is NOW!”
+120 [helpakane] The small one tried it. Then they all wanted to. In a minute there were twenty girls in white gloves throwing their bags and dropping onto folding chairs and yelling “IT IS NOW!” in a library.
+@library Rina talking
+121 [helpakane] Rina|Ankles, ladies. ...Ladies? If we must shout, could we shout with our ankles together?
+122 [helpakane] They couldn’t hear her. A guy from Engineering could. He came up from the study room in the basement with a pencil behind his ear, and there was a whole line of guys on the stairs behind him.
+123 [helpakane] Student|Miss Ito? We’ve got an exam tomorrow. And we were all going to vote for you on the way home, all fourteen of us, and now we, um, we kind of don’t want to.
+@library Akane angry
+124 [helpakane] Akane|GOOD! I wouldn’t either! It’s a LIBRARY! ...Fourteen?
+125 [helpakane] By the time we carried my chair back up, everybody had gone, and the picture on the landing was facing the wall again.
+126 [helpakane] You can see the bus stop from the desk upstairs. Five of the girls had the whole bench, with their gloves on and their knees out and their bags on both sides. A guy with a briefcase was standing next to it.
+127 [helpakane] Akane watched them until the bus came. She had her forehead right up against the glass.
+128 [helpakane] Akane|That little one’s got a good arm. ...Quit grinning! I LOST!
+129 [helpakane] She put the chair back where it had been and shoved me down on it. It squeaked.
+@library Akane neutral
+130 [helpakane] Akane|Okay. Where was I? The bridge book. Four hundred yen, and if you tell anybody I’ll drown you. And you were going to say something, before all those feet came in. You had a face on. What was it?
 008 [wantedto] Dave|I wanted to help so much I sat on my hands.
 @library Akane surprised
 009 [wantedto] Akane|That’s what I do. When they’re cold.
@@ -27,7 +103,7 @@
 015 [onenote] Akane|No. That was the one thing.
 016 [onenote] She did it again, perfectly, for nobody in particular.
 @night Akane shy
-017 [helpakane] On the way down she counted the lamps that weren’t on. There were nine. At the ninth one she stopped and fixed my collar, which didn’t need it, and said goodnight very fast.
+017 [helpakane] On the way down she counted the lamps that weren’t on. There were nine. At the ninth one she stopped and fixed my collar, which didn’t need it, and then she walked ahead of me very fast.
 @evening Yumi neutral
 018 [helpyumi] It was six in the morning, and Yumi was at my door in her uniform with a grilled fish.
 @evening Yumi shy
@@ -35,6 +111,62 @@
 @evening Yumi happy
 020 [helpyumi] Yumi|Good evening. It’s dinnertime.
 021 [helpyumi] Will came out in his pajamas, looked at us, said “Good evening” and went back to bed. We ate on the front steps while everybody else went to work.
+131 [helpyumi] We’d had about three bites each when a ladder came around the corner with Akane under it. She had a bucket of paste in one hand and a rolled-up poster in the other. The back end of the ladder hit our mailbox.
+@evening Akane angry
+132 [helpyumi] Akane|GOOD MORNING! This is number a hundred and seven! Don’t get up, it isn’t for you, it’s for the BUS STOP! They can see this wall from there!
+@evening Yumi happy
+133 [helpyumi] Yumi|Good evening, Akane. We’re just having dinner.
+@evening Akane angry
+134 [helpyumi] Akane|It’s six in the MORNING!
+135 [helpyumi] Somebody across the street shut a window. Akane slapped paste on the wall and smoothed the poster down with her sleeve. She’d run out of printed ones, so she’d done this one herself with a marker.
+136 [helpyumi] It said, “YUMI TAKAASHI IS NOT NICE. SHE IS OUT TO WIN. I SHOULD KNOW. A. ITO.”
+137 [helpyumi] Yumi looked at her fish, and then she looked at the poster. She laid her chopsticks across the plate, got a pen out of her uniform pocket and took the cap off.
+@evening Yumi happy
+138 [helpyumi] Yumi|There’s an H missing. I’ll just go and tidy it.
+?posterfight
++stopyumi Stay here and eat. Your fish is getting cold.
++goyumi I’ll go with you. I’ll hold the ladder.
+139 [stopyumi] Dave|Stay here and eat. Your fish is getting cold.
+140 [stopyumi] Yumi|You’re right, it is. Akane, would you bring it over here, please?
+@evening Akane angry
+141 [stopyumi] Akane|I just PASTED it!
+@evening Yumi happy
+142 [stopyumi] Yumi|It’s still wet.
+143 [stopyumi] Yumi had some rice while she waited. Akane peeled the whole thing off the wall, carried it over by the corners and held it up in front of us. The paste was running down into her sleeves.
+@evening Akane neutral
+144 [stopyumi] Akane|Hurry UP! It’s sticking to me!
+145 [goyumi] Dave|I’ll go with you. I’ll hold the ladder.
+146 [goyumi] Akane had done the pasting from the ground, so nobody really needed the ladder. I held it anyway. Yumi went up it in her white shoes, leaned out over Akane’s head and handed her the cap of the pen.
+@evening Akane angry
+147 [goyumi] Akane|You don’t have to CLIMB it! I can fix an H!
+@evening Yumi happy
+148 [goyumi] Yumi|You’ve got paste on your hands. Just hold that for me.
+149 [goyumi] Akane stood there and held it. From where I was I could mostly see Yumi’s elbow, and it kept going a lot longer than you’d need for an H.
+150 [helpyumi] When she was done it said, “YUMI TAKAHASHI IS NOT NICE. SHE IS GOING TO WIN. A. ITO SHOULD HAVE KNOWN.”
+151 [helpyumi] Yumi|“Out to win” sounds as if I might not.
+152 [helpyumi] Akane read it all the way through with her lips moving.
+@evening Akane neutral
+153 [helpyumi] Akane|You left in “not nice.”
+@evening Yumi happy
+154 [helpyumi] Yumi|That part was spelled right.
+155 [helpyumi] Akane put her finger on the poster.
+@evening Akane neutral
+156 [helpyumi] Akane|You underlined “win.” I never underlined it.
+@evening Yumi happy
+157 [helpyumi] Yumi|I was seeing if the pen worked.
+158 [helpyumi] She’d gone over it four times. Akane kept her finger there and looked at her.
+@evening Akane angry
+159 [helpyumi] Akane|Well? DOES it?
+@evening Yumi happy
+160 [helpyumi] Yumi|It works very well. Thank you for asking.
+161 [helpyumi] A guy from my building came out with his bag. He read the poster, and then he saw who was holding the pen.
+162 [helpyumi] Student|Oh, hi. I vote for you, actually. Pretty much every day. I always tell people it’s because you’re so nice. Is that, um... should I not say that?
+163 [helpyumi] Yumi put the cap back on the pen until it clicked.
+164 [helpyumi] Yumi|I’d go by the poster.
+165 [helpyumi] He said, “Oh,” and went to get his bus. You really could see our wall from there. I watched him tell the whole line, and they all turned around to read it.
+166 [helpyumi] Yumi|You’ll want to fix the other hundred and six, Akane. You can borrow my pen. I’ve written down that you have it.
+167 [helpyumi] Akane took it. She got the ladder up on her shoulder, hit the mailbox again and went off down the hill, yelling that it was a COMPLIMENT. We could hear her until about the post office.
+168 [helpyumi] Yumi sat with the plate on her knees and picked the dried paste off her thumb. She still had most of her fish.
 @evening Yumi thinking
 022 [helpyumi] Yumi|A man held my hand all night. He was eighty-eight. He thought I was somebody named Fumi. Around four I stopped telling him I wasn’t.
 ?sixam
@@ -52,7 +184,7 @@
 @evening Yumi neutral
 029 [toohard] Yumi|It’s my job, Dave.
 @evening Yumi shy
-030 [helpyumi] She fell asleep sitting on the step with the chopsticks still in her hand. I got them away from her. I was late to class.
+030 [helpyumi] She fell asleep sitting on the step with the chopsticks still in her hand. I got them away from her. Nobody needed me anywhere, so I stayed put.
 @court Rina neutral
 031 [helprina] Rina wanted to go to a supermarket. An ordinary one. She’d put on what she thought of as a disguise, which was the same outfit without the pearls.
 @court Rina happy
@@ -78,6 +210,69 @@
 @court Rina neutral
 042 [buyboth] Rina|You don’t have to do that.
 043 [buyboth] She got very polite for about an aisle and a half.
+169 [helprina] I should say that Akane was there for all of this. She’d been ten feet behind us since the noodles, pushing her own cart, with a whistle around her neck. About thirty of the people who’d bet were outside, looking in the window.
+@court Akane angry
+170 [buyboth] Akane|FOUL! He can’t TREAT you! That’s just a waiter with a WALLET! Put it BACK!
+171 [buyboth] I put the good tofu back.
+172 [helprina] An old lady wanted to get to the eggs, so I moved our cart over for her. The whistle went off right behind my head.
+173 [helprina] Akane|FOUL! Hand on the cart! She does it by HERSELF or it doesn’t count!
+@court Rina talking
+174 [helprina] Rina|All this for four hundred yen, darling. I’d forgotten she was here.
+175 [helprina] We’d come around to the tofu again. There was a whole case of it, maybe twenty kinds. Rina picked one up, read me the price, looked over at the window and put it back. She did that with four of them. Then she snapped her fingers at a boy in an apron.
+176 [helprina] Rina|You. Which of these is the usual one?
+@court Akane angry
+177 [helprina] Akane|FOUL! That’s STAFF!
+@court Rina talking
+178 [helprina] Rina|He comes with the shop, darling. It’s like reading the label.
+179 [helprina] The boy went to go do the milk. Rina handed me the list and straightened her cuffs.
+180 [helprina] Rina|Hold that. I’m going to go and find out what she wants for the whistle.
+?tofufight
++stoprina Let her blow it. You only have to buy tofu.
++gorina I’ll go with you. You do the talking.
+181 [stoprina] Dave|Let her blow it. You only have to buy tofu.
+182 [stoprina] Rina|I know what I have to buy.
+183 [stoprina] She put her hand on one and looked at me. She put her hand on the one next to it and looked at me again. I was trying so hard not to help that I read the whole sign about the eggs.
+@court Akane angry
+184 [stoprina] Akane|FOUL! EYEBROWS!
+@court Rina talking
+185 [stoprina] Rina|Were you doing eyebrows, darling? Which one were they for?
+186 [gorina] Dave|I’ll go with you. You do the talking.
+187 [gorina] Rina|Miss Ito. I’ll give you eight hundred for the whistle.
+@court Akane angry
+188 [gorina] Akane|It’s not for SALE! It belongs to the GYM!
+189 [gorina] Rina wasn’t really listening. She was leaning over, trying to see what kind of tofu Akane had in her own cart. Akane pulled off her cardigan and threw it over the top.
+190 [gorina] Akane|No COPYING!
+@court Rina talking
+191 [gorina] Rina|I was looking at your cabbage.
+192 [helprina] She went back to the case and stood there with her hands behind her. Then she pushed up her sleeve, reached in past the whole front row and got one from the very back.
+193 [helprina] Akane had the whistle in her mouth. She took it out.
+194 [helprina] Rina stood in line with the tofu flat on both hands. When she finally put it on the belt, the belt moved, and she walked along next to it so it wouldn’t get away.
+195 [helprina] The cashier asked if she’d like a bag for that. Rina looked at me. I put my hands in my pockets.
+196 [helprina] Rina|No, thank you. I’ll carry it.
+197 [helprina] Akane came around to inspect it. There was a picture of a cherry on the front. It was almond tofu, which is a dessert. Akane read the label, and looked at all the people in the window, and gave it back to Rina with the cherry facing down.
+@court Akane angry
+198 [helprina] Akane|It says TOFU! She bought it! It COUNTS!
+199 [helprina] You could hear them groan through the glass. One guy came in just to yell at her.
+200 [helprina] Student|That was my LUNCH money! I voted for you this morning, and I’m sure not doing it tomorrow!
+@court Rina talking
+201 [helprina] Rina|Then you shouldn’t have bet against me, darling.
+202 [helprina] He went back out and told the rest of them she’d said that. Akane was winding the string around the whistle.
+@court Akane neutral
+203 [helprina] Akane|You took it from the back.
+@court Rina talking
+204 [helprina] Rina|People had been touching the front ones.
+@court Akane angry
+205 [helprina] Akane|The back ones are FRESHER! That’s where you’re SUPPOSED to get it! Who told you that?
+@court Rina talking
+206 [helprina] Rina|Nobody told me.
+@court Akane neutral
+207 [helprina] Akane|Well, you did that part right.
+208 [helprina] Rina moved the tofu over to her other hand, and then she moved it back.
+@court Rina talking
+209 [helprina] Rina|Would you say that again, darling? Slowly. Dave’s going to write it down.
+@court Akane neutral
+210 [helprina] Akane|NO! And I haven’t got four hundred yen on me, so don’t ask!
+211 [helprina] I wrote it on the back of the list. Rina took the tofu all the way up the hill on her two hands, with the water running into her sleeves, and she wouldn’t let me get the doors. I kept meaning to mention the cherry.
 @evening Rina shy
 044 [helprina] We cooked it on the hot plate in the clubroom. It was terrible. She had three bowls, and washed the pot herself, and asked me not to tell anybody how to do it faster.
 @court Emiko surprised
@@ -88,6 +283,58 @@
 048 [helpemiko] Emiko|And what year was this?
 049 [helpemiko] Dave|About two months ago. The original map has been lost.
 050 [helpemiko] She asked questions at every stop. By the vending machine she’d gotten quiet.
+212 [helpemiko] She was looking at the line. There were five people in it, and one of them wasn’t smiling.
+@court Emiko talking
+213 [helpemiko] Emiko|Excuse me! Do you like Emiko Tanaka?
+214 [helpemiko] Student|Aren’t you Emiko Tanaka?
+215 [helpemiko] Emiko|Pretend I’m NOT!
+216 [helpemiko] He said sure, he guessed. She’d been doing this all day. She’d asked the registrar through the slot in his window.
+@court Hikari neutral
+217 [helpemiko] Hikari|That is a leading question.
+218 [helpemiko] Hikari came out from behind the vending machine with her clipboard. She’d been behind something at every stop.
+219 [helpemiko] Hikari|You are standing between him and the coffee. He would have said yes to anything. You also asked him at the ticket machine, and you may not count him twice.
+@court Emiko talking
+220 [helpemiko] Emiko|Then just TELL me who they are! There’s fifty-four people walking around not LIKING me, and you’re correcting my QUESTION!
+@court Hikari neutral
+221 [helpemiko] Hikari|It is a bad question. And I promised them.
+@court Emiko talking
+222 [helpemiko] Emiko|Did anybody even ask YOU?
+@court Hikari neutral
+223 [helpemiko] Hikari|I asked everybody. I did not make exceptions.
+@court Emiko talking
+224 [helpemiko] Emiko|Well, good! So that’s ONE yes I don’t have to check!
+225 [helpemiko] Hikari turned over a page on her clipboard. The next one was blank, and she read it for a while. I thought that was very professional.
+226 [helpemiko] Emiko|I’ll do the whole courtyard! I’ll do it ALPHABETICALLY!
+?surveyfight
++stopemiko Forget them. Ninety-one percent is plenty.
++goemiko Okay. Let’s go find one.
+227 [stopemiko] Dave|Forget them. Ninety-one percent is plenty.
+228 [stopemiko] Emiko|You’re right! You’re RIGHT! It’s your tour! I’m not going to ask one more person!
+229 [stopemiko] She made it as far as the fountain. Then she got up on the edge of it.
+230 [stopemiko] Emiko|EVERYBODY! I’m NOT asking! I promised Dave! So if you’re one of the FIFTY-FOUR, you do NOT have to put your hand up! I’m just going to stand here for a minute and look at the TREES!
+231 [stopemiko] A girl on a bench put her hand up.
+232 [goemiko] Dave|Okay. Let’s go find one.
+233 [goemiko] We did fourteen people. Hikari walked behind us and fixed the question after every one, and by the end Emiko was reading it off the clipboard.
+234 [goemiko] Emiko|“Setting aside today, and supposing that she is not here, would you say that you like Emiko Tanaka, do not like her, or have not—” Hikari, nobody TALKS like this!
+235 [goemiko] The girl on the bench said oh, no, not really.
+236 [helpemiko] She was really friendly about it. She moved her bag so Emiko could sit down.
+237 [helpemiko] Student|You seem great! I just don’t like tours.
+238 [helpemiko] Emiko|Which one did you go on? Was it a Tuesday? I’m not as good on Tuesdays!
+239 [helpemiko] Student|I’ve never been on one. I like to just kind of walk around and get lost, and then I look it up when I get home.
+240 [helpemiko] Emiko|I could do a SHORT one! I could do one where I don’t talk!
+241 [helpemiko] Student|That’s okay. I don’t like swimming, either, and there’s nothing wrong with the pool. Do you want some of my melon bread?
+242 [helpemiko] She tore it and gave Emiko half, and then she had to get to class. She turned around at the corner and waved.
+243 [helpemiko] Emiko|What am I supposed to do about that?
+@court Hikari neutral
+244 [helpemiko] Hikari|I do not know. There was no box for it. You have also lost nine votes since lunch. They had all said yes, and you went back and asked them if they were sure.
+245 [helpemiko] I said maybe this wasn’t the moment.
+246 [helpemiko] Hikari|And you have not asked one of the others what they like about you.
+@court Emiko talking
+247 [helpemiko] Emiko|Why would I? They already said yes.
+248 [helpemiko] Hikari wrote that down. Then she looked at the bread.
+@court Hikari neutral
+249 [helpemiko] Hikari|She gave you the larger half.
+250 [helpemiko] She went back to the paper. Emiko and I finished the bread, and she didn’t tell me one thing about who built the fountain.
 @court Emiko shy
 051 [helpemiko] Emiko|Nobody’s ever given me one. I always say I’ll go on somebody’s, and then I start correcting it.
 ?lasttour
@@ -108,6 +355,47 @@
 061 [helpemiko] She carried the umbrella home. She put it up at the corner, waited until I noticed, and moved over. It was the third nice day in a row.
 @evening Hikari neutral
 062 [helphikari] The reading was in the back of a used bookstore. There were eleven chairs. Hikari had put her name down, and this time she’d done it in ink.
+251 [helphikari] At five to seven she was squaring up her pages when an umbrella went by the front window. Emiko was under it. She had the whole four o’clock tour behind her, forty people, and the last two were carrying a banner.
+252 [helphikari] It said “HIKARI YOSHIDA WROTE A LOVE STORY AND WILL READ IT OUT LOUD.” They held it up against the glass so we could see it.
+@evening Hikari neutral
+253 [helphikari] Hikari|It is spelled correctly. I had hoped that it would not be.
+@evening Emiko talking
+254 [helphikari] Emiko|HIKARI! We’re HERE! Everybody, that’s her, in the glasses! She’s SHY! Say hello! No, LOUDER, she can’t hear when she’s scared!
+255 [helphikari] Forty people yelled hello. A dictionary fell over.
+@evening Hikari neutral
+256 [helphikari] Hikari|The notice by the door permits twenty-five persons. I shall go out and inform her of it, and I may use an adverb.
+?crowdfight
++stophikari You stay here. I’ll send them home.
++gohikari I’ll go out there with you.
+257 [stophikari] Dave|You stay here. I’ll send them home.
+258 [stophikari] I went out and thanked them all for coming and told them to go home. I’d put the sentence together on the way to the door. Nobody moved. A lady in the front looked like I’d slapped her.
+259 [stophikari] The window behind me opened about three inches.
+260 [stophikari] Hikari|That is the form one uses to a dog.
+261 [stophikari] The window closed. Emiko told everybody I was the manager, and that I was shy, too, and they gave me a hand.
+262 [gohikari] Dave|I’ll go out there with you.
+263 [gohikari] She came out behind me, holding on to the back of my jacket. She’d taken the notice down off the wall and brought it with her.
+264 [gohikari] Hikari|Emiko, you were informed on Monday that there are eleven chairs. You have nevertheless brought forty people, by whom I am now being looked at. Relentlessly.
+265 [gohikari] I was pretty sure that was the adverb.
+@evening Emiko talking
+266 [gohikari] Emiko|She came OUT! Isn’t she GREAT?
+267 [gohikari] They all clapped. Hikari went back inside without turning around. I had to get the door.
+268 [helphikari] Emiko came as far as the doormat. Hikari stood on the other side of it with her arm across the doorway.
+269 [helphikari] Emiko|What are you so MAD for? Last time you put your name down in PENCIL, and then you came back and rubbed it out! I SAW you! I was right behind the COOKBOOKS!
+270 [helphikari] Hikari opened her mouth. I’d never seen her start a sentence without having the end of it.
+@evening Hikari neutral
+271 [helphikari] Hikari|You did not ask me.
+@evening Emiko talking
+272 [helphikari] Emiko|You’d have said NO!
+@evening Hikari neutral
+273 [helphikari] Hikari|Twenty-five persons, Emiko. It is a fire regulation.
+@evening Emiko talking
+274 [helphikari] Emiko|You’ve only got ELEVEN! So I get FOURTEEN! Okay, everybody, who’s SMALL?
+275 [helphikari] Hikari shut the door and turned the sign around to “Closed.” A guy on the sidewalk read it out loud.
+276 [helphikari] Student|So she doesn’t want us to hear it? I was going to vote for her. I took two buses.
+277 [helphikari] About ten of them left with him. The rest stayed out on the sidewalk and squashed up against the window. Emiko waved at us. She was waiting for somebody to say thank you.
+278 [helphikari] The eleven chairs were full by then, with people who’d come in before any of this. Hikari asked the owner, very quietly, where the back door went. He said it went to the alley.
+279 [helphikari] Emiko|I put two people in the ALLEY, Hikari! In case you get NERVOUS!
+280 [helphikari] You could hear her fine through the glass. Hikari looked at the back door for a while anyway.
 @evening Hikari thinking
 063 [helphikari] Hikari|If I leave, I would like you to let me.
 064 [helphikari] Dave|All right.

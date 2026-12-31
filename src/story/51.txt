@@ -1,14 +1,16 @@
 ~blue
 @evening -
-002 Around three in the morning I opened my mail. The exchange office had written. A seat had come open on Thursday’s flight, and since I’d finished my credits early, I could have it.
+002 Around three in the morning I opened my mail. The exchange office had written. It was already Thursday, and a seat had come open on Thursday’s flight. They said I could do my last two exams by mail.
 003 Six quiet months. I could be home for the last four of them. I wouldn’t owe anybody anything, and nobody would have to see me get anything else wrong.
 ?flight
 +staying Close the laptop.
 +packs Take the seat on Thursday’s flight.
+021 I made a list of everybody who was mad at me, and then I made a list of everybody who was mad at somebody else over me. It was the same list both times, and it was everyone I knew.
+022 If I wasn’t there they’d have one less thing to fight about. It was a good flight, too. It got in at suppertime, and my mother would’ve made the thing with the noodles.
 004 [staying] I closed it. It was dark in there, and I could hear Will snoring.
 005 [staying] I got up and moved his alarm clock to where he’d be able to reach it.
 @airport -
-006 [packs] On Thursday I was at the airport by nine with one bag. I’d left a note on the counter. It was a good note. I’d rewritten it until it didn’t say anything.
+006 [packs] By nine I was at the airport with one bag. I’d left a note on the counter. It was a good note. I’d rewritten it until it didn’t say anything.
 @airport Will neutral
 007 [packs] Will was sitting under the departures board with two sandwiches.
 @airport Will shy

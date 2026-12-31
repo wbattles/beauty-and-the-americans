@@ -22,5 +22,11 @@ For the user to read at the end. Decisions you might have made differently, and 
 - **Chapter 11** — Yumi and Rina have both booked the tea room, with a new choice about whose it is. Everybody thanks Rina for it, and Yumi says something cruel.
 - **Chapter 12** — The two sides break up over the lunches at the beach, and everybody has been watching Dave.
 - **Chapter 13** — Akane and Yumi agree not to ask Dave, and Akane asks. She tells him about her mother herself, and he owns up to having overheard. Yumi writes down number twelve.
+- **Chapter 14** — Akane’s mother phones about the cartoon. One reader guessed at once that the noise on the line was a laugh, because Akane makes the same one in Scene 9. I left it, since it plays fair.
+- **Chapter 15** — A rival interrupts the promised day on every route, with a new choice each time.
+- **Chapter 16** — The fight moves into Yumi’s tea room, and nobody asks how she is.
+- **Chapter 17** — The committee is so tired of them that it cancels the final.
+- **Chapter 18** — Hikari says her name to a full room, and the truce is written out again with five lines.
+- **Chapter 19** — Each woman and her rival settle it alone, and Rina works the door of the tea room.
 
 **A decision to check.** Readers who are asked to guess suspect that the woman in the portrait is Akane’s mother before Chapter 7 says so. The last one was 65% sure. Nobody guessed the real surprise, that her mother was as loud as she is. To hide it better, cut 3-020, where her mother reads her the magazine.

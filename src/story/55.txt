@@ -1,5 +1,17 @@
 @club -
 002 The committee had promised to discuss Rule Eleven, and on Saturday they did. The chair had the typewriter. Every folding chair in the building was full, and people were standing on the radiators.
+@club Hikari neutral
+047 There were chairs for the contestants in the front row. Hikari had put them out herself, and she was standing there counting them. There were four.
+@club Yumi happy
+048 Yumi was already on her way to the back with the teapot.
+049 Yumi|Don’t get up, anybody. I’m fine by the radiator.
+@club Hikari shy
+050 Hikari|I have done it again. I counted the people at the table.
+051 She took hold of the back of her own chair and held it out for Yumi.
+052 Hikari|Please sit here. It is in the front, and it is yours.
+053 Yumi|Oh, no, I couldn’t possibly.
+@club Yumi shy
+054 Then she went and sat down in it, and Hikari climbed up on a radiator between two engineers. Yumi put the teapot on the floor. In the next ten minutes three different people asked her for a cup, and she pointed at the pot.
 @club Chair neutral
 003 Chair|The floor is open. Please don’t all...
 @club Rina determined
@@ -7,11 +19,11 @@
 @club Emiko talking
 005 Emiko|There was one on the professor with the drainpipe! In 1961! For WAVING!
 @club Hikari neutral
-006 Hikari|There are two grammatical errors in the rule. I have stopped wanting to fix them. I would like it taken out.
+006 Hikari passed a note up to the front. It said that there were two grammatical errors in the rule, that she had stopped wanting to fix them, and that she would like it taken out.
 @club Yumi neutral
 007 Yumi|I’ve got thirty people in a tea club who are afraid to sit next to each other. I’ve been very patient about it. I’d like to stop.
 @club Akane determined
-008 Akane|Nobody should have to choose between a crown and lunch. It’s a stupid rule.
+008 Akane|People eat LUNCH! What are we supposed to do, eat it in SHIFTS? It’s a stupid rule!
 @club -
 009 The chair had stopped typing. Somebody asked if the managers had anything to say. All five of the women turned around.
 ?hearing2
@@ -56,23 +68,49 @@
 035 [helpemiko] Emiko|It was a picture of ME, and I didn’t even notice. I just thought, oh, that’s nice, I wonder who that is.
 @club Emiko neutral
 036 Emiko|I don’t know who printed it out. But it came from me. I knew on Sunday, as soon as I saw it. And then everybody was yelling, and I thought, I’ll say it in a minute. And now it’s Saturday.
+@club -
+066 A boy near the back put his hand up. He looked about fifteen. He had the rule book with him, and there were tabs in it.
+067 Student|I printed it. It says anybody who sees something close has to file a report. I’m in Law. I thought everybody had read it.
+@club Akane surprised
+068 Akane|YOU sent that? In PENCIL?
+069 Student|I didn’t want to press too hard.
 037 [notrina] Akane turned around and looked at Rina. Rina was looking straight ahead.
 038 [helprina] Rina turned around and looked at Akane. Akane was looking straight ahead.
 @club Yumi happy
 039 Yumi|Six days, Emiko.
 @club Emiko shy
 040 Emiko|I know.
-041 Hikari got up. She walked all the way across the room and stood next to Emiko.
+041 Hikari got down off the radiator. She walked all the way across the room and stood next to Emiko. She had an index card, and the microphone was about a foot from her chin.
+@club Hikari shy
+055 Hikari|Hello. My name is...
+056 There were about two hundred people in there. She looked at the card. Then she put it in her blazer pocket.
 @club Hikari determined
-042 Hikari|She published something without checking it. I have done that to her thirty times. Please put the list away, Yumi.
+057 Hikari|My name is Hikari Yoshida.
+058 I’d been waiting since April to hear her get to the end of that.
+@club Hikari determined
+042 Hikari|She published something without asking. I have done that to her thirty times. Please put the list away, Yumi.
 @club Yumi shy
 043 Yumi|I was only holding it.
 @club Akane skeptical
 044 Akane|You should’ve told us, Emiko. You tell everybody everything! You told the whole bus what I got on my MIDTERM!
 @club Emiko surprised
-045 Emiko|I know! It’s the only secret I’ve ever kept, and it was the WRONG ONE!
+045 Emiko|I know! And I let you two fight about it for a WEEK! I’m SORRY! It’s only the second secret I’ve ever kept, and it was the WRONG ONE!
 046 Somebody in the back laughed, and then Emiko did too, and she had to sit down and borrow Hikari’s handkerchief.
+@club Emiko happy
+059 Emiko|You said your NAME! Hikari! Out LOUD! In a ROOM!
+@club Chair neutral
+060 The chair had been watching them with her pen in the air.
+061 Chair|Is that how it’s done? You just say it, and then somebody shouts at you?
+@club Akane determined
+062 Akane|Pretty much! It’s AWFUL!
+@club Chair shy
+063 Chair|We never shouted. We were both extremely polite. It’s been two years.
+@club Chair neutral
+064 She looked down the table at the committee. They put their hands up, all of them. Then she took the notice about the final off her pile, tore it in half and put it in the wastebasket.
+065 Chair|It’s back on. Now I have to retype everything.
+@club Rina neutral
+070 Rina got her phone out of her purse. This time it lit up. She looked at it for a second, and then she put it back.
 @club Yumi happy
 028 They voted. It wasn’t close. Rule Eleven was struck out for good, starting next year.
 @club Chair neutral
-029 Chair|For this year it stands. The ballots are printed and I don’t change rules in the middle. I’m sorry. I’m good at this job, and I hate it.
+029 Chair|For this year it stands. The ballots are printed, and I don’t change rules in the middle. I’m sorry.

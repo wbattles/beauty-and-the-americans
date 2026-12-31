@@ -1,12 +1,16 @@
 ~blue
 @board Akane neutral
 002 [helpakane] The campus station wanted three minutes with me about the final. It was the producer’s day off. A cheerful guy with a mustache asked me what it was like working for Angry-chan.
-003 [helpakane] I was doing well. They were laughing. I said, “You just want to stay off the cord before nine in the morning.”
-004 [helpakane] It got a very big laugh. An hour later there was a new sticker. It had my line on it.
+003 [helpakane] I was doing well. They were laughing. So I did her voice. I did “PLEASE get off the POWER CORD,” with a siren in it.
+004 [helpakane] It got a very big laugh. An hour later there was a new sticker. It had the cord on it, and the siren.
 005 [helpakane] Akane|You were funny. Everybody says so.
 006 [helpakane] Dave|It was only a...
 @board Akane determined
-007 [helpakane] Akane|I know what it was. I call you an idiot forty times a day, and I’ve never once done it to a microphone. That was the first thing I ever said to you. You handed it to them for a laugh, and now I’m her again.
+007 [helpakane] Akane|I know what it was. I call you an idiot forty times a day, and I’ve never once done it to a microphone. I told you about that cord the first day we met, because you looked like you’d get it. And you did me for a laugh, and now I’m her again.
+@board Akane neutral
+040 [helpakane] Akane|Mrs. Ogawa’s nephew sent her that one, too.
+041 [helpakane] Dave|Did she call?
+042 [helpakane] Akane|No.
 @tea Yumi neutral
 008 [helpyumi] I’d booked a table for Tuesday. There was a view. I’d told the man that my friend was always free on Tuesdays.
 009 [helpyumi] Yumi|I’ve got a session on Tuesday. The second one. It’s on the poster. You hung the poster.
@@ -35,7 +39,7 @@
 025 [helpemiko] Emiko|No. I’m never down. You’re right.
 026 [helpemiko] She put the smile on, picked up the umbrella, and gave thirty people a wonderful hour. She never looked over at me once.
 @evening Hikari neutral
-027 [helphikari] There were eight of us having supper, and Will asked what everybody read on trains. I was in a good mood. I said, “Hikari likes the ones with a horse.”
+027 [helphikari] There were five of us having supper in the clubroom, and Will asked what everybody read on trains. I was in a good mood. I said, “Hikari likes the ones with a horse.”
 028 [helphikari] Everybody laughed. It was a nice laugh. Emiko said, “Hikari! Really?”
 029 [helphikari] Hikari|He is joking.
 030 [helphikari] She finished her soup. She folded her napkin. She went out, and when I caught up to her in the hall she had the red pencil behind her ear.
@@ -52,4 +56,4 @@
 036 [explain] “It’s part of the problem,” she said. She didn’t tell me the rest. I had the feeling I was supposed to go and look for it.
 037 [defend] Dave|I was only trying to help.
 038 [defend] “I know,” she said. “That’s what everybody’s always doing.”
-039 She said she’d like a few days. She said it politely, and that was the part that bothered me.
+039 She said she’d like a few days. She said it very politely.

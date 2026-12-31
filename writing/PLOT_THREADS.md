@@ -60,7 +60,7 @@ Targets are editorial deadlines. A dash in Gate applies to all paths. Resolution
 | PT-054 | 4-061 | - | 12 | resolved | 36-020 | Hikari prints corrections of Emiko’s tours and Emiko laughs too hard. She breaks at 34-021. |
 | PT-055 | 4-037 | - | 21 | resolved | 61-023 | Yumi keeps a list of Akane’s refusals. |
 | PT-056 | 19-037 | - | 11 | resolved | 35-014 | Rina wants Yumi’s tea room for a champagne lounge. She ends up stacking the shoes. |
-| PT-057 | 45-008 | - | 18 | resolved | 55-033 | Everybody wants to know who filed the second report. The picture came from Emiko’s tour page. Who printed it stays unknown. |
+| PT-057 | 45-008 | - | 18 | resolved | 55-033 | A first-year Law student sent the second report, and says so in Scene 55. The picture came from Emiko’s tour page. Who printed it stays unknown. |
 | PT-058 | 45-060 | - | 18 | resolved | 56-036 | The report splits the group. Akane accuses Rina, or Rina accuses Akane when Dave helps Rina. They apologize and clean the door together. |
 | PT-059 | 24-038 | - | 6 | resolved | 24-058 | Akane and Rina fight over four centimeters of carpet. Rina saves the petition and Akane moves the line. |
 | PT-060 | 13-091 | - | 14 | resolved | 45-008 | The five promise in writing that nobody files a report. The second report makes it look broken. |

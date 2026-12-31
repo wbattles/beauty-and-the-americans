@@ -15,7 +15,7 @@
 011 [notakane] Akane|I’m going to be furious about it until Wednesday. I’ve looked at my week, and that’s what I’ve got room for.
 012 [notakane] Dave|That’s fair.
 @board Akane thinking
-013 [notakane] Akane|You were good at it, that’s what makes me mad. You did the job, you kept every rule I gave you, and then you asked me for the form. I haven’t got anything to throw. I looked.
+013 [notakane] Akane|You were good at it, that’s what makes me mad. You did the job, you kept every rule I gave you, and then you came and told me to my face. I haven’t got anything to throw. I looked.
 @board Akane skeptical
 014 [notakane&overrule] Akane|Nearly every rule.
 @board Akane determined
@@ -30,11 +30,73 @@
 020 [notakane] Akane|He starts today. He’s very reasonably priced. He’s already broken something.
 030 By nine o’clock the whole campus knew whose name was on my form. Emiko had told them. She’d told the bus driver.
 @board Yumi happy
+067 [helpyumi] Yumi had made me a name tag. It said “Dave,” and under that, a lot smaller, it said “Yumi’s.”
+068 [helpyumi] Yumi|It’s only so people know where to return you.
+@board Yumi happy
 031 [notyumi] Yumi|I’m so happy for you both. I’ve put you on a list. It’s a different list.
 @board Hikari neutral
 032 [nothikari] Hikari|It is on page four of the paper. It was longer. I took out the parts about me.
 @board Emiko happy
 033 [notemiko] Emiko|I’m so happy for you! I’m SO happy! I’ve been saying it all morning, and I’m getting really good at it!
 034 [notrina] The man in the tie brought me an envelope from Rina. It was a bill for nine hundred yen, for fixing the clip on my pen. On the back she’d written “Good luck, darling,” and then crossed out “darling.”
+@board Rina happy
+035 [helpakane] Rina came across the grass in white gloves. The man in the tie was behind her with a poster under each arm.
+036 [helpakane] Rina|I hear it’s settled. So I’ve decided to be a lady at you.
+@board Akane skeptical
+037 [helpakane] Akane|You can’t be a lady AT somebody!
+@board Rina talking
+038 [helpakane] Rina|You can if you aim it. You’ve got all the loud ones, so I’m going to be whatever you’re not. I’ve had us done side by side, so that people can compare.
+@board Akane neutral
+039 [helpakane] He held them up. Rina’s was Rina with a teacup. Akane’s was only her mouth.
+@board Akane angry
+040 [helpakane] Akane|Those are my FILLINGS!
+@board Rina happy
+041 [helpakane] Rina|It’s very good paper.
+@board Yumi happy
+042 [helpyumi] There was a new poster on every lamp between the bus stop and the board. It said, “YUMI TAKAHASHI IS NOT NICE. SHE IS OUT TO WIN. I SHOULD KNOW. A. ITO.” Yumi read all of them on the way. She didn’t skip any.
+043 [helpyumi] Yumi|Good morning, Akane. You’ve been busy.
+@board Akane angry
+044 [helpyumi] Akane|It’s a COMPLIMENT! Everybody thinks you’re just standing there being pleasant, and it makes me SICK! You put me down for number twelve in PEN! People ought to KNOW that about you!
+@board Yumi neutral
+045 [helpyumi] Yumi|How many did you put up?
+@board Akane determined
+046 [helpyumi] Akane|A hundred and six! I’ve been up since four!
+@board Yumi happy
+047 [helpyumi] Yumi|A hundred and six. I’ll need the back of the page.
+@board Akane determined
+048 [helprina] Akane stood up on the melon box with a megaphone she didn’t need.
+049 [helprina] Akane|I’ll bet anybody on this hill that Rina Suzuki can’t do ONE ordinary thing by herself! Not one! I bet she can’t buy TOFU!
+@board Rina neutral
+050 [helprina] Rina|By myself, darling? Or with somebody to hold the bag?
+@board Akane happy
+051 [helprina] Akane|See? SEE? That’s what I’m TALKING about! Four hundred yen says she comes back with a waiter!
+@board Rina determined
+052 [helprina] Rina|I’ll take that. Put me down for the tofu.
+@board Hikari neutral
+053 [helprina] Hikari wrote it down. By noon two hundred people had put money on it, and only the man in the tie had bet on Rina. He asked me not to tell her.
+@board Hikari neutral
+054 [helpemiko] Hikari pinned page one of the paper to the board. She’d taken a survey. “Do you like Emiko Tanaka?” Ninety-one percent of the campus had said yes.
+@board Emiko happy
+055 [helpemiko] Emiko|Ninety-ONE! That’s practically everybody! Hikari, that’s the nicest thing you’ve ever PRINTED!
+@board Emiko surprised
+056 [helpemiko] Emiko|Wait. Who’s the nine?
+@board Hikari neutral
+057 [helpemiko] Hikari|It is not nine people. It is nine percent. It is fifty-four people. I cannot tell you who they are, because I promised them.
+@board Emiko thinking
+058 [helpemiko] Emiko looked around the courtyard. There were about fifty-four people in it.
+@board Hikari thinking
+059 [helpemiko] Hikari|I had expected you to be pleased. I asked everybody twice.
+@board Emiko happy
+060 [helphikari] There was a sign-up sheet at the used bookstore for Tuesday night’s reading. Emiko had read it, because she reads everything with names on it.
+061 [helphikari] Emiko|Hikari’s going to read a LOVE story! That she WROTE! Out LOUD! I’ve told everybody! I told the bus! I’m bringing the whole four o’clock!
+@board Hikari surprised
+062 [helphikari] Hikari|There are eleven chairs.
+@board Emiko happy
+063 [helphikari] Emiko|So they’ll STAND! You’re so good, Hikari, and nobody knows it, because you never tell anybody! So I did it for you! You’re WELCOME!
+@board Hikari shy
+064 [helphikari] Hikari held on to her clipboard with both hands.
+065 [helphikari] Hikari|We are running against each other.
+@board Emiko happy
+066 [helphikari] Emiko|I KNOW! I’m going to beat you! But they should at least know who I’m BEATING!
 @court -
-021 I had the whole day off. Will had arranged it. He’d asked everybody first, and he had signatures.
+021 I had the whole next day off. Will had arranged it. He’d asked everybody first, and he had signatures.

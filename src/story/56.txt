@@ -31,11 +31,24 @@
 034 Akane|We’re not friends.
 @evening Rina happy
 035 Rina|Heavens, no.
-036 She took the other butter knife out of the drawer and started on the bottom half of the door. They argued about the right way to do it until all the cartoons were gone.
+041 She pulled the drawer open to get the other butter knife. The truce was in there, folded in half, with jam on it.
+@evening Rina thinking
+042 Neither of them touched it for a second. Then Rina wiped it off with her handkerchief and flattened it out on the counter.
+@evening Hikari neutral
+043 Hikari came over with a ruler. She had a clean form under her arm. She said the chair had finally given her one.
+044 She copied out the whole thing, with no arrow in it this time. Then she ruled the lines, and she counted them, and she counted the old names. There were five.
+045 Hikari|I would like Yumi to sign first. I will wait.
+@evening Yumi surprised
+046 Yumi came in from the hall and looked at the form. She read it down to the bottom and back up again.
+@evening Yumi shy
+047 Yumi|There’s a line on it. For me.
+@evening Yumi happy
+048 She signed right in the middle of it, twice as big as Akane had on the old one. Emiko came running up the stairs, because she’d heard there was something to sign. When there were five names on it Yumi taped it back up by the sink.
+036 Rina took the other butter knife out of the drawer and started on the bottom half of the door. She and Akane argued about the right way to do it until all the cartoons were gone.
 @evening Rina shy
-037 [sayso&notrina] Rina|Yumi told me what you said on Sunday. You could have said it while I was in the room, darling. But thank you.
+037 [sayso&notrina] Rina|Dave. Yumi told me what you said on Sunday. You could have said it while I was in the room, darling. But thank you.
 @evening Akane shy
-038 [sayso&helprina] Akane|Yumi says you stuck up for me. Against your own candidate. That was really stupid. ...Thanks.
+038 [sayso&helprina] Akane|Hey, Dave. Yumi says you stuck up for me. Against your own candidate. That was really stupid. ...Thanks.
 @evening Rina shy
 039 [goafter&notrina] Rina|You sat on that step with me until the car came. I told the driver I didn’t know you. I’m sorry about that. It was a nice twenty minutes.
 @evening Akane shy

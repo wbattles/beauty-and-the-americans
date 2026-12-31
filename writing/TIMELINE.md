@@ -33,12 +33,15 @@ Times are local to the story. Use relative days until the calendar is establishe
 | After midterms | Last local or a line | Boring evening. Dave gets a B. |
 | A Thursday, early May | Tea room | First evening session, 19:00 to 22:00 |
 | 6 May | Beach | Water at fifteen degrees |
-| Last Saturday of May | Courtyard | Fireworks. Day 53 after the hearing. Two weeks to the final. |
-| Sunday after | Board, room 204 | Angry-chan. Second report. The accusation. Akane and Rina stop speaking. |
-| Monday after | Campus | Manager forms close. The day off. |
-| That week | Campus | Disagreement. Will’s night shift. Thursday flight offered. Shirts turned out Thursday evening. |
+| Last Saturday of May | Courtyard | Fireworks. Day 53 after the hearing. Three weeks to the final. |
+| Sunday after | Board, room 204 | Angry-chan. Second report. The accusation. Akane’s mother phones. The truce comes off the wall. |
+| Monday after | Campus | Manager forms close. Each rival says what she will do. |
+| Tuesday after | Campus | The day off, and the rival who turns up in it. |
+| Wednesday after | Campus, tea room | Akane and Rina have stopped speaking. What Dave says wrong. Will’s night shift. All five in the tea room with their backs turned. |
+| Thursday after | Room 204, courtyard | The flight, offered at about three in the morning. Akane bans the cartoon. The final is canceled. Shirts turned out in the evening. |
 | Friday 17:30 | Clubroom | The program cover |
-| Saturday | Room 204 | Hearing on Rule Eleven. Emiko owns up. Akane and Rina apologize. |
+| Saturday | Room 204 | Hearing on Rule Eleven. Emiko owns up. A student owns up to the second report. The final is back on. Akane and Rina apologize. Five names on the truce. |
+| Monday after the hearing | Cafeteria, campus | The apology in front of everybody. Dave’s repair. The women and their rivals talk from that night on. |
 | Final week | Campus | Repair, first kiss, Engineering votes, last box sealed at 21:00 |
 | Mid June, 20:00 | Main hall | The final |
 | Last Friday in June, 20:00 | Station path | The lamps stay on |

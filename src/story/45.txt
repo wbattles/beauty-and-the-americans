@@ -20,9 +20,33 @@
 @evening -
 012 !board
 013 Twenty votes would have been a lot on any day. She read the slip once more and folded it. I could see her working out how long it would take to get them back.
+090 We went in and turned the light on.
 060 By then the other four had come up the stairs to see what was taking so long. The photograph went around. Nobody said a name, but I could see where they were all looking.
 @evening Akane angry
 061 [notrina] Akane|It was you. Who else in this building sits around counting other people’s votes?
+@evening Rina happy
+091 [notrina] Rina|You’ve had a perfectly horrible day, haven’t you, darling? Sit down. I’ll send out for a sandwich.
+@evening Akane angry
+092 [notrina] Akane|I don’t WANT a sandwich!
+@evening Rina happy
+093 [notrina] Rina|Then you can take it home with you.
+094 [notrina] Akane went over to the sink, where the truce was taped up, and put her finger right on Rina’s name.
+@evening Akane angry
+095 [notrina] Akane|You SIGNED this! And right before you signed it you said, “It doesn’t say I can’t have somebody else file one for me!” Who even THINKS of that? Somebody who’s going to DO it!
+@evening Yumi happy
+096 [notrina] Yumi|We did all promise, didn’t we? You and I had a promise too, Akane. You shook my hand on it, behind the stall, and it lasted until last night.
+@evening Akane surprised
+097 [notrina] Akane|That was DIFFERENT!
+@evening Yumi happy
+098 [notrina] Yumi|Was it? I’ll write that down, too.
+@evening Hikari neutral
+099 [notrina] Hikari|Excuse me. I have one sentence.
+100 [notrina] She had the report in one hand, and she’d put the other one up, like in class. There was an index card in it. I figured somebody would call on her.
+@evening Emiko surprised
+101 [notrina] Emiko|Um, you guys? Can I just...
+@evening Akane angry
+102 [notrina] Akane|“Oh, I’d NEVER file a report, darling! I’d have my MAN do it!”
+103 [notrina] That was supposed to be Rina’s voice, and it was pretty close. Will laughed. He told me later that it just came out. Rina looked at him until he stopped.
 @evening Rina skeptical
 062 [notrina] Rina|I see. And why would I bother, darling?
 @evening Akane angry
@@ -30,8 +54,15 @@
 @evening Rina neutral
 064 [notrina] Rina|Nobody cheated you last fall. You were boring.
 065 [notrina] It got really quiet. I think Rina wanted to take that one back. She didn’t, though. She put on her gloves.
+104 [notrina] Yumi had gone over to the sink. She was taking the truce down off the wall. She did one corner at a time, so it wouldn’t rip.
+@evening Akane surprised
+105 [notrina] Akane|What are you doing? I was POINTING at that!
+@evening Yumi neutral
+106 [notrina] Yumi|It keeps getting wet, and nobody’s using it.
+107 [notrina] She folded it in half and put it in the drawer with the butter knives. Emiko had her mouth open, but Rina got there first.
 @evening Rina determined
 066 [notrina] Rina|I didn’t send it. I don’t expect that to interest anybody. Good night.
+108 [notrina] She went out and pulled the door shut behind her.
 @evening Rina skeptical
 067 [helprina] Rina|One does wonder who’d like to see me down twenty votes.
 @evening Akane surprised
@@ -40,18 +71,65 @@
 069 [helprina] Rina|You’ve been angry at me since last fall, darling. It had to go somewhere.
 @evening Akane angry
 070 [helprina] Akane|When I want to hurt you, I’ll do it to your FACE! I’ll make an APPOINTMENT!
+@evening Rina happy
+109 [helprina] Rina|Nobody’s cross with you, darling. You only have to admit it, and then I can forgive you. I’ve already thought of what I’m going to say, and it’s lovely.
+110 [helprina] The truce was still taped up by the sink. Akane went over and put her finger on her own name.
+@evening Akane angry
+111 [helprina] Akane|I SIGNED this! Look at it! I signed it so big that I went onto YOUR line!
+@evening Yumi happy
+112 [helprina] Yumi|You do sign things beautifully, Akane. You shook my hand on something too, behind the stall, and that one lasted until last night.
+@evening Rina happy
+113 [helprina] Rina|You see, darling? It’s a habit.
+@evening Hikari neutral
+114 [helprina] Hikari|Excuse me. I have one sentence.
+115 [helprina] She had the report in one hand, and she’d put the other one up, like in class. There was an index card in it. I figured somebody would call on her.
+@evening Emiko surprised
+116 [helprina] Emiko|Um, you guys? Can I just...
+@evening Akane angry
+117 [helprina] Akane|You had an OCTOPUS on your head last night! You stood there with your chin up like it was the CROWN! If I wanted to get you, I’d have told the whole SCHOOL about the octopus! And I didn’t tell ANYBODY!
+118 [helprina] Will laughed. He told me later that it just came out. Rina looked at him until he stopped.
 @evening Rina determined
 071 [helprina] Rina|Then say you didn’t send it.
 @evening Akane neutral
 072 [helprina] Akane|You should know that already.
+119 [helprina] Yumi had gone over to the sink. She was taking the truce down off the wall. She did one corner at a time, so it wouldn’t rip.
+@evening Rina skeptical
+120 [helprina] Rina|Leave that up, please. I was about to read her some of it.
+@evening Yumi neutral
+121 [helprina] Yumi|It keeps getting wet, and nobody’s using it.
+122 [helprina] She folded it in half and put it in the drawer with the butter knives. Emiko had her mouth open, but then Akane moved, and everybody looked at Akane.
 073 [helprina] She picked up her bag. She didn’t slam the door, and she always slams the door.
+123 Hikari still had her hand up. She looked at the door for a while, and then she put it down.
 @evening Yumi happy
 074 Yumi|I’ll find out who it was. People tell nurses everything. They usually don’t have a choice.
 @evening Hikari neutral
 075 Hikari|I could compare the handwriting. I have a sample from everybody here.
 @evening Will surprised
 076 Will|Why do you have SAMPLES?
+@evening Hikari shy
+124 Hikari|For this. And I said that I “could” compare it. That was not accurate. I already have. I did it while they were shouting.
+@evening Hikari neutral
+125 [notrina] Hikari|I do not believe that Rina wrote this. She presses so hard that the pen goes through the paper. Whoever wrote this hardly pressed at all.
+126 [helprina] Hikari|I do not believe that Akane wrote this. She has never written a sentence without an exclamation point. There are five sentences here, and they all end in periods.
+127 Dave|Why didn’t you say so?
+@evening Hikari shy
+128 Hikari|I was waiting for a gap. There was one, when Yumi was taking the tape off. I used it to check again.
+129 She gave me the index card. She’d had the whole thing written out on it, with the date.
+@evening Akane angry
+130 [notrina] Akane|So she got somebody ELSE to write it! She practically TOLD us she would!
+@evening Rina skeptical
+131 [helprina] Rina|Then she had somebody write it for her, darling. It’s what I’d do.
+@evening Yumi happy
+132 Yumi|I’d have used my other hand.
+@evening Hikari neutral
+133 Hikari|I cannot rule that out. I do not have samples of everybody’s other hand.
 077 Emiko was still holding the photograph. She hadn’t said anything in about five minutes. I figured she was upset, like everybody else.
+@evening Yumi happy
+134 Yumi|I’d like to know who took the picture, too. I’ve got a whole clean page for them.
+135 Dave|Emiko? You okay?
+@evening Emiko surprised
+136 Emiko|Me? Yeah! It’s just a really nice picture. I mean, it’s awful! I meant to say awful!
+137 She put it on the table, face down, and asked Yumi if there were any cups she could dry.
 087 [notrina] I hadn’t heard the front door close. Rina was still down there.
 088 [helprina] I hadn’t heard the front door close. Akane was still down there.
 089 Nobody was going after her.
@@ -78,7 +156,7 @@
 +hidebetter We could just be harder to photograph.
 +stayaway I think I should stay away.
 016 [herdecide] Dave|It’s your crown. You decide.
-017 [herdecide] “Then I’d like to go on having lunch,” she said. “If it costs twenty votes, I want it to be a good lunch.”
+017 [herdecide] “Then I’d like to go on having lunch,” she said. “I’m hungry.”
 018 [hidebetter] Dave|We could just be harder to photograph.
 019 [hidebetter] She laughed, and wiped her eyes. “You’d have to leave the jacket at home,” she said. I told her I’d think about it.
 020 [stayaway] Dave|I think I should stay away.

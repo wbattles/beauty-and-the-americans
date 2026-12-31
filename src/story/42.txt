@@ -102,7 +102,7 @@
 @fireworks Akane surprised
 054 Akane|Then DON’T WATCH!
 @fireworks Yumi happy
-055 Yumi|Let’s not fight. He’s only going to pick one of us. Then there’ll be four of us left, and we’ll have two whole weeks to think about it.
+055 Yumi|Let’s not fight. He’s only going to pick one of us. Then there’ll be four of us left, and we’ll have three whole weeks to think about it.
 @fireworks Hikari neutral
 056 Hikari|That was not calming, Yumi.
 @fireworks Yumi happy

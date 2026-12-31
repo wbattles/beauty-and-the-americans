@@ -248,6 +248,16 @@ Whoever wins, Akane keeps the promise at 10-060 and is at her door with the lett
 | herdecide | bond | Answered in its own scene, then counts toward her. |
 | hidebetter | bond | Answered in its own scene, then counts toward her. |
 | stayaway | now | Answered in its own scene. It costs him the points. |
+| stopakane | bond | Answered in its own scene, then counts toward her. |
+| goakane | bond | Answered in its own scene, then counts toward her. |
+| stopyumi | bond | Answered in its own scene, then counts toward her. |
+| goyumi | bond | Answered in its own scene, then counts toward her. |
+| stoprina | bond | Answered in its own scene, then counts toward her. |
+| gorina | bond | Answered in its own scene, then counts toward her. |
+| stopemiko | bond | Answered in its own scene, then counts toward her. |
+| goemiko | bond | Answered in its own scene, then counts toward her. |
+| stophikari | bond | Answered in its own scene, then counts toward her. |
+| gohikari | bond | Answered in its own scene, then counts toward her. |
 | wantedto | bond | Answered in its own scene, then counts toward her. |
 | bridges | bond | Answered in its own scene, then counts toward her. |
 | onenote | now | Answered in its own scene. It costs him the points. |

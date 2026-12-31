@@ -1,6 +1,12 @@
 @club Akane neutral
 002 On Thursday afternoon Akane called everybody to room 204, wrote one thing on the whiteboard and underlined it. “No more Angry-chan.”
-020 Akane and Rina hadn’t spoken since Sunday. They sat at opposite ends of the table and went through Hikari.
+037 [helpakane] Akane had asked me for a few days, so I took the chair by the door.
+038 [helpyumi] Yumi had asked me for a few days, so I took the chair by the door.
+039 [helprina] Rina had asked me for a few days, so I took the chair by the door.
+040 [helpemiko] Emiko had asked me for a few days, so I took the chair by the door.
+041 [helphikari] Hikari had asked me for a few days, so I took the chair by the door.
+020 Akane and Rina had quit speaking altogether by Wednesday. They sat at opposite ends of the table and went through Hikari.
+027 The tape on the floor had started to curl up at one end. Everybody stepped over it, and nobody stuck it back down.
 @club Rina skeptical
 021 Rina|Would you please tell Miss Ito that her meeting is four minutes late?
 @club Hikari neutral
@@ -9,8 +15,25 @@
 023 Akane|Tell her she can leave!
 @club Hikari neutral
 024 Hikari|She says that you can leave. I would like to be paid for this.
+@club Yumi happy
+028 Yumi|Hikari, would you tell Akane I’ve washed her cup? I know she likes it dirty. I just couldn’t help it.
+@club Hikari neutral
+029 Hikari|Yumi has washed your cup. There was a tone. I am not able to do the tone.
+@club Akane angry
+030 Akane|I HEARD her! She’s two feet away!
+@club Hikari neutral
+031 Hikari|Akane has heard you.
+@club Emiko shy
+032 Emiko|Hikari, could you ask everybody if they’re mad at anybody? In general? I’m not asking for a reason!
+@club Hikari shy
+033 Hikari sat down. She’d been going up and down the table all week, and she was hoarse.
+034 Hikari|I have said nine hundred and forty words since breakfast. On an ordinary day I say sixty. None of them have been mine.
 @club Akane determined
 003 Akane|I’ve thought about it. I took four days. People like her, and I understand why. She’s loud and she never means it. When I’m mean to somebody, I mean it. So she can’t have my face.
+@club Akane thinking
+035 Akane|And somebody’s mother has seen it. I’m not saying whose.
+@club Rina thinking
+036 Rina looked up from her clipboard. She didn’t ask, and she always asks.
 @club Akane neutral
 004 [overrule] Akane|The shirts are in the bicycle shed. I’m going to turn them inside out and give them to the rugby club.
 @club Akane shy
@@ -31,14 +54,13 @@
 @club Akane thinking
 015 It got very quiet. Akane had been about to say something. I watched her put it back.
 @club Akane neutral
-016 Akane|That’s the saddest thing I’ve ever heard, and you said it like a weather report.
+016 Akane|That’s awful. You get that that’s awful, right?
 @club Rina surprised
-017 Rina|Did I?
+017 Rina|Is it?
 026 Then they both remembered, and went back to looking at the wall.
 @club Yumi happy
 018 Yumi|I’d just like five minutes with whoever drew it.
 @club Hikari neutral
-019 Hikari|She does not mean to talk.
 ~
 @club Rina thinking
 009 Rina got up and closed the window. She stood there a moment with her back to us. “No more Angry-chan,” she said, trying it out.

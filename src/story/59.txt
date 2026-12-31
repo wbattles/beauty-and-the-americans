@@ -88,7 +88,7 @@
 @court Rina happy
 033 [helprina] She stayed down there a lot longer than she had to. You could smell the bakery. I’d have stayed there all day.
 @court Emiko neutral
-034 [helpemiko] On Wednesday she took the boots to be mended. The yellow ones. She said they weren’t for anybody. She just thought they ought to be ready.
+034 [helpemiko] On Wednesday she took the boots to be mended. The yellow ones. She said they weren’t for anybody.
 @court Emiko thinking
 035 [helpemiko] Emiko|I opened the second box by myself. It was forks. We’d been looking for those forks since I was nine.
 036 [helpemiko] She’d put her name on the mailbox downstairs, too. She made me come and look at it. It was only a strip of tape. She’d done it in ink.

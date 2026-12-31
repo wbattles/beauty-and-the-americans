@@ -31,9 +31,43 @@
 018 [soften] Dave|They’re laughing at you, and they’ve decided it’s nice.
 @board Akane neutral
 019 [soften] Akane|Thank you.
+027 Yumi came over from the gate with a paper bag. She and Akane hadn’t said anything to each other since the fireworks except good morning.
+@board Yumi happy
+028 Yumi|Good afternoon, Miss Ito. I bought the whole roll of you they had at the gate. I didn’t like seeing you stuck on people’s bicycles. You’re going in a drawer in my room, and it locks.
+@board Akane neutral
+029 Akane|Thank you, Miss Takahashi. That was extremely unnecessary.
+030 They bowed. Yumi went off with the bag held in both arms. Then Akane’s phone rang, and she looked at it and grabbed me by the sleeve.
+031 Akane|It’s my mother. She never calls before supper. Come here. If I start getting loud, step on my foot.
+032 She pulled me around behind the board, where nobody could see us. She put her heels together and fixed her ribbon, and then she answered it.
+033 Akane|Good afternoon, Mother. This is your daughter Akane speaking. I trust it’s pleasant where you are. It’s a most agreeable twenty-three degrees here, except by the bicycle racks, where some idiot’s parked across the... where it’s also agreeable.
+034 I could hear a little of the other end. Her mother talked quietly, and she sounded very polite. I got “Mrs. Ogawa” and “next door” and something about a drawing.
+035 Akane|Her nephew sent it to her? How thoughtful of him. I didn’t know he went here. And which building does he sleep in?
+036 Her mother asked her something. All I got was “eyebrows.”
+@board Akane angry
+037 Akane|No, Mother. They aren’t. The artist has exaggerated them. I held it up next to my face in the library window, and they’re a good three times too... they’re not even the right SHAPE!
+038 Akane|They go all the way UP into the RIBBON! Nobody’s eyebrows do that! And I do NOT go around screaming at landlords! It was ONE landlord, and he wasn’t even MINE! He had a lady on the third floor with no hot water for three WEEKS and...
+039 I stepped on her foot.
+040 Akane|OW! Get OFF! I’m being POLITE to my MOTHER!
+041 Two guys walking by with a ladder stopped and looked behind the board. Akane shut her mouth. She put her heels back together.
+@board Akane neutral
+042 Akane|What I mean is, it isn’t a very good likeness.
+043 Nobody answered. I could hear the line was still open.
+044 Akane|Mother? ...Hello?
+045 It went on for so long that the guys with the ladder left. Then there was one odd little noise on the other end, very high, like a kettle a long way off. Her mother said there was something on the stove, and she hung up.
+046 Akane kept the phone up to her ear for a while anyway.
+047 Dave|Maybe there was something on the stove.
+048 Akane|They eat at twelve, you idiot. She’s got everything washed and put away by one.
+049 Dave|I’m sorry about your foot.
+050 Akane|I told you to, didn’t I? You were late. And I had it, too. I had the voice and everything. I was going to ask her about the hydrangeas.
+051 She put the phone in her cardigan pocket and buttoned the pocket.
+052 Akane|They don’t go up into the ribbon. You can see that, can’t you?
+053 Dave|They stop way before the ribbon.
+054 When we came back around to the front, a man was holding his dog up to the cartoon so it could see. The dog had one of the stickers on its collar.
+055 Tourist|Look who it is! It’s Angry-chan! Say hi to Angry-chan!
+056 Akane was standing right next to him. He told her excuse me and went around her. She watched him put a second sticker on the dog.
 @board Akane thinking
 020 [pass] Akane|Here’s a hard one. I’ll slide it over, and you read it just the way it is. If I win because of her, did I win?
 021 [pass] I read it twice. I told her I didn’t know. She said that was the first answer all day that she’d believed.
 @board Akane determined
-022 Akane|Nothing else with my face on it. Not until I’ve thought about it. I’ve got a lab exam until four, so nobody sign anything. That means you. I’m looking right at you.
+022 Akane|Nothing else with my face on it. Not until I’ve thought about it. I’ve got a makeup exam until four, so nobody sign anything. That means you. I’m looking right at you.
 023 She was. I was still the name on the form.

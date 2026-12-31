@@ -2,7 +2,7 @@
 
 Every moment the new story needs, from [the outline](OUTLINE.md). `npm run writing:check` reads this table.
 
-Rewritten through chapter 13
+Rewritten through chapter 19
 
 How it works. When a chapter is rewritten, raise the number above, mark its rows written and give the line IDs. The check then fails if a row up to that chapter has no line, if a line is in the wrong chapter, if any of the five women goes three chapters without a moment of her own, or if somebody says a secret too early.
 
@@ -45,23 +45,23 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | W12 | 12 | All | The sides fall apart over lunch and it becomes about Dave | written | 38-072, 38-086, 38-089 |
 | A13 | 13 | Akane | She tells Dave about her mother and asks for his help | written | 42-065, 42-067, 42-072 |
 | Y13 | 13 | Yumi | Akane breaks their deal. That is number twelve | written | 42-096, 42-110, 42-115 |
-| A14 | 14 | Akane | Everybody loves the cartoon of what she is most ashamed of, and her mother has seen it | planned | - |
-| W14 | 14 | All | The truce breaks and somebody walks out | planned | - |
-| R14 | 14 | Rina | She is accused in front of everybody, or accuses somebody in front of everybody, and can’t stand being wrong | planned | - |
-| H14 | 14 | Hikari | She can see the fight coming and has the one sentence that would stop it, and doesn’t say it in time | planned | - |
-| E14 | 14 | Emiko | She knows it was her picture and says nothing, because they would hate her | planned | - |
-| W15 | 15 | All | The rival’s first move lands in the middle of the date, on every route | planned | - |
-| W16 | 16 | All | What Dave says goes straight at her reason, on every route | planned | - |
-| A17 | 17 | Akane | She bans the cartoon, and we know why it matters so much | planned | - |
-| Y16 | 16 | Yumi | Everybody comes to her tea room to be looked after, and nobody asks how she is | planned | - |
-| R17 | 17 | Rina | The final is canceled. She practices telling her father, and it comes out perfect every time | planned | - |
-| H17 | 17 | Hikari | She has been carrying messages between people who won’t speak, and has never talked so much | planned | - |
-| E18 | 18 | Emiko | She tells the truth knowing they will be mad at her | planned | - |
-| H18 | 18 | Hikari | She speaks in front of a full room | planned | - |
-| Y18 | 18 | Yumi | She is offered the chair at the front and takes it | planned | - |
-| W18 | 18 | All | Akane and Rina apologize | planned | - |
-| W19 | 19 | All | The woman he chose and her rival have it out alone, on every route | planned | - |
-| Y19 | 19 | Yumi | Rina works the door of the tea room, badly, and Yumi tells her so | planned | - |
+| A14 | 14 | Akane | Everybody loves the cartoon of what she is most ashamed of, and her mother has seen it | written | 43-031, 43-038, 43-045 |
+| W14 | 14 | All | The truce breaks and somebody walks out | written | 45-063, 45-104 |
+| R14 | 14 | Rina | She is accused in front of everybody, or accuses somebody in front of everybody, and can’t stand being wrong | written | 45-062, 45-064 |
+| H14 | 14 | Hikari | She can see the fight coming and has the one sentence that would stop it, and doesn’t say it in time | written | 45-123, 45-128 |
+| E14 | 14 | Emiko | She knows it was her picture and says nothing, because they would hate her | written | 45-077, 45-136 |
+| W15 | 15 | All | The rival’s first move lands in the middle of the date, on every route | written | 47-120, 47-150, 47-198, 47-237, 47-271 |
+| W16 | 16 | All | What Dave says goes straight at her reason, on every route | written | 49-007, 49-010, 49-015, 49-023, 49-027 |
+| A17 | 17 | Akane | She bans the cartoon, and we know why it matters so much | written | 52-003, 52-035 |
+| Y16 | 16 | Yumi | Everybody comes to her tea room to be looked after, and nobody asks how she is | written | 50-023, 50-033 |
+| R17 | 17 | Rina | The final is canceled. She practices telling her father, and it comes out perfect every time | written | 53-029, 53-032 |
+| H17 | 17 | Hikari | She has been carrying messages between people who won’t speak, and has never talked so much | written | 52-034 |
+| E18 | 18 | Emiko | She tells the truth knowing they will be mad at her | written | 55-033, 55-036 |
+| H18 | 18 | Hikari | She speaks in front of a full room | written | 55-057, 55-042 |
+| Y18 | 18 | Yumi | She is offered the chair at the front and takes it | written | 55-052, 55-054 |
+| W18 | 18 | All | Akane and Rina apologize | written | 56-023, 56-032 |
+| W19 | 19 | All | The woman he chose and her rival have it out alone, on every route | written | 58-074, 58-087, 58-106, 58-111, 58-126 |
+| Y19 | 19 | Yumi | Rina works the door of the tea room, badly, and Yumi tells her so | written | 58-137, 58-140 |
 | Y20 | 20 | Yumi | Akane asks to be her friend and is made to wait a day | planned | - |
 | R20 | 20 | Rina | Akane teaches her to yell | planned | - |
 | A21 | 21 | Akane | She tells her mother not to come, loudly, in a library | planned | - |

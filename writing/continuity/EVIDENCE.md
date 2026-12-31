@@ -380,6 +380,8 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **42-110** Yumi — Twelve. You’d turned me down eleven times, and I’ve got all of those. This one goes at the bottom.
 
+**43-045** Dave (narration) — It went on for so long that the guys with the ladder left. Then there was one odd little noise on the other end, very high, like a kettle a long way off. Her mother said there was something on the stove, and she hung up.
+
 **43-023** Dave (narration) — She was. I was still the name on the form.
 
 **44-021** [overrule] Akane — There was time. It was no. You didn’t like it. I’m only going to tell you this once, Dave. If you do that again, I’m done, and I’ll take my name off the board myself.
@@ -392,9 +394,15 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **45-067** [helprina] Rina — One does wonder who’d like to see me down twenty votes.
 
+**45-128** Hikari — I was waiting for a gap. There was one, when Yumi was taking the tape off. I used it to check again.
+
+**47-086** [helpakane] Dave (narration) — Twenty girls put their right hands over their left. Akane was reading the fire instructions. Rina went to point at the picture again, and then she pointed at the one next to it.
+
 **52-002** Dave (narration) — On Thursday afternoon Akane called everybody to room 204, wrote one thing on the whiteboard and underlined it. “No more Angry-chan.”
 
 **52-014** Rina — I’ve been on the company calendar since I was six. I’m usually February. One gets used to it.
+
+**53-022** Dave (narration) — “This week the committee has had thirty-one complaints about its contestants, and thirty of them came from the other contestants,” it said. “The committee is tired. The final is canceled.”
 
 **55-020** Dave (narration) — She pulled the paper out of the typewriter, turned it over and wrote on the back with a fountain pen. I’d seen it on a question slip, and I’d seen it on a report.
 
@@ -402,9 +410,17 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **55-034** Emiko — Somebody on my tour took it at the fireworks and sent it to me. I thought it was pretty, so I put it on the tour page. I called it “Romantic Spot Number Nine.” I cut off the heads. I didn’t think about the elbows.
 
+**55-067** Student — I printed it. It says anybody who sees something close has to file a report. I’m in Law. I thought everybody had read it.
+
+**55-065** Chair — It’s back on. Now I have to retype everything.
+
 **55-028** Dave (narration) — They voted. It wasn’t close. Rule Eleven was struck out for good, starting next year.
 
-**56-036** Dave (narration) — She took the other butter knife out of the drawer and started on the bottom half of the door. They argued about the right way to do it until all the cartoons were gone.
+**56-036** Dave (narration) — Rina took the other butter knife out of the drawer and started on the bottom half of the door. She and Akane argued about the right way to do it until all the cartoons were gone.
+
+**58-074** [helpakane] Rina — I’ve known since the chairs, darling. I heard something about a mother at the fireworks, but it was mostly bangs. Then I turned her around. You’ve got the same chin.
+
+**58-111** [helpemiko] Hikari — I have to correct my survey. I filled one in myself. I am one of the fifty-four.
 
 **59-066** [akanewin] Dave (narration) — Then she grabbed me by the jacket and kissed me. She did it like she was mad at somebody. About halfway through she forgot to be mad.
 

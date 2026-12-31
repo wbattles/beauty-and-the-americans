@@ -57,7 +57,7 @@
 @festival Akane thinking
 041 Akane put both hands behind her back and turned around to me.
 @festival Akane talking
-022 Akane|There are two weeks left. The committee closes manager changes on Monday. Whoever’s name is on the form, that’s who stands next to you at the final. I’m only telling you because you never read anything.
+022 Akane|There are three weeks left. The committee closes manager changes on Monday. Whoever’s name is on the form, that’s who stands next to you at the final. I’m only telling you because you never read anything.
 @festival Yumi happy
 042 Yumi|Akane, that was very nearly asking.
 @festival Akane surprised

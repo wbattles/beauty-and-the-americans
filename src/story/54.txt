@@ -1,6 +1,8 @@
 @evening -
 002 At half past five on Friday the phone rang in the clubroom. I was the only one there. It was the print shop.
 003 Printer|Two thousand programs for the final. The council wants the cartoon on the cover. It’s a beautiful cover. I’ve got a manager’s name on my old form, and it’s yours.
+035 Dave|I thought the final was canceled.
+036 Printer|The council says the committee might change its mind tomorrow. I can’t print two thousand of anything tomorrow.
 004 [notakane] Dave|I’m not her manager anymore. It’s been changed.
 005 [notakane] Printer|Not on my copy, it hasn’t. I just need a yes from this name.
 006 Dave|What happens if it’s no?

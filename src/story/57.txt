@@ -1,6 +1,18 @@
 @court Will thinking
-002 She’d said a few days. It had been five. I’d written out what I wanted to say, and Will had read it, and he’d handed it back.
+002 I’d been asked for a few days. It had been five. Mostly we’d talked about glue and programs. I’d written out what I wanted to say, and Will had read it, and he’d handed it back.
 003 Will|It’s good. It’s kind of about you, though, chief.
 004 I read it again. He was right. It had the word “I” in it nineteen times.
 @court Will shy
-005 Will|What does SHE want? I’m not being wise. I’m really asking.
+005 Will|What does SHE want, though? Did you ask her?
+013 I hadn’t. I turned the page over and started again.
+@court Akane angry
+006 [notrina] On Monday Akane climbed up on a table in the cafeteria in front of about three hundred people.
+007 [notrina] Akane|I SAID RINA SUZUKI SENT THAT REPORT, AND SHE DIDN’T! I WAS WRONG, AND I’M SORRY! ...That’s IT! Eat your LUNCH!
+@court Rina happy
+008 [notrina] Rina had been carrying a tray. She got it all the way to the table before she sat down, and nothing fell off.
+009 [notrina] Rina|You might have mentioned my dress, darling.
+@court Rina happy
+010 [helprina] On Monday Rina had the man in the tie ring a bell in the cafeteria. Then she got up on a chair by herself, in front of about three hundred people.
+011 [helprina] Rina|I said Miss Ito sent that report, and she didn’t. I was wrong. That’s twice in one week I’ve said so. Isn’t it short?
+@court Akane shy
+012 [helprina] Akane put her whole sandwich in her mouth so she wouldn’t have to say anything.

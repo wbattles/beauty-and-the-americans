@@ -1,5 +1,5 @@
 @court Akane determined
-002 The rugby club turned up that evening for four hundred shirts, or for whatever there was. There was some confusion about that, because there were forty of them and they’d been told there’d be food.
+002 The rugby club turned up that evening because somebody had told them there’d be shirts. There were forty of them, and somebody else had told them there’d be food.
 @court Rina happy
 003 There was food. Rina had stood in line for it. She told everybody twice.
 018 She’d put a plate down on the grass next to Akane. She said it was extra and somebody had to eat it. Akane ate it. She told me to tell Rina it was too salty.
@@ -21,12 +21,31 @@
 011 Akane didn’t say anything for a second. Then she took the water bottle out of his hands, turned it over and wrote on the bottom of it in purple marker. It was the time the desk closed.
 012 Akane|Tell her to come and get me. I’ll yell at anybody she wants. I’m very good.
 @court Hikari neutral
-013 Hikari|That is a better story than the cartoon.
+013 Hikari|I would have printed that.
 @court Akane determined
-014 Akane|Shut up. It’s just Thursday.
+014 Akane|Shut up. It’s my shift anyway.
 @court Emiko shy
 015 Emiko|I bought a mug. I’m sorry. I thought it was cute, and then I saw your face.
 @court Akane happy
 016 Akane|Is it a good mug?
 @court Emiko happy
 017 Emiko|It’s a TERRIBLE mug! It leaks!
+@board Chair neutral
+021 The next morning the chair was at the board with a typed notice and four thumbtacks. All five of them had come down to read it, and they were standing in five different places.
+022 “This week the committee has had thirty-one complaints about its contestants, and thirty of them came from the other contestants,” it said. “The committee is tired. The final is canceled.”
+@board Akane surprised
+023 Akane|You can’t CANCEL it! It’s the FINAL!
+@board Chair neutral
+024 Chair|Somebody stapled my sleeve to a petition, Miss Ito. I was in it.
+@board Yumi neutral
+025 Yumi|You’re overtired. When did you last sit down?
+@board Chair neutral
+026 Chair|The committee votes on it again tomorrow, at the hearing. If anybody can give me one reason to go on, I’ll listen. I’d like it to be under a page.
+027 Nobody had one. They all looked at each other as if it was somebody else’s job, and then they went off in five directions.
+@board Rina happy
+028 I found Rina around the back of the board with her phone up to her ear. The screen was dark. It wasn’t on.
+029 Rina|Father, they’ve canceled the final. Isn’t that a relief? I’ll have so much more time for the company. ...No, I’m delighted. Give my love to the board.
+030 She lowered it, took a breath, and put it back up to her ear. She did the whole thing again, with the little laugh in the same place.
+031 Dave|That was really good.
+@board Rina neutral
+032 Rina|I know, darling. I’ve done it nine times. I can’t get it to come out any other way.
