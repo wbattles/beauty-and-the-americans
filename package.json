@@ -1,11 +1,8 @@
 {
-  "name": "beutyamericans",
+  "name": "beauty-and-the-americans",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "directories": {
-    "test": "tests"
-  },
+  "description": "A visual novel about a campus pageant",
+  "main": "desktop/main.mjs",
   "scripts": {
     "test": "tsx --test tests/*.test.ts && playwright test",
     "dev": "vite",
@@ -14,10 +11,12 @@
     "writing:sync": "tsx scripts/writing.ts sync",
     "writing:check": "tsx scripts/writing.ts check",
     "writing:brief": "tsx scripts/writing.ts brief",
-    "pretest": "npm run writing:check"
+    "pretest": "npm run writing:check",
+    "app": "npm run build && electron .",
+    "package": "npm run build && electron-builder",
+    "check:app": "tsx desktop/check.ts"
   },
   "keywords": [],
-  "author": "",
   "license": "ISC",
   "type": "module",
   "dependencies": {
@@ -33,9 +32,49 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0",
     "prettier": "^3.10.3",
     "tsx": "^4.23.18",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
+  },
+  "author": "Beauty and the Americans",
+  "private": true,
+  "build": {
+    "appId": "com.beautyandtheamericans.game",
+    "productName": "Beauty and the Americans",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**",
+      "desktop/**",
+      "package.json",
+      "!node_modules/**"
+    ],
+    "publish": null,
+    "linux": {
+      "target": [
+        "AppImage",
+        "tar.gz"
+      ],
+      "category": "Game",
+      "executableName": "beauty-and-the-americans",
+      "artifactName": "BeautyAndTheAmericans-linux-${arch}.${ext}"
+    },
+    "win": {
+      "target": [
+        "zip"
+      ],
+      "artifactName": "BeautyAndTheAmericans-windows-${arch}.${ext}"
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.games",
+      "artifactName": "BeautyAndTheAmericans-mac-${arch}.${ext}"
+    }
   }
 }

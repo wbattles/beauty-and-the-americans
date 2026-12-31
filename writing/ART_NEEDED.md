@@ -85,6 +85,10 @@ One full-screen picture for the big moment of each route. Dave is off camera for
 | `cg-hats.webp` | Everybody at the fireworks in terrible animal hats. Akane a carp, Rina an octopus, Hikari a rabbit, Emiko three at once, Yumi a baby’s bonnet, Will a mushroom. Leave a gap in the middle for Dave |
 | `cg-angrychan.webp` | The cartoon itself, drawn in a cheap sticker style. Red ribbon, huge eyebrows, a fire extinguisher, smoke from the ears |
 
+## App icon
+
+`build/icon.png` in the project root, 1024 × 1024 PNG. The packager finds it by that name. It has to read at 16 pixels, so use one bold shape, such as the slightly crushed gold paper crown with Akane’s red ribbon. No lettering.
+
 ## Props that must stay consistent
 
 Akane’s red ribbon and purple marker. Dave’s small green notebook. Yumi’s thermos. Rina’s pearl earrings. Emiko’s closed umbrella. Hikari’s pencil. Will’s cardboard map tube. Small gold paper crowns, slightly crushed.

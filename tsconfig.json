@@ -10,6 +10,7 @@
   },
   "include": [
     "scripts",
+    "desktop",
     "writing/routes",
     "src",
     "tests",
