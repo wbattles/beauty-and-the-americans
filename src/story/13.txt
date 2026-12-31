@@ -150,6 +150,12 @@
 @club Yumi happy
 091 They did all ten. Then Yumi taped the paper up by the sink, next to the rules, and smoothed down the corners.
 092 Yumi|There. Now I can read all your names every time I wash the cups.
+@club Akane angry
+095 Akane|That’s MY side of the sink! What do you think the TAPE’s for?
+@club Yumi happy
+096 Yumi|Is it? I’ve been washing your cup in it.
+@club Akane angry
+097 Akane|I never ASKED you to wash my cup! I LIKE it like that!
 @club Chair skeptical
 058 Chair|You all have campaigns to run. Please go and run them somewhere else.
 059 They all tried to go out the door at the same time. Nobody would let anybody else go first, so it took a while.

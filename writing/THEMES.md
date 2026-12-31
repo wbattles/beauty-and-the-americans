@@ -2,7 +2,7 @@
 
 Every moment the new story needs, from [the outline](OUTLINE.md). `npm run writing:check` reads this table.
 
-Rewritten through chapter 4
+Rewritten through chapter 5
 
 How it works. When a chapter is rewritten, raise the number above, mark its rows written and give the line IDs. The check then fails if a row up to that chapter has no line, if a line is in the wrong chapter, if any of the five women goes three chapters without a moment of her own, or if somebody says a secret too early.
 
@@ -26,9 +26,9 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | A4 | 4 | Akane | Dave sees her turn an old winner’s portrait to the wall. The winner in it is wearing the ugly watch | written | 16-075, 16-044 |
 | E4 | 4 | Emiko | One person on the tour looks bored and she performs only for him | written | 17-054, 17-082, 17-088 |
 | H4 | 4 | Hikari | She has something to say to the group and hands it to Emiko to say | written | 17-060, 17-062 |
-| W5 | 5 | All | The stall fight. Akane and Yumi team up against Rina | planned | - |
-| R5 | 5 | Rina | She hides a mistake that nobody would have minded | planned | - |
-| E5 | 5 | Emiko | She has told Rina about the path. She keeps quiet about the portrait and it is killing her | planned | - |
+| W5 | 5 | All | The stall fight. Akane and Yumi team up against Rina | written | 19-063, 19-072, 19-085, 19-070 |
+| R5 | 5 | Rina | She hides a mistake that nobody would have minded | written | 20-027, 20-037 |
+| E5 | 5 | Emiko | She has told Rina about the path. She keeps quiet about the portrait and it is killing her | written | 19-052, 19-053, 19-058 |
 | R6 | 6 | Rina | She drops a place, takes a call from home and comes back smiling too hard | planned | - |
 | Y6 | 6 | Yumi | Everybody thanks somebody else for work she did | planned | - |
 | W6 | 6 | All | The carpet war. Rina rescues Akane’s petition and signs it without telling anybody | planned | - |

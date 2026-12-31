@@ -6,9 +6,9 @@
 
 **Plain-language pass** — All 72 scenes were read for lines that sound machine-written, after the user said Scene 2 still sounded a bit AI. 262 lines changed, 246 of them narration: polished similes, clever closing sentences, objects with feelings and lines that explained the joke. No ID, gate, choice or story event changed. Akane now says the final is the day after tomorrow (61-014) and Dave’s mother calls at five in the morning Chicago time (62-002), which fixes the dates and the time difference. To undo the pass, reverse [drafts/plain-language-pass.diff](drafts/plain-language-pass.diff).
 
-**Overhaul so far** — Chapters 1 to 4 are rewritten and read. The plan for Acts I and II is in [SCENE_PLAN.md](SCENE_PLAN.md). Decisions the user may want to change are in [OVERHAUL_REPORT.md](OVERHAUL_REPORT.md).
+**Overhaul so far** — Chapters 1 to 5 are rewritten and read. The plan for Acts I and II is in [SCENE_PLAN.md](SCENE_PLAN.md). Decisions the user may want to change are in [OVERHAUL_REPORT.md](OVERHAUL_REPORT.md).
 
-**Next target** — Chapter 5, Scenes 19 to 21, from the scene plan. It needs W5, R5 and E5. The user has asked for the whole story to be written without stopping and will read it at the very end. Akane’s bridge scene waits for Chapter 15.
+**Next target** — Chapter 6, Scenes 22 to 24, from the scene plan. It needs Y6, R6 and W6. Act I has been reread on two routes. The user has asked for the whole story to be written without stopping and will read it at the very end. Akane’s bridge scene waits for Chapter 15.
 
 **To fix when we get there**
 

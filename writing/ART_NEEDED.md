@@ -27,6 +27,7 @@ What each rewritten chapter needs. “Nothing new” is an answer. So is an old 
 | 2 | Nothing new. Rina’s smiling lesson uses the portraits there are, and the picture Akane picks is `Photo-Akane-cord.webp`, still missing below. |
 | 3 | Nothing new. The truce paper by the sink is described. |
 | 4 | `cg-portrait.webp` is on the list above. Its prompt now hides her face, because readers guessed who she was. The man in the fishing vest and the paper crowns are described. |
+| 5 | Nothing new. The fight in room 204 uses the portraits there are, and Rina’s map is described. |
 
 ## Still missing · The photographs on the board
 

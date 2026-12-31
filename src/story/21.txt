@@ -21,9 +21,27 @@
 046 Rina|Nothing, if one’s ill.
 @court Yumi happy
 047 Yumi|I could arrange that.
+@court Emiko happy
+048 Emiko|Rina! Akane’s already bought TWO cans of soup, and one of them’s for Dave! She told me not to tell your side!
+@court Akane angry
+049 Akane|They’re both for ME! It’s four hundred lines! I get hungry around two hundred!
+@court Yumi happy
+050 Yumi|Then you have them both, Akane, and I’ll take Dave. We’re allies now. We should be sharing things out.
+@court Akane angry
+051 Akane|The deal was that we beat HER! Nobody said anything about me handing him over to you!
+@court Yumi neutral
+052 Yumi|But you stuck up for my shoes. And now you’d let me go up those stairs in them eight times, all by myself.
+@court Rina happy
+053 Rina|You see, Hikari, that’s what comes of choosing an ally for her shoes. I chose mine for her paperwork. He’ll have dinner with me, and you can have him when I’ve finished.
+@court Hikari skeptical
+054 Hikari|I did not agree to that. I agreed to a stall plan. He is not on the stall plan.
+055 Rina|Then pencil him in, darling.
+056 Hikari|I cannot. He is on the proofreading schedule.
+@court Emiko happy
+057 Emiko|Well, I’m on BOTH sides! So whichever side gets him, I get him too!
 @court -
 011 They’d stopped looking at me, and they weren’t looking at each other either. It got really quiet. Even Will wasn’t saying anything.
-012 Whoever I helped tomorrow would be who I worked with at the festival. Nobody had said so. Everybody knew it.
+012 Whoever I helped tomorrow would be who I worked with at the festival, and everybody there knew it.
 ?partner
 +withakane Rule lines with Akane.
 +withyumi Carry cushions with Yumi.
@@ -32,6 +50,8 @@
 +withhikari Read out loud to Hikari.
 ~
 013 [withakane] Dave|I like soup.
+@court Rina surprised
+058 [withakane] Rina|Soup. I offered him a TABLECLOTH.
 @evening Akane neutral
 014 [withakane] The soup was bad. But we did rule four hundred lines, and around two hundred and fifty we got a rhythm going, where I’d finish one and she’d already have the paper moved.
 @evening Akane thinking
@@ -42,6 +62,8 @@
 018 [withakane] I looked at line ninety. It was one of hers.
 @court -
 019 [withyumi] Dave|I’ll take four trips.
+@court Akane angry
+059 [withyumi] Akane|FOUR trips? I’ve got four HUNDRED lines! Who can’t carry a CUSHION?
 @tea Yumi neutral
 020 [withyumi] It was six trips. On the fourth we sat down to rest on what we’d brought up so far, and neither of us got up for a while.
 @tea Yumi thinking
@@ -51,6 +73,10 @@
 023 [withyumi] Yumi|I saw that.
 @court -
 024 [withrina] Dave|I’ve been training for this.
+@court Akane angry
+060 [withrina] Akane|Fine! Go! I hope you trip!
+@court Rina happy
+061 [withrina] Rina|That’s the idea, darling.
 @night Rina neutral
 025 [withrina] I tripped nine times. Rina wrote down each one. By the bakery she’d stopped writing and started pointing out good ones.
 @night Rina happy
@@ -61,6 +87,8 @@
 029 [withrina] Dave|Hear what?
 @court -
 030 [withemiko] Dave|I can reach nine feet. I think that’s why I was born.
+@court Hikari neutral
+062 [withemiko] Hikari|Then I will read both parts. I have had practice.
 @evening Emiko happy
 031 [withemiko] I stood on a chair and painted the last two feet of a sign that said “THIS WAY TO WHERE YOU ARE.”
 @evening Emiko shy
@@ -69,6 +97,8 @@
 034 [withemiko] She had yellow paint on her nose all night. I never told her. I kept looking at it, though, so I think she knew.
 @court -
 035 [withhikari] Dave|I’ll read. You follow.
+@court Emiko happy
+063 [withhikari] Emiko|That’s GREAT! No, that’s so great! I’ll just get a LADDER!
 @evening Hikari neutral
 036 [withhikari] I read her sixty pages of stall numbers and safety notices. By page forty I was giving the voices some character. The fire marshal had turned into a Texan.
 @evening Hikari happy

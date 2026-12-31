@@ -15,7 +15,7 @@
 @court Akane surprised
 011 [callnow] Akane|I just slammed a dictionary. In a library. I have to go and throw myself out.
 @court Will thinking
-012 [bringmap] Dave|Will, can we borrow this? I’d like her to see it on the table. I think she ought to find the line herself.
+012 [bringmap] Dave|Will, can we borrow this? I’d like her to see it on the table.
 @court Will happy
 013 [bringmap] Will|She can keep it long as she wants. I paid extra.
 @court Will thinking
@@ -42,15 +42,15 @@
 @evening Akane skeptical
 035 Akane|If Rina finds out it wouldn’t have worked anyway, she’ll act like she did me a favor. She’ll want a thank-you card.
 @evening Emiko talking
-036 Emiko|No, totally, and I’m really good at not saying things now! I sat on that bus the whole way there and I didn’t tell Hikari one single thing about the port...
+036 Emiko|No, totally, and I’m really good at not saying things now! I sat on that bus the whole way there and I didn’t tell Hikari one single thing about the pic...
 @evening Emiko surprised
 037 She had a second rice ball in the other pocket. That one went in too.
 @evening Akane skeptical
-038 Akane|What port? You went to look at a drain.
+038 Akane|About the WHAT?
 @evening Emiko surprised
-039 Emiko|The PORT! We saw boats!
+039 Emiko|The PICNIC! We had a picnic!
 @evening Will happy
-040 Will|We did see boats. Hikari wouldn’t let me stop.
+040 Will|We did have a picnic. I scouted three benches.
 @evening Akane skeptical
 041 Akane kept looking at Emiko. I went and got Emiko some water.
 @evening Akane determined

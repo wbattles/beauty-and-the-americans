@@ -120,7 +120,7 @@
 @court Hikari neutral
 035 [whyfix] Hikari|They are perfect now. She does not sound like anybody.
 @court Hikari shy
-036 [whyfix] Hikari|So I only fix printed things. Never letters. I would like that kept between us.
+036 [whyfix] Hikari|So I never fix letters. I would like that kept between us.
 @court -
 037 [whymap] Dave|Will, get the map out. Let’s see what five thousand yen looks like next to that one.
 @court Will happy

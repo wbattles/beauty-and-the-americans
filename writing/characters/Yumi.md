@@ -26,7 +26,7 @@ Tea only. She sends or brings Akane a thermos and says plainly that she wants to
 
 ## Chapters 3 to 24
 
-Hikari forgets to rule her a line on the truce and she signs in the margin (13-081 to 13-084).
+Hikari forgets to rule her a line on the truce and she signs in the margin (13-081 to 13-084). She declares Akane her ally (19-063) and catches Rina forgetting her (19-079).
 
 Her evening session fills a room for forty with sixty-two. Her mother is a night nurse. She is angrier and more ambitious than her flyer says, and she tells only Dave.
 

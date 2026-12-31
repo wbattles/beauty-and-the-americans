@@ -13,5 +13,6 @@ For the user to read at the end. Decisions you might have made differently, and 
 - **Chapter 2** — Akane tries to look ladylike for six pictures. Rina gives her good advice about smiling, which is unforgivable. The other four queue up to get on the air during the interview. Akane starts to give another reason for wanting the crown and stops.
 - **Chapter 3** — Akane nearly leaves the ladylike clip alone, with a new choice for Dave. All five sign a truce that nobody files reports, and Yumi is left off it by accident.
 - **Chapter 4** — Before the bus Akane insults a wall of old winners and turns one to face the wall. Dave and Emiko see it, with a new choice for Dave. One bored man ruins Emiko’s best tour. Hikari can’t say the nice thing she knows.
+- **Chapter 5** — The stall fight makes two sides. Akane and Yumi are against Rina and Hikari, and Emiko joins both. Rina hides a silly mistake on her map. When Dave picks somebody for the evening, one of the others now says what she thinks of it.
 
 **A decision to check.** Readers who are asked to guess suspect that the woman in the portrait is Akane’s mother before Chapter 7 says so. The last one was 65% sure. Nobody guessed the real surprise, that her mother was as loud as she is. To hide it better, cut 3-020, where her mother reads her the magazine.

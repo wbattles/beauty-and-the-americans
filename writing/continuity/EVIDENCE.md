@@ -294,9 +294,11 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **19-030** Rina — It’s a sweet idea, darling. Such a shame about last fall. Although I hear that path was never the university’s to begin with. So I didn’t really cost you anything, did I?
 
-**19-032** Akane — So you do remember. I stood up in that meeting for eight people who walk home in the dark. You stood up for your cheekbones.
+**19-032** Akane — So you do remember. I stood up in that meeting for two hundred people who walk home in the dark. You stood up for your cheekbones.
 
 **19-037** Yumi — While we’re all being honest. Somebody taped a sign to my tea room. “Reserved, Suzuki, Champagne Lounge.” I took it down. I’ve saved the tape, in case Rina would like it back on something.
+
+**19-090** Emiko — I’ll be on BOTH sides! No, this is so good! I’ll tell you guys everything they say, and I’ll tell them everything you guys say, and then nobody gets left out!
 
 **19-019** Dave (narration) — As she packed up I noticed her hands. There was ink all over her first two fingers. It seemed like a lot of ink for somebody who typed.
 
@@ -307,6 +309,8 @@ Generated from the current thread and witness citations. Compare changed lines a
 **20-010** [walk] Dave (narration) — It was my pen. It had been gone so long I’d bought another one.
 
 **20-013** [paper] Dave (narration) — It was my pen. I’d gotten so used to Hikari’s pencil that I looked at it for a second before I knew what it was.
+
+**20-037** Rina — Yes. Anybody could.
 
 **20-022** Dave (narration) — I turned around. There was, in fact, a line.
 

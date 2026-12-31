@@ -15,16 +15,36 @@
 009 [count] She laid my schedule on the table, the one from the broadcast. On the back were eleven numbers in my handwriting, and a twelfth in hers.
 010 [count] The chair read down the column. When she got to “My sister comes to get me” she stopped typing.
 011 [pitch] Akane|I made a list of what we need, too. I showed it to my manager first, since he’s the one who asked. Don’t look at him. He’ll get ideas.
-012 [pitch] It was a page long. The first thing on it was “a second stapler.” The last was “not to do this by myself.” She’d put them in the same size letters.
+012 [pitch] It was a page long. The first thing on it was “a second stapler.” The last was “not to do this by myself.”
 ~rivalry
 @club Rina talking
 030 Rina|It’s a sweet idea, darling. Such a shame about last fall. Although I hear that path was never the university’s to begin with. So I didn’t really cost you anything, did I?
 @club Emiko shy
 031 Emiko|I told her that in confidence! I told several people in confidence!
+@club Akane angry
+052 Akane|You told RINA? There are nine thousand people on this hill, and you picked HER?
+@club Emiko surprised
+053 Emiko|I didn’t pick her! She was buying gloves! And she goes, “How’s Akane?” and I’d been holding it in since Saturday night, and it just sort of came out next to the gloves! But at least I haven’t told anybody about the...
+054 She stopped with her mouth still open.
+@club Akane skeptical
+055 Akane|About the what?
+@club Emiko shy
+056 Emiko|Nothing! There’s no “the”! And if it was about you, you totally shouldn’t worry about it, because I’ve only ALMOST told, like, six people!
+@club Akane angry
+057 Akane|Is this about the fire extinguisher? I took that picture DOWN! A man at the bus stop told me I should’ve smiled at it!
+@club Emiko surprised
+058 Emiko|Picture? Who said picture? Dave, why is she saying PICTURE?
+059 She was looking right at me. I looked at the ceiling.
+@club Emiko determined
+060 She grabbed the end of Hikari’s sleeve and held it over her own mouth.
+@club Hikari skeptical
+061 Hikari|I am still wearing that.
+@club Rina talking
+062 Rina|Are we done, darling? I was in the middle of being sorry about last fall.
 @club Akane determined
-032 Akane|So you do remember. I stood up in that meeting for eight people who walk home in the dark. You stood up for your cheekbones.
+032 Akane|So you do remember. I stood up in that meeting for two hundred people who walk home in the dark. You stood up for your cheekbones.
 @club Rina skeptical
-033 Rina|I had no idea who I was up against. The agenda said, “Competing item, lamps.” I assumed it was decorative.
+033 Rina|I never looked up, darling. The agenda said, “Competing item, lamps.” I assumed it was decorative.
 @club Akane determined
 034 Akane|You could have asked.
 @club Rina determined
@@ -45,7 +65,7 @@
 042 Hikari|They were errors.
 @club Emiko happy
 043 Emiko|Ha ha! No, that’s great! That’s so great!
-044 I’d known her a week, and I could already tell she was upset. She gets louder.
+044 Somebody out in the hall asked if everything was okay in there.
 @club Yumi happy
 047 Yumi|Are you all right, Rina? You’ve gone a funny color. Maybe it’s the lighting. I hear you paid for it.
 @club Rina skeptical
@@ -56,9 +76,80 @@
 050 Yumi|Akane. Did you just stick up for me?
 @club Akane shy
 051 Akane|I stuck up for the shoes!
+@club Yumi happy
+063 Yumi|It still counts, though. You said it in front of the committee and it got typed up. I think that makes us allies.
+@club Akane angry
+064 Akane|You can’t make an alliance out of SHOES!
+@club Chair neutral
+065 Chair|I do have it here. “Those are nursing shoes.” It’s in the minutes.
+@club Yumi neutral
+066 Yumi had her list out. She looked at it, and then she put the cap back on her pen.
+@club Yumi happy
+067 Yumi|And I was so sure you’d be on here again today.
+068 Then she got down on the floor and started peeling up the strip of tape between her part of the room and Akane’s.
+@club Akane angry
+069 Akane|Put that BACK! I don’t have allies! I’ve got a manager, and that’s only because he can reach things!
+@club Akane surprised
+070 She grabbed the other end and pulled, and the whole strip came up. Then there wasn’t any line between the two of them. Akane stood there with it stuck to her hand.
+@club Yumi happy
+071 Yumi|I know you’d rather yell at me about the sink. But you could yell at Rina instead. I’d hold your coat.
+@club Akane determined
+072 Akane|I was GOING to! I thought of it first! And it’s strictly MILITARY! We beat her, and the second that’s over I beat you, and we’re not having lunch! You give people the creeps, and I want them to be HER creeps!
+@club Yumi happy
+073 Yumi|That’s so nice of you. I’ll make you a lunch anyway. You won’t know which day.
+@club Akane surprised
+074 Akane|What does THAT mean?
+@club Akane determined
+075 Yumi just smiled at her. Akane went over to Rina’s part of the floor and stuck the strip down on top of the one that was already there. Then she stamped on it.
+@club Rina thinking
+076 Rina|Two of you. Goodness. I suppose I’d better have one as well.
+077 Emiko was waving at her with both arms. Rina went right past her and got to Hikari.
+@club Rina talking
+078 Rina|Hikari, darling. I’ve had to read everybody’s stall plan. Akane’s has soup on it, and Emiko’s goes off the edge of the paper and says “you get the idea.” I never got one from Yumi. Yours is the only one I didn’t have to fix.
+@club Yumi neutral
+079 Yumi|I handed you mine, Rina. You said thank you and gave me your coat.
+@club Rina surprised
+080 Rina|Was that you? I did wonder where that coat went.
+@club Yumi happy
+081 She took the cap off her pen again.
+@club Hikari surprised
+082 Hikari hadn’t heard any of it. She was still looking at Rina.
+083 Hikari|You read it?
+@club Rina happy
+084 Rina|All nine pages. I liked the footnote about the wind.
+@club Hikari shy
+085 Hikari|Nobody has ever reached the footnote about the wind. Yes.
+@club Rina skeptical
+086 Rina|I haven’t asked you anything yet.
+@club Hikari determined
+087 Hikari|I know. I am saying yes to it.
+@club Emiko surprised
+096 Emiko|I asked you to share a stall with ME! I asked you at, like, BREAKFAST!
+@club Hikari neutral
+097 Hikari|You had not read the footnote.
+@club Emiko surprised
+098 Emiko|There was a FOOTNOTE?
+@club Akane angry
+088 Akane|You’re going over to HER? Because she can READ?
+@club Hikari skeptical
+089 Hikari|I gave you a copy as well. You stood a cup on it.
+@club Emiko happy
+090 Emiko|I’ll be on BOTH sides! No, this is so good! I’ll tell you guys everything they say, and I’ll tell them everything you guys say, and then nobody gets left out!
+@club Akane angry
+091 Akane|That’s a SPY! You’re describing a SPY!
+@club Emiko surprised
+092 Emiko|Spies don’t tell EVERYBODY!
+093 She went and stood on the double tape with one foot on each side of it.
+@club Rina skeptical
+094 Rina|Get off my line, darling.
+@club Akane angry
+095 Akane|It’s not YOUR line! The top one’s OURS! Emiko, MOVE YOUR FOOT!
 @club Chair skeptical
 045 Chair|Are you all finished?
 046 All five of them said no.
+099 Chair|Does anybody want to file a report?
+@club -
+100 They all looked over at the paper by the sink. Nobody did.
 ~
 @club Chair neutral
 013 Chair|The petition is approved. The champagne is not.
@@ -67,7 +158,7 @@
 016 [exact] Dave|It was a good question.
 @club Chair shy
 017 [exact] Chair|Most people tidy them up.
-018 [exact] She looked pleased about it, and then she went back to looking annoyed.
+018 [exact] She almost smiled about it.
 @club Chair neutral
 019 As she packed up I noticed her hands. There was ink all over her first two fingers. It seemed like a lot of ink for somebody who typed.
 @club Akane happy

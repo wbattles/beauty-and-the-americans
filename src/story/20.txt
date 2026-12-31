@@ -26,6 +26,28 @@
 017 [booth] Rina|I’m sure it does.
 @court Rina shy
 018 [torina] Rina|You said you hadn’t said anything. In front of the committee. You were right, and I’ve been thinking about it since Thursday. It’s very restful, being around somebody who isn’t selling.
+@court Rina neutral
+023 She had a clipboard with her, and when she went to put it under her arm a page fell out. I picked it up. It was the stall plan for Friday, the whole campus, drawn by hand in blue ink with every stall labeled.
+024 It was really good. She’d just put the bakery in the fountain. Right in the middle of it, with a little door.
+025 Dave|Hey, you’ve got the bakery in the fountain. People are going to have to swim out for a bun.
+@court Rina surprised
+026 I was laughing. She looked at the page, and then she put her thumb over the bakery and left it there.
+@court Rina neutral
+027 Rina|That’s an old copy, darling.
+028 Dave|It’s got today’s date on it.
+029 She moved her other thumb over the date.
+030 Rina|Then it was the printer. It’s been dreadful all week.
+@court Rina talking
+031 Rina|Hold this flat for me, would you? A little higher. Lovely.
+@court Rina determined
+032 She had me hold the clipboard like a tray. She folded the old page up very small and put it in her pocket. Then she got out a ruler and drew the entire festival again on a clean sheet.
+033 Rina|And how are your classes? Are you getting enough to eat?
+034 I said I was. I don’t think the whole thing took her five minutes. When she was done the bakery was across from the fountain, and she’d put in the trees.
+@court Rina happy
+035 Rina|There. You won’t mention the other one to anybody, will you, darling?
+036 Dave|No. I mean, it’s a bakery. Anybody could have done it.
+@court Rina neutral
+037 Rina|Yes. Anybody could.
 @court Rina thinking
 019 Rina|What are you doing tomorrow night? You may say “nothing.” I hear it’s a real answer.
 020 Dave|Nothing.

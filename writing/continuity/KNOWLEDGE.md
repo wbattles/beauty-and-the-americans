@@ -115,6 +115,8 @@ Read cumulatively up to the indicated line. Unlisted people have unknown knowled
 | 18-030 | - | Dave, Akane, Emiko | The lost lights money would not have fixed the path. Emiko overhears. |
 | 19-019 | - | Dave | The chair has ink on her fingers. |
 | 19-030 | - | Dave, Akane, Rina, Emiko, Yumi, Hikari, Chair | Rina knows it too, from Emiko, and says so in front of everybody. |
+| 19-090 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | Akane and Yumi are against Rina and Hikari. Emiko is on both sides and tells both. |
+| 20-037 | - | Dave, Rina | Rina drew the bakery in the fountain. She asked Dave not to say so. |
 | 24-034 | - | Dave, Akane | Rina signed the petition. Nobody saw her do it. |
 | 31-026 | darkakane | Dave, Akane | A brass plate by the library door reads Culvert 11. |
 | 31-043 | darkhikari | Dave, Hikari | Hikari knows about the plate from the archive photograph. |
