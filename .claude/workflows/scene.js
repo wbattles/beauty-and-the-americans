@@ -53,14 +53,14 @@ if (scenes.length > 1) {
   log(`Scenes ${scenes.join(', ')}: ${scenes.length * 3} agents, one version each`)
   const done = await pipeline(
     scenes,
-    (scene) => agent(`Rewrite one scene of a comic visual novel. Read ${file(scene)}, ${nearby(scene)}, writing/STORY_BIBLE.md, writing/CRAFT_STANDARDS.md and the character files for the people in it. Keep every event, choice and gated line, and every line that already works. Replace what is flat, polite, choppy or sounds like AI.
+    (scene) => agent(`Rewrite one scene of a comic visual novel. Read ${file(scene)}, ${nearby(scene)}, writing/STORY_BIBLE.md, writing/CRAFT_STANDARDS.md and the character files for the people in it. Keep every event, choice and gated line, and every line that already works, except where the user's notes or this chapter's row in writing/OUTLINE.md change them. Replace what is flat, polite, choppy or sounds like AI.
 ${RULES}
 ${FORMAT}
 Stay within about 15% of the current length on any one path, unless the notes ask for more.`, { label: `draft ${scene}`, phase: 'Draft', schema: DRAFT }),
     (d, scene) => d && agent(`You are a demanding story editor. Read ${file(scene)}, writing/CRAFT_STANDARDS.md and the character files, then judge this rewrite as draft 1. Flag broken facts and choices first, then lines that sound like AI, choppy speech, women who sound alike or are too nice to each other, and jokes that make no sense. Then flag any theme from writing/THEMES.md that is explained instead of shown, or missing though this scene is its place. Quote exactly. At most eight problems, worst first.
 ${RULES}
 ${d.script}`, { label: `editor ${scene}`, phase: 'Critique', schema: NOTES }).then((notes) => ({ d, notes })),
-    (x, scene) => x && agent(`Revise this scene once. Fix what the notes get right and ignore a note that would make it blander. Check it against ${file(scene)} so no event or choice is lost.
+    (x, scene) => x && agent(`Revise this scene once. Fix what the notes get right and ignore a note that would make it blander. Check it against ${file(scene)} so no event or choice is lost, except where the user's notes or this chapter's row in writing/OUTLINE.md change them.
 ${RULES}
 ${FORMAT}
 NOTES: ${JSON.stringify(x.notes ?? 'none')}

@@ -14,6 +14,10 @@ Start with [CURRENT_PROGRESS](CURRENT_PROGRESS.md). [STORY_BIBLE](STORY_BIBLE.md
 | How do real campus pageants work? | [Research and liberties](RESEARCH.md) |
 | How do I start a scene? | [Scene worksheet](chapters/TEMPLATE.md) |
 
+## Doing the overhaul
+
+Say “do the overhaul” in a new Claude Code session, or type `/overhaul`. It carries on from the last finished chapter, commits each one and stops at the end of the act for the user to read. `/overhaul chapter 3` does one chapter. The steps are in [the skill](../.claude/skills/overhaul/SKILL.md).
+
 ## Drafting a scene with several agents
 
 `.claude/workflows/scene.js` is a Claude Code workflow that rewrites or adds to scenes. It changes no files, and the user approves the result before anything goes into src/story.
