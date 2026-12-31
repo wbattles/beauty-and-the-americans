@@ -74,6 +74,35 @@
 044 [toyumi] Dave|How’s the baby?
 @festival Yumi happy
 045 [toyumi] Yumi|Very well rested. I was jealous of both of you.
+@festival Yumi neutral
+048 A little before noon Yumi fed the volunteers. She’d cooked a huge pot of curry at home and carried it up the hill wrapped in towels. There were eleven people in line, and she put me on bowls.
+@festival Rina neutral
+049 Rina had come over to say the line was standing on her cable. Somebody gave her a clean apron so she wouldn’t get curry on her jacket, and she put it on and stayed there, right next to the pot.
+050 Student|Thank you for lunch, Suzuki! You really didn’t have to do this!
+@festival Rina happy
+051 Rina|Not at all, darling. Eat it while it’s hot.
+@festival Yumi happy
+052 The next one bowed to her. The one after that asked if it was her grandmother’s recipe, and Rina said she’d never met a grandmother who cooked. Yumi filled all their bowls and smiled at every one of them.
+@festival Rina thinking
+053 Rina|They keep thanking me for lunch, Dave. I haven’t had lunch with any of them. Yumi, darling, this one hasn’t got a spoon.
+@festival Yumi happy
+054 Yumi|How careless of me. Here you go. Chew it slowly, won’t you? If you start choking I’ve still got six people to feed, and I’d have to finish the line first.
+@festival Yumi neutral
+055 I figured I could fix it. I leaned over to the guy with the spoon and told him Yumi made the curry.
+056 Student|Wait, really? Suzuki, you let her do the whole thing herself? That’s so nice of you!
+@festival Rina talking
+057 Rina|Is it? Well, you’re very welcome. Do get off my cable.
+@festival Yumi neutral
+058 He went back and told the others. After that they were thanking her for the curry and for being so good to Yumi. Yumi gave me the ladle and got out the list.
+@festival Yumi happy
+059 Yumi|That was such a sweet thing to say to her. What’s your name? And how do you spell that?
+060 He thought it was for seconds. He spelled it for her twice and gave her his student number.
+@festival Rina happy
+061 Rina|Oh, is there a list? Do put me down, darling.
+@festival Yumi happy
+062 Yumi|You’re already down, Rina. I had to start you a second page.
+@festival Rina talking
+063 Rina|Only two? My hairdresser has more than that.
 @festival Will determined
 046 Will|Chaperone comin’ through! Leave room for Abraham Lincoln!
 047 He’d been given the job of the whole festival’s lost and found. He had a whistle, a box and one mitten.

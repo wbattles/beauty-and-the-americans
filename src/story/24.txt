@@ -36,7 +36,7 @@
 051 Rina|I AM first, darling.
 052 A little kid pulled on my sleeve and asked me which one was the bad guy. I said I was still working on that.
 053 Then the wind got under Akane’s petition. All the signed pages went up in the air at once, and before I’d even moved, Rina had kicked off her shoes and was running after them.
-054 She got nine pages. One of them was in the fountain, and she went in up to her knees. She came back dripping and held them out to Akane, and she looked at the bakery while she did it.
+054 She got nine pages. One of them was in the fountain, and she went in up to her knees. She came back dripping and held them out to Akane without looking at her.
 @festival Rina skeptical
 055 Rina|They were getting on my carpet.
 @festival Akane shy
@@ -64,6 +64,50 @@
 @festival Will happy
 017 [backseat] Will|Dave! I found the OTHER MITTEN!
 018 [backseat] He was so happy about it that people clapped. An hour later he’d found the kid.
+@festival -
+059 A little before six a guy from the committee came out with a wet rag and a box of chalk to do the day’s standings. He wiped off the top two names and wrote them back in the other order.
+060 It said Hikari, and then Rina, four votes behind. Rina had been first every single day since I got there.
+@festival Hikari surprised
+061 Hikari|That is not right. Excuse me. You have made an error.
+@festival Hikari thinking
+062 She borrowed his chalk and added up the whole column on the side of the board. Then she did it again from the bottom.
+@festival Hikari surprised
+063 Hikari|It is correct. How can it be correct? I have spent all day telling these people what is wrong with their signs. They cannot have enjoyed it.
+064 Hikari|I will print a correction. “The newspaper regrets that its editor is in first place.” I can have it out in twenty minutes.
+@festival Rina happy
+065 Rina|You’ll do nothing of the kind, darling. I’ve been charming to these people for weeks, and you beat me by correcting their spelling. It never occurred to me to try being unpleasant.
+066 Rina|Now give the man his chalk, put your shoulders back and say thank you, because they’re all about to want a picture with you.
+@festival Hikari shy
+067 Hikari|Thank you. I am very sorry.
+@festival Rina neutral
+068 Rina kissed her on both cheeks, and people clapped. Then Rina’s phone rang, and she looked at who it was.
+069 Rina|It’s only home. I won’t be a moment.
+070 She went about two steps away and turned her back. I could only hear her side of it.
+071 Rina|Hello! ...Yes, just now. ...Second. ...Four. ...No, no, it’s all going beautifully. ...I will. ...Perfect.
+@festival Rina happy
+072 She came back with a huge smile on, counting under her breath. She got to six. She was still smiling when she started straightening the free photographs, which were already in a stack. She squared it up and then did it again.
+@festival Akane happy
+073 Akane came around the end of her stall so fast she knocked over her own sign.
+074 Akane|HA! Second! You went to war with me over four centimeters, and then you go and lose by four VOTES! What happened to “Free photographs with the front-runner”? Huh?
+@festival Rina happy
+075 Rina|I’m thrilled for Hikari.
+@festival Akane thinking
+076 Akane|Yeah, well, you should be, because she can add, and you... Okay, this is where you say something horrible about my cardigan. I left you room for it.
+@festival Rina happy
+077 Rina|Hm? It’s a very nice cardigan, darling. These were crooked.
+@festival Akane angry
+078 Akane|They were NOT crooked! Nothing you own is ever crooked! It’s the most annoying thing about you! You’ll be back on top by Tuesday with that hair, and I’ll have to look at it all week, so quit messing with those!
+079 Rina|Of course, darling.
+080 She smiled at Akane and went right on doing it.
+081 Akane|And quit smiling! I can’t gloat at somebody who’s smiling, it’s like yelling at a toothpaste ad! Dave! Tell her I’m gloating!
+082 Dave|It started out as gloating.
+083 Akane|Idiot!
+@festival Akane determined
+084 She picked an extra photograph up off the ground, slapped it down on top of Rina’s stack, perfectly straight, and stomped back to her own stall.
+@festival Rina neutral
+085 Rina|Thank you, darling.
+@festival Akane angry
+086 Akane|That was LITTER!
 @festival Rina thinking
 019 They lit the lanterns at six. Every one of the women had a crowd around her by then. I found I kept looking over the tops of people’s heads.
 ?lookfor

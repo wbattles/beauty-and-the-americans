@@ -318,6 +318,8 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **22-033** [walk] Yumi — Akane walked down to the station with me last night. Me and nine other people.
 
+**22-062** Yumi — You’re already down, Rina. I had to start you a second page.
+
 **24-004** [walk] Emiko — And for the last stop, I hand you over to an expert! Dave, tell them the dark part!
 
 **24-038** Rina — It’s four centimeters, darling.
@@ -326,9 +328,15 @@ Generated from the current thread and witness citations. Compare changed lines a
 
 **24-034** Dave (narration) — Later on she went back over the last ruled sheet to check it, and stopped. Right at the bottom, between two rugby players, it said “Rina Suzuki, Commerce.” Nobody had seen her do it.
 
+**24-071** Rina — Hello! ...Yes, just now. ...Second. ...Four. ...No, no, it’s all going beautifully. ...I will. ...Perfect.
+
 **25-008** [intro] Dave (narration) — The boy with the good headlight went out in front, really slowly.
 
 **25-016** [booth] Rina — I’m closing the bakery lane by myself, darling. I’m not asking. There isn’t any favor in it. I just thought I’d say so out loud and see what happened.
+
+**25-028** Yumi — Your mother won Spring Queen.
+
+**26-057** Hikari — I followed your tour three times today. Each time, I was sorry when it was over.
 
 **26-012** Yumi — I said it was me.
 

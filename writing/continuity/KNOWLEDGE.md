@@ -117,7 +117,11 @@ Read cumulatively up to the indicated line. Unlisted people have unknown knowled
 | 19-030 | - | Dave, Akane, Rina, Emiko, Yumi, Hikari, Chair | Rina knows it too, from Emiko, and says so in front of everybody. |
 | 19-090 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will, Chair | Akane and Yumi are against Rina and Hikari. Emiko is on both sides and tells both. |
 | 20-037 | - | Dave, Rina | Rina drew the bakery in the fountain. She asked Dave not to say so. |
+| 22-062 | - | Dave, Yumi, Rina | Yumi cooked the volunteers’ lunch. They thanked Rina. Rina is on the list’s second page. |
+| 24-071 | - | Dave | Rina took a call from home right after she dropped to second. |
 | 24-034 | - | Dave, Akane | Rina signed the petition. Nobody saw her do it. |
+| 25-028 | - | Akane, Yumi, Dave | Akane’s mother won Spring Queen and never told her. Akane does not know that Dave heard. Yumi knows he did. |
+| 26-057 | - | Dave, Hikari, Yumi, Rina | Hikari was sorry each time Emiko’s tour ended. Rina thinks it was about her. Emiko does not know. |
 | 31-026 | darkakane | Dave, Akane | A brass plate by the library door reads Culvert 11. |
 | 31-043 | darkhikari | Dave, Hikari | Hikari knows about the plate from the archive photograph. |
 | 34-023 | - | Dave, Akane, Yumi, Rina, Emiko, Hikari, Will | Emiko minds the printed corrections. |

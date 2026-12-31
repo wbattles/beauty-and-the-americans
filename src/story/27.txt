@@ -55,11 +55,11 @@
 @court Rina thinking
 031 [withrina] Rina|Forty-one people thanked me today. I counted. Thirty of them wanted something by the end of the sentence.
 @court Rina shy
-032 [withrina] Rina|I’m not complaining. I taught them to do that. When I was little I thought, if you’re useful, they have to keep inviting you.
+032 [withrina] Rina|I’m not complaining, darling. I taught them to do that.
 ?closerina
 +useless Be useless with me for ten minutes.
 +justthanks Thank you. That’s the end of the sentence.
-+topten You’re still in first place, though.
++topten You’ll be back in first by Tuesday, though.
 033 [useless] Dave|Be useless with me for ten minutes.
 @court Rina surprised
 034 [useless] Rina|I don’t know how.
@@ -71,9 +71,9 @@
 @court Rina happy
 039 [justthanks] Rina|My goodness. It just stops there.
 @court Rina shy
-040 [topten] Dave|You’re still in first place, though.
+040 [topten] Dave|You’ll be back in first by Tuesday, though.
 @court Rina neutral
-041 [topten] Rina|Yes. I am, aren’t I?
+041 [topten] Rina|Yes. I will, won’t I?
 042 [topten] She put her shoes back on.
 @court Rina shy
 043 [withrina] When the clock struck ten the fountain shut itself off. We both said “oh” at the same time.
@@ -87,7 +87,7 @@
 +showme Give me the tenth tour. The short one.
 +cheerup Come on. Where’s that smile?
 047 [turnoff] Dave|You can stop being glad now. I’ll stay.
-048 [turnoff] She stopped smiling. I hadn’t noticed how much work it was until she quit.
+048 [turnoff] She let her whole face go. I hadn’t noticed how much work it was until she quit.
 @court Emiko neutral
 049 [turnoff] Emiko|My feet hurt. I didn’t like the man in the hat. I’m hungry.
 050 [turnoff] Dave|Go on.
@@ -130,4 +130,4 @@
 073 Will|Tell me one thing about it. Just one. I won’t ask who.
 074 Dave|I wasn’t in any hurry to get home.
 @evening Will shy
-075 Will|Yeah. Figured. Your light wasn’t on.
+075 Will|Yeah. Figured. You’re humming again.

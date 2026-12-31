@@ -1,11 +1,55 @@
 @festival -
-002 There was one table left that nobody could fold. It had a bent leg. It took all five of them, and they’d gone most of two weeks without standing that close together.
+002 There was one table left that nobody could fold. It had a bent leg. It took all five of them, and nobody would admit it.
 @festival Akane determined
 003 Akane|It’s the pin. Somebody lift. No, up. Up! Has none of you ever seen a table?
 @festival Rina talking
 004 Rina|I know a man who does tables.
 @festival Akane skeptical
 005 Akane|I’m a woman who does tables. Hold this. With your hand, Suzuki.
+@festival Rina skeptical
+021 Rina|I AM holding it, darling. This is me holding it.
+022 She had two fingers on it.
+@festival Akane angry
+023 Akane|That’s POINTING! Use the whole hand!
+@festival Rina neutral
+@festival Akane angry
+@festival Emiko determined
+026 Emiko|Can everybody hurry up, please? I’ve got the heavy end! I’ve had the heavy end this whole time and I’ve been really nice about it!
+@festival Hikari neutral
+027 Hikari|You have mentioned it four times. Both ends weigh the same.
+@festival Emiko surprised
+028 Emiko|Then come and hold this one, Hikari, if they’re the same!
+@festival Hikari skeptical
+029 Hikari|I am holding the middle.
+@festival Akane angry
+030 Akane|Nobody has to hold the middle! If we’ve got the ends, the middle comes WITH it! What have you been DOING there?
+@festival Hikari shy
+031 Hikari didn’t answer. She had an index card flat on the table under her thumb, and she was looking at it and moving her lips. I’d seen her doing that on and off since they lit the lanterns.
+@festival Yumi happy
+032 Yumi|Rina, could you move your foot back a little? If we drop this, it’s going to land on your two smallest toes, and those are so hard to put back on.
+@festival Rina surprised
+033 Rina|Akane, your friend is threatening me.
+@festival Akane angry
+034 Akane|She’s not my friend, she’s my ALLY! And leave your foot where it is!
+@festival Emiko shy
+035 Emiko|Okay, nobody get mad, but I have to sneeze.
+@festival Akane angry
+036 Akane|You do NOT! I’ve got my hand in the hinge! You hold that end up, and you sneeze when I say so!
+@festival Emiko surprised
+037 She sneezed. Her end went down, and then the rest of it did.
+@festival Akane angry
+038 Akane|Who let go? WHO LET GO?
+@festival Emiko surprised
+039 Emiko|I SNEEZED! That’s medical! What’s everybody else’s excuse?
+@festival Rina happy
+040 Rina|I can’t have let go, darling. I was never really holding it.
+@festival Hikari neutral
+041 Hikari|Emiko let go first, then Rina, then Yumi. I let go fourth.
+042 She was holding the card up over her head, where nothing could land on it.
+@festival Yumi happy
+043 Yumi|I made sure Akane’s hand was out before I let go. I didn’t check anybody else’s.
+@festival Akane angry
+044 Akane|Get back, all of you! I’ll do it myself! And nobody HELP!
 @festival Yumi happy
 006 She got it with the little screwdriver out of her pencil case. The leg went in with a bang, and they all just sat down on the ground.
 @festival Emiko happy
@@ -13,6 +57,22 @@
 @festival Hikari neutral
 008 Hikari|It has stopped. It looks very nice.
 009 Somebody had half a bag of roasted chestnuts. It went around. Nobody was talking about who was in first. They’d all taken their shoes off. Emiko and Hikari had left a gap between them.
+@festival Hikari determined
+045 Hikari had the card down by her knee. Her lips went through the whole thing one more time. Then she turned toward Emiko and sat up very straight.
+046 Hikari|Emiko.
+@festival Emiko surprised
+047 Emiko|I KNOW! The bus shelter isn’t four hundred years old! I heard myself say it! They were all looking at me, and I got excited, and it just came out!
+@festival Hikari neutral
+048 Hikari|It is from 1988.
+@festival Emiko determined
+049 Emiko|Okay! So print it! I said I know!
+@festival Hikari thinking
+050 She went back to her chestnut. Hikari looked at the card again.
+051 Hikari|Emiko. I went on...
+@festival Akane angry
+052 Akane|You’ve got the BAG! You’ve been sitting there with it for like five minutes, and some of us carried tables!
+@festival Hikari surprised
+053 Hikari looked down, and she did have the bag. She passed it over. By then Emiko was busy telling Yumi about a baby she’d met.
 @festival Rina neutral
 015 Rina|I had somebody find it, you know. Your proposal. For the lamps.
 @festival Akane skeptical
@@ -25,6 +85,34 @@
 019 Rina|No, darling. I don’t know how to do those. I’m having somebody look into it.
 @festival Akane neutral
 020 Akane peeled a chestnut and looked at it for a while. Then she held it out sideways, without turning her head, and Rina took it.
+@festival Hikari determined
+054 Hikari turned the card face down on the grass and shut her eyes. Right about then, the guy who’d come to pick up the lanterns started his truck.
+@festival Emiko surprised
+055 Emiko|Wait! WAIT! Nobody said good night to you!
+056 She’d never met him. She took off across the grass in her socks, waving both arms. Hikari still had her eyes shut.
+@festival Hikari shy
+057 Hikari|I followed your tour three times today. Each time, I was sorry when it was over.
+@festival Hikari surprised
+058 I could hear her all the way over by the chairs, and she didn’t stop once. Then she opened her eyes. Emiko was at the truck, shaking the guy’s hand through the window.
+@festival Rina happy
+059 The next person over was Rina.
+060 Rina|Three times? Oh, darling. I only walked people up the carpet and told them what it cost.
+@festival Hikari neutral
+061 Hikari looked at Rina. She looked over at the truck, and then back at Rina.
+062 Hikari|It was very informative.
+@festival Emiko happy
+063 Emiko came running back and dropped down where she’d been sitting before.
+064 Emiko|He’s got TWINS! And one of them’s scared of lanterns! What’d I miss?
+@festival Rina happy
+065 Rina|Hikari came on my tour three times. She was sorry when it was over.
+@festival Emiko surprised
+066 Emiko|On YOUR tour? What’d she say was wrong with it?
+@festival Rina happy
+067 Rina|Not one thing, darling.
+@festival Emiko shy
+068 Emiko|Oh. Wow. No, that’s great! Good for you!
+@festival Hikari shy
+069 She ate a chestnut and looked at her socks. Hikari had picked the card back up and was folding it smaller and smaller.
 @festival Yumi thinking
 010 Yumi|You know, my aunt asked me which one of us was the mean one.
 @festival Rina skeptical

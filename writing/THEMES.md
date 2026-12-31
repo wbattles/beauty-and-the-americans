@@ -2,7 +2,7 @@
 
 Every moment the new story needs, from [the outline](OUTLINE.md). `npm run writing:check` reads this table.
 
-Rewritten through chapter 5
+Rewritten through chapter 7
 
 How it works. When a chapter is rewritten, raise the number above, mark its rows written and give the line IDs. The check then fails if a row up to that chapter has no line, if a line is in the wrong chapter, if any of the five women goes three chapters without a moment of her own, or if somebody says a secret too early.
 
@@ -29,11 +29,11 @@ How it works. When a chapter is rewritten, raise the number above, mark its rows
 | W5 | 5 | All | The stall fight. Akane and Yumi team up against Rina | written | 19-063, 19-072, 19-085, 19-070 |
 | R5 | 5 | Rina | She hides a mistake that nobody would have minded | written | 20-027, 20-037 |
 | E5 | 5 | Emiko | She has told Rina about the path. She keeps quiet about the portrait and it is killing her | written | 19-052, 19-053, 19-058 |
-| R6 | 6 | Rina | She drops a place, takes a call from home and comes back smiling too hard | planned | - |
-| Y6 | 6 | Yumi | Everybody thanks somebody else for work she did | planned | - |
-| W6 | 6 | All | The carpet war. Rina rescues Akane’s petition and signs it without telling anybody | planned | - |
-| A7 | 7 | Akane | She tells somebody that her mother won | planned | - |
-| H7 | 7 | Hikari | She practices one sentence all evening and says it too late | planned | - |
+| R6 | 6 | Rina | She drops a place, takes a call from home and comes back smiling too hard | written | 24-060, 24-071, 24-072 |
+| Y6 | 6 | Yumi | Everybody thanks somebody else for work she did | written | 22-048, 22-056, 22-062 |
+| W6 | 6 | All | The carpet war. Rina rescues Akane’s petition and signs it without telling anybody | written | 24-040, 24-053, 24-034 |
+| A7 | 7 | Akane | She tells somebody that her mother won | written | 25-028, 25-036, 25-045 |
+| H7 | 7 | Hikari | She practices one sentence all evening and says it too late | written | 26-031, 26-057, 26-060 |
 | E8 | 8 | Emiko | She asks who everybody’s favorite is. Nobody picks her | planned | - |
 | Y8 | 8 | Yumi | She wins something fair and square and enjoys it far too much | planned | - |
 | A9 | 9 | Akane | Being loud gets two hundred people home. It is the first time it was the right thing | planned | - |

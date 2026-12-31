@@ -28,3 +28,73 @@
 @night Hikari shy
 021 [paper] Hikari|You told me what you saw when you looked at Akane. I wondered what you would see if it were somebody else. I am only asking as an editor.
 022 [paper] I wrote that she’d read a whole newspaper by lantern light to make sure the lost mitten was spelled right. She read it and put it in her breast pocket. It never ran.
+@night -
+023 There were still tables after that. Akane had sent me to the far end of the field for the ones by the noodle stall. I came back with one under my arm and my other hand out in front, so I wouldn’t walk into the stack.
+024 Akane and Yumi were folding on the other side of it. I could hear them before I could see them.
+@night Yumi talking
+025 Yumi|You’re lifting with your back again. A lady would bend her knees.
+@night Akane angry
+026 Akane|I don’t CARE what a lady would do! I get enough of that off my mother, up on the library stairs in her sash, with her hands folded! I bet SHE bent her knees! Push your end!
+@night Yumi surprised
+027 Yumi stopped pushing her end.
+028 Yumi|Your mother won Spring Queen.
+@night Akane surprised
+029 Akane|No! Who said that? You’re supposed to be ARGUING with me! You’re not supposed to LISTEN!
+030 She was trying to yell in a whisper. I stopped where I was.
+@night Yumi neutral
+031 Yumi|You told me you didn’t know anybody who’d won. I wrote it down.
+@night Akane angry
+032 Akane|I DIDN’T know! And hold that leg! I only found out this spring! The library hung them all up, and I’m going by with a cart of returns, and there’s my MOTHER!
+@night Yumi thinking
+033 Yumi|Maybe she thought you’d be rude about it.
+@night Akane skeptical
+034 Akane|She reads me the class notes! Over the phone! I know all about some DENTIST, and she’s never once said, oh, by the way, that was me on the back page!
+@night Yumi happy
+035 Yumi let go of the leg. I’m pretty sure it was on purpose. The whole table popped open again and Akane had to start over.
+@night Akane angry
+036 Akane|And she’s got this tiny little smile, and it doesn’t MOVE! I turned her around to face the wall and it didn’t even help! I’m at my desk, stamping books, and I know she’s still doing it back there!
+@night Yumi happy
+037 Yumi|You could try smiling like that. You looked like you had a toothache in yours.
+@night Akane thinking
+038 Akane|I’ve TRIED! I can’t even do the phone right! I call her up and I’m yelling, and I’m not mad, I’m just telling her about the BUS, and she goes all quiet on me.
+@night Yumi thinking
+039 Yumi|How long does she go quiet for?
+@night Akane surprised
+040 Akane|What?
+@night Yumi neutral
+041 Yumi|In seconds. If it’s over twenty, I’d want somebody to go and look at her.
+@night Akane angry
+042 Akane|She’s ASHAMED, Yumi! She’s not CHOKING!
+@night Yumi neutral
+043 Yumi|I’d still count.
+@night Akane thinking
+044 Akane kicked the table leg. It didn’t go in.
+045 Akane|I just want one thing that’s both of ours. Like, I’d say, “That watch is really ugly,” and she’d say, “I know, I’ve got one.” That’s it. That’d do. Why won’t this stupid thing SHUT?
+@night Yumi thinking
+046 Yumi thought about it for a while.
+@night Yumi happy
+047 Yumi|I could get her down for you. I’m over that way most nights, and nobody ever asks a nurse what’s in her bag. I think she’d fit if I took the soup out.
+@night Akane angry
+048 Akane|You are not STEALING my MOTHER!
+049 That one wasn’t a whisper at all.
+@night Akane determined
+050 Akane|And you don’t tell anybody! Not your aunt, not anybody, and not Dave! ESPECIALLY not Dave! He’d be NICE about it! Swear!
+@night Yumi happy
+051 Yumi was looking right at me over the top of the stack. I was just standing there holding a table. She smiled at me and turned back to Akane.
+052 Yumi|I swear Dave won’t hear it from me.
+@night Akane determined
+053 Akane|Good!
+@night Yumi shy
+054 Yumi|This is nice. Telling each other things.
+@night Akane angry
+055 Akane|It’s MILITARY! We’re allies, so you have to know where I’ve got a weak spot, so you can keep people off it!
+@night Yumi happy
+056 Yumi|I’ll remember exactly where it is.
+@night -
+057 I backed up as quietly as I could with a table. Then I came around the other side and bumped into a few things on purpose.
+@night Akane skeptical
+058 Akane|There you are! ONE? You’ve been gone all this time and you brought ONE?
+059 Dave|It’s really dark.
+060 Akane|Put it down there. Not on that one, that one’s broken, I’m doing it last. What are you looking at?
+061 Dave|Nothing.
+062 I knew which picture it was. I just hadn’t figured on it being somebody’s mother.

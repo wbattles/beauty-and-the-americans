@@ -28,6 +28,8 @@ What each rewritten chapter needs. “Nothing new” is an answer. So is an old 
 | 3 | Nothing new. The truce paper by the sink is described. |
 | 4 | `cg-portrait.webp` is on the list above. Its prompt now hides her face, because readers guessed who she was. The man in the fishing vest and the paper crowns are described. |
 | 5 | Nothing new. The fight in room 204 uses the portraits there are, and Rina’s map is described. |
+| 6 | Nothing new. The lunch line, the board and Rina’s call are described. |
+| 7 | Nothing new. Dave only hears Akane and Yumi in the dark, and the portraits there are cover the table. |
 
 ## Still missing · The photographs on the board
 

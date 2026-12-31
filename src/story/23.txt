@@ -27,9 +27,9 @@
 019 [withrina] She paid three hundred yen for a paper scoop. It melted. She paid three hundred more. By the fifth one she’d rolled up her sleeves and there was a crowd.
 @festival Rina determined
 020 [withrina] Rina|It’s rigged. Oh, it’s beautifully rigged. The paper’s too thin by just that much. I’d like to hire him.
-021 [withrina] She didn’t get a fish. She shook the man’s hand. He gave her a fish for being such a good sport, and she turned around and gave it to the little girl behind us, and then she stood there looking at her own empty bag.
+021 [withrina] She didn’t get a fish. She shook the man’s hand. He gave her a fish for being such a good sport, and she turned around and gave it to the little girl behind us, and then she stood there looking at her hands.
 @festival Rina shy
-022 [withrina] Rina|I didn’t get a receipt or anything. I just handed it over.
+022 [withrina] Rina|I didn’t get a receipt or anything, darling. I just handed it over.
 @festival Emiko happy
 023 [withemiko] Emiko|Fifteen minutes! We can see all of it if we RUN!
 024 [withemiko] We ran. She named everything we went past. The octopus man, the mask lady, the drum that was older than the building. By the soy sauce corn she’d slowed down to a walk.
