@@ -187,6 +187,7 @@ test("outfits stay out of the gallery until they have been worn", async ({
   await page.goto("/");
   await page.getByText("Gallery").click();
   await expect(page.locator(".portraits")).toContainText("1 / 9");
+  await expect(page.getByRole("button", { name: "Mrs. Ito" })).toHaveCount(0);
   await expect(page.locator(".portraits")).toContainText("New outfits appear");
   await page.evaluate(() =>
     localStorage.setItem("beauty.v1.read", JSON.stringify(["38-002"])),
@@ -202,15 +203,23 @@ test("browse all cast portraits", async ({ page }) => {
   await page.addInitScript(() =>
     localStorage.setItem(
       "beauty.v1.read",
-      JSON.stringify(["38-002", "40-002", "66-002"]),
+      JSON.stringify(["38-002", "40-002", "65-025", "66-002"]),
     ),
   );
   await page.goto("/");
   await page.getByText("Gallery").click();
-  for (const name of ["Akane", "Emiko", "Hikari", "Will", "Rina", "Yumi"]) {
+  for (const name of [
+    "Akane",
+    "Emiko",
+    "Hikari",
+    "Will",
+    "Rina",
+    "Yumi",
+    "Mrs. Ito",
+  ]) {
     await page.getByRole("button", { name, exact: true }).click();
     const poses = new Set();
-    const count = name === "Akane" ? 21 : 20;
+    const count = name === "Mrs. Ito" ? 3 : name === "Akane" ? 21 : 20;
     for (let i = 0; i < count; i++) {
       const image = page.locator(".preview img");
       const dimensions = await image.evaluate(async (el: HTMLImageElement) => {

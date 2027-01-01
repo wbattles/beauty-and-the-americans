@@ -24,11 +24,12 @@
 064 [akanewin] Dave|It’s twenty votes.
 @night Akane angry
 065 [akanewin] Akane|I KNOW how many it is! You think I haven’t been counting?
+@cg-lapels -
 066 [akanewin] Then she grabbed me by the jacket and kissed me. She did it like she was mad at somebody. About halfway through she forgot to be mad.
-@night Akane shy
 067 [akanewin] Akane|That didn’t happen. If you tell anybody, I’ll say you fell on me.
 068 [akanewin] Dave|Okay.
 069 [akanewin] Akane|...You could fall on me again.
+@night Akane shy
 070 [akanewin] There was a whistle from the bushes, really quiet. “Carry on,” said the bushes. “I’m facing the other way.”
 @tea Yumi neutral
 013 [helpyumi] On Sunday she came over with nothing in her hands. She stood in our kitchen, looking for something to wipe.
@@ -56,8 +57,8 @@
 075 [yumiwin] Yumi|I’ve thought about who could report us. Will’s at the store. I gave him a long list. And I’ve met your neighbors. They won’t say anything.
 076 [yumiwin] Dave|What did you do to my neighbors?
 077 [yumiwin] Yumi|I brought them soup.
+@cg-soup -
 078 [yumiwin] Then she kissed me, and she wasn’t polite about it at all. I’d left the stove on. She could smell it, and she didn’t go and fix it.
-@tea Yumi surprised
 079 [yumiwin] Yumi|Oh. I’d planned on stopping sooner than that.
 @court Rina neutral
 024 [helprina] She had an hour between two meetings and she gave it to a bench. It was the one by the fountain, the one with the bolts.
@@ -77,8 +78,8 @@
 083 [rinawin] Dave|There’s a pigeon.
 @court Rina thinking
 084 [rinawin] Rina|It’s twenty votes, darling. I worked it out last night. It’s the most expensive thing I’ve ever wanted, and I own a boat.
+@cg-pearls -
 085 [rinawin] She kissed me, all scrunched down on that bench where nobody could see us. Her pearls got caught on my button, and we had to stay like that until we got them loose. It took a while. Neither of us was trying very hard.
-@court Rina happy
 086 [rinawin] Rina|I’m not going to ask you what you thought of it.
 087 [rinawin] Dave|Okay.
 @court Rina surprised
@@ -109,7 +110,9 @@
 095 [emikowin] Dave|You’ll tell everybody by nine.
 @court Emiko happy
 096 [emikowin] Emiko|Not this one!
+@cg-downpour -
 097 [emikowin] She kissed me. The rain was coming down right in our faces, and we just stood in it.
+@court Emiko happy
 098 [emikowin] She didn’t tell anybody, either. It nearly killed her. She came in every morning that week with both hands over her mouth.
 @tea Hikari neutral
 043 [helphikari] We’ve got a system now. She reads at one end of the couch, and I read at the other, and the book goes back and forth on Fridays.
@@ -130,11 +133,10 @@
 100 [hikariwin] Dave|It’s twenty votes.
 @tea Hikari neutral
 101 [hikariwin] Hikari|I know the rule. I have proofread it.
+@cg-bookmark -
 102 [hikariwin] She took her glasses off, folded them, and put them in the book to keep our place. Then she leaned over and kissed me on the chin.
-@tea Hikari shy
 103 [hikariwin] Hikari|That was a draft. I could not see.
 104 [hikariwin] The second one was a lot better. The third one didn’t need any work.
-@tea Hikari happy
 105 [hikariwin] Hikari|There was no need for the horse.
 @evening Will happy
 052 [gladcame] Will|I signed us up for something! I mean, I signed ME up. There’s a space next to it. It’s in pencil.

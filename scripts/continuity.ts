@@ -9,6 +9,7 @@ import {
   leads,
   routes,
   portrait,
+  photoAssets,
   tasks,
   type Line,
 } from "../src/engine/game";
@@ -190,10 +191,14 @@ export function checkEvidence(
       throw Error("Check name at " + l.id);
     if (
       l.actor !== "-" &&
-      ![...cast, "Chair", "Ken", "Producer"].includes(l.actor)
+      ![...cast, "Chair", "Ken", "Producer", "Ito"].includes(l.actor)
     )
       throw Error("Unknown portrait at " + l.id);
-    for (const file of [l.bg, ...(l.actor === "-" ? [] : [portrait(l)])]) {
+    for (const file of [
+      l.bg,
+      ...photoAssets(l.photos),
+      ...(l.actor === "-" ? [] : [portrait(l)]),
+    ]) {
       if (!existsSync("public/assets/" + file + ".webp"))
         throw Error("Missing art " + file + " at " + l.id);
     }

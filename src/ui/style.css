@@ -223,6 +223,40 @@ h2 {
   background-size: cover;
   background-position: center;
 }
+/* Keep both faces in frame and small props above the dialogue. */
+.at-cg-carpet,
+.at-cg-pearls,
+.at-cg-lapels,
+.at-cg-grill,
+.at-cg-bookmark {
+  --layer: "";
+  --frame: min(100vw, 136dvh);
+}
+@media (max-aspect-ratio: 4/3) {
+  .backdrop:is(.at-cg-jet, .at-cg-managers, .at-cg-carpet, .at-cg-outage,
+    .at-cg-curry, .at-cg-grill, .at-cg-eyeliner, .at-cg-lapels,
+    .at-cg-soup, .at-cg-pearls, .at-cg-downpour, .at-cg-bookmark) {
+    --layer: "";
+    --frame: min(125vw, 136dvh);
+    --focus: 34%;
+  }
+}
+.backdrop[class*="at-cg-"]::before,
+.backdrop[class*="at-cg-"]::after {
+  content: var(--layer, none);
+  position: absolute;
+  inset: 0;
+  background: inherit;
+}
+.backdrop[class*="at-cg-"]::before {
+  filter: blur(22px) brightness(.6);
+  transform: scale(1.12);
+}
+.backdrop[class*="at-cg-"]::after {
+  background-size: var(--frame) auto;
+  background-repeat: no-repeat;
+  background-position: center var(--focus, 0%);
+}
 /* The new place fades in over the old one. People cross-fade. */
 .fade > * {
   animation: appear 0.45s;
@@ -441,22 +475,20 @@ footer {
 .photos img {
   display: block;
   width: 100%;
-  height: min(34dvh, 270px);
+  height: auto;
+  max-height: min(34dvh, 270px);
   object-fit: cover;
   object-position: center top;
   background: #cdbfae center / cover;
 }
-.photos .Yumi img {
-  background-image: url(/assets/court.webp);
-}
-.photos .Rina img {
-  background-image: url(/assets/stage.webp);
-}
-.photos .Emiko img {
-  background-image: url(/assets/board.webp);
-}
-.photos .Hikari img {
-  background-image: url(/assets/library.webp);
+.retake {
+  position: absolute;
+  left: 50%;
+  top: max(56px, 10%);
+  transform: translateX(-50%) rotate(-2deg);
+  height: min(54dvh, 95vw);
+  border: 8px solid #fffefb;
+  box-shadow: 0 10px 40px #21193655;
 }
 .photos figcaption {
   padding: 7px 2px 9px;
@@ -819,6 +851,12 @@ input {
     background-repeat: no-repeat;
     background-color: #1a1f45;
   }
+  .backdrop.at-cg-stool {
+    background-size: min(138vw, 128dvh) auto;
+    background-position: 68% 30%;
+    background-repeat: no-repeat;
+    background-color: #301624;
+  }
 }
 @media (max-aspect-ratio: 1/1) {
   .photos {
@@ -835,7 +873,7 @@ input {
     padding: 4px 4px 0;
   }
   .photos img {
-    height: min(18dvh, 150px);
+    max-height: min(18dvh, 150px);
   }
 }
 @media (max-height: 600px) and (min-aspect-ratio: 1/1) {
@@ -844,7 +882,7 @@ input {
     padding: 6px 12px 8px;
   }
   .photos img {
-    height: min(27dvh, 160px);
+    max-height: min(27dvh, 160px);
   }
   .photos small {
     display: none;

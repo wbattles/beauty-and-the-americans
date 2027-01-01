@@ -13,8 +13,8 @@
 038 Rina|It’s four centimeters, darling.
 @festival Akane angry
 039 Akane|Then you won’t miss them!
+@cg-carpet -
 040 She rolled the carpet back four centimeters. Rina snapped her fingers, and a man in a tie came and unrolled it. Akane got out the stapler and stapled the carpet to Rina’s tablecloth.
-@festival Rina surprised
 041 Rina|That’s RENTED!
 @festival Akane determined
 042 Akane|Then you’d better give it back!

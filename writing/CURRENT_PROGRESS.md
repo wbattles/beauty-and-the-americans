@@ -35,10 +35,12 @@ Nothing. The last entries were cleared in the final read.
 
 **Integration boundary** — Scenes are grouped by episodes in src/engine/game.ts. A finished chapter rests on its last line, so do not add lines after the last line of a chapter once anybody has saves there. A gate can join two answers with &. Gates that follow from several answers, such as yumiwin or notakane, are listed in derived in the same file. A line reading !end followed by an ending name closes the game.
 
-**Distribution** — The user wants the game to be downloadable. The Electron app is in desktop/ and described in [README](../README.md). The app still needs an icon. All delivered art is in the game. Will’s beach shirt has flowers on it (38-011) and the photographer adds the fireworks later (41-008), both to match the pictures.
+**Distribution** — The user wants the game to be downloadable. The Electron app is in desktop/ and described in [README](../README.md). The desktop icon is in `build/icon.png`. All delivered art is in the game. Will’s beach shirt has flowers on it (38-011) and the photographer adds the fireworks later (41-008), both to match the pictures.
 
 **Outstanding before public distribution** — Timed blind read, physical-device checks and an asset permissions review.
 
-**Art** — The user has other agents making the art. Do not generate any. Keep [ART_NEEDED.md](ART_NEEDED.md) current when a scene needs a new place, outfit or picture.
+**Art** — All 12 requested assets delivered. The board uses the original photos at 2-005 and the retake appears separately at 9-054. The old winner’s eyes are obscured at 16-075. Mrs. Ito appears at 65-023 and 71-026. The group photo at 70-033 works for every winner. Keep [ART_NEEDED.md](ART_NEEDED.md) current when a scene needs a new place, outfit or picture.
 
 **Portrait update** — The six everyday determined poses now differ. Akane also has an angry portrait in the gallery and at 2-071, 9-047 through 9-051 and 44-021 (overrule only). Dialogue, choices and story continuity are unchanged.
+
+**Additional art** — The cafeteria covers lunch (32-016 through 32-047) and both versions of the public apology (57-006 through 57-012). Seven shared illustrations start at 1-008, 3-002, 24-040, 30-004, 32-028, 38-011 and 65-018. The five first-kiss illustrations use the existing win conditions at 59-066, 59-078, 59-085, 59-097 and 59-102. Dave stays off camera. The [art record](ART_PROMPTS.md#cafeteria-and-story-illustrations) lists all thirteen files. No dialogue, story facts, decisions or music changed.

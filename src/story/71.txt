@@ -34,11 +34,12 @@
 042 Everybody looked at Yumi. She was smiling, and she’d gotten a pencil out.
 @club Akane angry
 043 Akane|BACKWARD! We’re doing it BACKWARD!
-@club -
+@club Ito happy
 026 Akane’s mother had stayed over, and she had notes. She’d brought them on the back of a train ticket.
 027 Mrs. Ito|Who wrote “at this time”? Nobody ever did anything AT THIS TIME! Put down WHEN!
 @club Akane angry
 028 Akane|That’s from the BUREAU, Mom! I’m QUOTING it!
+@club Ito happy
 029 Mrs. Ito|Well, quote it LOUDER!
 @club Akane happy
 030 [akanewin] They were both wearing the watch. They both said ten to nine. It was six minutes to, and neither one of them would hear about it.

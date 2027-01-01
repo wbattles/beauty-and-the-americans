@@ -7,8 +7,10 @@
 006 I brought Will.
 @airport Will talking
 007 Will|Dave. DAVE. Look up. That’s a Boeing, brother. Those are made in America.
+@cg-jet -
 008 I looked up. We’d just gotten off the plane at Narita, and a white jet was taking off outside the window. Will had one hand on the glass and the other one over his heart.
 009 Will|That was us ten minutes ago.
+@airport Will talking
 030 My watch was still on Chicago time, but I knew it had been a lot longer than ten minutes.
 ?window
 +clock We spent an hour in immigration.

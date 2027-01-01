@@ -20,6 +20,7 @@
 @library Akane skeptical
 041 Akane was up on the landing by herself with her bag still on her shoulder. She was going along the wall, one winner at a time.
 074 Akane|Nice hair. Nice teeth. What did YOU win for, standing up?
+@cg-portrait -
 075 She was losing that week, so I figured they were getting on her nerves. The next one had turned her wrist so you could see the watch.
 076 I was about to say good morning.
 043 Akane|Oh, quit showing off. I’m here till six.
@@ -64,8 +65,9 @@
 066 [keepquiet] Akane|Then use the other tap, idiot. That one tastes like keys. I don’t care if you drink it, I just don’t want you throwing up on my floor.
 @library Emiko shy
 067 [keepquiet] I used the other tap. On the way down I walked past the back of the picture and didn’t say anything. Emiko went past it with her eyes shut and missed a step.
-@library -
+@cg-portrait -
 068 [rightway] I filled up my bottle and let Emiko go down ahead of me. When there wasn’t anybody on the stairs I turned the picture back around. The girl with the watch was still smiling.
+@library -
 069 [rightway] I’d just caught up with Emiko at the bottom when we heard Akane come down to the landing with an armful of books and stop.
 070 [rightway] Akane|I said QUIT it!
 071 [rightway] All the books went down on the floor. There was a scrape, and some patting. When I looked back up the stairs the picture was facing the wall again.

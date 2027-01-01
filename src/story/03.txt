@@ -1,4 +1,4 @@
-@board Will talking
+@cg-managers -
 002 Will|Ma’am, this is your lucky day. You just got yourself two American campaign managers.
 003 I waited for the two campaign managers to introduce themselves.
 @board Will happy

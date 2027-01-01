@@ -86,6 +86,7 @@
 052 Nobody said anything for a second. Then Akane made a noise like a kettle, and put her forehead down on the table, and her shoulders started to shake.
 @board Akane happy
 053 Akane|Let me see it. Let me see it! Dave, move your giant head!
+@board Photos cord
 054 It was the same picture. Same eyebrows, same mouth. Only one corner of the mouth was starting to go up.
 055 Photographer|There it is. That’s her spirit.
 @board Akane determined

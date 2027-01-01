@@ -7,6 +7,7 @@ const others: Record<string, string[]> = {
   Chair: ["neutral", "skeptical", "shy"],
   Ken: ["neutral", "happy"],
   Producer: ["neutral", "skeptical"],
+  Ito: ["neutral", "determined", "happy"],
 };
 const everyday = [
   "neutral",
@@ -19,7 +20,13 @@ const everyday = [
   "shy",
 ];
 
-export function Portraits({ worn }: { worn: string[] }) {
+export function Portraits({
+  worn,
+  metIto,
+}: {
+  worn: string[];
+  metIto: boolean;
+}) {
   const [actor, select] = useState(cast[0]);
   const [pose, setPose] = useState(0);
   const poses = others[actor] ?? [
@@ -32,7 +39,10 @@ export function Portraits({ worn }: { worn: string[] }) {
   return (
     <div className="portraits">
       <div className="cast">
-        {[...cast, ...Object.keys(others)].map((name) => (
+        {[
+          ...cast,
+          ...Object.keys(others).filter((name) => name !== "Ito" || metIto),
+        ].map((name) => (
           <button
             key={name}
             aria-pressed={actor === name}
@@ -41,7 +51,7 @@ export function Portraits({ worn }: { worn: string[] }) {
               setPose(0);
             }}
           >
-            {name}
+            {name === "Ito" ? "Mrs. Ito" : name}
           </button>
         ))}
       </div>

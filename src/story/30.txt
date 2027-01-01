@@ -1,10 +1,10 @@
 @evening Akane neutral
 002 It was a Wednesday, and it was raining hard. I was upstairs in room 204 with Akane and Hikari and a box of envelopes, and I’d just asked where the stamps were.
 003 Then everything went off.
-@dark -
+@cg-outage -
 004 It wasn’t only our lights. It was the hall, and the library, and the clock tower, and every window on the hill. You could hear a couple of hundred people all say the same word.
-@dark Akane surprised
 005 Akane|Dave?
+@dark Akane surprised
 006 [myhand] Dave|I’m on your left. I’m going to stand up now, and I’m going to walk behind you to the shelf. That’s my hand on your chair.
 @dark Akane shy
 007 [myhand] Akane|You’re telling me first. ...Good. So you can be trained.

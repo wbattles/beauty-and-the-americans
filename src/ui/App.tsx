@@ -38,6 +38,8 @@ import {
   standings,
   outfits,
   photos,
+  photoAssets,
+  retake,
   pictures,
   portrait,
   settle,
@@ -60,6 +62,19 @@ const lines = compile(
     .map((k) => files[k]),
 );
 const locations: Record<string, string> = {
+  cafeteria: "Cafeteria",
+  "cg-jet": "Narita Airport",
+  "cg-managers": "Campus board",
+  "cg-carpet": "Festival",
+  "cg-outage": "Clubroom · Blackout",
+  "cg-curry": "Cafeteria",
+  "cg-grill": "Beach",
+  "cg-lapels": "Station platform",
+  "cg-soup": "Kitchen",
+  "cg-pearls": "Fountain bench",
+  "cg-downpour": "Emiko’s door",
+  "cg-bookmark": "On the couch",
+  "cg-eyeliner": "Main hall",
   airport: "Narita Airport",
   board: "Campus board",
   court: "Courtyard",
@@ -74,6 +89,8 @@ const locations: Record<string, string> = {
   train: "Last local",
   stage: "Main hall",
   library: "Library",
+  "cg-stool": "Main hall",
+  "cg-portrait": "Library stairs",
   "cg-hats": "Festival",
   "cg-angrychan": "Campus board",
   "cg-akane": "The ninth lamp",
@@ -113,7 +130,7 @@ function preload(index: number) {
     for (const asset of [
       line.bg,
       line.actor === "-" ? "" : portrait(line),
-      ...(line.photos ? Object.values(photos) : []),
+      ...photoAssets(line.photos),
     ]) {
       if (!asset || requested.has(asset)) continue;
       requested.add(asset);
@@ -151,6 +168,14 @@ function Board({ run }: { run: Run | null }) {
   );
 }
 function Photos({ run, focus }: { run: Run; focus: string }) {
+  if (focus === "cord")
+    return (
+      <img
+        className="retake"
+        src={"/assets/" + retake + ".webp"}
+        alt="Akane yelling, one corner of her mouth beginning to smile"
+      />
+    );
   return (
     <div className="photos">
       <small>SPRING QUEEN</small>
@@ -556,7 +581,7 @@ export function App() {
         )}
         {panel === "Gallery" && (
           <>
-            <Portraits worn={worn} />
+            <Portraits worn={worn} metIto={seen.has("65-025")} />
             <h3>Endings</h3>
             {Object.entries(endings).map(([id, title]) => (
               <div className="memory" key={id}>

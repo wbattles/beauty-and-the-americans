@@ -10,7 +10,7 @@
 031 Yumi looked behind her.
 @stage Yumi shy
 032 Yumi|Could you say that again, please?
-@stage Akane angry
+@cg-stool -
 033 Akane|YUMI! Get on the STOOL!
 @stage Will determined
 005 Will danced with the drain lady, the bus driver, and a floor lamp.

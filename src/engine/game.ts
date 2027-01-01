@@ -523,18 +523,34 @@ export function portrait(line: { scene: number; actor: string; mood: string }) {
   const mood = dressed.includes(line.mood) ? line.mood : "neutral";
   return [line.actor, outfit, mood].join("-");
 }
-// The photograph each contestant has pinned to the board. These borrow portraits
-// until the photographs in writing/ART_NEEDED.md are delivered.
 export const photos: Record<Lead, string> = {
-  Rina: "Rina-happy",
-  Hikari: "Hikari-skeptical",
-  Emiko: "Emiko-happy",
-  Yumi: "Yumi-neutral",
-  Akane: "Akane-angry",
+  Rina: "Photo-Rina",
+  Hikari: "Photo-Hikari",
+  Emiko: "Photo-Emiko",
+  Yumi: "Photo-Yumi",
+  Akane: "Photo-Akane",
 };
+export const retake = "Photo-Akane-cord";
+export function photoAssets(focus?: string) {
+  if (!focus) return [];
+  return focus === "cord" ? [retake] : Object.values(photos);
+}
 // The music for each place. A line starting with ~ in the script overrides it
 // until the next one, or until the scene ends.
 const music: Record<string, string> = {
+  cafeteria: "campus",
+  "cg-jet": "airport",
+  "cg-managers": "campus",
+  "cg-carpet": "festival",
+  "cg-outage": "evening",
+  "cg-curry": "campus",
+  "cg-grill": "beach",
+  "cg-lapels": "evening",
+  "cg-soup": "club",
+  "cg-pearls": "campus",
+  "cg-downpour": "campus",
+  "cg-bookmark": "club",
+  "cg-eyeliner": "stage",
   airport: "airport",
   board: "campus",
   court: "campus",
@@ -547,6 +563,8 @@ const music: Record<string, string> = {
   train: "evening",
   festival: "festival",
   fireworks: "festival",
+  "cg-portrait": "club",
+  "cg-stool": "stage",
   "cg-hats": "festival",
   "cg-angrychan": "rivalry",
   beach: "beach",

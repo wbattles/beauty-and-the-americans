@@ -1,24 +1,15 @@
 # Art needed
 
-The 151 WebP files delivered so far are in `public/assets/` and in the game. Six photographs, described first below, and the app icon are still missing. See the [generation record](ART_PROMPTS.md) for prompts and project references.
-
-The story is being rewritten, so new pictures are listed first, ready to paste into an image generator.
+The game contains 175 WebP files in `public/assets/`. The desktop icon is in `build/icon.png`. See the [generation record](ART_PROMPTS.md) for references and prompts.
 
 ## New art for the rewrite
 
 `npm run writing:check` reads the two tables in this section. A finished chapter fails if its art has not been looked at, or if a request has no scene, stand-in or prompt. When a picture is delivered and in the game, move its row to the last table in this file.
 
-The rows are in order of importance. After the first two, make the six board photographs further down before the rest, because the player studies those in the first ten minutes. The files called `Ito-` are Akane’s mother. `Mother` in the script is Dave’s mother, who is only a voice on the phone.
-
-Give the generator the reference pictures under “Match what is already there” along with the prompt. Sizes and rules are under “Technical rules”.
+No requests outstanding. Use `Ito` for Akane’s mother. `Mother` is Dave’s mother on the phone.
 
 | File | First used in scene | What it is for | Until it arrives | Prompt |
 | --- | --- | --- | --- | --- |
-| `Ito-determined.webp` | 65 | She yells at a stagehand about a cord. | She speaks without a portrait | Polished modern anime, clean dark line, soft cel shading with painted light, saturated color. Bust portrait facing the viewer, transparent background, same framing, scale and light as Akane-neutral.webp. Akane’s mother, a Japanese woman of about fifty. She has Akane’s eyebrows, jaw and dark hair, cut to the shoulder with a little gray. Neat, good gray suit for a formal evening, and a clunky, dated, ugly gold wristwatch in plain sight on a raised wrist. Yelling in the middle of a word, eyebrows pulled tight together, mouth halfway open. Akane makes the same face in her pageant photo. Funny, not frightening. |
-| `Ito-neutral.webp` | 65 | Akane’s mother arrives backstage | She speaks without a portrait | Polished modern anime, clean dark line, soft cel shading with painted light, saturated color. Bust portrait facing the viewer, transparent background, same framing, scale and light as Akane-neutral.webp. Akane’s mother, a Japanese woman of about fifty. She has Akane’s eyebrows, jaw and dark hair, cut to the shoulder with a little gray. Neat, good gray suit for a formal evening, and a clunky, dated, ugly gold wristwatch in plain sight on a raised wrist. Composed and polite, as if she is holding something in. |
-| `cg-stool.webp` | 70 | The photograph of all five after the final, with Yumi on the stool in front | Described in the narration | Polished modern anime, clean dark line, soft cel shading with painted light, saturated color. 1672 × 941. Five Japanese students of about twenty in formal evening dresses, posing for a photograph on a stage just after a pageant, chairs pushed back behind them, warm stage light, scraps of paper on the floor. Match each face and hairstyle to `public/assets/<Name>-neutral.webp`, where Name is Yumi, Akane, Rina, Emiko and Hikari. Yumi, in a pale green dress, sits on a wooden stool in the middle in front, surprised and close to tears. Behind her Akane in a dark red dress is pushing her down onto the stool by the shoulders and yelling. Rina, in a pale pearl-colored dress, is laughing with her pearls crooked. Emiko, in yellow, has both arms up. Hikari, in midnight blue, stands very straight with a small smile. Nobody wears a crown, because any of them may have won. No readable text. Bottom third quiet. |
-| `cg-portrait.webp` | 16 | The old Spring Queen on the wall, which Akane turns around. It must not be plain yet that this is her mother | Described in the narration | Polished modern anime, clean dark line, soft cel shading with painted light, saturated color. 1672 × 941. A framed studio photograph from about thirty years ago on a wall of older framed photographs, a little faded. A young woman of about twenty in a pale formal dress, sash and small gold crown, a tiny forced smile, one wrist turned outward so that her clunky, ugly gold wristwatch faces the viewer. Dark hair in a neat set style of the time. Reflected light on the glass falls across her eyes and brow, so her face can’t be made out clearly and she does not look like anybody the viewer knows. The other frames are out of focus. No readable text. Bottom third quiet. |
-| `Ito-happy.webp` | 71 | She helps with the page the morning after, still yelling | She speaks without a portrait | Polished modern anime, clean dark line, soft cel shading with painted light, saturated color. Bust portrait facing the viewer, transparent background, same framing, scale and light as Akane-neutral.webp. Akane’s mother, a Japanese woman of about fifty. She has Akane’s eyebrows, jaw and dark hair, cut to the shoulder with a little gray. The same neat gray suit, a little creased, and a clunky, dated, ugly gold wristwatch in plain sight on a raised wrist. Laughing out loud with her eyes nearly shut, proud and a bit too loud. |
 
 ### Chapters looked at
 
@@ -26,34 +17,34 @@ What each rewritten chapter needs. “Nothing new” is an answer. So is an old 
 
 | Chapter | What it needs |
 | --- | --- |
-| 1 | Nothing new. The tape on the floor, Hikari’s card and the chart by the sink are described and not shown. The five board photographs below are still missing. |
-| 2 | Nothing new. Rina’s smiling lesson uses the portraits there are, and the picture Akane picks is `Photo-Akane-cord.webp`, still missing below. |
+| 1 | Will at the window (1-008) and volunteering Dave (3-002). Five board photos at 2-005 through 2-015. |
+| 2 | Akane’s retake at 9-054. |
 | 3 | Nothing new. The truce paper by the sink is described. |
-| 4 | `cg-portrait.webp` is on the list above. Its prompt now hides her face, because readers guessed who she was. The man in the fishing vest and the paper crowns are described. |
+| 4 | The watch is visible through the glare at 16-075 and 16-068 (rightway). |
 | 5 | Nothing new. The fight in room 204 uses the portraits there are, and Rina’s map is described. |
-| 6 | Nothing new. The lunch line, the board and Rina’s call are described. |
+| 6 | Akane staples the carpet at 24-040. |
 | 7 | Nothing new. Dave only hears Akane and Yumi in the dark, and the portraits there are cover the table. |
 | 8 | Nothing new. The score sheet and the cake are described. |
-| 9 | Nothing new. The taxis and the reporter with the bicycle lamp are described. |
-| 10 | Nothing new. The cafeteria uses the courtyard background, and the accountant has no portrait. He is described. |
+| 9 | The blackout at 30-004. |
+| 10 | Cafeteria from 32-016 through 32-047. The tray tips at 32-028. |
 | 11 | Nothing new. The champagne table and the shoes are described. |
-| 12 | Nothing new. The napkin and the floor plan are described. |
+| 12 | Will tries to light the grill at 38-011. |
 | 13 | Nothing new. The fireworks background carries the scene. |
 | 14 | Nothing new. The phone call and the drawer are described. |
 | 15 | Nothing new. The posters, the gloves and the banner are described. |
 | 16 | Nothing new. |
 | 17 | Nothing new. The notice is described. |
 | 18 | Nothing new. The new truce paper is described. |
-| 19 | Nothing new. |
+| 19 | Cafeteria for both apologies at 57-006 through 57-012. First kisses on winning paths only at 59-066, 59-078, 59-085, 59-097 and 59-102. |
 | 20 | Nothing new. The yelling lesson uses the portraits there are. |
 | 21 | Nothing new. The neighbor is a voice in a doorway. |
-| 22 | Three portraits of Akane’s mother are on the list above. She is the one person still speaking without a picture who should have one. |
-| 23 | `cg-stool.webp` is on the list above. |
-| 24 | Nothing new. Akane’s mother uses the portraits asked for in Chapter 22. |
+| 22 | Akane fixes Rina’s eyeliner at 65-018. Mrs. Ito appears at 65-023 and yells at 65-032. |
+| 23 | The group photo appears at 70-033. |
+| 24 | Mrs. Ito laughs at 71-026 through 71-029, before the conditional handoff. |
 
-## Still missing · The photographs on the board
+## Board photographs
 
-Dave sees the board for the first time in Chapter 1 and studies each photograph in turn (2-005 to 2-015). They are photographs, so each one has its own background and light. Until they arrive the game puts an ordinary portrait in front of a borrowed place.
+Dave sees the board for the first time in Chapter 1 and studies each photograph in turn (2-005 to 2-015). They are photographs, so each one has its own background and light. The retake appears on its own at 9-054 and 9-055.
 
 Size 900 × 1125, upright, WebP, no transparency, under about 200 KB. Head and shoulders, face in the upper half, no text and no frame. The game draws the white border and the name. They are shown small, so keep the background simple. Everyday clothes as in `public/assets/<Name>-neutral.webp`.
 
@@ -64,9 +55,7 @@ Size 900 × 1125, upright, WebP, no transparency, under about 200 KB. Head and s
 | `Photo-Emiko.webp` | Third. Laughing so hard that her eyes are shut. She does not know it is being taken |
 | `Photo-Yumi.webp` | Fourth. Under a flowering tree with her hands folded, perfectly at peace. She is in fact about to sneeze |
 | `Photo-Akane.webp` | Fifth. In front of a fire extinguisher. Eyebrows pulled tight, mouth halfway open in the middle of the word “cord”. One shot, bad flash. Funny, not ugly |
-| `Photo-Akane-cord.webp` | Her second photograph, from 9-054. The same eyebrows and the same mouth, outdoors by the board, with one corner of the mouth starting to smile. Shown from Chapter 3 on |
-
-To install the first five, change the file names in `photos` in `src/engine/game.ts`, then remove the four `.photos … img` background rules in `src/ui/style.css`. The sixth has no place in the game yet.
+| `Photo-Akane-cord.webp` | Her second photograph, from 9-054. The same eyebrows and the same mouth, outdoors by the board, with one corner of the mouth starting to smile. Shown when Dave sees it in Chapter 2 |
 
 ## Match what is already there
 
@@ -260,3 +249,28 @@ Akane’s red ribbon and purple marker. Dave’s small green notebook. Yumi’s 
 | `cg-will.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
 | `cg-hats.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
 | `cg-angrychan.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md) | In game |
+| `Ito-determined.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `Ito-neutral.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `cg-stool.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `cg-portrait.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `Ito-happy.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `Photo-Rina.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `Photo-Hikari.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `Photo-Emiko.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `Photo-Yumi.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `Photo-Akane.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `Photo-Akane-cord.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | In game |
+| `build/icon.png` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#rewrite-art) | Desktop packaging |
+| `cafeteria.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-jet.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-managers.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-carpet.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-outage.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-curry.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-grill.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-lapels.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-soup.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-pearls.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-downpour.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-bookmark.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |
+| `cg-eyeliner.webp` | OpenAI ImageGen | [Generation record](ART_PROMPTS.md#cafeteria-and-story-illustrations) | In game |

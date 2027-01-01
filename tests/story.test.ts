@@ -14,6 +14,7 @@ import {
   soundtrack,
   pictures,
   portrait,
+  photoAssets,
   start,
   tasks,
   type Task,
@@ -218,6 +219,7 @@ test("every delivered picture is used", () => {
     "title",
     ...Object.values(pictures),
     ...lines.map((l) => l.bg),
+    ...lines.flatMap((l) => photoAssets(l.photos)),
     ...lines.filter((l) => l.actor !== "-").map(portrait),
     // The gallery shows every outfit, including expressions no scene needs.
     ...cast.flatMap((name) =>
