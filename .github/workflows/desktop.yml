@@ -1,0 +1,48 @@
+name: Desktop packages
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-latest
+            target: --mac
+            files: release/*.dmg
+          - os: windows-latest
+            target: --win --x64
+            files: release/*.zip
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run package -- ${{ matrix.target }} --publish never
+      - name: Check both Mac apps
+        if: runner.os == 'macOS'
+        run: |
+          for folder in mac-arm64 mac; do
+            app="release/$folder/Beauty and the Americans.app"
+            codesign --verify --deep "$app"
+            npm run check:app -- "$app/Contents/MacOS/Beauty and the Americans"
+          done
+      - name: Check Windows app
+        if: runner.os == 'Windows'
+        run: npm run check:app -- "release/win-unpacked/Beauty and the Americans.exe"
+      - uses: actions/upload-artifact@v4
+        if: "!cancelled()"
+        with:
+          name: ${{ runner.os }}
+          path: ${{ matrix.files }}
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 5
