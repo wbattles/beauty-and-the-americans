@@ -1,4 +1,4 @@
-// Plays the packaged Linux app. Run npm run package first.
+// Smoke-test a packaged app using an isolated profile.
 import assert from "node:assert/strict";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -6,6 +6,7 @@ import path from "node:path";
 import { _electron, type Page } from "@playwright/test";
 
 const profile = mkdtempSync(path.join(tmpdir(), "beauty-"));
+let running: Awaited<ReturnType<typeof _electron.launch>> | undefined;
 const launch = async (menu: string) => {
   const app = await _electron.launch({
     executablePath:
@@ -16,6 +17,7 @@ const launch = async (menu: string) => {
       "--ozone-override-screen-size=1920,1080",
     ],
   });
+  running = app;
   const page = await app.firstWindow();
   const problems: string[] = [];
   page.on("pageerror", (e) => problems.push(e.message));
@@ -29,7 +31,15 @@ const launch = async (menu: string) => {
 const line = (page: Page) => page.locator(".words").innerText();
 try {
   const first = await launch("Start game");
-  assert.equal(await first.page.evaluate(() => outerWidth), 1280);
+  const { width, available } = await first.page.evaluate(() => ({
+    width: outerWidth,
+    available: screen.availWidth,
+  }));
+  // Native window managers can constrain the requested size to the display.
+  assert.ok(
+    width >= Math.min(1280, available) && width <= 1280,
+    `Window width ${width}, available width ${available}`,
+  );
   assert.equal(first.page.url(), "game://app/index.html");
   await first.page.getByText("Start game").click();
   for (let i = 0; i < 12; i++) await first.page.keyboard.press("ArrowRight");
@@ -60,6 +70,7 @@ try {
     [],
   );
   await first.app.close();
+  running = undefined;
   // The menu offers Continue only when it finds a save.
   const again = await launch("Continue");
   assert.equal(
@@ -72,7 +83,14 @@ try {
     /Empty/,
   );
   await again.app.close();
+  running = undefined;
   console.log("The packaged game starts, loads its files and keeps its saves.");
 } finally {
-  rmSync(profile, { recursive: true, force: true });
+  await running?.close();
+  rmSync(profile, {
+    recursive: true,
+    force: true,
+    maxRetries: 8,
+    retryDelay: 250,
+  });
 }

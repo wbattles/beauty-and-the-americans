@@ -3,8 +3,14 @@ on:
   push:
     tags: ['v*']
   workflow_dispatch:
+    inputs:
+      verify_run:
+        description: Existing workflow run ID to test its archived downloads
+        required: false
+        type: string
 permissions:
   contents: read
+  actions: read
 jobs:
   package:
     strategy:
@@ -26,20 +32,33 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
-      - run: npm run package -- ${{ matrix.target }} --publish never
+      - uses: actions/download-artifact@v4
+        if: inputs.verify_run
+        with:
+          name: ${{ runner.os }}
+          path: release
+          run-id: ${{ inputs.verify_run }}
+          github-token: ${{ github.token }}
+      - if: "!inputs.verify_run"
+        run: npm run package -- ${{ matrix.target }} --publish never
       - name: Check both Mac apps
         if: runner.os == 'macOS'
         run: |
-          for folder in mac-arm64 mac; do
-            app="release/$folder/Beauty and the Americans.app"
+          for arch in arm64 x64; do
+            mount="$RUNNER_TEMP/game-$arch"
+            hdiutil attach "release/BeautyAndTheAmericans-mac-$arch.dmg" -mountpoint "$mount" -nobrowse -readonly
+            app="$mount/Beauty and the Americans.app"
             codesign --verify --deep "$app"
             npm run check:app -- "$app/Contents/MacOS/Beauty and the Americans"
+            hdiutil detach "$mount"
           done
       - name: Check Windows app
         if: runner.os == 'Windows'
-        run: npm run check:app -- "release/win-unpacked/Beauty and the Americans.exe"
+        run: |
+          Expand-Archive -Path release/BeautyAndTheAmericans-windows-x64.zip -DestinationPath release/verify
+          npm run check:app -- "release/verify/Beauty and the Americans.exe"
       - uses: actions/upload-artifact@v4
-        if: "!cancelled()"
+        if: "!cancelled() && !inputs.verify_run"
         with:
           name: ${{ runner.os }}
           path: ${{ matrix.files }}
