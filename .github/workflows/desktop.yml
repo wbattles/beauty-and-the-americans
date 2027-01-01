@@ -17,7 +17,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-latest
+          - os: macos-15
             target: --mac
             files: release/*.dmg
           - os: windows-latest
@@ -42,15 +42,17 @@ jobs:
       - if: "!inputs.verify_run"
         run: npm run package -- ${{ matrix.target }} --publish never
       - name: Check both Mac apps
+        timeout-minutes: 4
         if: runner.os == 'macOS'
         run: |
           for arch in arm64 x64; do
             mount="$RUNNER_TEMP/game-$arch"
             hdiutil attach "release/BeautyAndTheAmericans-mac-$arch.dmg" -mountpoint "$mount" -nobrowse -readonly
-            app="$mount/Beauty and the Americans.app"
+            app="$RUNNER_TEMP/installed-$arch/Beauty and the Americans.app"
+            ditto "$mount/Beauty and the Americans.app" "$app"
+            hdiutil detach "$mount"
             codesign --verify --deep "$app"
             npm run check:app -- "$app/Contents/MacOS/Beauty and the Americans"
-            hdiutil detach "$mount"
           done
       - name: Check Windows app
         if: runner.os == 'Windows'
